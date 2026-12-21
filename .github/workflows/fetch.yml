@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['data/leaderboard.json', 'index.html', 'data/source.json', 'scripts/test.js']
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '12,42 * * * *'
   workflow_dispatch:
     inputs:
       day:
@@ -25,7 +25,9 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 35
+    outputs:
+      deploy: ${{ steps.history.outputs.deploy }}
     permissions:
       contents: write
     steps:
@@ -36,19 +38,16 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/test.js
-      - name: Check collector configuration
-        env:
-          HAS_KEY: ${{ secrets.TWEETAPI_API_KEY != '' }}
-        run: |
-          if [ "$HAS_KEY" = true ]; then echo "Collector configured"; else echo "::warning::Collector needs TWEETAPI_API_KEY"; fi
       - name: Collect posts
-        if: ${{ github.event_name != 'push' && !inputs.publish_only }}
+        if: ${{ !inputs.publish_only }}
         env:
           TWEETAPI_API_KEY: ${{ secrets.TWEETAPI_API_KEY }}
           FETCH_DATE: ${{ inputs.day }}
-          PAGE_LIMIT: ${{ inputs.pages || vars.PAGE_LIMIT || '20' }}
+          PAGE_LIMIT: ${{ inputs.pages || vars.PAGE_LIMIT || '200' }}
+          BATCH_SECONDS: ${{ github.event_name == 'push' && '65' || '1200' }}
         run: node scripts/fetch.js
       - name: Save history
+        id: history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -56,13 +55,18 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update Ink posts and cursor"
             git push
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" != schedule ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
       - run: mkdir -p _site/data && cp index.html _site/ && cp data/leaderboard.json _site/data/
       - uses: actions/upload-pages-artifact@v3
+        if: steps.history.outputs.deploy == 'true'
         with:
           path: _site
   publish:
     needs: collect
+    if: needs.collect.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

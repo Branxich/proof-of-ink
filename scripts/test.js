@@ -26,6 +26,13 @@ async function test(){
  assert.equal(updated[0].viewCount,123)
  assert.equal(updated[0].likeCount,8)
  const {endDay}=require('../data/source.json'); if(endDay){process.env.FETCH_DATE=new Date(Date.parse(endDay)+86400000).toISOString().slice(0,10);await assert.rejects(main(async()=>{}),/Outside|Expected a completed UTC day/)}
+ delete process.env.FETCH_DATE
+ process.env.PAGE_LIMIT='3'
+ await main(async(q,c)=>{if(c)throw Error('temporary');return {data:[{...a,id:'7',createdAt:'2025-11-19T10:00:00Z'}],pagination:{nextCursor:'resume'}}})
+ const checkpoint=JSON.parse(fs.readFileSync('data/progress.json'))
+ assert.equal(checkpoint.nextDay,'2025-11-19')
+ assert.equal(checkpoint.pending['2025-11-19'],'resume')
+ assert.equal(read().length,3)
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})

@@ -34,8 +34,8 @@ async function search(query,cursor){
    if(!Array.isArray(page.data)||!page.pagination||!('nextCursor' in page.pagination))throw Error('Unexpected TweetAPI response')
    return page
   }
-  if(![429,503].includes(res.status)||i===3)throw Error('TweetAPI HTTP '+res.status)
-  const seconds=Math.max(3*2**i,Number(res.headers.get('retry-after'))||0)
+  if(![429,500,502,503,504].includes(res.status)||i===3)throw Error('TweetAPI HTTP '+res.status)
+  const seconds=Math.max(10*2**i,Number(res.headers.get('retry-after'))||0)
   if(seconds>300)throw Error('Long retry delay, rerun later')
   await sleep(seconds*1000)
  }
@@ -53,6 +53,8 @@ async function main(request=search){
  if(!process.env.TWEETAPI_API_KEY&&request===search)throw Error('Missing Actions secret TWEETAPI_API_KEY')
  const incoming=[]
  let pages=0
+ const stopAt=Date.now()+Number(process.env.BATCH_SECONDS||1200)*1000
+ let interrupted=false
  for(let t=start;t<end;t+=DAY){
   const day=label(t),query=terms+' since_time:'+t+' until_time:'+(t+DAY)
   let cursor=progress.pending[day]||'',seen=new Set()
@@ -61,7 +63,14 @@ async function main(request=search){
    if(seen.has(cursor))throw Error('Repeated cursor, no changes saved')
    seen.add(cursor)
    if(pages&&request===search)await sleep(6300)
-   const page=await request(query,cursor)
+   let page
+   try { page=await request(query,cursor) }
+   catch (err) {
+    if(!pages)throw err
+    console.warn('::warning::Incomplete batch, retaining last good cursor: '+err.message)
+    interrupted=true
+    break
+   }
    for(const raw of page.data){
     const p=clean(raw)
     if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)incoming.push(p)
@@ -70,11 +79,11 @@ async function main(request=search){
    cursor=page.data.length?page.pagination.nextCursor||'':''
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
-   if(!cursor||pages>=limit)break
+   if(!cursor||pages>=limit||Date.now()>=stopAt)break
 
   }while(cursor)
-  if(!manual)progress.nextDay=label(cursor?t:t+DAY)
-  if(pages>=limit)break
+  if(!manual)progress.nextDay=label((interrupted||cursor)?t:t+DAY)
+  if(interrupted||pages>=limit||Date.now()>=stopAt)break
  }
  const rows=merge(db.data,incoming)
  const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(boundary)?[progress.nextDay||startDay]:[])])],data:rows}
