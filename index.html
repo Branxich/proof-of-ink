@@ -102,6 +102,7 @@ async function cardAvatar(source,key){
  const fallback=avatarSources(key)[1]
  return fallback&&fallback!==source?loadPhoto(fallback):null
 }
+function inkScore({count,likes,views}){return 2*count+likes+Math.floor(views/1000)}
 function render(){
 avatarURLs=new Map()
 for(const p of data)if(typeof p.avatar==='string'&&/^https:\/\/pbs\.twimg\.com\/profile_images\/[\w./%-]+(?:\?[\w%&=.:-]+)?$/i.test(p.avatar))avatarURLs.set(p.name.toLowerCase(),p.avatar)
@@ -110,7 +111,7 @@ let map=new Map(),posts=data.filter(p=>(filter=='All'||p.topics.includes(filter)
 for(let p of posts){let k=p.name.toLowerCase(),a=map.get(k)||{name:p.name,likes:0,views:0,count:0,topics:{}}
 a.count++;a.likes+=p.likes;a.views+=p.views;for(let t of p.topics)a.topics[t]=(a.topics[t]||0)+1;map.set(k,a)}
 ranked=[...map.values()]
-ranked.forEach(a=>a.score=10*a.count+a.likes+Math.floor(a.views/1000))
+ranked.forEach(a=>a.score=inkScore(a))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 ranked.sort((a,b)=>dir*(a[sort]-b[sort])||a.rank-b.rank)
 $('mode').textContent=data===live?liveLabel:data===demo?'● Demo data':data===sample?'TweetAPI · Sample':'Local import'
@@ -120,7 +121,7 @@ $('head').innerHTML='<th>#<th>Creator'+Object.entries({score:'Score',views:'Impr
 $('rows').innerHTML=ranked.map((a,i)=>a.name.toLowerCase().includes($('q').value.trim().replace(/^@/,'').toLowerCase())?'<tr tabindex=0 onclick="detail('+i+')" onkeydown="if(event.key===\'Enter\')detail('+i+')"><td><i class="'+(a.rank<=3?'medal':'')+'" style="--c:'+['','#ffbd38','#bbc6dc','#da8755'][a.rank]+'">'+a.rank+'</i><td><div class=person>'+avatarHTML(a)+'<div><b>'+a.name+'</b><span>@'+a.name.toLowerCase()+'</span></div></div><td>'+fmt(a.score)+'<td>'+fmt(a.views)+'<td>'+fmt(a.likes)+'<td>'+a.count+'</tr>':'').join('')||'<tr><td colspan=6>No creators found</tr>'}
 function order(k){dir=sort==k?-dir:-1;sort=k;render()}
 function show(s){$('bodytext').innerHTML=s;box.showModal()}
-function info(){show('<h2>Scoring</h2><p>10 points per post, 1 per like and 1 per full 1,000 total impressions. Ties favor more posts, then alphabetical order.</p><p>A post mentioning two projects appears in both rankings and counts once in All. Search and column sorting preserve score rank.</p>Daily UTC snapshots from TweetAPI. All time covers collected posts only.')}
+function info(){show('<h2>Scoring</h2><p>2 points per post, 1 per like and 1 per full 1,000 total impressions. Ties favor more posts, then alphabetical order.</p><p>A post mentioning two projects appears in both rankings and counts once in All. Search and column sorting preserve score rank.</p>Daily UTC snapshots from TweetAPI. All time covers collected posts only.')}
 
 function normalize(pages){
  const map=new Map()
@@ -244,7 +245,7 @@ function drawCard(canvas,name,total,parts,logos,photo,fiction){
  text('@'+name,235,216,64,'white',800,'left',620)
  text('First post found · '+dateLabel(total.first),238,270,31,light)
  text('INK SCORE',1140,186,26,'#e9dfff',700,'right')
- text(fmt(total.count*10+total.likes+Math.floor(total.views/1000)),1140,262,62,'white',800,'right',268)
+ text(fmt(inkScore(total)),1140,262,62,'white',800,'right',268)
  ;['Impressions','Likes','Posts'].forEach((label,j)=>{
  let x=55+j*370;panel(x,348,350,156,26,'#ffffff10')
  text(label,x+26,401,31,light);text(fmt([total.views,total.likes,total.count][j]),x+26,469,49,'white',800,'left',296)})
