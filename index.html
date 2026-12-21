@@ -121,7 +121,7 @@ $('head').innerHTML='<th>#<th>Creator'+Object.entries({score:'Score',views:'Impr
 $('rows').innerHTML=ranked.map((a,i)=>a.name.toLowerCase().includes($('q').value.trim().replace(/^@/,'').toLowerCase())?'<tr tabindex=0 onclick="detail('+i+')" onkeydown="if(event.key===\'Enter\')detail('+i+')"><td><i class="'+(a.rank<=3?'medal':'')+'" style="--c:'+['','#ffbd38','#bbc6dc','#da8755'][a.rank]+'">'+a.rank+'</i><td><div class=person>'+avatarHTML(a)+'<div><b>'+a.name+'</b><span>@'+a.name.toLowerCase()+'</span></div></div><td>'+fmt(a.score)+'<td>'+fmt(a.views)+'<td>'+fmt(a.likes)+'<td>'+a.count+'</tr>':'').join('')||'<tr><td colspan=6>No creators found</tr>'}
 function order(k){dir=sort==k?-dir:-1;sort=k;render()}
 function show(s){$('bodytext').innerHTML=s;box.showModal()}
-function info(){show('<h2>Scoring</h2><p>2 points per post, 1 per like and 1 per full 1,000 total impressions. Ties favor more posts, then alphabetical order.</p><p>A post mentioning two projects appears in both rankings and counts once in All. Search and column sorting preserve score rank.</p>Daily UTC snapshots from TweetAPI. All time covers collected posts only.')}
+function info(){show('<h2>Scoring</h2><p>2 points per post, 1 per like and 1 per full 1,000 total impressions. Ties favor more posts, then alphabetical order.</p><p>A post mentioning two projects appears in both rankings and counts once in All. Search and column sorting preserve score rank.</p>')}
 
 function normalize(pages){
  const map=new Map()
