@@ -2,7 +2,7 @@ name: Proof of Ink
 on:
   push:
     branches: [main]
-    paths: ['data/leaderboard.json', 'index.html']
+    paths: ['data/leaderboard.json', 'index.html', 'data/source.json']
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
@@ -36,6 +36,11 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/test.js
+      - name: Check collector configuration
+        env:
+          HAS_KEY: ${{ secrets.TWEETAPI_API_KEY != '' }}
+        run: |
+          if [ "$HAS_KEY" = true ]; then echo "Collector configured"; else echo "::warning::Collector needs TWEETAPI_API_KEY"; fi
       - name: Collect posts
         if: ${{ github.event_name != 'push' && !inputs.publish_only }}
         env:
