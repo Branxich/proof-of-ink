@@ -40,7 +40,7 @@ jobs:
           node-version: '22'
       - run: node scripts/test.js
       - name: Collect posts
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, '[pages-only]')) }}
         env:
           TWEETAPI_API_KEY: ${{ secrets.TWEETAPI_API_KEY }}
           FETCH_DATE: ${{ inputs.day }}
@@ -63,6 +63,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: steps.history.outputs.deploy == 'true'
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _site
   publish:
     needs: collect
@@ -77,3 +78,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
