@@ -1,15 +1,21 @@
-const {main}=require('./fetch'),fs=require('node:fs'),assert=require('node:assert/strict'),os=require('node:os')
+const {main,clean}=require('./fetch'),fs=require('node:fs'),assert=require('node:assert/strict'),os=require('node:os')
 const dir=fs.mkdtempSync(os.tmpdir()+'/ink-'),cwd=process.cwd()
 async function test(){
  process.chdir(dir);fs.mkdirSync('data')
  const read=()=>JSON.parse(fs.readFileSync('data/leaderboard.json')).data
  fs.writeFileSync('data/leaderboard.json','{"data":[]}')
  fs.writeFileSync('data/progress.json','{"pending":{}}')
- process.env.FETCH_DATE='2025-01-01';process.env.PAGE_LIMIT='1'
- const a={id:'1',author:{username:'tester'},fullText:'@NadoHQ $INK',createdAt:'2025-01-01T06:00:00Z',viewCount:123,likeCount:4}
- await main(async()=>({data:[a,a,{...a,id:'2',isReply:true}],pagination:{nextCursor:'abc'}}))
+ delete process.env.FETCH_DATE;process.env.PAGE_LIMIT='1'
+ const a={id:'1',author:{username:'tester'},fullText:'@NadoHQ $INK',createdAt:'2025-11-18T06:00:00Z',viewCount:123,likeCount:4}
+ for(const fullText of ['Nado','@NadoHQ2','@nadohq_bot','abc@nadohq','@inkonchain $INK'])assert.equal(clean({...a,fullText}),undefined)
+ assert.ok(clean({...a,fullText:'Hi @NADOHQ!'}))
+ await main(async(q)=>{assert.equal(q,'@nadohq -filter:replies since_time:'+Date.parse('2025-11-18')/1000+' until_time:'+Date.parse('2025-11-19')/1000);return ({data:[a,a,{...a,id:'2',isReply:true}],pagination:{nextCursor:'abc'}})})
  assert.equal(read().length,1)
  await main(async(q,c)=>{assert.equal(c,'abc');return {data:[{...a,id:'3'}],pagination:{nextCursor:null}}})
+ assert.equal(JSON.parse(fs.readFileSync('data/progress.json')).nextDay,'2025-11-19')
+ process.env.FETCH_DATE='2025-11-17'
+ await assert.rejects(main(async()=>{}),/Earliest/)
+ process.env.FETCH_DATE='2025-11-18'
  await main(async()=>({data:[{...a,viewCount:222}],pagination:{nextCursor:null}}))
  assert.equal(read().length,2);assert.equal(read()[0].viewCount,222)
  await assert.rejects(main(async()=>{throw Error('API offline')}))

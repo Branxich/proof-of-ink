@@ -1,7 +1,10 @@
 'use strict'
 const fs=require('node:fs'), {setTimeout:sleep}=require('node:timers/promises')
 const DAY=86400, path='data/leaderboard.json', state='data/progress.json'
-const terms='(@inkonchain OR $INK OR @nadoHQ OR @tydroHQ OR @krakenpro) -filter:replies'
+const {handle,startDay}=require('../data/source.json')
+if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
+const terms='@'+handle+' -filter:replies'
+const mention=new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
 const handles=['inkonchain','nadohq','tydrohq','krakenpro']
 const midnight=()=>Math.floor(Date.now()/86400000)*DAY
 const label=t=>new Date(t*1000).toISOString().slice(0,10)
@@ -14,7 +17,7 @@ function clean(p){
  if(p.isReply||p.isRetweet||p.isPromoted)return
  const {username,id:uid,avatar}=p.author||{},text=p.fullText||p.text||''
  if(!/^\w{1,15}$/.test(username||'')||handles.includes(username.toLowerCase()))return
- if(!/(?:^|[^\w])(?:@(inkonchain|nadohq|tydrohq|krakenpro)|\$INK)\b/i.test(text))return
+ if(!mention.test(text))return
  if(typeof p.id!=='string'||!/^\d+$/.test(p.id)||!Number.isFinite(Date.parse(p.createdAt)))throw Error('Invalid post ID or date')
  const metric=x=>Number.isSafeInteger(+x)&&+x>=0?+x:0
  return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:metric(p.likeCount),viewCount:metric(p.viewCount)}
@@ -41,7 +44,8 @@ async function main(request=search){
  const db=JSON.parse(fs.readFileSync(path)), progress=JSON.parse(fs.readFileSync(state))
  const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
  if(!Number.isInteger(limit)||limit<1||limit>500)throw Error('PAGE_LIMIT must be 1..500')
- const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:midnight()-DAY
+ const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:parseDay(startDay)
+ if(!Number.isFinite(start)||start<parseDay(startDay))throw Error('Earliest allowed day: '+startDay)
  const end=manual?start+DAY:midnight()
  const posts=new Map(db.data.map(p=>[p.id,p]))
  let pages=0
@@ -52,6 +56,7 @@ async function main(request=search){
   do{
    if(seen.has(cursor))throw Error('Repeated cursor, no changes saved')
    seen.add(cursor)
+   if(pages&&request===search)await sleep(2100)
    const page=await request(query,cursor)
    for(const raw of page.data){
     const p=clean(raw)
@@ -62,13 +67,13 @@ async function main(request=search){
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
    if(!cursor||pages>=limit)break
-   if(request===search)await sleep(2100)
+
   }while(cursor)
   if(!manual)progress.nextDay=label(cursor?t:t+DAY)
   if(pages>=limit)break
  }
  const rows=[...posts.values()].sort((a,b)=>Date.parse(a.createdAt)-Date.parse(b.createdAt))
- const out={updatedAt:new Date().toISOString(),partial:Object.keys(progress.pending),data:rows}
+ const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(midnight())?[progress.nextDay||startDay]:[])])],data:rows}
  fs.writeFileSync(path,JSON.stringify(out,null,1)+'\n')
  fs.writeFileSync(state,JSON.stringify(progress,null,2)+'\n')
  console.log(pages,'pages;',rows.length,'unique posts. Pending days:',out.partial)

@@ -1,5 +1,8 @@
 name: Proof of Ink
 on:
+  push:
+    branches: [main]
+    paths: ['data/source.json']
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
@@ -38,7 +41,7 @@ jobs:
         env:
           TWEETAPI_API_KEY: ${{ secrets.TWEETAPI_API_KEY }}
           FETCH_DATE: ${{ inputs.day }}
-          PAGE_LIMIT: ${{ inputs.pages || vars.PAGE_LIMIT || '20' }}
+          PAGE_LIMIT: ${{ github.event_name == 'push' && '1' || inputs.pages || vars.PAGE_LIMIT || '20' }}
         run: node scripts/fetch.js
       - name: Save history
         run: |
