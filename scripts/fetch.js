@@ -1,11 +1,13 @@
 'use strict'
 const fs=require('node:fs'), {setTimeout:sleep}=require('node:timers/promises')
 const merge=require('./merge')
-const DAY=86400, path='data/leaderboard.json', state='data/progress.json'
+const DAY=86400, path='data/leaderboard.json'
 const {handle,startDay,endDay}=require('../data/source.json')
 if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
-const terms='@'+handle+' -filter:replies'
-const mention=new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
+const ink=handle==='inkonchain'
+const state=ink?'data/progress-ink.json':'data/progress.json'
+const terms=ink?'(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain") -filter:replies':'@'+handle+' -filter:replies'
+const mention=ink?/(?:^|[^\w@])(?:@?inkonchain|ink\s+(?:l2|chain))\b/i:new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
 const handles=['inkonchain','nadohq','tydrohq','krakenpro']
 const midnight=()=>Math.floor(Date.now()/86400000)*DAY
 const label=t=>new Date(t*1000).toISOString().slice(0,10)
@@ -44,7 +46,7 @@ async function search(query,cursor){
  }
 }
 async function main(request=search,checkpoint=null,clock=Date.now){
- const db=JSON.parse(fs.readFileSync(path)), progress=JSON.parse(fs.readFileSync(state))
+ const db=JSON.parse(fs.readFileSync(path)), progress=ink&&!fs.existsSync(state)?{pending:{}}:JSON.parse(fs.readFileSync(state))
  const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
  if(!Number.isInteger(limit)||limit<1||limit>600)throw Error('PAGE_LIMIT must be 1..600')
  const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:parseDay(startDay)
@@ -91,7 +93,7 @@ async function main(request=search,checkpoint=null,clock=Date.now){
     if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)incoming.push(p)
    }
    pages++
-   cursor=page.data.length?page.pagination.nextCursor||'':''
+   cursor=page.pagination.nextCursor||''
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
    if(!manual)progress.nextDay=label(cursor?t:t+DAY)
