@@ -1,0 +1,77 @@
+'use strict'
+const fs=require('node:fs'), {setTimeout:sleep}=require('node:timers/promises')
+const DAY=86400, path='data/leaderboard.json', state='data/progress.json'
+const terms='(@inkonchain OR $INK OR @nadoHQ OR @tydroHQ OR @krakenpro) -filter:replies'
+const handles=['inkonchain','nadohq','tydrohq','krakenpro']
+const midnight=()=>Math.floor(Date.now()/86400000)*DAY
+const label=t=>new Date(t*1000).toISOString().slice(0,10)
+function parseDay(s){
+ const t=Date.parse(s+'T00:00:00Z')/1000
+ if(!Number.isFinite(t)||label(t)!==s||t>=midnight())throw Error('Expected a completed UTC day YYYY-MM-DD')
+ return t
+}
+function clean(p){
+ if(p.isReply||p.isRetweet||p.isPromoted)return
+ const {username,id:uid,avatar}=p.author||{},text=p.fullText||p.text||''
+ if(!/^\w{1,15}$/.test(username||'')||handles.includes(username.toLowerCase()))return
+ if(!/(?:^|[^\w])(?:@(inkonchain|nadohq|tydrohq|krakenpro)|\$INK)\b/i.test(text))return
+ if(typeof p.id!=='string'||!/^\d+$/.test(p.id)||!Number.isFinite(Date.parse(p.createdAt)))throw Error('Invalid post ID or date')
+ const metric=x=>Number.isSafeInteger(+x)&&+x>=0?+x:0
+ return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:metric(p.likeCount),viewCount:metric(p.viewCount)}
+}
+async function search(query,cursor){
+ const url=new URL('https://api.tweetapi.com/tw-v2/search')
+ url.searchParams.set('query',query);url.searchParams.set('type','Latest')
+ if(cursor)url.searchParams.set('cursor',cursor)
+ for(let i=0;i<4;i++){
+  const res=await fetch(url,{headers:{'X-API-Key':process.env.TWEETAPI_API_KEY},signal:AbortSignal.timeout(45000)})
+  if(res.ok){
+   const page=await res.json()
+   if(!Array.isArray(page.data)||!page.pagination||!('nextCursor' in page.pagination))throw Error('Unexpected TweetAPI response')
+   return page
+  }
+  if(![429,503].includes(res.status)||i===3)throw Error('TweetAPI HTTP '+res.status)
+  const seconds=Math.max(3*2**i,Number(res.headers.get('retry-after'))||0)
+  if(seconds>300)throw Error('Long retry delay, rerun later')
+  await sleep(seconds*1000)
+ }
+}
+async function main(request=search){
+ if(!process.env.TWEETAPI_API_KEY&&request===search)throw Error('Missing Actions secret TWEETAPI_API_KEY')
+ const db=JSON.parse(fs.readFileSync(path)), progress=JSON.parse(fs.readFileSync(state))
+ const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
+ if(!Number.isInteger(limit)||limit<1||limit>500)throw Error('PAGE_LIMIT must be 1..500')
+ const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:midnight()-DAY
+ const end=manual?start+DAY:midnight()
+ const posts=new Map(db.data.map(p=>[p.id,p]))
+ let pages=0
+ for(let t=start;t<end;t+=DAY){
+  const day=label(t),query=terms+' since_time:'+t+' until_time:'+(t+DAY)
+  let cursor=progress.pending[day]||'',seen=new Set()
+  console.log('Collecting UTC',day)
+  do{
+   if(seen.has(cursor))throw Error('Repeated cursor, no changes saved')
+   seen.add(cursor)
+   const page=await request(query,cursor)
+   for(const raw of page.data){
+    const p=clean(raw)
+    if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)posts.set(p.id,p)
+   }
+   pages++
+   cursor=page.pagination.nextCursor||''
+   if(cursor)progress.pending[day]=cursor
+   else delete progress.pending[day]
+   if(!cursor||pages>=limit)break
+   if(request===search)await sleep(2100)
+  }while(cursor)
+  if(!manual)progress.nextDay=label(cursor?t:t+DAY)
+  if(pages>=limit)break
+ }
+ const rows=[...posts.values()].sort((a,b)=>Date.parse(a.createdAt)-Date.parse(b.createdAt))
+ const out={updatedAt:new Date().toISOString(),partial:Object.keys(progress.pending),data:rows}
+ fs.writeFileSync(path,JSON.stringify(out,null,1)+'\n')
+ fs.writeFileSync(state,JSON.stringify(progress,null,2)+'\n')
+ console.log(pages,'pages;',rows.length,'unique posts. Pending days:',out.partial)
+}
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1})
+module.exports={main,clean}
