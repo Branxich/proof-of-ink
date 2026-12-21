@@ -1,6 +1,8 @@
 {
-  "pending": {},
-  "nextDay": "2024-10-27",
+  "pending": {
+    "2024-11-06": "DAADDAABCgABGbuuLBpbkGMKAAIZurVTHJZRVQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdoWJYK8AnEAoABh2hYlgrv9jwCwAHAAAAyEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFCQVp1cnZkTDVvd1BSbTdQMTRIVndHMkdicnpObXJYb1k4WnV1L3h6ZHBCamhtN1JaQWhsc0hGR2JzRXFpeGFZRU1adXlUdVpGWlJXaG03blZQdEY0RCtHYnRUdTVmYkVmZ1p1dk05bHBhaDRobTdyaXdhVzVCakdic0dqQkxXUVFNWnV2eG9xNWRSM3htN051bTNGOEFpR2J0NnBsRmE4UGtadXJWVEhKWlJWUT09AAA"
+  },
+  "nextDay": "2024-11-06",
   "terms": "(@inkonchain OR \"ink l2\" OR \"ink chain\" OR \"inkonchain\" OR $INK) -filter:replies",
   "emptyPages": {}
 }
