@@ -42,7 +42,13 @@ dialog.profile{width:min(610px,96vw);padding:16px;background:#0d0b14;scrollbar-w
 .profile>button{position:absolute;right:16px;top:14px;border-radius:50%;width:34px;height:34px;justify-content:center;font-size:21px;padding:0}
 .profile h2{margin:0 0 14px;font-size:20px}
 #portrait{position:static;display:block;opacity:1;width:100%;height:auto;z-index:auto;border-radius:16px;border:1px solid #392c58}
-#savecard{width:100%;justify-content:center;background:#7132f5;margin:12px 0;font-size:16px}
+.cardActions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}
+.cardActions button,.cardActions a{flex:1;display:flex;align-items:center;justify-content:center;padding:12px 6px;border-radius:14px;font:700 clamp(12px,3.6vw,15px) Satoshi,sans-serif;white-space:nowrap;color:white;text-decoration:none}
+#savecard{background:#7132f5}
+#shareX{background:#050507;border:1px solid #494451}
+#shareX:hover{border-color:#b797ff}
+#nativeShare[hidden]{display:none}
+#shareHint{font-size:12px;color:#c7badd;text-align:center;margin:6px 0 16px}
 #savecard:disabled{opacity:.55}
 .photo{display:flex;gap:10px;align-items:center;font-size:13px;color:#c7bfd9;margin-bottom:18px;flex-wrap:wrap}
 .photo label{cursor:pointer;text-decoration:underline;color:#cdb6ff}
@@ -195,7 +201,7 @@ function detail(i){
  const posts=data.filter(p=>p.name.toLowerCase()===key).sort((a,b)=>b.views-a.views||b.likes-a.likes||b.date-a.date)
  const total=summarize(posts),parts=projects.map(t=>summarize(posts.filter(p=>p.topics.includes(t))))
  box.classList.add('profile')
- show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><button id="savecard" disabled>↓ Download PNG</button><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
+ show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button><button id="nativeShare" hidden aria-label="Share image via device">Share…</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
  box.scrollTop=0
  const can=$('portrait'),btn=$('savecard'),scope=$('scope')
  can.setAttribute('aria-label','@'+name+' · '+fmt(total.views)+' impressions · '+fmt(total.likes)+' likes · '+total.count+' posts · First post '+dateLabel(total.first))
@@ -215,6 +221,25 @@ function detail(i){
  }
  scope.onchange=best;best()
  btn.onclick=()=>{let a=document.createElement('a');a.href=can.toDataURL('image/png');a.download='Proof-of-Ink-'+name+'.png';a.click()}
+ const share=$('shareX'),native=$('nativeShare'),hint=$('shareHint')
+ const filename='Proof-of-Ink-'+name+'.png'
+ let file
+ const caption='@'+name+' on Proof of Ink 🫟 ('+fmt(inkScore(total))+' Ink Score)\nhttps://branxi.app/proof-of-ink/'
+ share.onclick=async()=>{
+  const target='https://twitter.com/intent/tweet?text='+encodeURIComponent(caption)
+  try{
+   await navigator.clipboard.write([new ClipboardItem({'image/png':file})])
+   hint.textContent='Card copied. Paste it into your post on X (Ctrl/⌘ + V). '
+  }catch{
+   btn.click()
+   hint.textContent='Attach the downloaded PNG to your post. '
+  }
+  const link=document.createElement('a')
+  link.href=target;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open X ↗';link.style.color='#d4baff'
+  hint.append(link)
+  link.click()
+ }
+ native.onclick=async()=>{try{await navigator.share({files:[file],text:caption})}catch(e){if(e.name!=='AbortError')hint.textContent='Download the PNG to share it manually.'}}
  const url=avatarSources(key)[0]
  let photo,version=0
  async function paint(source){
@@ -224,6 +249,13 @@ function detail(i){
  if(picture)photo=picture
 
  drawCard(can,name,total,parts,logos,photo,fiction);btn.disabled=false
+ can.toBlob(blob=>{
+  if(!blob||current!==version||!can.isConnected)return
+  file=new File([blob],filename,{type:'image/png'})
+  share.disabled=false
+  hint.textContent='Share on X copies the card for you to paste into your post.'
+  native.hidden=!(navigator.share&&navigator.canShare?.({files:[file]}))
+ },'image/png')
  }
 
  paint(photo?null:fiction?'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(squid(name.charCodeAt(0)+name.length).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ').replaceAll('100%','160')):url)
