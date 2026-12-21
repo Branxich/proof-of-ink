@@ -46,11 +46,11 @@ async function test(){
  Object.assign(config,{handle:'inkonchain',startDay:'2024-10-24'})
  delete require.cache[require.resolve('./fetch')]
  const ink=require('./fetch')
- for(const fullText of ['@InkOnChain','Ink L2','INK chain','inkonchain'])assert.ok(ink.clean({...a,fullText}))
- for(const fullText of ['@inkonchain2','ink','pink chain','ink L23'])assert.equal(ink.clean({...a,fullText}),undefined)
+ for(const fullText of ['@InkOnChain','Ink L2','INK chain','inkonchain','$INK','$ink!'])assert.ok(ink.clean({...a,fullText}))
+ for(const fullText of ['@inkonchain2','ink','pink chain','ink L23','$INKY'])assert.equal(ink.clean({...a,fullText}),undefined)
  process.env.PAGE_LIMIT='1'
  await ink.main(async q=>{
-  assert.ok(q.startsWith('(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain") -filter:replies since_time:'+Date.parse('2024-10-24')/1000+' '))
+  assert.ok(q.startsWith('(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain" OR $INK) -filter:replies since_time:'+Date.parse('2024-10-24')/1000+' '))
   return {data:[{...a,id:'10',fullText:'ink L2',createdAt:'2024-10-24T00:00:00Z'}],pagination:{nextCursor:null}}
  })
  assert.equal(read().length,6)
