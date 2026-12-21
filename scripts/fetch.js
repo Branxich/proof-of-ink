@@ -113,7 +113,17 @@ function commitBatch(){
  git('add','--',path,state)
  if(!git('diff','--cached','--name-only').trim())return
  git('commit','-m','Save verified Ink posts and pagination progress')
- git('push','origin','HEAD:main')
+ for(let attempt=0;attempt<3;attempt++){
+  try { git('push','origin','HEAD:main'); break }
+  catch(err){
+   if(attempt===2||!/fetch first|non-fast-forward/.test(String(err.stderr)))throw err
+   git('fetch','--no-tags','origin','refs/heads/main')
+   const base=git('rev-parse','HEAD^').trim()
+   if(git('diff','--name-only',base,'FETCH_HEAD','--',path,state,'data/source.json').trim())
+    throw Error('Remote collection data changed; refusing to overwrite it')
+   git('rebase','--onto','FETCH_HEAD',base)
+  }
+ }
  console.log('Checkpoint saved to main')
 }
 if(require.main===module)main(search,process.env.SAVE_BATCHES==='yes'?commitBatch:null).catch(e=>{console.error(e.message);process.exitCode=1})
