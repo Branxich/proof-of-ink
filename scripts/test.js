@@ -1,3 +1,5 @@
+const config=require('../data/source.json')
+Object.assign(config,{handle:'nadohq',startDay:'2025-11-18',endDay:'2026-12-20'})
 const {main,clean}=require('./fetch'),fs=require('node:fs'),assert=require('node:assert/strict'),os=require('node:os')
 const dir=fs.mkdtempSync(os.tmpdir()+'/ink-'),cwd=process.cwd()
 async function test(){
@@ -41,6 +43,19 @@ async function test(){
   return {data:[{...a,id:c==='resume'?'8':'9',createdAt:'2025-11-19T12:00:00Z'}],pagination:{nextCursor:c==='resume'?'last':null}}
  },()=>saves.push([read().length,JSON.parse(fs.readFileSync('data/progress.json')).nextDay]),()=>now)
  assert.deepEqual(saves,[[4,'2025-11-19'],[5,'2025-11-20']])
+ Object.assign(config,{handle:'inkonchain',startDay:'2024-10-24'})
+ delete require.cache[require.resolve('./fetch')]
+ const ink=require('./fetch')
+ for(const fullText of ['@InkOnChain','Ink L2','INK chain','inkonchain'])assert.ok(ink.clean({...a,fullText}))
+ for(const fullText of ['@inkonchain2','ink','pink chain','ink L23'])assert.equal(ink.clean({...a,fullText}),undefined)
+ process.env.PAGE_LIMIT='1'
+ await ink.main(async q=>{
+  assert.ok(q.startsWith('(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain") -filter:replies since_time:'+Date.parse('2024-10-24')/1000+' '))
+  return {data:[{...a,id:'10',fullText:'ink L2',createdAt:'2024-10-24T00:00:00Z'}],pagination:{nextCursor:null}}
+ })
+ assert.equal(read().length,6)
+ assert.equal(JSON.parse(fs.readFileSync('data/progress-ink.json')).nextDay,'2024-10-25')
+ assert.equal(JSON.parse(fs.readFileSync('data/progress.json')).nextDay,'2025-11-20')
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})
