@@ -224,7 +224,7 @@ function detail(i){
  const share=$('shareX'),hint=$('shareHint')
  const filename='Proof-of-Ink-'+name+'.png'
  let file
- const caption='How deep down the Ink rabbit hole is @'+name+'? 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+' · '+fmt(total.views)+' impressions · '+fmt(total.likes)+' likes\n\nInk Score: '+fmt(inkScore(total))+'\n\nCan you beat that? 👇\nhttps://branxi.app/proof-of-ink/'
+ const caption='Proof of Work? Nah.\nProof of Ink 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+'\n'+fmt(total.views)+(total.views===1?' impression':' impressions')+'\n'+fmt(total.likes)+(total.likes===1?' like':' likes')+'\n\nInk Score: '+fmt(inkScore(total))+'\n\nShow me your proof 👇\nhttps://branxi.app/proof-of-ink/'
  share.onclick=async()=>{
   const target='https://twitter.com/intent/tweet?text='+encodeURIComponent(caption)
   try{
