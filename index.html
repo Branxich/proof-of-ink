@@ -47,7 +47,7 @@ dialog.profile{width:min(610px,96vw);padding:16px;background:#0d0b14;scrollbar-w
 #savecard{background:#7132f5}
 #shareX{background:#050507;border:1px solid #494451}
 #shareX:hover{border-color:#b797ff}
-#nativeShare[hidden]{display:none}
+
 #shareHint{font-size:12px;color:#c7badd;text-align:center;margin:6px 0 16px}
 #savecard:disabled{opacity:.55}
 .photo{display:flex;gap:10px;align-items:center;font-size:13px;color:#c7bfd9;margin-bottom:18px;flex-wrap:wrap}
@@ -201,7 +201,7 @@ function detail(i){
  const posts=data.filter(p=>p.name.toLowerCase()===key).sort((a,b)=>b.views-a.views||b.likes-a.likes||b.date-a.date)
  const total=summarize(posts),parts=projects.map(t=>summarize(posts.filter(p=>p.topics.includes(t))))
  box.classList.add('profile')
- show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button><button id="nativeShare" hidden aria-label="Share image via device">Share…</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
+ show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
  box.scrollTop=0
  const can=$('portrait'),btn=$('savecard'),scope=$('scope')
  can.setAttribute('aria-label','@'+name+' · '+fmt(total.views)+' impressions · '+fmt(total.likes)+' likes · '+total.count+' posts · First post '+dateLabel(total.first))
@@ -221,7 +221,7 @@ function detail(i){
  }
  scope.onchange=best;best()
  btn.onclick=()=>{let a=document.createElement('a');a.href=can.toDataURL('image/png');a.download='Proof-of-Ink-'+name+'.png';a.click()}
- const share=$('shareX'),native=$('nativeShare'),hint=$('shareHint')
+ const share=$('shareX'),hint=$('shareHint')
  const filename='Proof-of-Ink-'+name+'.png'
  let file
  const caption='@'+name+' on Proof of Ink 🫟 ('+fmt(inkScore(total))+' Ink Score)\nhttps://branxi.app/proof-of-ink/'
@@ -239,7 +239,7 @@ function detail(i){
   hint.append(link)
   link.click()
  }
- native.onclick=async()=>{try{await navigator.share({files:[file],text:caption})}catch(e){if(e.name!=='AbortError')hint.textContent='Download the PNG to share it manually.'}}
+
  const url=avatarSources(key)[0]
  let photo,version=0
  async function paint(source){
@@ -254,7 +254,7 @@ function detail(i){
   file=new File([blob],filename,{type:'image/png'})
   share.disabled=false
   hint.textContent='Share on X copies the card for you to paste into your post.'
-  native.hidden=!(navigator.share&&navigator.canShare?.({files:[file]}))
+
  },'image/png')
  }
 
@@ -271,7 +271,7 @@ function drawCard(canvas,name,total,parts,logos,photo,fiction){
  g.strokeStyle='#e6d7ff29';g.lineWidth=1.5
  for(let i=0;i<42;i++){g.beginPath();g.ellipse(1100,40,120+i*10,50+i*6,-.75,0,Math.PI*2);g.stroke()}
  image(logos[3],55,45,58,29);text('Proof of Ink',130,87,41,'white',800)
- text(fiction?'DEMO   /   ALL TIME':'ALL TIME',1140,81,25,'white',700,'right')
+ if(fiction)text('DEMO',1140,81,25,'white',700,'right')
  panel(55,148,148,148,74,'#7132f5')
  if(photo)image(photo,55,148,148,74);else text(name.slice(0,2).toUpperCase(),129,242,55,'white',800,'center')
  text('@'+name,235,216,64,'white',800,'left',620)
