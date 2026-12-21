@@ -23,11 +23,14 @@ function clean(p){
  const metric=x=>Number.isSafeInteger(+x)&&+x>=0?+x:0
  return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:p.likeCount==null?undefined:metric(p.likeCount),viewCount:p.viewCount==null?undefined:metric(p.viewCount)}
 }
+let nextRequest=0
 async function search(query,cursor){
  const url=new URL('https://api.tweetapi.com/tw-v2/search')
  url.searchParams.set('query',query);url.searchParams.set('type','Latest')
  if(cursor)url.searchParams.set('cursor',cursor)
  for(let i=0;i<4;i++){
+  if(Date.now()<nextRequest)await sleep(nextRequest-Date.now())
+  nextRequest=Date.now()+6300
   const res=await fetch(url,{headers:{'X-API-Key':process.env.TWEETAPI_API_KEY},signal:AbortSignal.timeout(45000)})
   if(res.ok){
    const page=await res.json()
@@ -40,10 +43,10 @@ async function search(query,cursor){
   await sleep(seconds*1000)
  }
 }
-async function main(request=search){
+async function main(request=search,checkpoint=null,clock=Date.now){
  const db=JSON.parse(fs.readFileSync(path)), progress=JSON.parse(fs.readFileSync(state))
  const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
- if(!Number.isInteger(limit)||limit<1||limit>500)throw Error('PAGE_LIMIT must be 1..500')
+ if(!Number.isInteger(limit)||limit<1||limit>600)throw Error('PAGE_LIMIT must be 1..600')
  const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:parseDay(startDay)
  if(!Number.isFinite(start)||start<parseDay(startDay))throw Error('Earliest allowed day: '+startDay)
  const boundary=endDay?parseDay(endDay)+DAY:midnight()
@@ -54,7 +57,19 @@ async function main(request=search){
  const incoming=[]
  let pages=0
  const stopAt=Date.now()+Number(process.env.BATCH_SECONDS||1200)*1000
- let interrupted=false
+ let interrupted=false,saved=0,nextSave=clock()+300000
+ function save(){
+ const rows=merge(db.data,incoming)
+ db.data=rows
+ incoming.length=0
+ const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(boundary)?[progress.nextDay||startDay]:[])])],data:rows}
+ fs.writeFileSync(path,JSON.stringify(out,null,1)+'\n')
+ fs.writeFileSync(state,JSON.stringify(progress,null,2)+'\n')
+ console.log(pages,'pages;',rows.length,'unique posts. Pending days:',out.partial)
+  saved=pages
+  if(checkpoint)checkpoint()
+ }
+
  for(let t=start;t<end;t+=DAY){
   const day=label(t),query=terms+' since_time:'+t+' until_time:'+(t+DAY)
   let cursor=progress.pending[day]||'',seen=new Set()
@@ -62,7 +77,7 @@ async function main(request=search){
   do{
    if(seen.has(cursor))throw Error('Repeated cursor, no changes saved')
    seen.add(cursor)
-   if(pages&&request===search)await sleep(6300)
+
    let page
    try { page=await request(query,cursor) }
    catch (err) {
@@ -79,17 +94,27 @@ async function main(request=search){
    cursor=page.data.length?page.pagination.nextCursor||'':''
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
+   if(!manual)progress.nextDay=label(cursor?t:t+DAY)
+   if(checkpoint&&clock()>=nextSave){
+    save()
+    nextSave=clock()+300000
+   }
    if(!cursor||pages>=limit||Date.now()>=stopAt)break
 
   }while(cursor)
   if(!manual)progress.nextDay=label((interrupted||cursor)?t:t+DAY)
   if(interrupted||pages>=limit||Date.now()>=stopAt)break
  }
- const rows=merge(db.data,incoming)
- const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(boundary)?[progress.nextDay||startDay]:[])])],data:rows}
- fs.writeFileSync(path,JSON.stringify(out,null,1)+'\n')
- fs.writeFileSync(state,JSON.stringify(progress,null,2)+'\n')
- console.log(pages,'pages;',rows.length,'unique posts. Pending days:',out.partial)
+ if(pages>saved)save()
 }
-if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1})
+function commitBatch(){
+ const {execFileSync}=require('node:child_process')
+ const git=(...args)=>execFileSync('git',args,{encoding:'utf8'})
+ git('add','--',path,state)
+ if(!git('diff','--cached','--name-only').trim())return
+ git('commit','-m','Save verified Ink posts and pagination progress')
+ git('push','origin','HEAD:main')
+ console.log('Checkpoint saved to main')
+}
+if(require.main===module)main(search,process.env.SAVE_BATCHES==='yes'?commitBatch:null).catch(e=>{console.error(e.message);process.exitCode=1})
 module.exports={main,clean}

@@ -33,6 +33,14 @@ async function test(){
  assert.equal(checkpoint.nextDay,'2025-11-19')
  assert.equal(checkpoint.pending['2025-11-19'],'resume')
  assert.equal(read().length,3)
+ let now=0
+ const saves=[]
+ process.env.PAGE_LIMIT='2'
+ await main(async(q,c)=>{
+  now+=301000
+  return {data:[{...a,id:c==='resume'?'8':'9',createdAt:'2025-11-19T12:00:00Z'}],pagination:{nextCursor:c==='resume'?'last':null}}
+ },()=>saves.push([read().length,JSON.parse(fs.readFileSync('data/progress.json')).nextDay]),()=>now)
+ assert.deepEqual(saves,[[4,'2025-11-19'],[5,'2025-11-20']])
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})
