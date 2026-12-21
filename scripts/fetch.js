@@ -45,6 +45,17 @@ async function search(query,cursor){
   await sleep(seconds*1000)
  }
 }
+async function recoverPage(request,query,cursor,stopAt,wait=sleep){
+ for(let attempt=0;;attempt++){
+  try{return await request(query,cursor)}
+  catch(err){
+   const delay=[120000,240000][attempt]
+   if(!delay||Date.now()+delay>=stopAt||!['TweetAPI HTTP 503','TimeoutError'].includes(err.message)&&err.name!=='TimeoutError')throw err
+   console.warn('::warning::Transient search outage. Retrying same page in '+delay/1000+'s')
+   await wait(delay)
+  }
+ }
+}
 async function main(request=search,checkpoint=null,clock=Date.now){
  const db=JSON.parse(fs.readFileSync(path)), progress=ink&&!fs.existsSync(state)?{pending:{}}:JSON.parse(fs.readFileSync(state))
  if(ink&&progress.terms!==terms){
@@ -86,7 +97,7 @@ async function main(request=search,checkpoint=null,clock=Date.now){
    seen.add(cursor)
 
    let page
-   try { page=await request(query,cursor) }
+   try { page=await (ink&&request===search?recoverPage(request,query,cursor,stopAt):request(query,cursor)) }
    catch (err) {
     if(!pages)throw err
     console.warn('::warning::Incomplete batch, retaining last good cursor: '+err.message)
