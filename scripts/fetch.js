@@ -100,6 +100,15 @@ async function main(request=search,checkpoint=null,clock=Date.now){
    }
    pages++
    cursor=page.pagination.nextCursor||''
+   if(ink){
+    const empty=progress.emptyPages??={}
+    if(!cursor||page.data.length)delete empty[day]
+    else if((empty[day]=(empty[day]||0)+1)>=3){
+     console.log('Ending UTC day after three consecutive empty pages',day)
+     delete empty[day]
+     cursor=''
+    }
+   }
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
    if(!manual)progress.nextDay=label(cursor?t:t+DAY)
