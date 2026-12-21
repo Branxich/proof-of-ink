@@ -1,7 +1,8 @@
 'use strict'
 const fs=require('node:fs'), {setTimeout:sleep}=require('node:timers/promises')
+const merge=require('./merge')
 const DAY=86400, path='data/leaderboard.json', state='data/progress.json'
-const {handle,startDay}=require('../data/source.json')
+const {handle,startDay,endDay}=require('../data/source.json')
 if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
 const terms='@'+handle+' -filter:replies'
 const mention=new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
@@ -20,7 +21,7 @@ function clean(p){
  if(!mention.test(text))return
  if(typeof p.id!=='string'||!/^\d+$/.test(p.id)||!Number.isFinite(Date.parse(p.createdAt)))throw Error('Invalid post ID or date')
  const metric=x=>Number.isSafeInteger(+x)&&+x>=0?+x:0
- return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:metric(p.likeCount),viewCount:metric(p.viewCount)}
+ return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:p.likeCount==null?undefined:metric(p.likeCount),viewCount:p.viewCount==null?undefined:metric(p.viewCount)}
 }
 async function search(query,cursor){
  const url=new URL('https://api.tweetapi.com/tw-v2/search')
@@ -40,14 +41,17 @@ async function search(query,cursor){
  }
 }
 async function main(request=search){
- if(!process.env.TWEETAPI_API_KEY&&request===search)throw Error('Missing Actions secret TWEETAPI_API_KEY')
  const db=JSON.parse(fs.readFileSync(path)), progress=JSON.parse(fs.readFileSync(state))
  const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
  if(!Number.isInteger(limit)||limit<1||limit>500)throw Error('PAGE_LIMIT must be 1..500')
  const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:parseDay(startDay)
  if(!Number.isFinite(start)||start<parseDay(startDay))throw Error('Earliest allowed day: '+startDay)
- const end=manual?start+DAY:midnight()
- const posts=new Map(db.data.map(p=>[p.id,p]))
+ const boundary=endDay?parseDay(endDay)+DAY:midnight()
+ if(manual&&start>=boundary)throw Error('Outside configured interval')
+ const end=manual?start+DAY:boundary
+ if(start>=end){console.log('Interval already collected');return}
+ if(!process.env.TWEETAPI_API_KEY&&request===search)throw Error('Missing Actions secret TWEETAPI_API_KEY')
+ const incoming=[]
  let pages=0
  for(let t=start;t<end;t+=DAY){
   const day=label(t),query=terms+' since_time:'+t+' until_time:'+(t+DAY)
@@ -56,14 +60,14 @@ async function main(request=search){
   do{
    if(seen.has(cursor))throw Error('Repeated cursor, no changes saved')
    seen.add(cursor)
-   if(pages&&request===search)await sleep(2100)
+   if(pages&&request===search)await sleep(6300)
    const page=await request(query,cursor)
    for(const raw of page.data){
     const p=clean(raw)
-    if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)posts.set(p.id,p)
+    if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)incoming.push(p)
    }
    pages++
-   cursor=page.pagination.nextCursor||''
+   cursor=page.data.length?page.pagination.nextCursor||'':''
    if(cursor)progress.pending[day]=cursor
    else delete progress.pending[day]
    if(!cursor||pages>=limit)break
@@ -72,8 +76,8 @@ async function main(request=search){
   if(!manual)progress.nextDay=label(cursor?t:t+DAY)
   if(pages>=limit)break
  }
- const rows=[...posts.values()].sort((a,b)=>Date.parse(a.createdAt)-Date.parse(b.createdAt))
- const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(midnight())?[progress.nextDay||startDay]:[])])],data:rows}
+ const rows=merge(db.data,incoming)
+ const out={updatedAt:new Date().toISOString(),partial:[...new Set([...Object.keys(progress.pending),...((progress.nextDay||startDay)<label(boundary)?[progress.nextDay||startDay]:[])])],data:rows}
  fs.writeFileSync(path,JSON.stringify(out,null,1)+'\n')
  fs.writeFileSync(state,JSON.stringify(progress,null,2)+'\n')
  console.log(pages,'pages;',rows.length,'unique posts. Pending days:',out.partial)

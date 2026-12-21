@@ -2,7 +2,7 @@ name: Proof of Ink
 on:
   push:
     branches: [main]
-    paths: ['data/source.json']
+    paths: ['data/leaderboard.json', 'index.html']
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
@@ -37,11 +37,11 @@ jobs:
           node-version: '22'
       - run: node scripts/test.js
       - name: Collect posts
-        if: ${{ !inputs.publish_only }}
+        if: ${{ github.event_name != 'push' && !inputs.publish_only }}
         env:
           TWEETAPI_API_KEY: ${{ secrets.TWEETAPI_API_KEY }}
           FETCH_DATE: ${{ inputs.day }}
-          PAGE_LIMIT: ${{ github.event_name == 'push' && '1' || inputs.pages || vars.PAGE_LIMIT || '20' }}
+          PAGE_LIMIT: ${{ inputs.pages || vars.PAGE_LIMIT || '20' }}
         run: node scripts/fetch.js
       - name: Save history
         run: |

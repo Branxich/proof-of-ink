@@ -20,6 +20,12 @@ async function test(){
  assert.equal(read().length,2);assert.equal(read()[0].viewCount,222)
  await assert.rejects(main(async()=>{throw Error('API offline')}))
  assert.equal(read().length,2)
+ const merge=require('./merge')
+ const updated=merge([a,a],[{...a,likeCount:8,viewCount:undefined}])
+ assert.equal(updated.length,1)
+ assert.equal(updated[0].viewCount,123)
+ assert.equal(updated[0].likeCount,8)
+ if(require('../data/source.json').endDay==='2025-11-25'){process.env.FETCH_DATE='2025-11-26';await assert.rejects(main(async()=>{}),/Outside/)}
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})
