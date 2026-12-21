@@ -6,8 +6,8 @@ const {handle,startDay,endDay}=require('../data/source.json')
 if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
 const ink=handle==='inkonchain'
 const state=ink?'data/progress-ink.json':'data/progress.json'
-const terms=ink?'(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain") -filter:replies':'@'+handle+' -filter:replies'
-const mention=ink?/(?:^|[^\w@])(?:@?inkonchain|ink\s+(?:l2|chain))\b/i:new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
+const terms=ink?'(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain" OR $INK) -filter:replies':'@'+handle+' -filter:replies'
+const mention=ink?/(?:^|[^\w@])(?:@?inkonchain|\$ink|ink\s+(?:l2|chain))\b/i:new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
 const handles=['inkonchain','nadohq','tydrohq','krakenpro']
 const midnight=()=>Math.floor(Date.now()/86400000)*DAY
 const label=t=>new Date(t*1000).toISOString().slice(0,10)
@@ -47,6 +47,11 @@ async function search(query,cursor){
 }
 async function main(request=search,checkpoint=null,clock=Date.now){
  const db=JSON.parse(fs.readFileSync(path)), progress=ink&&!fs.existsSync(state)?{pending:{}}:JSON.parse(fs.readFileSync(state))
+ if(ink&&progress.terms!==terms){
+  if(progress.nextDay&&progress.nextDay!==startDay)throw Error('Review previous Ink range before changing query')
+  progress.pending={}
+  progress.terms=terms
+ }
  const manual=process.env.FETCH_DATE||'',limit=Number(process.env.PAGE_LIMIT||20)
  if(!Number.isInteger(limit)||limit<1||limit>600)throw Error('PAGE_LIMIT must be 1..600')
  const start=manual?parseDay(manual):progress.nextDay?Date.parse(progress.nextDay+"T00:00:00Z")/1000:parseDay(startDay)
@@ -88,6 +93,7 @@ async function main(request=search,checkpoint=null,clock=Date.now){
     interrupted=true
     break
    }
+   if(ink)console.log('Ink page',pages+1,'rows',page.data.length,'in UTC day',page.data.filter(p=>Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000).length,'has next',!!page.pagination.nextCursor)
    for(const raw of page.data){
     const p=clean(raw)
     if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)incoming.push(p)
