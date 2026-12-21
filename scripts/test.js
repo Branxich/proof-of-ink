@@ -56,6 +56,18 @@ async function test(){
  assert.equal(read().length,6)
  assert.equal(JSON.parse(fs.readFileSync('data/progress-ink.json')).nextDay,'2024-10-25')
  assert.equal(JSON.parse(fs.readFileSync('data/progress.json')).nextDay,'2025-11-20')
+ const blank=async(q,c)=>({data:[],pagination:{nextCursor:c+'x'}})
+ await ink.main(blank)
+ await ink.main(async()=>({data:[{...a,id:'11',fullText:'$INK',createdAt:'2024-10-25T10:00:00Z'}],pagination:{nextCursor:'next'}}))
+ await ink.main(blank)
+ await ink.main(blank)
+ const inkDay=()=>JSON.parse(fs.readFileSync('data/progress-ink.json')).nextDay
+ assert.equal(inkDay(),'2024-10-25')
+ await assert.rejects(ink.main(async()=>{throw Error('503')}))
+ assert.equal(inkDay(),'2024-10-25')
+ await ink.main(blank)
+ assert.equal(inkDay(),'2024-10-26')
+ assert.equal(read().length,7)
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})
