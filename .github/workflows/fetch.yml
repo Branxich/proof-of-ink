@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['data/leaderboard.json', 'index.html', 'data/source.json', 'scripts/test.js']
   schedule:
-    - cron: '2-59/5 * * * *'
+    - cron: '13,43 * * * *'
   workflow_dispatch:
     inputs:
       day:
@@ -50,6 +50,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -f data/progress-ink.json ]; then
+            node -e "const p=require('./data/progress-ink.json');console.log('Ink next UTC day:',p.nextDay,'pending days:',Object.keys(p.pending||{}).length)"
+            if node -e "const s=require('./data/source.json'),p=require('./data/progress-ink.json');process.exit(s.handle==='inkonchain' && p.nextDay>s.endDay && !Object.keys(p.pending||{}).length ? 0 : 1)"; then
+              echo "Ink interval complete"
+              exit 0
+            fi
+          fi
           node scripts/fetch.js
       - name: Save history
         id: history
