@@ -2,7 +2,7 @@ name: Proof of Ink
 on:
   push:
     branches: [main]
-    paths: ['data/leaderboard.json', 'index.html', 'data/source.json']
+    paths: ['data/leaderboard.json', 'index.html', 'data/source.json', 'scripts/test.js']
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
