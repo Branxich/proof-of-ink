@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-21T17:43:11.634Z",
+ "updatedAt": "2026-12-21T17:48:44.641Z",
  "partial": [
-  "2026-10-30"
+  "2026-11-12"
  ],
  "data": [
   {
@@ -58239,6 +58239,1134 @@
    "fullText": "i am a @nadoHQ templar now.. a non-trading templar.. so nado make me some games to play.. https://t.co/X3A7iFIzXc",
    "likeCount": 5,
    "viewCount": 363
+  },
+  {
+   "id": "2116358496329621792",
+   "createdAt": "2026-10-31T02:36:00.000Z",
+   "author": {
+    "id": "1858198810226499584",
+    "username": "Feng_btc",
+    "avatar": "https://pbs.twimg.com/profile_images/2104494784731926528/4JrwhpPT_normal.jpg"
+   },
+   "fullText": "Nado 是由 @krakenfx 团队打造、部署在 Ink L2 上的perp，支持现货、永续和货币市场，所有仓位都能直接在同一个账户里净额计算，资本效率非常高\n\n最近他们推出了 Nado PRIME，简单来说就是想把机构级 Dealer（做市商）的流动性接到链 上，与 @nadoHQ 订单簿（CLOB）并行运行 https://t.co/jh0y1IBM1Q",
+   "likeCount": 20,
+   "viewCount": 3130
+  },
+  {
+   "id": "2116414582600429999",
+   "createdAt": "2026-10-31T06:18:52.000Z",
+   "author": {
+    "id": "1716663497046855680",
+    "username": "Web3Eden01",
+    "avatar": "https://pbs.twimg.com/profile_images/2092783785528221696/wufgQBMa_normal.jpg"
+   },
+   "fullText": "Nado @nadoHQ 要出的这个 PRIME 简直就是给大户量身定制的“消声器”。\n\n很多人在链上交易总盯着手续费，其实大单最大的成本是滑点。你买 $2M 的 BTC，订单簿哪怕再厚，你一脚地板油下去，盘口也会被吃掉好几档。\n\nPRIME 的操作非常隐形。它跟 Nado https://t.co/D43Ywt5Zjj",
+   "likeCount": 33,
+   "viewCount": 16439
+  },
+  {
+   "id": "2116446642387972276",
+   "createdAt": "2026-10-31T08:26:15.000Z",
+   "author": {
+    "id": "1476740293567426573",
+    "username": "Moon1ightSt",
+    "avatar": "https://pbs.twimg.com/profile_images/2015702920080076800/1L4jRbdX_normal.jpg"
+   },
+   "fullText": "亲爱的，你注意过吗？\n\n下单时看到的价格，和最后买到的价格，有时候还真差不少\n\n尤其是一笔几百万美元的 BTC 订单，连续吃掉好几档卖单，等全部成交，成本可能已经往上跑了一截。\n\n所以，交易页面上的手续费再低，也得看看这笔单到底成交在什么价格。\n\n@nadoHQ 计划在 Q4 上线的 Nado https://t.co/mZ2juBG1Np",
+   "likeCount": 52,
+   "viewCount": 38617
+  },
+  {
+   "id": "2116468291896021460",
+   "createdAt": "2026-10-31T09:52:17.000Z",
+   "author": {
+    "id": "1765126304574439424",
+    "username": "YuChen",
+    "avatar": "https://pbs.twimg.com/profile_images/2093009060979503104/j99Xq3tI_normal.jpg"
+   },
+   "fullText": "最近一直在看 @nadoHQ   要做 PRIME\n\n我第一眼注意到的当然是：\n\n0% 手续费\n\n但看完介绍之后，我反而更在意另一个问题：\n\n大单最后到底能按什么价格成交？\n\n盘口上看到的买一价很好看，不代表整笔单子都能按这个价格吃进去 https://t.co/JiEk9ohKm3",
+   "likeCount": 25,
+   "viewCount": 10397
+  },
+  {
+   "id": "2116503326418473407",
+   "createdAt": "2026-10-31T12:11:30.000Z",
+   "author": {
+    "id": "1549527377461772288",
+    "username": "btcergou",
+    "avatar": "https://pbs.twimg.com/profile_images/1913255919993212928/JB2gyiaR_normal.jpg"
+   },
+   "fullText": "做过大额合约交易的应该都懂，有时候方向看对了，最后赚到的钱却没有预期那么多。\n\n问题可能不在行情，而在流动性。\n\n小资金交易，订单簿基本够用。但如果一次买入几百万美元的 BTC，盘口深度不够，就只能一档一档往上吃，订单越大，滑点越明显。\n\n@nadoHQ https://t.co/XPqqEKt32t",
+   "likeCount": 28,
+   "viewCount": 9566
+  },
+  {
+   "id": "2116525895888584759",
+   "createdAt": "2026-10-31T13:41:11.000Z",
+   "author": {
+    "id": "1818284494304243712",
+    "username": "0x_snatch",
+    "avatar": "https://pbs.twimg.com/profile_images/2134721383892492288/XtoXa_n-_normal.jpg"
+   },
+   "fullText": "Onchain trading is no longer just about the order book.\n\nThe same order can feel very different depending on how you get a price, how it fills, and how you exit.\n\n@nadoHQ PRIME and @variational_io Omni are tackling that with two different engines.\n\n- Nado PRIME (planned for Q4) https://t.co/1L6oDbT4Eh",
+   "likeCount": 16,
+   "viewCount": 1062
+  },
+  {
+   "id": "2116560294684274939",
+   "createdAt": "2026-10-31T15:57:52.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "Ink Weekly Recap \n\n what happened across the @inkonchain ecosystem this week 👇\n\nTrading &amp; DeFi\n\n- @NADOHQ: Surpassed $100B in cumulative trading volume across spot, perpetuals and unified-margin money markets ahead of Phase 2.\n- @BOI_Market: Enabled direct swaps from accumulated https://t.co/JUuuacaPze",
+   "likeCount": 29,
+   "viewCount": 1207
+  },
+  {
+   "id": "2116591048986427722",
+   "createdAt": "2026-10-31T18:00:05.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "I've talked about @nadoHQ  PRIME more than once, but the more I think about it, the more interesting this move looks.\n\nFor me, it's not just another feature.\n\nMore liquidity, less slippage and more privacy for large trades. These are things that can make a real difference, https://t.co/rCGSussGHa",
+   "likeCount": 2,
+   "viewCount": 25
+  },
+  {
+   "id": "2116804341155930538",
+   "createdAt": "2026-11-01T08:07:37.000Z",
+   "author": {
+    "id": "2065115375365398528",
+    "username": "Wyndra_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2106350778583785472/0zDYWj24_normal.jpg"
+   },
+   "fullText": "Around 65% of daily active users on @nadoHQ are now newly created accounts.\n\nLooks a bit strange. Is someone gaming the points system? 👀\n\nhttps://t.co/RKJAiJkcl8 https://t.co/vNxMB98Ec7",
+   "likeCount": 2,
+   "viewCount": 41
+  },
+  {
+   "id": "2116854292388753786",
+   "createdAt": "2026-11-01T11:26:07.000Z",
+   "author": {
+    "id": "1866174286404165633",
+    "username": "tomatgreenbrown",
+    "avatar": "https://pbs.twimg.com/profile_images/2126509556117221376/yArPqFgK_normal.jpg"
+   },
+   "fullText": "The new DeFi standard: perp trading on @nadoHQ merges self custody with CEX speed (5-15ms). Powered by @inkonchain and its unique Prime tech, it offers a unified cross-margin ecosystem for spot and margin trading. No more fragmented capital. https://t.co/PZWjMrrCyM",
+   "likeCount": 8,
+   "viewCount": 138
+  },
+  {
+   "id": "2116854468465635797",
+   "createdAt": "2026-11-01T11:26:49.000Z",
+   "author": {
+    "id": "1508097602570571777",
+    "username": "suslynets_orig",
+    "avatar": "https://pbs.twimg.com/profile_images/2118073933194833920/XNYoJyoX_normal.jpg"
+   },
+   "fullText": "🧪 What if @NadoHQ becomes one of those airdrops everyone wishes they had farmed earlier?\n\nRight now, we're trading, collecting points, paying fees, and taking risks.\n\nBut the real question is:\n\nAre we farming an opportunity or just generating volume? 👀\n\nI'm still active on Nado",
+   "likeCount": 3,
+   "viewCount": 100
+  },
+  {
+   "id": "2116859366620217678",
+   "createdAt": "2026-11-01T11:46:17.000Z",
+   "author": {
+    "id": "1918266628896350208",
+    "username": "SSGKGK1",
+    "avatar": "https://pbs.twimg.com/profile_images/2070961906945576961/mMZ45SaR_normal.jpg"
+   },
+   "fullText": "@nadoHQ  \n@pacifica_fi  \n@arcus_xyz  \n@entropyIO  \n@QFEX  \n@risextrade  \n@TxFlow_L1   \n@variational_io  7일간 있었던 일 정리 https://t.co/gPcW7YisTi",
+   "likeCount": 8,
+   "viewCount": 96
+  },
+  {
+   "id": "2116890569066840075",
+   "createdAt": "2026-11-01T13:50:16.000Z",
+   "author": {
+    "id": "1642204128855363584",
+    "username": "hiddenatch",
+    "avatar": "https://pbs.twimg.com/profile_images/2117211975742812160/pdMHo-kA_normal.jpg"
+   },
+   "fullText": "PerpDEX vault yields | Nov 1, 2026\n\nLast 30 days, APR\n1. @risextrade  XLP 38.6% (TVL $5M)\n2. @nadoHQ  NLP 18.2% ($9.2M)\n3. @Lighter_xyz  LLP 12.5% ($94.3M)\n4. @extendedapp  8.1% ($57.7M, posted, 2.1% base)\n5. @edgeX_exchange  7.0% ($13.8M, posted, 4% USDC + 3% EDGE)\n6. https://t.co/9QzZj7zetX",
+   "likeCount": 5,
+   "viewCount": 200
+  },
+  {
+   "id": "2116992849744961860",
+   "createdAt": "2026-11-01T20:36:41.000Z",
+   "author": {
+    "id": "1336035686789558272",
+    "username": "BojanAirdrop",
+    "avatar": "https://pbs.twimg.com/profile_images/1468653581872111632/Ljqvc3Ou_normal.jpg"
+   },
+   "fullText": "$INK airdrop question: \n\nIt’s now November 2026, and the community is wondering: has the snapshot 📸 already taken place?\n\nWhere might @inkonchain and @cruelhandeth have captured the snapshot? 📸\n\n- @tydrohq @nadoHQ LP\n- GM leaderboard by @CruzAMolina \n- GM leaderboard (tracking",
+   "likeCount": 43,
+   "viewCount": 2569
+  },
+  {
+   "id": "2117013187522376026",
+   "createdAt": "2026-11-01T21:57:30.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "Does this happen to you too? \n\nYou're playing @nadoHQ  Arcade, everything is going great, you're having fun. Suddenly, you start beating your own records and think: that's it, today's my day!\n\nAnd then… BAM! It's like someone switched off your luck \n\nYou can't repeat your score, https://t.co/sb5a3xaGBJ",
+   "likeCount": 2,
+   "viewCount": 27
+  },
+  {
+   "id": "2117210816084644330",
+   "createdAt": "2026-11-02T11:02:49.000Z",
+   "author": {
+    "id": "967316062080348160",
+    "username": "Rus_Khairullin",
+    "avatar": "https://pbs.twimg.com/profile_images/1999197150799101953/F7uYoWPu_normal.jpg"
+   },
+   "fullText": "perps is nado @nadoHQ",
+   "likeCount": 10,
+   "viewCount": 1554
+  },
+  {
+   "id": "2117211289999351879",
+   "createdAt": "2026-11-02T11:04:42.000Z",
+   "author": {
+    "id": "1214686266899542017",
+    "username": "VickyQi17",
+    "avatar": "https://pbs.twimg.com/profile_images/2099718658096611328/XVWCm5YB_normal.jpg"
+   },
+   "fullText": "这两天给几位优秀的交易员分享了一份特别定制的 PPT ☺️\n\n一直觉得，好的交易观点，值得被更多人看见。\n变现的方式，也不该只有佣金。\n\n如果你喜欢分享交易观点，想在 web2 收获更多粉丝，也希望自己的观点能带来收入，而不只是靠佣金。\n\n可以滴滴我～ @nadoHQ",
+   "likeCount": 48,
+   "viewCount": 2343
+  },
+  {
+   "id": "2117220779637317967",
+   "createdAt": "2026-11-02T11:42:24.000Z",
+   "author": {
+    "id": "1448765164988219397",
+    "username": "ido80141027",
+    "avatar": "https://pbs.twimg.com/profile_images/1928335746374455296/bKAFc3mM_normal.jpg"
+   },
+   "fullText": "how much do you think my perp dexs point will be ?\n\n@variational_io  : 37\n@pacifica : 65000\n@nadoHQ : 8500\n@DecibelTrade : 4900\n@OndoPerps : 58000\n@risextrade : 3600\n@TxFlow_L1 : 14000\n@Lighter_xyz : 2400\n@entropyIO : 6M volume\n@arcus_xyz : s0 #185, s1 357 points",
+   "likeCount": 4,
+   "viewCount": 130
+  },
+  {
+   "id": "2117228591079452814",
+   "createdAt": "2026-11-02T12:13:26.000Z",
+   "author": {
+    "id": "1524703702581395456",
+    "username": "AlChernega",
+    "avatar": "https://pbs.twimg.com/profile_images/1939749922770751488/YafUwHtO_normal.jpg"
+   },
+   "fullText": "Happy Monday☀️\n\nFirst month trading perps ends today and I’m still processing the results.\n\nUsed @nadoHQ ($INK) for my first real perps experience after getting exposure through them for my @xStocksFi positions.\n\nStarted with $1,500 → account now sitting around ~$11k 🫣Pulled https://t.co/e3GrYKQccS",
+   "likeCount": 14,
+   "viewCount": 432
+  },
+  {
+   "id": "2117286950214259057",
+   "createdAt": "2026-11-02T16:05:20.000Z",
+   "author": {
+    "id": "2105780759256543232",
+    "username": "dreykon_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2118719484802351104/j0YJFVda_normal.jpg"
+   },
+   "fullText": "Three Perp DEXs are quietly generating billions in monthly volume. Most of CT is still sleeping on them.\n\n@TxFlow_L1, @risextrade and @nadoHQ are at different stages, but all three deserve attention.\n\nWhile everyone focuses on @HyperliquidX, @Lighter_xyz and @variational_io, https://t.co/5aR4LwwHP0",
+   "likeCount": 17,
+   "viewCount": 449
+  },
+  {
+   "id": "2117341778563268909",
+   "createdAt": "2026-11-02T19:43:12.000Z",
+   "author": {
+    "id": "1430955985187729411",
+    "username": "EarningAlert24",
+    "avatar": "https://pbs.twimg.com/profile_images/2067190539091615744/Vmbc_955_normal.jpg"
+   },
+   "fullText": "🚀 Exploring the @inkonchain Ecosystem Through @nadoHQ Arcade!\n\nThe InkChain ecosystem is more than just blockchain infrastructure — it’s about building an interconnected Web3 environment where participation, engagement, and community growth matter.\n\n🎮 Nado Arcade is part of https://t.co/jiItNMCkkG",
+   "likeCount": 8,
+   "viewCount": 338
+  },
+  {
+   "id": "2117393754848117106",
+   "createdAt": "2026-11-02T23:09:45.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "This is me when I'm planning to finally get some sleep, but then I see another @nadoHQ  update. https://t.co/icQpI03FCU",
+   "likeCount": 2,
+   "viewCount": 41
+  },
+  {
+   "id": "2117467693121163407",
+   "createdAt": "2026-11-03T04:03:33.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "Weekly Digest on @inkonchain\n\n▫️ @nadoHQ passed $100B in lifetime volume and revealed PRIME, with 0% fees\n▫️ @xStocksFi crossed $1B in assets\n▫️ Ink DEX volume hit $5.60M on Oct 29, up 103.6% on the day, after +71.9% on Oct 28\n▫️ @krakenfx launched Kraken Wallet extensionfor https://t.co/WTOc1MjgYl",
+   "likeCount": 28,
+   "viewCount": 1597
+  },
+  {
+   "id": "2117489010792911213",
+   "createdAt": "2026-11-03T05:28:15.000Z",
+   "author": {
+    "id": "1833673276125761536",
+    "username": "Curdineth",
+    "avatar": "https://pbs.twimg.com/profile_images/2134477402428592128/uNeRzH_E_normal.jpg"
+   },
+   "fullText": "top 8 tokenless perp DEXes by volume \n\n1. @variational_io \n\n2. @arcus_xyz \n\n3. @QFEX \n\n4. @nadoHQ \n\n5. @entropyIO \n\n6. @pacifica_fi \n\n7. @risextrade \n\n8. @popdex_ \n\nin which DEX you're max bullish? https://t.co/Ny57bIT87f",
+   "likeCount": 71,
+   "viewCount": 2499
+  },
+  {
+   "id": "2117530098484277414",
+   "createdAt": "2026-11-03T08:11:31.000Z",
+   "author": {
+    "id": "2065115375365398528",
+    "username": "Wyndra_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2106350778583785472/0zDYWj24_normal.jpg"
+   },
+   "fullText": "We've just added historical trading competition rewards tracking to Wyndra!\n\nYou can now track the full history of trading competition rewards earned by any wallet on @nadoHQ\n\nThe top wallet has earned over $30K from trading competitions alone so far. 👀\n\nhttps://t.co/xcUEWonuDr https://t.co/eI5Qmn7xIE",
+   "likeCount": 1,
+   "viewCount": 71
+  },
+  {
+   "id": "2117568453620236334",
+   "createdAt": "2026-11-03T10:43:56.000Z",
+   "author": {
+    "id": "1493510149159407616",
+    "username": "devhubi4",
+    "avatar": "https://pbs.twimg.com/profile_images/2125352259554836481/W-Jvyh3U_normal.jpg"
+   },
+   "fullText": "Still clicking buttons on @nadoHQ\n\nStill waiting for GTA 6 https://t.co/U6r5IfGcRj",
+   "likeCount": 14,
+   "viewCount": 438
+  },
+  {
+   "id": "2117632858349056077",
+   "createdAt": "2026-11-03T14:59:51.000Z",
+   "author": {
+    "id": "2098493437360078852",
+    "username": "WhenXInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2103391248786587648/KpXzWpa7_normal.jpg"
+   },
+   "fullText": "$WHENX Website V2 is LIVE!\n\n🌐 https://t.co/oZT6qwZV2G\n\n👀 Keep your eyes on WHENX. Forecaster Mint &amp; Your Dashboard are almost here!\n\nMint your Forecaster and take it on your journey across @inkonchain \n\n Trade on @NadoHQ\n Borrow on @tydrohq\n Launch on @otomate_trade\nTurn https://t.co/OOL1xZysd4",
+   "likeCount": 18,
+   "viewCount": 393
+  },
+  {
+   "id": "2117679453018951913",
+   "createdAt": "2026-11-03T18:05:00.000Z",
+   "author": {
+    "id": "1568922511261241344",
+    "username": "herzig_crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1948727514349621248/ff9zts3N_normal.jpg"
+   },
+   "fullText": "Solid list of projects to keep an eye on.\n\nMy current focus is mainly on 4:\n\n&gt; @variational_io \n&gt; @RobinhoodCrypto × @Lighter_xyz \n&gt; @TxFlow_L1 \n&gt; @arcus_xyz \n\nI’ve also farmed @pacifica_fi, @nadoHQ and Kraken Pro for INK points in the past.\n\nNow I’m considering adding",
+   "likeCount": 13,
+   "viewCount": 367
+  },
+  {
+   "id": "2117685745330602222",
+   "createdAt": "2026-11-03T18:30:01.000Z",
+   "author": {
+    "id": "1399148563",
+    "username": "krakenfx",
+    "avatar": "https://pbs.twimg.com/profile_images/2005985723950784512/SpSEnBKK_normal.jpg"
+   },
+   "fullText": "More ways to put your HYPE to work.\n\nkHYPE lets you keep your $HYPE in Kraken custody and use it onchain. And thanks to @nadoHQ, you can now use it as collateral.\n\nCongrats to the Nado team 🤝\n\n@HyperliquidX",
+   "likeCount": 305,
+   "viewCount": 30981
+  },
+  {
+   "id": "2117690432922775840",
+   "createdAt": "2026-11-03T18:48:38.000Z",
+   "author": {
+    "id": "456463250",
+    "username": "zerachxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2105931098685349888/PV-d7Oig_normal.jpg"
+   },
+   "fullText": "$HYPE meeting the $INK ecosystem through @nadoHQ. love seeing these connections come together",
+   "likeCount": 6,
+   "viewCount": 287
+  },
+  {
+   "id": "2117697066713612374",
+   "createdAt": "2026-11-03T19:15:00.000Z",
+   "author": {
+    "id": "1555515751267811328",
+    "username": "AleaResearch",
+    "avatar": "https://pbs.twimg.com/profile_images/2025971197070954496/QMs9BNWL_normal.jpg"
+   },
+   "fullText": "On @nadoHQ, xStocks and tokenized gold can back a perp and a loan from the same account. During Q3, no other venue among its peers let stock or gold collateral do both. https://t.co/t3mJxlRL7o",
+   "likeCount": 4,
+   "viewCount": 921
+  },
+  {
+   "id": "2117736847397052829",
+   "createdAt": "2026-11-03T21:53:04.000Z",
+   "author": {
+    "id": "1766507616312733696",
+    "username": "Denys_LJ",
+    "avatar": "https://pbs.twimg.com/profile_images/1999810500989788162/2IL9lfVO_normal.jpg"
+   },
+   "fullText": "INK activities never stop 🖋️🔥\n@inkonchain @nadoHQ  \nStay active, keep showing up, complete your tasks, and let consistency do its magic. Every move counts — your rewards might be closer than you think! 🚀\n\n#INK #Web3 #Crypto",
+   "likeCount": 1,
+   "viewCount": 59
+  },
+  {
+   "id": "2117806983088848919",
+   "createdAt": "2026-11-04T02:31:46.000Z",
+   "author": {
+    "id": "1821500190312087552",
+    "username": "Hyperliquid_Hub",
+    "avatar": "https://pbs.twimg.com/profile_images/2099829101318254592/iuJsfnAP_normal.jpg"
+   },
+   "fullText": "NEW: @nadoHQ and @krakenfx announce expanded support for $kHYPE, Kraken's wrapped HYPE token.\n\nUsers can now trade kHYPE on spot markets and use it as collateral for perpetuals trading and borrowing on Nado.\n\nkHYPE is backed 1:1 by HYPE held in Kraken custody, enabling onchain https://t.co/yNBJ8p08Ev",
+   "likeCount": 14,
+   "viewCount": 802
+  },
+  {
+   "id": "2117910832105357741",
+   "createdAt": "2026-11-04T09:24:25.000Z",
+   "author": {
+    "id": "1505811915230089216",
+    "username": "0xcryptam",
+    "avatar": "https://pbs.twimg.com/profile_images/1927623833525108736/rT55c0zU_normal.jpg"
+   },
+   "fullText": "Big news from @nadoHQ! \n$kHYPE (Kraken wrapped HYPE) is now live as collateral and listed on spot.  \n\n• use it for perps \n• spot trading  \n• lending  \n\nMore flexibility for your capital.\n@krakenfx \n#perps #trading https://t.co/wPcJ3PXpCd",
+   "likeCount": 10,
+   "viewCount": 111
+  },
+  {
+   "id": "2117916555308605711",
+   "createdAt": "2026-11-04T09:47:10.000Z",
+   "author": {
+    "id": "1553304104625127424",
+    "username": "stivcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2105610465229320192/PmxC-4BL_normal.jpg"
+   },
+   "fullText": "Hey! Quick update from @inkquests!\n\n@nadoHQ @tydrohq @xStocksFi are now all live on InkQuests! Users can explore each of them through quests, and every completed task is verified onchain on Ink. https://t.co/KevOVY4n5B",
+   "likeCount": 11,
+   "viewCount": 481
+  },
+  {
+   "id": "2117924817718378858",
+   "createdAt": "2026-11-04T10:20:00.000Z",
+   "author": {
+    "id": "1390321458140778499",
+    "username": "HYPERDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/1963071032828559360/UhHDuqZU_normal.jpg"
+   },
+   "fullText": "Top Onchain Perp DEXs by 24H Fees Earned ⚡️\n\n🥇@HyperliquidX - $2.7M\n🥈@gmtrade_xyz - $243.8K\n🥉@JupiterExchange - $238.6K\n▫️@Lighter_xyz - $166.8K\n▫️@Aster_DEX - $115.2K\n▫️@DecibelTrade - $90.6k\n▫️@extendedapp - $90K\n▫️@Antarctic_EX - $87.6K\n▫️@nadoHQ - $54.3k\n▫️@edgeX_exchange https://t.co/DNzNLSD885",
+   "likeCount": 109,
+   "viewCount": 8792
+  },
+  {
+   "id": "2117978532009918516",
+   "createdAt": "2026-11-04T13:53:26.000Z",
+   "author": {
+    "id": "926666870555471874",
+    "username": "kaiun69",
+    "avatar": "https://pbs.twimg.com/profile_images/2070533173419884544/gKWTEd8f_normal.jpg"
+   },
+   "fullText": "24時間で稼いだ手数料のトップオンチェーンパーフェクトDEX ⚡️\n\n🥇@HyperliquidX - $2.7M\n🥈@gmtrade_xyz - $243.8K\n🥉@JupiterExchange - $238.6K\n▫️@Lighter_xyz - $166.8K\n▫️@Aster_DEX - $115.2K\n▫️@DecibelTrade - $90.6k\n▫️@extendedapp - $90K\n▫️@Antarctic_EX - $87.6K\n▫️@nadoHQ - $54.3k https://t.co/zkHitBm87O",
+   "likeCount": 14,
+   "viewCount": 1607
+  },
+  {
+   "id": "2118024213223145894",
+   "createdAt": "2026-11-04T16:54:58.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "@nadoHQ  is gradually becoming a much more versatile trading platform.\n\nAssets are no longer just something you buy and sell. Now you can also use them as collateral for other trading activities.\n\nThe addition of kHYPE is another interesting step:\nMore collateral options for https://t.co/2JjEgftuhw",
+   "likeCount": 2,
+   "viewCount": 32
+  },
+  {
+   "id": "2118073596077805924",
+   "createdAt": "2026-11-04T20:11:11.000Z",
+   "author": {
+    "id": "1508097602570571777",
+    "username": "suslynets_orig",
+    "avatar": "https://pbs.twimg.com/profile_images/2118073933194833920/XNYoJyoX_normal.jpg"
+   },
+   "fullText": "🚨 Big update from @nadoHQ!\n\nNado continues expanding its ecosystem! 🔥\n\n$kHYPE (Kraken-wrapped HYPE) is now officially live on Nado!\n\nWhat does this mean for users? 👀\n\n🔹 Use $kHYPE as collateral for perpetual trading\n🔹 Trade it on the spot market\n🔹 Borrow against your",
+   "likeCount": 3,
+   "viewCount": 60
+  },
+  {
+   "id": "2118074681215357317",
+   "createdAt": "2026-11-04T20:15:30.000Z",
+   "author": {
+    "id": "1508097602570571777",
+    "username": "suslynets_orig",
+    "avatar": "https://pbs.twimg.com/profile_images/2118073933194833920/XNYoJyoX_normal.jpg"
+   },
+   "fullText": "🚨 NADO REWARDS REMINDER! 💰\n\nFriendly reminder to all @nadoHQ traders!\n\nYour weekly trading rewards are ready to claim! 🎁\n\n💸 Head over to the Rewards section\n✅ Check your available USDT0 rewards\n🔥 Hit Claim Rewards and collect what you've earned!\nI've already earned 156.55 https://t.co/WczV44D6SY",
+   "likeCount": 5,
+   "viewCount": 98
+  },
+  {
+   "id": "2118094686946758884",
+   "createdAt": "2026-11-04T21:35:00.000Z",
+   "author": {
+    "id": "1386917026623594497",
+    "username": "OleksiiSavchen1",
+    "avatar": "https://pbs.twimg.com/profile_images/1881950879529742336/tC6NYxAl_normal.jpg"
+   },
+   "fullText": "I kept struggling to find and piece together info on the Ink ecosystem.\n\nSo I built my own dashboard: news, onchain numbers and DeFi, all in one place.\n\nhttps://t.co/pXcQnlkVpb\n\n@inkonchain @nadoHQ @tydroHQ @MisturWolf https://t.co/lG7T0Z6FdC",
+   "likeCount": 4,
+   "viewCount": 137
+  },
+  {
+   "id": "2118250969037213773",
+   "createdAt": "2026-11-05T07:56:00.000Z",
+   "author": {
+    "id": "1391689631737991168",
+    "username": "Notaduck",
+    "avatar": "https://pbs.twimg.com/profile_images/2127126589573861376/HS1fYmvi_normal.jpg"
+   },
+   "fullText": "SOMETHING IS BREWING WITH $INK. 👀\n\nFound something interesting in @nadoHQ official developer documentation.\n\nThere's an API method called `get_ink_airdrop(address)`.\n\nAnd its description is pretty straightforward:\n\n\"Retrieves the Ink airdrop allocation for an address.\"\n\nRead https://t.co/TNJ85D3D2M",
+   "likeCount": 26,
+   "viewCount": 3707
+  },
+  {
+   "id": "2118258767326581244",
+   "createdAt": "2026-11-05T08:27:00.000Z",
+   "author": {
+    "id": "1886038407547076608",
+    "username": "0xGeraltX",
+    "avatar": "https://pbs.twimg.com/profile_images/2096797731692113920/QJCicRNW_normal.jpg"
+   },
+   "fullText": "🚀 Top 8 Tokenless Perp DEXes by Trading Volume\n\n@variational_io\n@arcus_xyz\n@QFEX\n@risextrade\n@nadoHQ\n@entropyIO\n@popdex_\n@pacifica_fi\n\nThey are all tokenless.  but one day we are going to Cashless 🤫 https://t.co/fCwHoFfNmc",
+   "likeCount": 4,
+   "viewCount": 59
+  },
+  {
+   "id": "2118450637650178190",
+   "createdAt": "2026-11-05T21:09:25.000Z",
+   "author": {
+    "id": "714051221573730304",
+    "username": "AzelLoL",
+    "avatar": "https://pbs.twimg.com/profile_images/1987615681223790592/posJh2-z_normal.jpg"
+   },
+   "fullText": "My points farming results so far.\n\n@variational_io  460 pts \n@nadoHQ   1877 pts  \n@extendedapp  314,4 pts \n\nI'll probably end up in profit, but if I were to start fresh with new perps, the only strategy I'd go with is delta-neutral, with no directional trading.\n\nThe funniest part",
+   "likeCount": 46,
+   "viewCount": 1120
+  },
+  {
+   "id": "2118463380646195315",
+   "createdAt": "2026-11-05T22:00:03.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "Ink ranks #19 by DeFi TVL, with $196.56M locked. TVL is down 6.8% over 30 days, while DEX volume rose 115% over the past week.\n\nTop protocols on Ink 👇\n\n1. Veda (@veda_labs)\n2. Sentora Curator (@SentoraHQ)\n3. Tydro (@tydrohq)\n4. Nado (@nadoHQ)\n5. Uniswap (@Uniswap)\n6. Aero https://t.co/45jkFQPxfL",
+   "likeCount": 14,
+   "viewCount": 375
+  },
+  {
+   "id": "2118655176018124968",
+   "createdAt": "2026-11-06T10:42:11.000Z",
+   "author": {
+    "id": "1746820727280701440",
+    "username": "ox_tobiiii",
+    "avatar": "https://pbs.twimg.com/profile_images/2132462969053401088/n7qsorKd_normal.jpg"
+   },
+   "fullText": "the best perp dex airdrops in 2026 \n\n@variational_io\n@pacifica_fi\n@extendedapp\n@TxFlow_L1\n@arcus_xyz\n@perpltrade\n@nadoHQ\n@hibachi_xyz\n@DecibelTrade\n@truetradingai\n\nwhich one are you farming? \n\ndyor! https://t.co/8xXGlurh3p",
+   "likeCount": 81,
+   "viewCount": 940
+  },
+  {
+   "id": "2118686237129363689",
+   "createdAt": "2026-11-06T12:45:36.000Z",
+   "author": {
+    "id": "1854411130070011904",
+    "username": "Raihan_Offcial1",
+    "avatar": "https://pbs.twimg.com/profile_images/2112931215930253312/hFpIFeF2_normal.jpg"
+   },
+   "fullText": "Tokenized season...\n\nInk community is project to win.\n\nI hope $INK Tge very soon.\n\nJust trading @tydrohq @nadoHQ @xStocksFi @krakenpro @KrakenWalletHQ and need some activities @inkonchain ..\n\nAirdrop Airdrop Soon... https://t.co/iNsfob56ze",
+   "likeCount": 23,
+   "viewCount": 788
+  },
+  {
+   "id": "2118716128620958073",
+   "createdAt": "2026-11-06T14:44:23.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "My thoughts on PRIME by Nado.\n\nI think PRIME is just the beginning of something much bigger.\n\nThere’s clearly a lot more to come, and I’m especially interested in what this means for traders.\n\n@nadoHQ  keeps improving the trading experience, focusing on convenience, https://t.co/p5Ok8M9Vg7",
+   "likeCount": 4,
+   "viewCount": 58
+  },
+  {
+   "id": "2118834796226887810",
+   "createdAt": "2026-11-06T22:35:56.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "@nadoHQ  added a new arcade game: BOMB DUEL \n\nThe idea is simple: plant bombs and try to defeat your AI opponent.\n\nBut honestly, this is almost impossible  I don't know how you're supposed to beat this AI. It barely gives you a chance!\n\nWould be even more fun to play against https://t.co/TyvBylXmek",
+   "likeCount": 4,
+   "viewCount": 47
+  },
+  {
+   "id": "2118960408786841912",
+   "createdAt": "2026-11-07T06:55:04.000Z",
+   "author": {
+    "id": "1645454214850830336",
+    "username": "litdaily_",
+    "avatar": "https://pbs.twimg.com/profile_images/2131732831336640512/mjXimPu7_normal.jpg"
+   },
+   "fullText": "Perp DEXs ranked 24h normalized volume: \n\n- @HyperliquidX: $12.996b\n- @Lighter_xyz: $3.263b\n- @Aster_DEX: $2.196b\n- @Antarctic_ex: $827.35m\n- @edgeX_exchange: $825.61m\n- @pacifica_fi: $581.5m\n-@grvt_io: $511.71m\n- @arcus_xyz: $481.67m\n- @nadoHQ: $467.01m\n- @OfficialApeXdex: https://t.co/GQBIfcsf2c",
+   "likeCount": 24,
+   "viewCount": 851
+  },
+  {
+   "id": "2118996974422642816",
+   "createdAt": "2026-11-07T09:20:22.000Z",
+   "author": {
+    "id": "967316062080348160",
+    "username": "Rus_Khairullin",
+    "avatar": "https://pbs.twimg.com/profile_images/1999197150799101953/F7uYoWPu_normal.jpg"
+   },
+   "fullText": "NADO (@nadoHQ) just dropped a mobile app.\n\nThe perp DEX we've been farming points on shipped a mobile app with a proper Wall Street aesthetic. Still closed beta, but we got early access for our community so you can use it right now.\n\nDownload:\n\n➡️ iOS: https://t.co/CO5zQewtf1\n➡️ https://t.co/aB5u4tGM3T",
+   "likeCount": 9,
+   "viewCount": 1579
+  },
+  {
+   "id": "2119006959365972355",
+   "createdAt": "2026-11-07T10:00:03.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "My FDV guesses for perp DEXs with no token yet, updated:\n\n$2B+: @variational_io\n$1B+: @nadoHQ, @QFEX\n$500M: @arcus_xyz, RISEx, @pacifica_fi ↑\n$300M: @extendedapp, TxFlow, @popdex_ ↑\n$150M: Decibel, BULK, Hibachi, Perpl\n\nTwo moves since Tuesday. PopDEX did $3.83B in 30 days, 9x https://t.co/6g6DyeIvGk",
+   "likeCount": 64,
+   "viewCount": 4782
+  },
+  {
+   "id": "2119042768148312510",
+   "createdAt": "2026-11-07T12:22:20.000Z",
+   "author": {
+    "id": "1689968606262579200",
+    "username": "0xLuciferNox",
+    "avatar": "https://pbs.twimg.com/profile_images/2065471418645553152/q4cwQslm_normal.jpg"
+   },
+   "fullText": "Looping NLP on @nadoHQ: is it worth it?\n\nNLP is accepted as collateral on Nado:\n\nLTV 70% → liquidation threshold 85% → max leverage 3.33x\n\nThe catch: NLP is priced at vault NAV, not pegged.\n\nVault loses money → your collateral drops → your liquidation line moves closer.\n\nOn a https://t.co/dhekIPe3X1",
+   "likeCount": 1,
+   "viewCount": 40
+  },
+  {
+   "id": "2119094912084009302",
+   "createdAt": "2026-11-07T15:49:32.000Z",
+   "author": {
+    "id": "1670111361064648705",
+    "username": "DropZXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2071879922746830848/lJ7QZC_T_normal.jpg"
+   },
+   "fullText": "The best reason to stay focused on crypto right now is watching @inkonchain bring traditional markets and real DeFi together before the crowd catches on.\n\n1,000+ tokenized stocks on @xStocksFi, $kHYPE collateral live on @nadoHQ, seamless looping on @tydroHQ, and an upcoming $INK https://t.co/CTjyeVW6pz",
+   "likeCount": 21,
+   "viewCount": 523
+  },
+  {
+   "id": "2119097462166032457",
+   "createdAt": "2026-11-07T15:59:40.000Z",
+   "author": {
+    "id": "2099534876999331841",
+    "username": "hookitfun",
+    "avatar": "https://pbs.twimg.com/profile_images/2101069470169235456/26Dd463H_normal.jpg"
+   },
+   "fullText": "You can now launch your hooked coin paired with pre-IPO Anthropic 2×, powered by @nadoHQ \n\nEvery buy opens a long on Nado. More coins, more buys, more open interest.\n\nEvery hook runs on hANTx2L: floor, airdrops, buybacks, all at 2×.\n\nSpot ANT pairing goes live day one of the IPO. https://t.co/DjQ5wCsMnw",
+   "likeCount": 33,
+   "viewCount": 1106
+  },
+  {
+   "id": "2119348307155620102",
+   "createdAt": "2026-11-08T08:36:26.000Z",
+   "author": {
+    "id": "1670111361064648705",
+    "username": "DropZXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2071879922746830848/lJ7QZC_T_normal.jpg"
+   },
+   "fullText": "Quick question for the @inkonchain community showing up onchain every day:\n\nWhat does your favorite part of the daily Ink routine look like right now? \n\n1. Trading spot &amp; perps or using $kHYPE collateral on @nadoHQ\n2. Looping and swapping tokenized @xStocksFi with USDC on https://t.co/S20lnmIKPQ",
+   "likeCount": 15,
+   "viewCount": 421
+  },
+  {
+   "id": "2119369341535936647",
+   "createdAt": "2026-11-08T10:00:01.000Z",
+   "author": {
+    "id": "2108856709636837376",
+    "username": "Blinkionink",
+    "avatar": "https://pbs.twimg.com/profile_images/2111447345145827328/AAlTkCBJ_normal.jpg"
+   },
+   "fullText": "BLINK CHECKER IS LIVE\nhttps://t.co/ng51IAiEuh \n\ntop holders of @TheSuitedApes @RobinWifHat  @OrcsOnINK @Quotrons404 PRTSCN @squinkfun @nadoHQ Templars of the storm are in GTD phase.\n\nMINT in T-48 hours",
+   "likeCount": 18,
+   "viewCount": 1294
+  },
+  {
+   "id": "2119558597411528812",
+   "createdAt": "2026-11-08T22:32:03.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "I'm playing an arcade game on @nadoHQ , just having a good time… \n\nThen notifications start popping up. At first, I don't pay much attention, thinking it's just more news.\n\nBut then I check the market — Bitcoin has already dropped to $73,600. \n\nAnd honestly, this is getting less https://t.co/aood5XUrYq",
+   "likeCount": 4,
+   "viewCount": 50
+  },
+  {
+   "id": "2119588280962302115",
+   "createdAt": "2026-11-09T00:30:00.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "TradFi perps tier list, my take:\n\nS: @HyperliquidX\nA: @binance, @variational_io\nB: @okx, @Lighter_xyz, @OndoPerps\nC: @Bybit_Official, @QFEX, @extendedapp, @nadoHQ\n\nHyperliquid holds $4.5B of TradFi OI with no KYC. Binance has a bit more ($5.0B), but you need KYC.\n\nVariational is https://t.co/efya8qimCG",
+   "likeCount": 21,
+   "viewCount": 1063
+  },
+  {
+   "id": "2119748581124960263",
+   "createdAt": "2026-11-09T11:06:59.000Z",
+   "author": {
+    "id": "1511769158849110016",
+    "username": "KittaKitka",
+    "avatar": "https://pbs.twimg.com/profile_images/1817110368612679680/VJbCScW7_normal.jpg"
+   },
+   "fullText": "💪 @nadoHQ  TOP 28\n\nWeekly points distributed up to October 6.\nFinished 28th for the week.\n\nFarming is going very well.\nI really regret stopping trading there in June.\nThe Cash Rewards program does a great job of compensating for all fees.\n\n🥇 Top 20 by the end of November - I'll https://t.co/jYc8mcbar9",
+   "likeCount": 12,
+   "viewCount": 1471
+  },
+  {
+   "id": "2119804187697385560",
+   "createdAt": "2026-11-09T14:47:57.000Z",
+   "author": {
+    "id": "1777292720022618112",
+    "username": "CaliBTC_",
+    "avatar": "https://pbs.twimg.com/profile_images/1928461545295552512/jGyYCkhU_normal.jpg"
+   },
+   "fullText": "me farming @nadoHQ right now\n\ndon’t have any more funds in my account to trade, so I’m spending some time playing games on Arcade\n\nwho knows, maybe I’ll earn some extra $INK along the way \n\nbtw, the games are actually pretty fun\n\nand a good way to forget about your portfolio https://t.co/Ipx4qcxlCd",
+   "likeCount": 5,
+   "viewCount": 205
+  },
+  {
+   "id": "2119813650332385524",
+   "createdAt": "2026-11-09T15:25:33.000Z",
+   "author": {
+    "id": "2032184180134866944",
+    "username": "deltapulse_io",
+    "avatar": "https://pbs.twimg.com/profile_images/2038350914973810688/HFugT1xY_normal.jpg"
+   },
+   "fullText": "A funding trade crosses the book 4 times.\n  \nNow it can be 2.\n\nMaker entry and maker close are live in DeltaPulse Execute.\n\nRest one leg on @Lighter_xyz , @pacifica_fi , @nadoHQ  or @risextrade . Every fill is hedged on the other venue as it lands.\n\nYour window. Your minimum. https://t.co/zu88K98AAc",
+   "likeCount": 3,
+   "viewCount": 91
+  },
+  {
+   "id": "2119819301024653794",
+   "createdAt": "2026-11-09T15:48:00.000Z",
+   "author": {
+    "id": "334734131",
+    "username": "0xTrenchor",
+    "avatar": "https://pbs.twimg.com/profile_images/2042526925785042944/4T1qGamo_normal.jpg"
+   },
+   "fullText": "there are 100 perp dexes live on @DefiLlama \n\nmost aren’t worth your time.\n\nfor potential token/airdrop plays, these are the only ones I’m focused on right now:\n\n&gt; @variational_io\n&gt; @nadoHQ \n&gt; @risextrade \n&gt; @TxFlow_L1 \n\nI'm skipping:\nPacifica, Meridian, Bullet, Decibel, Hibachi, https://t.co/IHp8luDFrA",
+   "likeCount": 8,
+   "viewCount": 184
+  },
+  {
+   "id": "2119822328104370471",
+   "createdAt": "2026-11-09T16:00:02.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "You get one onchain venue for stocks, gold and oil perps for all of 2027. The other seven are gone.\n\n1. @HyperliquidX\n2. @variational_io\n3. @Lighter_xyz\n4. @OndoPerps\n5. @extendedapp\n6. @QFEX\n7. @nadoHQ\n8. @entropyIO\n\nWhich number are you keeping? https://t.co/5LSdJBJi6m",
+   "likeCount": 7,
+   "viewCount": 305
+  },
+  {
+   "id": "2119912665833492681",
+   "createdAt": "2026-11-09T21:59:00.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "FDV guesses, perp DEX edition. None of these has a token yet, so if they launch one, here's my day-one number:\n\n@variational_io: $2.0B\n@QFEX: $800M\n@extendedapp: $600M\n@nadoHQ: $400M\n@entropyIO: $300M\n\nVariational gets the biggest number because it already holds $712M of TradFi https://t.co/NV6uDIBTQl",
+   "likeCount": 20,
+   "viewCount": 788
+  },
+  {
+   "id": "2119950669633208379",
+   "createdAt": "2026-11-10T00:30:01.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "TradFi perps tier list, by Monday volume (stocks, indices, ETFs, commodities):\n\nS: @binance $27.2B\nA: @HyperliquidX $6.45B, @okx $5.89B\nB: @Bybit_Official $1.42B, @variational_io $1.22B\nC: @QFEX $693M, @Lighter_xyz $533M, @OndoPerps $428M\nD: @extendedapp $162M, @nadoHQ $35M\n\nTwo https://t.co/FOCupksrWo",
+   "likeCount": 19,
+   "viewCount": 672
+  },
+  {
+   "id": "2119954477952516189",
+   "createdAt": "2026-11-10T00:45:09.000Z",
+   "author": {
+    "id": "1661198041330712578",
+    "username": "punk2498_",
+    "avatar": "https://pbs.twimg.com/profile_images/2054273700455763968/tSTDi5wU_normal.jpg"
+   },
+   "fullText": "Not gonna lie, yeah I’m super bullish on the  @nadoHQ @inkonchain @krakenfx eco because of the elegant design, but also a very significant reason is they have a leader who sees thru all the fake fucking bullshit and keeps it real, despite the costs imposed upon him @jespow https://t.co/oesXnyLiOL",
+   "likeCount": 94,
+   "viewCount": 6087
+  },
+  {
+   "id": "2119992913077940714",
+   "createdAt": "2026-11-10T03:17:52.000Z",
+   "author": {
+    "id": "1851937891641094144",
+    "username": "codewsensei",
+    "avatar": "https://pbs.twimg.com/profile_images/1957410189315076096/vf_IeWRe_normal.jpg"
+   },
+   "fullText": "FDV guesses, perp DEX edition. None of these has a token yet, so if they launch one, here's my day-one number:\n\n@variational_io: $2.0B\n@QFEX: $800M\n@extendedapp: $600M\n@nadoHQ: $400M\n@entropyIO: $300M\n\nWhich one am I most wrong about?",
+   "likeCount": 6,
+   "viewCount": 225
+  },
+  {
+   "id": "2120039331104506259",
+   "createdAt": "2026-11-10T06:22:19.000Z",
+   "author": {
+    "id": "1442414695038611469",
+    "username": "tomjke",
+    "avatar": "https://pbs.twimg.com/profile_images/2111044489993207808/gUakavmx_normal.jpg"
+   },
+   "fullText": "October was red. Some new perp DEXs still pulled in deposits\n\nDeposits (TVL), Sep 24 vs Oct 24:\n▫️ @arcus_xyz $22M → $64M, +191%\n▫️ @TxFlow_L1 $19M → $36M, +86%\n▫️ @risextrade $17M → $21M, +25%\n▫️ @paradex $23M → $26M, +15%\n▫️ @extendedapp -3%, @nadoHQ -5%, @Lighter_xyz -6%, https://t.co/0Qp5oMsRtu",
+   "likeCount": 7,
+   "viewCount": 148
+  },
+  {
+   "id": "2120041263852363832",
+   "createdAt": "2026-11-10T06:30:00.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "Stock perp volume onchain on Monday, outside Hyperliquid:\n\n@QFEX: $487M\n@Lighter_xyz: $228M\n@OndoPerps: $204M\n@extendedapp: $96M\n@variational_io: $58M\n@nadoHQ: $8M\n\nQFEX did more than Lighter and Ondo combined, 45% of the group. Hyperliquid is far ahead of everyone at $3.87B. https://t.co/5VeA4QFlmR",
+   "likeCount": 22,
+   "viewCount": 1020
+  },
+  {
+   "id": "2120055382529753098",
+   "createdAt": "2026-11-10T07:26:06.000Z",
+   "author": {
+    "id": "1727327011092176896",
+    "username": "0xLcrgs",
+    "avatar": "https://pbs.twimg.com/profile_images/2066052196756537344/qvynx7gE_normal.jpg"
+   },
+   "fullText": "📣 @inkonchain dashboard has been added on @JKeepClicking \n\n@nadoHQ is pinned on the top https://t.co/B1xEVuJBnJ",
+   "likeCount": 3,
+   "viewCount": 238
+  },
+  {
+   "id": "2120067039863906465",
+   "createdAt": "2026-11-10T08:12:25.000Z",
+   "author": {
+    "id": "1918266628896350208",
+    "username": "SSGKGK1",
+    "avatar": "https://pbs.twimg.com/profile_images/2070961906945576961/mMZ45SaR_normal.jpg"
+   },
+   "fullText": ".@nadoHQ  \n@pacifica_fi  \n@arcus_xyz  \n@entropyIO  \n@QFEX  \n@risextrade  \n@TxFlow_L1   \n@variational_io  7일간 정리 늦게 올리게 되어서 죄송합니다 https://t.co/es6OsbQ3dM",
+   "likeCount": 24,
+   "viewCount": 301
+  },
+  {
+   "id": "2120068416031584460",
+   "createdAt": "2026-11-10T08:17:54.000Z",
+   "author": {
+    "id": "1766507616312733696",
+    "username": "Denys_LJ",
+    "avatar": "https://pbs.twimg.com/profile_images/1999810500989788162/2IL9lfVO_normal.jpg"
+   },
+   "fullText": "I scored 116,911 in Block Stacker on Nado Arcade! https://t.co/FE5tz7etx2 \nHey everyone! 👋 Come join the activity @nadoHQ !\nThey’ve got some really fun arcade games worth checking out! 🎮🔥\nJust look at my awesome score and all the points I’ve farmed! 😎\n@inkonchain",
+   "likeCount": 2,
+   "viewCount": 51
+  },
+  {
+   "id": "2120087564636078568",
+   "createdAt": "2026-11-10T09:33:59.000Z",
+   "author": {
+    "id": "2104479311382061056",
+    "username": "inkquests",
+    "avatar": "https://pbs.twimg.com/profile_images/2105630127539343360/es7jjJPk_normal.jpg"
+   },
+   "fullText": "InkQuests Daily #041\n\nToday's quests:\n\n1. Hold an Eye of the Seeker NFT — +30 XP\n2. Supply $5 of ETH on @tydrohq — +40 XP\n3. Trade $150 of futures on @nadoHQ — +60 XP\n4. Like &amp; Repost on X — +20 XP\n\nGrab your 150 XP and compete for prizes. The top spots are waiting! https://t.co/XYC7HUvwYq",
+   "likeCount": 5,
+   "viewCount": 200
+  },
+  {
+   "id": "2120139419105857981",
+   "createdAt": "2026-11-10T13:00:02.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "How many times each DEX's TradFi open interest traded on Monday:\n\n@OndoPerps: 5.8x\n@extendedapp: 4.5x\n@Lighter_xyz: 3.9x\n@QFEX: 1.7x\n@nadoHQ: 1.7x\n@variational_io: 1.7x\n@HyperliquidX: 1.4x\n\nThey fall into two groups. On four venues a dollar of open interest trades once or twice a https://t.co/Nz8ugscqiH",
+   "likeCount": 15,
+   "viewCount": 543
+  },
+  {
+   "id": "2120141596213886982",
+   "createdAt": "2026-11-10T13:08:41.000Z",
+   "author": {
+    "id": "2065115375365398528",
+    "username": "Wyndra_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2106350778583785472/0zDYWj24_normal.jpg"
+   },
+   "fullText": "JUST IN: Top traders on @nadoHQ have made over $800K in profits over the past 30 days 👀\n\nhttps://t.co/EEN2W9pkHD https://t.co/OsBijcj8pa",
+   "likeCount": 3,
+   "viewCount": 57
+  },
+  {
+   "id": "2120184713809727801",
+   "createdAt": "2026-11-10T16:00:01.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "This or that. One venue from each row gets all your TradFi volume until the end of the year:\n\n1. @HyperliquidX or @variational_io\n2. @QFEX or @OndoPerps\n3. @Lighter_xyz or @extendedapp\n4. @entropyIO or @nadoHQ\n\nReply with four letters, A or B for each row. What's your line? https://t.co/smc5C18drW",
+   "likeCount": 9,
+   "viewCount": 197
+  },
+  {
+   "id": "2120188761409773835",
+   "createdAt": "2026-11-10T16:16:06.000Z",
+   "author": {
+    "id": "3246593611",
+    "username": "tnolin",
+    "avatar": "https://pbs.twimg.com/profile_images/2110739705524629506/8y8ks-gb_normal.jpg"
+   },
+   "fullText": "A new social trading experience from the @nadoHQ team 🫡 \n\nIf you find yourself trading on Nado from your phone, you should check it out: https://t.co/hS6NHrhYVq",
+   "likeCount": 20,
+   "viewCount": 1390
+  },
+  {
+   "id": "2120202729801068878",
+   "createdAt": "2026-11-10T17:11:36.000Z",
+   "author": {
+    "id": "1442004135818063878",
+    "username": "Kryptox_07",
+    "avatar": "https://pbs.twimg.com/profile_images/2056265765289119744/Cmg9nkOK_normal.jpg"
+   },
+   "fullText": "No crying in the casino 😉\n\n@nadoHQ imo the best perp dex \n\nStack more and wait for $INK https://t.co/Se17nMK5yK",
+   "likeCount": 14,
+   "viewCount": 367
+  },
+  {
+   "id": "2120204305978531872",
+   "createdAt": "2026-11-10T17:17:52.000Z",
+   "author": {
+    "id": "1818284494304243712",
+    "username": "0x_snatch",
+    "avatar": "https://pbs.twimg.com/profile_images/2134721383892492288/XtoXa_n-_normal.jpg"
+   },
+   "fullText": "PURPS, the native mobile app built by @nadoHQ, is better made than any trading app I've used. \n\nI've watched it since beta, and it's a different level of mobile experience. (its in early access : https://t.co/YBkllg3A7x)\n\n· Soft haptics on every tap\n· Stocks, commodities and https://t.co/BmEHvSlY92",
+   "likeCount": 50,
+   "viewCount": 3873
+  },
+  {
+   "id": "2120217689184415994",
+   "createdAt": "2026-11-10T18:11:03.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "While waiting for the Anthropic IPO, I decided to trade Anthropic on @nadoHQ .\n\nAnd honestly, it's been quite an interesting experience.\n\nWhat I particularly like about @nadoHQ  is its interface. Everything is clear, convenient, and intuitive, allowing you to focus on trading",
+   "likeCount": 3,
+   "viewCount": 34
+  },
+  {
+   "id": "2120275053459669438",
+   "createdAt": "2026-11-10T21:59:00.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "Token launch guesses, perp DEX edition. Five venues without a token, in the order I think they launch:\n\n@variational_io: December 2026\n@extendedapp: Q1 2027\n@QFEX: Q2 2027\n@nadoHQ: Q2 2027\n@entropyIO: second half of 2027\n\nOnly the first has a market behind it: Polymarket prices a https://t.co/u7eUi3ZKko",
+   "likeCount": 29,
+   "viewCount": 1679
+  },
+  {
+   "id": "2120287357756748211",
+   "createdAt": "2026-11-10T22:47:53.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "@nadoHQ  on @inkonchain — one of the perp DEXs worth keeping an eye on.\n\nThe numbers speak for themselves:\n\n• $10.85B — trading volume over the last 30 days (+12%).\n• $1.87M — fees generated over the last 30 days (+11%).\n• Around $22M — estimated annualized fees at the current https://t.co/lHdRVpuGxP",
+   "likeCount": 4,
+   "viewCount": 42
+  },
+  {
+   "id": "2120290413806326117",
+   "createdAt": "2026-11-10T23:00:02.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "Top 10 Ink Protocols by TVL 📊\n\nLiquidity across @inkonchain continues to flow toward a handful of leading protocols. 👇\n\n▫️@veda_labs\n▫️@SentoraHQ\n▫️@tydrohq\n▫️@nadoHQ\n▫️@Uniswap\n▫️@aeroxyz\n▫️@inkyswap\n▫️@DYORSWAPDEX\n▫️@vfat_io\n▫️@CalamariDEX https://t.co/m3ON7ZRPf0",
+   "likeCount": 9,
+   "viewCount": 233
+  },
+  {
+   "id": "2120442810298175760",
+   "createdAt": "2026-11-11T09:05:36.000Z",
+   "author": {
+    "id": "1843148763826925568",
+    "username": "SidRG87",
+    "avatar": "https://pbs.twimg.com/profile_images/1843149122855133184/qThHFvpW_normal.jpg"
+   },
+   "fullText": "The Ink ecosystem keeps building strong 💜\n\nKraken’s OP Stack L2 is live with solid DeFi activity — $150M+ TVL, real usage on the chain, and growing apps.\n\nInk Points are active on @krakenpro — trade, hold, and engage to climb the leaderboard and seasons.\n\nNado (@nadoHQ) and",
+   "likeCount": 10,
+   "viewCount": 272
+  },
+  {
+   "id": "2120501804857471468",
+   "createdAt": "2026-11-11T13:00:01.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "How Monday compared with each perp DEX's best day of 2026:\n\n@OndoPerps 83%\nAZverse 73%\n@QFEX 69%\n@TxFlow_L1 62%\n@pacifica_fi 61%\n@Antarctic_EX 59%\n@HyperliquidX 48%\n@arcus_xyz 46%\n@Lighter_xyz 45%\n@risextrade 45%\n@variational_io 43%\n@popdex_ 41%\n@nadoHQ 36%\n@Aster_DEX 20% https://t.co/pYVnAcjhBn",
+   "likeCount": 7,
+   "viewCount": 215
+  },
+  {
+   "id": "2120506914786410519",
+   "createdAt": "2026-11-11T13:20:20.000Z",
+   "author": {
+    "id": "1495378549661999107",
+    "username": "0xkingsmans",
+    "avatar": "https://pbs.twimg.com/profile_images/1999199284428963842/knvwGQUM_normal.jpg"
+   },
+   "fullText": "Nado cooking something new @nadoHQ\n\nEarly access to its social trading mobile app is live on Discord.\n\nMobile-first social trading on one of the fastest CLOB DEXs.\n\nGet INKed before it's too late @inkonchain https://t.co/BanMVUWqqz",
+   "likeCount": 26,
+   "viewCount": 988
+  },
+  {
+   "id": "2120519628917215543",
+   "createdAt": "2026-11-11T14:10:51.000Z",
+   "author": {
+    "id": "1553304104625127424",
+    "username": "stivcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2105610465229320192/PmxC-4BL_normal.jpg"
+   },
+   "fullText": "Your trading desk just got a mobile upgrade.\n\nTake @nadoHQ  wherever you go. Trade, manage positions, follow top traders, and share your trading journey — all from your phone.\n\nThe Nado mobile app (PURPS) is now available on iOS and Android! https://t.co/g50XLelYG8",
+   "likeCount": 6,
+   "viewCount": 193
+  },
+  {
+   "id": "2120542945925603654",
+   "createdAt": "2026-11-11T15:43:30.000Z",
+   "author": {
+    "id": "1498723593470889984",
+    "username": "Superboard_",
+    "avatar": "https://pbs.twimg.com/profile_images/1574675136942583808/RurVGtSO_normal.jpg"
+   },
+   "fullText": "The Perps Showdown is LIVE! ⚔️\n\nFour protocols, daily trading challenges, and SUPR Points up for grabs. Put your perps skills to the test!\n\n→ Trade $500 USDC daily on @tradexyz, @nadoHQ, @entropyIO, and @TxFlow_L1.\n→ Complete daily trading loops to earn SUPR Points\n\nFour https://t.co/ynXZKLnZ4d",
+   "likeCount": 9,
+   "viewCount": 1065
+  },
+  {
+   "id": "2120547098768609365",
+   "createdAt": "2026-11-11T16:00:00.000Z",
+   "author": {
+    "id": "1674650641",
+    "username": "hol_0x_",
+    "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg"
+   },
+   "fullText": "Pick 3 to farm until the end of the year. None of these has a token yet (30-day volume):\n\n@variational_io $66.7B\n@pacifica_fi $11.0B\n@nadoHQ $10.9B\n@Antarctic_EX $10.7B\n@QFEX $10.1B\nAZverse $10.0B\n@arcus_xyz $9.9B\n@popdex_ $4.0B\n@risextrade $3.9B\n\nReply with your 3. https://t.co/64ungbuJKc",
+   "likeCount": 19,
+   "viewCount": 691
+  },
+  {
+   "id": "2120562034593210811",
+   "createdAt": "2026-11-11T16:59:21.000Z",
+   "author": {
+    "id": "1670111361064648705",
+    "username": "DropZXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2071879922746830848/lJ7QZC_T_normal.jpg"
+   },
+   "fullText": "if you aren't paying attention to the @inkonchain replies right now, you are missing half the picture 👀\n\n@Quotrons404 has a live vote to go live on Ink by Nov 18, @nadoHQ just dropped early access to their social trading mobile app in Discord, and the Claude x Ink hints are https://t.co/byGIqCuj3N",
+   "likeCount": 12,
+   "viewCount": 480
+  },
+  {
+   "id": "2120577196431384796",
+   "createdAt": "2026-11-11T17:59:36.000Z",
+   "author": {
+    "id": "1478140664730816518",
+    "username": "Amine_DeXer",
+    "avatar": "https://pbs.twimg.com/profile_images/2126392575795810304/tTaHMEw7_normal.jpg"
+   },
+   "fullText": "Have you explored PURPS by @nadoHQ yet?\n\nMost perp DEX mobile apps are just trading terminals squeezed onto a smaller screen.\n\nPURPS is taking a different approach.\n\nIt’s a social-first trading app where you can discover trades, follow top traders, share your setups, and execute https://t.co/1WnIapk3uc",
+   "likeCount": 12,
+   "viewCount": 623
+  },
+  {
+   "id": "2120623235255746835",
+   "createdAt": "2026-11-11T21:02:33.000Z",
+   "author": {
+    "id": "1641732367369793536",
+    "username": "irontraveler39",
+    "avatar": "https://pbs.twimg.com/profile_images/2128131154041556992/91rWJxx0_normal.jpg"
+   },
+   "fullText": "Next big thing from Kraken\n\nPURPS - Social trading app\n\nDon’t miss it and get in before everyone else.\n\n&gt; Early beta - so early you can even use the testnet to test everything.\nFor changing from mainnet to testnet go to settings - others\n\nPowered by the engine from @nadoHQ \nUsing https://t.co/YjSrWUEh1A",
+   "likeCount": 17,
+   "viewCount": 710
+  },
+  {
+   "id": "2120634176986624249",
+   "createdAt": "2026-11-11T21:46:01.000Z",
+   "author": {
+    "id": "1926218580330160129",
+    "username": "Cryptoradar_hub",
+    "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg"
+   },
+   "fullText": "@nadoHQ  never stops surprising us with exciting news and updates! \n\nThis time, the team has granted early access to the Nado mobile app for social trading to members of its Discord community.\n\nAnd this is definitely an exciting update!\n\nNow you'll be able to trade not only from https://t.co/YGL0Ud1Dpo",
+   "likeCount": 3,
+   "viewCount": 55
   }
  ]
 }
