@@ -1,7 +1,1617 @@
 {
- "updatedAt": "2026-12-21T18:29:14.046Z",
- "partial": [],
+ "updatedAt": "2026-12-21T18:51:37.308Z",
+ "partial": [
+  "2024-10-24"
+ ],
  "data": [
+  {
+   "id": "1849309407651278891",
+   "createdAt": "2024-10-24T04:38:15.000Z",
+   "author": {
+    "id": "1456168592832147457",
+    "username": "AresLabs_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1577555504137633793/X4Ie768S_normal.png"
+   },
+   "fullText": "New project:@inkonchain\n(follower 576)                                                         \nBio:Stealth Mode: OFF\nalert follower:@TrustlessState,@sassal0x https://t.co/QtpJKeHN1r",
+   "likeCount": 9,
+   "viewCount": 1037
+  },
+  {
+   "id": "1849439057224339622",
+   "createdAt": "2024-10-24T13:13:26.000Z",
+   "author": {
+    "id": "1566712617279840256",
+    "username": "blocmatesnews",
+    "avatar": "https://pbs.twimg.com/profile_images/2061759232941379584/POxn9OKU_normal.jpg"
+   },
+   "fullText": "🚨 BREAKING: @krakenfx is looking to launch its own blockchain, @inkonchain, early next year to foster DeFi trading, borrowing, and lending https://t.co/ESpkb2eYqf",
+   "likeCount": 17,
+   "viewCount": 3851
+  },
+  {
+   "id": "1849441763737403818",
+   "createdAt": "2024-10-24T13:24:12.000Z",
+   "author": {
+    "id": "871750205149855748",
+    "username": "matan_si",
+    "avatar": "https://pbs.twimg.com/profile_images/2025970838755815424/aySwKM4k_normal.jpg"
+   },
+   "fullText": "Hot off the press: @krakenfx steps into the Layer 2 race with @inkonchain \n\nThe market for supporting L2s just won't stop growing",
+   "likeCount": 4,
+   "viewCount": 263
+  },
+  {
+   "id": "1849444184727617838",
+   "createdAt": "2024-10-24T13:33:49.000Z",
+   "author": {
+    "id": "1046811588752285699",
+    "username": "andyyy",
+    "avatar": "https://pbs.twimg.com/profile_images/2102914176540717056/RidUOK5k_normal.jpg"
+   },
+   "fullText": "UPDATE:\n\nKraken doesn't plan to launch their own token. They will have events for developers at Devcon 2024. \n\nTestnet is planned for end of this year. Ink L2 apps will be available through the Kraken Wallet app.\n\nThey are still mulling over the previously reported IPO.",
+   "likeCount": 27,
+   "viewCount": 3511
+  },
+  {
+   "id": "1849444952767414632",
+   "createdAt": "2024-10-24T13:36:52.000Z",
+   "author": {
+    "id": "50703014",
+    "username": "moo9000",
+    "avatar": "https://pbs.twimg.com/profile_images/1733792638111739904/aA0flCAg_normal.jpg"
+   },
+   "fullText": "Kraken's Ink - @inkonchain = L2 picks the Optimism stack.\n\nLike Base before, Optimism appears to be the current leader in the category of \"L2 chains launched by US-based cryptocurrency exchanges.\" https://t.co/eW4sgg3NPm",
+   "likeCount": 4,
+   "viewCount": 1045
+  },
+  {
+   "id": "1849447008244736417",
+   "createdAt": "2024-10-24T13:45:02.000Z",
+   "author": {
+    "id": "1736824653723971585",
+    "username": "gtx360ti",
+    "avatar": "https://pbs.twimg.com/profile_images/2063361707431661568/Kdc-gsqp_normal.jpg"
+   },
+   "fullText": "4 out of the top 5 CEX are now using @Optimism's OP stack for their chains\n\nbinance - opBNB L2 using OP stack\nbybit - @0xMantle using OP stack\ncoinbase - @base using OP stack\nOKX - @XLayerOfficial using polygon CDK \nkraken - @inkonchain using OP stack https://t.co/bBps8U0utF",
+   "likeCount": 75,
+   "viewCount": 12646
+  },
+  {
+   "id": "1849447485355500016",
+   "createdAt": "2024-10-24T13:46:56.000Z",
+   "author": {
+    "id": "1044836083530452992",
+    "username": "Optimism",
+    "avatar": "https://pbs.twimg.com/profile_images/2003410448197062656/Wb6_emPm_normal.jpg"
+   },
+   "fullText": "Welcome @inkonchain to the Superchain!\n\n@krakenfx is releasing @inkonchain, powered by the OP Stack.\n\nInk will provide a seamless onchain DeFi experience for the crypto-native and crypto-curious, contributing to the adoption of Ethereum. https://t.co/JLkwuJEzk4",
+   "likeCount": 779,
+   "viewCount": 203660
+  },
+  {
+   "id": "1849447553432961173",
+   "createdAt": "2024-10-24T13:47:12.000Z",
+   "author": {
+    "id": "467237184",
+    "username": "myAlphaDrops",
+    "avatar": "https://pbs.twimg.com/profile_images/2083564705822527488/Vsh0-T0v_normal.jpg"
+   },
+   "fullText": "Ink L2 OG Role\n\nKraken just introduced its L2. Testnet launches in 17 days and mainnet in 2025. \n\n✅ Mint this NFT on Zora:\nhttps://t.co/isoLm1z9MP\n\n✅ Join Discord:\nhttps://t.co/ELXVX8fyZU\n\n✅ Claim OG Role:\nhttps://t.co/qsM8sWp9IX",
+   "likeCount": 197,
+   "viewCount": 34874
+  },
+  {
+   "id": "1849447652829565052",
+   "createdAt": "2024-10-24T13:47:36.000Z",
+   "author": {
+    "id": "1484922694651060235",
+    "username": "wagmiAlexander",
+    "avatar": "https://pbs.twimg.com/profile_images/1965437825664327680/xssGcUnf_normal.jpg"
+   },
+   "fullText": "Welcome to our partners at @krakenfx + @inkonchain.\n\n🫡",
+   "likeCount": 83,
+   "viewCount": 3818
+  },
+  {
+   "id": "1849447667375419736",
+   "createdAt": "2024-10-24T13:47:39.000Z",
+   "author": {
+    "id": "897489885472358401",
+    "username": "flaxsed",
+    "avatar": "https://pbs.twimg.com/profile_images/2134628891155152896/M1txSYF2_normal.jpg"
+   },
+   "fullText": "Kraken Borsasının kendi ağı çıkıyor @inkonchain şuan baya early 17 gün sonra testnetleri başlayacak ve discordlarında 85 kişi var şuan itibari ile erkenden yerinizi almayı unutmayın https://t.co/0oMyOAVp9q\n\naynı zamanda duyurlarda bir nft mevcut zorada mintledim ben sizde mint https://t.co/A9SQmizoKQ",
+   "likeCount": 18,
+   "viewCount": 3034
+  },
+  {
+   "id": "1849449481101832452",
+   "createdAt": "2024-10-24T13:54:52.000Z",
+   "author": {
+    "id": "3287436956",
+    "username": "leolovescrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1652827523389206528/PtxW-Md4_normal.jpg"
+   },
+   "fullText": "Một ông lớn CEX nữa lại gia nhập vào Superchain của @Optimism , đó là @inkonchain tới từ @krakenfx ! L2 nào lỏ chứ Superchain có vẻ vẫn mạnh lắm anh em ! \nMint ngay NFT kỷ niệm của Ink, chính chủ Optimism shill: https://t.co/tVpgXID7yF \n\nChỉ có 24h mint thôi.",
+   "likeCount": 48,
+   "viewCount": 6433
+  },
+  {
+   "id": "1849449526966595814",
+   "createdAt": "2024-10-24T13:55:02.000Z",
+   "author": {
+    "id": "1276845365761736704",
+    "username": "kuma_hada",
+    "avatar": "https://pbs.twimg.com/profile_images/2030831179629527040/7qHZe8JE_normal.jpg"
+   },
+   "fullText": "Companies onboarded with Optimism this year. \n\n1. Sonieum @soneium \n2. Eve-online at @redstonexyz \n3. Kreken @inkonchain \n4. Unichain @Uniswap \n\nwhat's the next superchain?",
+   "likeCount": 2,
+   "viewCount": 73
+  },
+  {
+   "id": "1849449680674906127",
+   "createdAt": "2024-10-24T13:55:39.000Z",
+   "author": {
+    "id": "1610666335062614021",
+    "username": "0xCoinacci",
+    "avatar": "https://pbs.twimg.com/profile_images/2125578134850277376/2yAezFHk_normal.jpg"
+   },
+   "fullText": "🔴 Superchain için son dakika alpha haberi geldi.\n\nKraken @inkonchain ile Superchain 'e dahil oldu.\n\nTestnet 17 gün sonra başlıyor.\n\nDiscord kanallarına girin mutlaka. https://t.co/xoPjrSjlVs",
+   "likeCount": 29,
+   "viewCount": 2384
+  },
+  {
+   "id": "1849449767232733470",
+   "createdAt": "2024-10-24T13:56:00.000Z",
+   "author": {
+    "id": "14611051",
+    "username": "drwasho",
+    "avatar": "https://pbs.twimg.com/profile_images/1906125129828245504/C50dWson_normal.jpg"
+   },
+   "fullText": "Kraken is joining the Superchain with Ink (@inkonchain). Incredible privilege to serve the team to help make Ink the House of DeFi. Working with @Optimism in preparation for today was a singular pleasure. See you at DevCon: https://t.co/i4qT1byTMD",
+   "likeCount": 79,
+   "viewCount": 15511
+  },
+  {
+   "id": "1849450117947892049",
+   "createdAt": "2024-10-24T13:57:23.000Z",
+   "author": {
+    "id": "2386068922",
+    "username": "AYOHTUNDE",
+    "avatar": "https://pbs.twimg.com/profile_images/1809951602582712320/NZu14eQT_normal.jpg"
+   },
+   "fullText": "Welcome Home @inkonchain 🟣",
+   "likeCount": 16,
+   "viewCount": 505
+  },
+  {
+   "id": "1849450306691625305",
+   "createdAt": "2024-10-24T13:58:08.000Z",
+   "author": {
+    "id": "1426438889179332608",
+    "username": "Bustaaal1",
+    "avatar": "https://pbs.twimg.com/profile_images/1582489645224546308/KCVpsEnS_normal.jpg"
+   },
+   "fullText": "Nouvelle blockchain rejoint la Superchain @inkonchain 🔥\n\nSi vous voulez faire partie de l'historique on-chain, vous pouvez mint ça sur Zora (recommandé par optimism 👀)\n\nLien mint : https://t.co/h36jDgfNsr\n\nPour l'instant pas encore de testnet",
+   "likeCount": 22,
+   "viewCount": 1929
+  },
+  {
+   "id": "1849451010416152919",
+   "createdAt": "2024-10-24T14:00:56.000Z",
+   "author": {
+    "id": "1225557966142820354",
+    "username": "Bankless",
+    "avatar": "https://pbs.twimg.com/profile_images/1998191195806457856/jUqKlV-e_normal.png"
+   },
+   "fullText": "LIVE NOW -- Announcing Ink | Kraken's L2\n\n@ben_chain from @Optimism and Andrew Koller from @krakenfx join us today to talk about Kraken’s latest release -- Ink, a blockchain built on the OP Stack, joining the Superchain to scale Ethereum.\n\n@inkonchain offers 1-second block times https://t.co/mag7NSZKQ8",
+   "likeCount": 232,
+   "viewCount": 36799
+  },
+  {
+   "id": "1849451920701981034",
+   "createdAt": "2024-10-24T14:04:33.000Z",
+   "author": {
+    "id": "1457902460417163264",
+    "username": "tmacmax01",
+    "avatar": "https://pbs.twimg.com/profile_images/1931003696340455424/_3SsIOjO_normal.jpg"
+   },
+   "fullText": "速度去领个 Ink OG Role !\n\nKraken 刚刚推出了自己的 L2 @inkonchain  Ink,并且测试网将在 17 天内启动，主网将于 2025 年启动\n\n1⃣ 在Zora 上mint  NFT:\nhttps://t.co/CaBFWpwFcc\n\n2⃣加入Discord  (dis才200号人)\nhttps://t.co/4A4Ed2Np7H\n3⃣ 领取OG Role\nhttps://t.co/Y8aLHaVoci",
+   "likeCount": 51,
+   "viewCount": 14365
+  },
+  {
+   "id": "1849452230568526042",
+   "createdAt": "2024-10-24T14:05:47.000Z",
+   "author": {
+    "id": "1041438800822644741",
+    "username": "hitasyurek",
+    "avatar": "https://pbs.twimg.com/profile_images/2134351919334248448/Ny3ApAT2_normal.jpg"
+   },
+   "fullText": "🪂 Superchain hype'ının yeni üyesi @inkonchain için Zorada NFT mintledim. ⤵\n\n24 saatlik bir mint, 1 adet mint edip geçtim.\n\nhttps://t.co/pWjMvm6YPf https://t.co/NVFcH0Gixb",
+   "likeCount": 79,
+   "viewCount": 19182
+  },
+  {
+   "id": "1849452381420802178",
+   "createdAt": "2024-10-24T14:06:23.000Z",
+   "author": {
+    "id": "958629309224284162",
+    "username": "AirdropDuyuru",
+    "avatar": "https://pbs.twimg.com/profile_images/1929195287353942016/n0gmL0iu_normal.jpg"
+   },
+   "fullText": "💫 @krakenfx kendi L2'si @inkonchain tanıttı. \n\nProje OP Stack tarafından desteklenecek. @zora üzerinde Intruducing Superchain NFT'sini mint ettim. \n\n#Optimism ağında $0.28 fee ödedim. \n\nLink: https://t.co/2gdvtG4RnU\n\nAyrıca Discord ve Guild katılıp rol aldım. \n\nDiscord: https://t.co/EwniM9Cdlu",
+   "likeCount": 22,
+   "viewCount": 4414
+  },
+  {
+   "id": "1849452548958089413",
+   "createdAt": "2024-10-24T14:07:03.000Z",
+   "author": {
+    "id": "1182591601593454592",
+    "username": "gelatonetwork",
+    "avatar": "https://pbs.twimg.com/profile_images/1846206490459136000/zp2k2vlE_normal.jpg"
+   },
+   "fullText": "Kraken, the leading crypto exchange, just announced their @ethereum  Layer 2 chain: Ink @inkonchain.\n\nInk is built with OP Stack and will join @Optimism's Superchain.\n\nWe are proud to announce Ink uses Gelato’s Rollup-as-a-Service platform.\n\nTestnet go-live: T-17 days ⏱️ https://t.co/5KdgZw8MNP",
+   "likeCount": 160,
+   "viewCount": 49563
+  },
+  {
+   "id": "1849453244860219464",
+   "createdAt": "2024-10-24T14:09:49.000Z",
+   "author": {
+    "id": "1456618675587502086",
+    "username": "asedd72",
+    "avatar": "https://pbs.twimg.com/profile_images/1639357795576209428/1KIp2nm1_normal.jpg"
+   },
+   "fullText": "Optimism x Zora NFT 🔥\n\nClaim exclusive NFT shared by Optimism about @inkonchain to be part of Ink’s OnChain History…🪂 \n\n🔗 https://t.co/eaRQhGYUYK\n\nHit 3 birds 1 stone, mark it 🔖\n\n⏳ 24h https://t.co/6j0be4JG2s",
+   "likeCount": 226,
+   "viewCount": 35676
+  },
+  {
+   "id": "1849453249692131537",
+   "createdAt": "2024-10-24T14:09:50.000Z",
+   "author": {
+    "id": "1520743637155557376",
+    "username": "CryptoMage_YT",
+    "avatar": "https://pbs.twimg.com/profile_images/1692547979939356673/NDO3ukHf_normal.jpg"
+   },
+   "fullText": "Un rôle OG sur le Discord de la blockchain @inkonchain de Kraken (Superchain les king) pour les holders de ce NFT Zora.\n\nLe rôle est déjà dispo sur le channel \"guild-connect\" du Discord.\n\n🕰️ Mint live pendant 24h, j'en ai pris quelques uns\n\nhttps://t.co/BuPmWtJeMB https://t.co/RhIjWm0Qw3",
+   "likeCount": 68,
+   "viewCount": 5221
+  },
+  {
+   "id": "1849453267840885224",
+   "createdAt": "2024-10-24T14:09:54.000Z",
+   "author": {
+    "id": "1485819211091824640",
+    "username": "abwrld_",
+    "avatar": "https://pbs.twimg.com/profile_images/1878820102172241922/S3ZnOLao_normal.jpg"
+   },
+   "fullText": "Purple ecosystems unite!\n\n@PythNetwork  🤝 @inkonchain",
+   "likeCount": 9,
+   "viewCount": 353
+  },
+  {
+   "id": "1849453589514559751",
+   "createdAt": "2024-10-24T14:11:11.000Z",
+   "author": {
+    "id": "3931402631",
+    "username": "hilmarxo",
+    "avatar": "https://pbs.twimg.com/profile_images/1829979551507607552/2mqyki2W_normal.jpg"
+   },
+   "fullText": "Kraken just announced their new Ethereum L2, @inkonchain 💥💥💥\n\nProud to announce they chose @gelatonetwork as their Rollup as a Service partner! \n\nExcited to be working with this rockstar team on bringing more users onchain!",
+   "likeCount": 139,
+   "viewCount": 16716
+  },
+  {
+   "id": "1849453665951908203",
+   "createdAt": "2024-10-24T14:11:29.000Z",
+   "author": {
+    "id": "1382668651753447426",
+    "username": "CDIIIcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1988606396406157312/bQy4Our0_normal.jpg"
+   },
+   "fullText": "INK L2 OG will be another fermah DAY 1 NFT because it's going viral.\n\nI know it has 24 hr time limit for minting but still over 50k or may be 100k will be minted I think.",
+   "likeCount": 7,
+   "viewCount": 1510
+  },
+  {
+   "id": "1849454670390903107",
+   "createdAt": "2024-10-24T14:15:29.000Z",
+   "author": {
+    "id": "1436082988509450246",
+    "username": "CRYPT0forCHANGE",
+    "avatar": "https://pbs.twimg.com/profile_images/2128975862867312640/yWyUvAJY_normal.jpg"
+   },
+   "fullText": "Superchain just keeps getting bigger and bigger. First @base @coinbase and now Kraken with @inkonchain \n\nOne asset I think it still way way undervalued on the superchain is $VELO @VelodromeFi",
+   "likeCount": 4,
+   "viewCount": 259
+  },
+  {
+   "id": "1849454672173564154",
+   "createdAt": "2024-10-24T14:15:29.000Z",
+   "author": {
+    "id": "1409544101725458432",
+    "username": "n1ghtstar0",
+    "avatar": "https://pbs.twimg.com/profile_images/2001789396593340416/1icQ0Xv3_normal.jpg"
+   },
+   "fullText": "INK L2\n\nKraken kendi L2'sini duyurdu. \nBununla ilgili Zora minti ve discord rolü paylaştı. \n17 gün sonra testnet başlayacak.\n\n🔗 Zora Mint: https://t.co/TMaQz27JN6 (Refsiz)\n\n🔗Og Rol: https://t.co/lB3cM84T84 https://t.co/VHv3CKURja",
+   "likeCount": 15,
+   "viewCount": 1175
+  },
+  {
+   "id": "1849454815534825832",
+   "createdAt": "2024-10-24T14:16:03.000Z",
+   "author": {
+    "id": "1476205651722440710",
+    "username": "Ikh011",
+    "avatar": "https://pbs.twimg.com/profile_images/1976080689364611072/mmcyi7E9_normal.jpg"
+   },
+   "fullText": "Kraken raised $132M 🪂\n\nToday they launched their L2 Network - @inkonchain \n\nBecome an Early Member &amp; Secure the Airdrop 🧵👇 https://t.co/F63EBeU5Wv",
+   "likeCount": 28,
+   "viewCount": 3249
+  },
+  {
+   "id": "1849455476234490115",
+   "createdAt": "2024-10-24T14:18:41.000Z",
+   "author": {
+    "id": "1591176280136830976",
+    "username": "NTV_Airdrop",
+    "avatar": "https://pbs.twimg.com/profile_images/2093374220021694464/s3Nkjx6C_normal.jpg"
+   },
+   "fullText": "Gấp gấp săn 3 airdrop cùng lúc :\n\n Airdrop phần 6 của Optimism x zora x inkonchain được chính chủ #Optimism ghim . \n\nOptimism kêu gọi mint NFTs tại đây :\n https://t.co/WZKk07ihtY\n\nMint mạng Optimism chỉ 0.3$\n$OP $ZORA #AIRDROP #SUPERCHAIN #inkonchain https://t.co/pgP9dHvdX0",
+   "likeCount": 4,
+   "viewCount": 845
+  },
+  {
+   "id": "1849455548493631979",
+   "createdAt": "2024-10-24T14:18:58.000Z",
+   "author": {
+    "id": "1566712617279840256",
+    "username": "blocmatesnews",
+    "avatar": "https://pbs.twimg.com/profile_images/2061759232941379584/POxn9OKU_normal.jpg"
+   },
+   "fullText": "➡️ More on  @inkonchain:   \n\nAround 40 people from @krakenfx are working on Ink at the moment\n\nInk's founder Koller feels that the chain could go on to become home to RWAs and advanced lending apps \n\n📰: https://t.co/AkKXERKnxd https://t.co/UNrjek5yu5",
+   "likeCount": 3,
+   "viewCount": 151
+  },
+  {
+   "id": "1849455558107206015",
+   "createdAt": "2024-10-24T14:19:00.000Z",
+   "author": {
+    "id": "1720718974860644352",
+    "username": "crypto_neerajr",
+    "avatar": "https://pbs.twimg.com/profile_images/2113172212022931456/q8Y3iHEX_normal.jpg"
+   },
+   "fullText": "Claim @inkonchain  OG Discord Role! 🪂\n\n@krakenfx  crypto exchange to launch its own blockchain called Ink #Layer2. \n\n1. Mint on OP chain: https://t.co/cxuS5s1WGh\n\n2. Join Discord: https://t.co/k9e7v7tryi\n\n3. Claim OG Role: https://t.co/OI25rzUpDN\n\nTestnet launches in 17 days and https://t.co/QKQsiCDhPF",
+   "likeCount": 5,
+   "viewCount": 868
+  },
+  {
+   "id": "1849455612515475968",
+   "createdAt": "2024-10-24T14:19:13.000Z",
+   "author": {
+    "id": "1591150139774799876",
+    "username": "AnonVee_",
+    "avatar": "https://pbs.twimg.com/profile_images/1773673113319821312/F-hx1gPX_normal.jpg"
+   },
+   "fullText": "Kraken just announced it’s L2, INK\n\n@inkonchain is a member of the superchain\n\n• Mint official NFT (mint just 1, you’d waste money by minting more)\n\nhttps://t.co/faoR2NzXDb\n\nCost: $0.3\n\n• Visit https://t.co/Qm7Qqq05PA to grab discord OG role\n\nEnds in 24 hours https://t.co/B4I6cXeWvM",
+   "likeCount": 368,
+   "viewCount": 164337
+  },
+  {
+   "id": "1849455944767357383",
+   "createdAt": "2024-10-24T14:20:33.000Z",
+   "author": {
+    "id": "1635735146862374912",
+    "username": "leviathan_news",
+    "avatar": "https://pbs.twimg.com/profile_images/2009985671033917440/RCtTDaCP_normal.jpg"
+   },
+   "fullText": "Kraken launches Inkonchain on the Superchain, powered by the OP Stack, to deliver a seamless on-chain DeFi experience and drive Ethereum adoption.",
+   "likeCount": 3,
+   "viewCount": 450
+  },
+  {
+   "id": "1849456200532070629",
+   "createdAt": "2024-10-24T14:21:34.000Z",
+   "author": {
+    "id": "1457683231440994304",
+    "username": "MaranDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1700916657961791488/_tSKmmQx_normal.jpg"
+   },
+   "fullText": "Kraken Launched Layer 2 network\n\nIt's an Layer 2 network built on top of Optimism Stack 🔴 ✨\n\nGive them a follow @inkonchain\n\nMint their NFT : https://t.co/kpntcc7cnm\n\n➢ This NFT is posted by Optimism 👍 https://t.co/ZFiFo2SJvF",
+   "likeCount": 8,
+   "viewCount": 1128
+  },
+  {
+   "id": "1849456217527136530",
+   "createdAt": "2024-10-24T14:21:38.000Z",
+   "author": {
+    "id": "1383714867119464458",
+    "username": "GhassemiKiarash",
+    "avatar": "https://pbs.twimg.com/profile_images/2092540376330485760/XCyKhzX5_normal.jpg"
+   },
+   "fullText": "جمع تر بشینید تا کراکن @krakenfx جابشه\n\n@inkonchain https://t.co/sZ5Q2KqY3c",
+   "likeCount": 34,
+   "viewCount": 3335
+  },
+  {
+   "id": "1849456881120444551",
+   "createdAt": "2024-10-24T14:24:16.000Z",
+   "author": {
+    "id": "1498039187739750400",
+    "username": "CaglahanEth",
+    "avatar": "https://pbs.twimg.com/profile_images/2118470628944609282/iraaG4GK_normal.jpg"
+   },
+   "fullText": "YENİ SUPERCHAIN TESTNET GELİYOR!\n\nKraken, @inkonchain adında bir L2 çıkartıyor ve bu ağ superchain olacak. 🔥\n\nYakında testnet işlemleri de başlayacak olan bu projenin şimdiden discorduna katılın dostlarım.\n\n🔺DC: https://t.co/2gfXxG2KoW\n\n#Testnet işlemleri için şimdiden kolları https://t.co/FvzUQ743C2",
+   "likeCount": 20,
+   "viewCount": 1090
+  },
+  {
+   "id": "1849456895364383134",
+   "createdAt": "2024-10-24T14:24:19.000Z",
+   "author": {
+    "id": "39739365",
+    "username": "0xArtix",
+    "avatar": "https://pbs.twimg.com/profile_images/1966126414844792832/dSsIlB2r_normal.png"
+   },
+   "fullText": "Kraken opstack ile inşa edilen ve Optimism superchain'e katılacak olan L2'sini duyurdu.  @inkonchain \n\nBunun için ZORA'da bir NFT çıkarılmış. 🔥\nSADECE 24 Saat süre var, önemli olabilir. ⏳\nMintleyeceğim. ✅\n\nCC: @alperenturgan \nhttps://t.co/iPnbySqmwl",
+   "likeCount": 34,
+   "viewCount": 564
+  },
+  {
+   "id": "1849457912353108076",
+   "createdAt": "2024-10-24T14:28:22.000Z",
+   "author": {
+    "id": "1439608646",
+    "username": "Crypto_Dep",
+    "avatar": "https://pbs.twimg.com/profile_images/1929463495285714944/swKmfrNW_normal.jpg"
+   },
+   "fullText": "⚡️ @Krakenfx unveils its plans to launch @Inkonchain blockchain early next year \n\nKraken, the 6th-largest crypto exchange in the world, has introduced Ink, its layer-2 network built on the @Optimism stack. The network is expected to go live in early 2025 and will be focused on https://t.co/7nKShWmzaf",
+   "likeCount": 7,
+   "viewCount": 958
+  },
+  {
+   "id": "1849458291044229454",
+   "createdAt": "2024-10-24T14:29:52.000Z",
+   "author": {
+    "id": "1696467632424181760",
+    "username": "SuperchainEco",
+    "avatar": "https://pbs.twimg.com/profile_images/1883879106271461376/n6Fck-tU_normal.jpg"
+   },
+   "fullText": "Welcome @inkonchain to the Superchain 🐙\n\n@krakenfx is releasing @inkonchain and offering its 10M+ users a seamless onchain DeFi experience.\n\nA Look into Ink 🧵",
+   "likeCount": 152,
+   "viewCount": 8237
+  },
+  {
+   "id": "1849458922081357971",
+   "createdAt": "2024-10-24T14:32:22.000Z",
+   "author": {
+    "id": "2743463751",
+    "username": "mztacat",
+    "avatar": "https://pbs.twimg.com/profile_images/2076705418353496064/tb45u4ke_normal.jpg"
+   },
+   "fullText": "🃏Kraken plans to launch it's L2 [ @inkonchain ] in 2025\nIf you've got $0, you may interact \n\nKraken is a T1 Exchange like Binance, OKX\n\n🚦Interacting with Zora X INK  [Ends in 23H] \nhttps://t.co/hmqNcIgVzm \n    ✨ Connect Wallet\n    ✨ Mint on Zora! \n_____\n 🚦Join Discord https://t.co/m3K7oRC8DE",
+   "likeCount": 791,
+   "viewCount": 98818
+  },
+  {
+   "id": "1849459014909710838",
+   "createdAt": "2024-10-24T14:32:45.000Z",
+   "author": {
+    "id": "1799778738223136768",
+    "username": "Big_Emmezy",
+    "avatar": "https://pbs.twimg.com/profile_images/2060330446165016584/IvCVWQem_normal.jpg"
+   },
+   "fullText": "Kraken just announced it’s L2, INK\n\n@inkonchain is a member of the superchain\n\n• Mint official NFT (mint just 1, you’d waste money by minting more) #Zora\n\nhttps://t.co/4kgj93SzLe\n\nCost: $0.3\n\n• Visit https://t.co/WyIv0lp5VU to grab discord OG role\n\nEnds in 24 hours",
+   "likeCount": 4,
+   "viewCount": 376
+  },
+  {
+   "id": "1849459103833207293",
+   "createdAt": "2024-10-24T14:33:06.000Z",
+   "author": {
+    "id": "2896017131",
+    "username": "Sae3ds",
+    "avatar": "https://pbs.twimg.com/profile_images/1521989258680152064/gkej6Xif_normal.jpg"
+   },
+   "fullText": "خب Kraken هم اومده لایه ۲ خودش رو معرفی کرده به اسم @inkonchain \n\nبرای شروع چکار کنیم\n\nبرای اینکه رول OG رو بگیریم این Nft رو مینت کنید مدت ۲۴ ساعت وقت داره\n\nhttps://t.co/5zWSJlDUvx\n\nبعد برید گیلد رول Og رو بگیرید\n\nhttps://t.co/aA63q46ZLs\n\nتو دیسکوردش هم عضو بشید https://t.co/1J3Dd69aop",
+   "likeCount": 26,
+   "viewCount": 5202
+  },
+  {
+   "id": "1849460266368487736",
+   "createdAt": "2024-10-24T14:37:43.000Z",
+   "author": {
+    "id": "1675190267354161154",
+    "username": "TukuDeFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1716399028424843264/CwYiZhfz_normal.jpg"
+   },
+   "fullText": "Karaken ha anunciado su L2 @inkonchain \n\nTenemos 24h para conseguir el rol OG:\n\n1. Minteamos este NFT en Zora: https://t.co/NBLiEEBwHC (0,28$)\n\n2. Nos unimos al Discord y reclamamos el rol en https://t.co/HfA6gviujB\n\nVa a servir para algo? Van a dar un buen airdrop?\n\nNo lo sé, https://t.co/XMraqOetbe",
+   "likeCount": 100,
+   "viewCount": 10663
+  },
+  {
+   "id": "1849460321066590555",
+   "createdAt": "2024-10-24T14:37:56.000Z",
+   "author": {
+    "id": "1592770080273846273",
+    "username": "KlardaOfficial",
+    "avatar": "https://pbs.twimg.com/profile_images/1892554850220580864/wIr7tXqh_normal.jpg"
+   },
+   "fullText": "🚀 @krakenfx announced @inkonchain, the next-gen Layer-2 #blockchain built on @Optimism Superchain, is here! \n\n#layer2 #Ink #Kraken \nhttps://t.co/PIgVH8WmpE",
+   "likeCount": 10,
+   "viewCount": 1661
+  },
+  {
+   "id": "1849460421599879614",
+   "createdAt": "2024-10-24T14:38:20.000Z",
+   "author": {
+    "id": "1645685171763691521",
+    "username": "FOMO_news",
+    "avatar": "https://pbs.twimg.com/profile_images/1645690123663863809/Bw85Gf0__normal.jpg"
+   },
+   "fullText": "📰NEWS:\n\n@krakenfx  to launch its own blockchain \"INK\" @inkonchain  next year\n\n#FOMO #News https://t.co/Kqb4DY2Vou",
+   "likeCount": 1,
+   "viewCount": 196
+  },
+  {
+   "id": "1849460422094528938",
+   "createdAt": "2024-10-24T14:38:20.000Z",
+   "author": {
+    "id": "76841689",
+    "username": "loverajoel",
+    "avatar": "https://pbs.twimg.com/profile_images/1482090233575489537/UNM1sbm2_normal.jpg"
+   },
+   "fullText": "bringing the world onchain 🤝 @gelatonetwork 🤝 @inkonchain",
+   "likeCount": 4,
+   "viewCount": 83
+  },
+  {
+   "id": "1849460517468877027",
+   "createdAt": "2024-10-24T14:38:43.000Z",
+   "author": {
+    "id": "1383714867119464458",
+    "username": "GhassemiKiarash",
+    "avatar": "https://pbs.twimg.com/profile_images/2092540376330485760/XCyKhzX5_normal.jpg"
+   },
+   "fullText": "دوستان صرافی @krakenfx لایه 2 جدید بر بستر سوپرچین اپتیمیزم راه اندازی کرده به اسم @inkonchain \nیکدونه ان اف تی اوجی گذاشته که 24 ساعت مهلت داره\nhttps://t.co/KAbEABWwvW\nبعدش رل گیلدشو بگیرید\nhttps://t.co/PECbWsFvsa\nو در دیسکوردش عضو بشین\nhttps://t.co/CX88FDHbaG",
+   "likeCount": 56,
+   "viewCount": 4794
+  },
+  {
+   "id": "1849460609672167574",
+   "createdAt": "2024-10-24T14:39:05.000Z",
+   "author": {
+    "id": "1591150139774799876",
+    "username": "AnonVee_",
+    "avatar": "https://pbs.twimg.com/profile_images/1773673113319821312/F-hx1gPX_normal.jpg"
+   },
+   "fullText": "Kraken is a Tier-1 exchange and it was founded in 2011\n\nKraken got no token (all cexs will eventually have their token)\n\nInk is a member of the superchain\n\nIt’s a clear +EV interacting with @inkonchain L2",
+   "likeCount": 45,
+   "viewCount": 4958
+  },
+  {
+   "id": "1849460933690572971",
+   "createdAt": "2024-10-24T14:40:22.000Z",
+   "author": {
+    "id": "3197532575",
+    "username": "BenyaminStyles",
+    "avatar": "https://pbs.twimg.com/profile_images/2099744946081128448/45Dhpm5u_normal.jpg"
+   },
+   "fullText": "اینو مینت کنید\nhttps://t.co/jK7FfMcJf7\nوارد دیسکورد @inkonchain بشید\nhttps://t.co/ZpokvSYotP\nبعد وارد گیلدش بشید رول ink og رو بگیرید\nhttps://t.co/sIVHZWORKC",
+   "likeCount": 9,
+   "viewCount": 920
+  },
+  {
+   "id": "1849460968079978516",
+   "createdAt": "2024-10-24T14:40:30.000Z",
+   "author": {
+    "id": "1646478509794275330",
+    "username": "0xbadrus",
+    "avatar": "https://pbs.twimg.com/profile_images/1925227845204512768/EE8CI0ll_normal.jpg"
+   },
+   "fullText": "Kraken plans to launch L2 @inkonchain \n\n-Mint official NFT on Zora: https://t.co/vKuoHMJZvH\n\n-Claim OG role: https://t.co/Bictu2CkvN\n\n-Join Discord: https://t.co/umAB5e0l82\n\nEnd 24 hours. https://t.co/jd3KR61260",
+   "likeCount": 1,
+   "viewCount": 103
+  },
+  {
+   "id": "1849461049063362910",
+   "createdAt": "2024-10-24T14:40:50.000Z",
+   "author": {
+    "id": "1646819101866700800",
+    "username": "CarreNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2033525791976247296/nalCl_p2_normal.jpg"
+   },
+   "fullText": "🚨 F4RM INKOCHAIN la L2 de KRAKEN $132M 🚨\n\nKraken acaba de lanzar su propia L2 @inkonchain y ha recibido $132M de financiación. Debemos actuar rápido! 🔥 NO PUEDES SER MÁS EARLY.\n\nPARA OBTENER ROL OG. SOLO TIENES 24H ⏳\n\n 1⃣Mintea este NFT conmemorativo en Zora. Red https://t.co/ojg6SneUnV",
+   "likeCount": 96,
+   "viewCount": 22393
+  },
+  {
+   "id": "1849461738887905696",
+   "createdAt": "2024-10-24T14:43:34.000Z",
+   "author": {
+    "id": "945857140996091904",
+    "username": "JoaoCristinh0",
+    "avatar": "https://pbs.twimg.com/profile_images/1885102606457933824/aqVdLIeg_normal.jpg"
+   },
+   "fullText": "#Kraken entra com a #Inkonchain na Superchain com a OP Stack, pronta para competir com a #Base!!\n\nSerá que a @krakenfx vai conseguir dar luta? Vai roubar uma fatia do mercado à @base? \n\nVamos ver quem sai por cima no #DeFi!! De qualquer das formas a Superchain está com chains",
+   "likeCount": 12,
+   "viewCount": 509
+  },
+  {
+   "id": "1849462386295492658",
+   "createdAt": "2024-10-24T14:46:08.000Z",
+   "author": {
+    "id": "1078711339768561672",
+    "username": "sedaprotocol",
+    "avatar": "https://pbs.twimg.com/profile_images/2051307553259143168/CGSfxdgw_normal.jpg"
+   },
+   "fullText": "Appchains will need app-specific oracles. \n\n@unichain | @inkonchain | Who's next? https://t.co/yP7siM3zLG",
+   "likeCount": 132,
+   "viewCount": 13596
+  },
+  {
+   "id": "1849463518103273848",
+   "createdAt": "2024-10-24T14:50:38.000Z",
+   "author": {
+    "id": "2251831441",
+    "username": "atoms_res",
+    "avatar": "https://pbs.twimg.com/profile_images/1945091967764881408/JIFuA2jr_normal.jpg"
+   },
+   "fullText": "⚡ New day, new L2\n\nKraken launches its own L2 - @inkonchain\n\n❗ Get OG role now\n\nOther available interactions 👇\n\nAbout Ink &amp; Kraken:\n\nInk Chain is a decentralized blockchain platform focused on enabling seamless, secure transactions and development of digital assets, with an https://t.co/kFgxiakuE3",
+   "likeCount": 81,
+   "viewCount": 10403
+  },
+  {
+   "id": "1849463746734784696",
+   "createdAt": "2024-10-24T14:51:33.000Z",
+   "author": {
+    "id": "1190341333287948294",
+    "username": "kenanie0x",
+    "avatar": "https://pbs.twimg.com/profile_images/1982973471991730177/SWSF4xIP_normal.jpg"
+   },
+   "fullText": "Kraken announced its L2, INK\n\n@inkonchain is a member of the superchain \n\n• Mint official NFT (mint just 1) \nhttps://t.co/BxAoqOLPAw\nCost: $0.3 \n\n• Visit https://t.co/dupR3NBVcQ to grab discord OG role \n\nEnds in 24 hours https://t.co/r4kiPFM6Vt",
+   "likeCount": 2,
+   "viewCount": 105
+  },
+  {
+   "id": "1849464385309409476",
+   "createdAt": "2024-10-24T14:54:05.000Z",
+   "author": {
+    "id": "1385390971123224577",
+    "username": "Nick_HTLC",
+    "avatar": "https://pbs.twimg.com/profile_images/2025576016530550784/vlR0wSHk_normal.jpg"
+   },
+   "fullText": "Onchain #Optimism x @Zora\nNFT   Mint NFT độc quyền được chia sẻ bởi Optimism về @inkonchain để trở thành một phần của Lịch sử OnChain.\nhttps://t.co/19IXeV6Wyr",
+   "likeCount": 3,
+   "viewCount": 66
+  },
+  {
+   "id": "1849464457946350034",
+   "createdAt": "2024-10-24T14:54:22.000Z",
+   "author": {
+    "id": "1639320508125810688",
+    "username": "HyraxKusho",
+    "avatar": "https://pbs.twimg.com/profile_images/2093251725507620864/QNT5W6cW_normal.jpg"
+   },
+   "fullText": "𝑲𝒓𝒂𝒌𝒆𝒏 𝒋𝒖𝒔𝒕 𝒂𝒏𝒏𝒐𝒖𝒏𝒄𝒆𝒅 𝒕𝒉𝒆𝒊𝒓 𝑳2 (𝒊𝒏𝒌 𝒄𝒉𝒂𝒊𝒏)\n\n@inkonchain is a member of the superchain.\n\n• Mint the official NFT on Zora, Cost: $0.3 OP ETH\nhttps://t.co/ntKmRoDrNt\n\n• Go to https://t.co/ot96U8Rx4X join discord and get OG role.\n\nEnds in 24 hours https://t.co/XhGxoCKVHB",
+   "likeCount": 5,
+   "viewCount": 186
+  },
+  {
+   "id": "1849464482986107358",
+   "createdAt": "2024-10-24T14:54:28.000Z",
+   "author": {
+    "id": "1473954773737119748",
+    "username": "Faycytw",
+    "avatar": "https://pbs.twimg.com/profile_images/2051614344547328004/vNAgGi-j_normal.jpg"
+   },
+   "fullText": "🚨If you have $0, mint this NFT (potential airdrop)🪂\n\nKraken just launched its own Blockchain - @inkonchain\n\nTo celebrate this news, Optimism dropped a Commemorative NFT\n\n💰Cost: $0.3\n⌛️24h left\n\n- Visit: https://t.co/z7vx20mJsr\n- Connect your wallet\n- Mint on Optimism (3-in-1 https://t.co/gxdXNDfj5V",
+   "likeCount": 113,
+   "viewCount": 21957
+  },
+  {
+   "id": "1849465452742705605",
+   "createdAt": "2024-10-24T14:58:19.000Z",
+   "author": {
+    "id": "1323030419948883968",
+    "username": "ForkScreener",
+    "avatar": "https://pbs.twimg.com/profile_images/1773703216275812352/qXWGKwMK_normal.jpg"
+   },
+   "fullText": "JUST IN: @krakenfx Kraken crypto exchange to launch its own blockchain @inkonchain INK in 2025. https://t.co/UVp9S3ZoEu",
+   "likeCount": 0,
+   "viewCount": 120
+  },
+  {
+   "id": "1849466313007063468",
+   "createdAt": "2024-10-24T15:01:45.000Z",
+   "author": {
+    "id": "1811391839376928768",
+    "username": "oleribeonchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1912909444582670336/l7OETW4s_normal.jpg"
+   },
+   "fullText": "Small update.\n\n@inkonchain  just went live (Kraken Chain).\n\nHere’s what I did:\n\n&gt; Minted a commemorative NFT: https://t.co/9EGlBodAeW…\n\n&gt; Minting is on Optimism (only $0.35 per mint)\n\n&gt; Joined their Discord: https://t.co/6p59QQKSDL\n\n&gt; Claimed a role via their Guild Connect https://t.co/OzrvL8nyhH",
+   "likeCount": 28,
+   "viewCount": 1138
+  },
+  {
+   "id": "1849467122801336649",
+   "createdAt": "2024-10-24T15:04:58.000Z",
+   "author": {
+    "id": "1421105012487426049",
+    "username": "HappyGMI",
+    "avatar": "https://pbs.twimg.com/profile_images/1985381810377740288/newLhhaV_normal.jpg"
+   },
+   "fullText": "BREAKING : Kraken just announced their new L2 @inkonchain to onboard the masses to DeFi",
+   "likeCount": 5,
+   "viewCount": 185
+  },
+  {
+   "id": "1849468681946107919",
+   "createdAt": "2024-10-24T15:11:09.000Z",
+   "author": {
+    "id": "2700048977",
+    "username": "ergounx",
+    "avatar": "https://pbs.twimg.com/profile_images/2016110762993819648/n0U7lrKZ_normal.jpg"
+   },
+   "fullText": "241024\n\n@kraken @inkonchain \n\n世界牛逼交易所kraken计划推出L2，能活下来的l2都是牛逼的，优胜劣汰。我敢段言，zk scroll 是必须卡擦的。 https://t.co/cM0UEGa8Fb",
+   "likeCount": 3,
+   "viewCount": 349
+  },
+  {
+   "id": "1849469060339175645",
+   "createdAt": "2024-10-24T15:12:40.000Z",
+   "author": {
+    "id": "1495378549661999107",
+    "username": "0xkingsmans",
+    "avatar": "https://pbs.twimg.com/profile_images/1999199284428963842/knvwGQUM_normal.jpg"
+   },
+   "fullText": "Ink New L2 Backed By Kraken \" Built on the Superchain @krakenfx @inkonchain \n\nMint Ink Launch NFT &amp; Grab OG Role\n\nMint NFT On Zora : https://t.co/OzEJtOyiz3\n\nJoin DC : https://t.co/ws3dqw1uoj\n\nVerify On Guild &amp; Grab OG Role : https://t.co/7CBHTxoPb4\n\nTestnet Goes Live Within 17 https://t.co/9gjyJdKsIY",
+   "likeCount": 6,
+   "viewCount": 1615
+  },
+  {
+   "id": "1849470373416382509",
+   "createdAt": "2024-10-24T15:17:53.000Z",
+   "author": {
+    "id": "1620499096011251724",
+    "username": "0xmeder",
+    "avatar": "https://pbs.twimg.com/profile_images/2067648330251833344/xdzrayRZ_normal.jpg"
+   },
+   "fullText": "🚨The Ink-on-Chain Alpha\n\n@inkonchain is live on  (Kraken chain)\n\nCost :$0.30 -0.35\nYou can mint on either\n base, arb, Zora,opEth \n\nhttps://t.co/PkL8Qy7uE5\n\nJoin discord: https://t.co/mu3httF9XX\nAccess their ‘guild connect’ to claim role https://t.co/VM7yzaUyhO",
+   "likeCount": 8,
+   "viewCount": 395
+  },
+  {
+   "id": "1849470405649559969",
+   "createdAt": "2024-10-24T15:18:00.000Z",
+   "author": {
+    "id": "29521350",
+    "username": "mayurgupta77",
+    "avatar": "https://pbs.twimg.com/profile_images/1950269102959808513/rXWXype__normal.jpg"
+   },
+   "fullText": "The hardest thing in product is removing complexity without removing value. That's our mission at @inkonchain. LFG!!! @krakenfx",
+   "likeCount": 10,
+   "viewCount": 283
+  },
+  {
+   "id": "1849471615437820385",
+   "createdAt": "2024-10-24T15:22:49.000Z",
+   "author": {
+    "id": "1572495856024141828",
+    "username": "Lfgdeep",
+    "avatar": "https://pbs.twimg.com/profile_images/1939964375210631168/pu6ibx6m_normal.jpg"
+   },
+   "fullText": "🔥Limited Offer : Mint Kraken Nft &amp; Claim OG Role \n\nKraken, the leading crypto exchange, just announced their ethereumLayer 2 chain: inkonchain\n\n🤦🏼‍♀️ Another L2 \n\n ➣ MINT Here: https://t.co/0p9NmEht28\n▪️Mint On Optimism Network\n⌚ Available For 24 Hours Only (if you like go and https://t.co/f8t4kyeKhr",
+   "likeCount": 14,
+   "viewCount": 1274
+  },
+  {
+   "id": "1849472904033091624",
+   "createdAt": "2024-10-24T15:27:56.000Z",
+   "author": {
+    "id": "1043657545",
+    "username": "earemu",
+    "avatar": "https://pbs.twimg.com/profile_images/2130694223456346112/9VljZm7C_normal.jpg"
+   },
+   "fullText": "Launchtober ain't stopping.  \n\nExcited to welcome @inkonchain to the Superchain and work with the team to scale Ethereum.  \n\nLet's keep pushing!",
+   "likeCount": 5,
+   "viewCount": 164
+  },
+  {
+   "id": "1849474538750267882",
+   "createdAt": "2024-10-24T15:34:26.000Z",
+   "author": {
+    "id": "1458832943573450755",
+    "username": "SAGEAIRDROPS",
+    "avatar": "https://pbs.twimg.com/profile_images/2098774643792556032/ekX8aMjC_normal.jpg"
+   },
+   "fullText": "🔈 @inkonchain  Airdrop — Claim Ink OG Role 📱  Its for ❗️ Limited Time ❗️ + Zora Intraction\n\n🆕 New Airdrop\n\n⭐️ Funding -- No Info [ But its an Official Product of Kraken with Funding $122.3 Million (https://t.co/3BYbJTKLmJ) ]\n\n✨ @krakenfx , the leading crypto exchange, just https://t.co/tyXWF92VBA",
+   "likeCount": 42,
+   "viewCount": 4985
+  },
+  {
+   "id": "1849474673714843682",
+   "createdAt": "2024-10-24T15:34:58.000Z",
+   "author": {
+    "id": "1231618324632457218",
+    "username": "PriewPeter",
+    "avatar": "https://pbs.twimg.com/profile_images/1874366535630020612/leu5R80N_normal.jpg"
+   },
+   "fullText": "Welcoming Ink to the Superchain 🚀\n\nโดย @krakenfx Crypto Exchange ที่มีผู้ใช้กว่า 10 ล้านคนใน 180+ ประเทศ DeFi กำลังจะถูกเปลี่ยนโฉมหน้าใหม่ครั้งใหญ่ ด้วยการเปิดตัว @inkonchain ที่จะเข้ามาเป็นส่วนหนึ่งของ Superchain มาอ่านกันครับว่าทำไม Kraken แพลนเปิดตัว Ink Mainnet ต้นปี 2025 👇 https://t.co/1vtdBBrsxT",
+   "likeCount": 30,
+   "viewCount": 2170
+  },
+  {
+   "id": "1849475008109727795",
+   "createdAt": "2024-10-24T15:36:18.000Z",
+   "author": {
+    "id": "1009070187096788994",
+    "username": "donoso_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2042662806101626880/QCC5DSuU_normal.jpg"
+   },
+   "fullText": "Very excited and proud to announce that Kraken, the leading CEX just announced their L2 chain, @inkonchain &amp; chose Gelato as their Roll up as a Service partner! 📷\n🍦🍦🍦🍦",
+   "likeCount": 3,
+   "viewCount": 112
+  },
+  {
+   "id": "1849475403947139186",
+   "createdAt": "2024-10-24T15:37:52.000Z",
+   "author": {
+    "id": "1270370824306987010",
+    "username": "EarnByAbhi",
+    "avatar": "https://pbs.twimg.com/profile_images/1763976859484667904/K7xqDHEq_normal.jpg"
+   },
+   "fullText": "😂A TIER 3 EXCHANGE Generating More Volume Than This TIER 1 EXCHANGE @krakenfx  ~ Irony ‼️‼️\n\nThey Launched @inkonchain  , New L2 With NFT &amp; OG Role In Discord - I Prefer Minting This Just Because 👇🏻\n\n• +1 NFT On @zora \n• Transaction On Zora\n\n🟢 https://t.co/v5yKFYmwyH\n\n\"Hope https://t.co/BtzRaWRSbH",
+   "likeCount": 57,
+   "viewCount": 8163
+  },
+  {
+   "id": "1849475840100454674",
+   "createdAt": "2024-10-24T15:39:36.000Z",
+   "author": {
+    "id": "1479144943725731842",
+    "username": "AirdropAlertAAD",
+    "avatar": "https://pbs.twimg.com/profile_images/1562643379443630084/GgTkVbQs_normal.jpg"
+   },
+   "fullText": "🚀 Secure Your Limited Edition #NFT Now!\n\n🎨 #Mint exclusive $NFT by @inkonchain\nDon't wait!\n\n🔗 Built on the #Superchain, Inkonchain's #testnet is coming soon!\n\n𝗠𝗶𝗻𝘁 𝗼𝗻 𝗭𝗼𝗿𝗮 𝗻𝗼𝘄 (𝗢𝗻𝗹𝘆 𝟮𝟮 𝗵𝗼𝘂𝗿𝘀 𝗹𝗲𝗳𝘁):\n\n👉 Tap here: \nhttps://t.co/gsIS0LUPWC\n\n💰 Price: https://t.co/nvB9PPYd6d",
+   "likeCount": 187,
+   "viewCount": 85126
+  },
+  {
+   "id": "1849476728906719256",
+   "createdAt": "2024-10-24T15:43:08.000Z",
+   "author": {
+    "id": "1041438800822644741",
+    "username": "hitasyurek",
+    "avatar": "https://pbs.twimg.com/profile_images/2134351919334248448/Ny3ApAT2_normal.jpg"
+   },
+   "fullText": "🪂 @inkonchain için Zora'da NFT mint edenler Og rol sahibi olacak!\n\nŞuan guild üzerinde problem olduğu için NFT mint edenler rol alamıyor problem çözüldüğünde rol alacağız.\n\nHala mint etmeyenler için ⤵️\nhttps://t.co/pWjMvm6YPf https://t.co/SOwE7zBS6z",
+   "likeCount": 48,
+   "viewCount": 10851
+  },
+  {
+   "id": "1849476783500149108",
+   "createdAt": "2024-10-24T15:43:21.000Z",
+   "author": {
+    "id": "1392336001310330887",
+    "username": "ninja_dev3",
+    "avatar": "https://pbs.twimg.com/profile_images/1990432314808303616/1BXYTYn1_normal.jpg"
+   },
+   "fullText": "Another L2! \n\nAlong with @soneium, @unichain , and others the solidification of what @quickintel_ai provides becomes more apparent.\n\nWith every new chains, scammers FLOOD the new chains due to lack of tools.\n\nExcept they're met with us to stop them! 🛑\n\n@inkonchain if you care",
+   "likeCount": 11,
+   "viewCount": 864
+  },
+  {
+   "id": "1849477018305376448",
+   "createdAt": "2024-10-24T15:44:17.000Z",
+   "author": {
+    "id": "1748774022656012288",
+    "username": "web3explorers_",
+    "avatar": "https://pbs.twimg.com/profile_images/1748799629494525952/6OQ23JWT_normal.jpg"
+   },
+   "fullText": "🚨 Kraken, el exchange líder en criptomonedas, acaba de anunciar su cadena Layer 2 de Ethereum\n\nInk @inkonchain estará construida con OP Stack y se unirá a la Superchain de @Optimism.\n\n¡Se vienen cosas grandes para el ecosistema! 🫡 https://t.co/WvTY9F57ze",
+   "likeCount": 8,
+   "viewCount": 110
+  },
+  {
+   "id": "1849478071595713001",
+   "createdAt": "2024-10-24T15:48:28.000Z",
+   "author": {
+    "id": "1045660980078948352",
+    "username": "Dray11__",
+    "avatar": "https://pbs.twimg.com/profile_images/1983800999467737088/1jxtJaFS_normal.jpg"
+   },
+   "fullText": "Minted the NFT\nI guess I'm an @inkonchain  KOL now 🟣🦑\n\n🤓",
+   "likeCount": 3,
+   "viewCount": 24
+  },
+  {
+   "id": "1849478163291590873",
+   "createdAt": "2024-10-24T15:48:50.000Z",
+   "author": {
+    "id": "1686668631915028480",
+    "username": "YanekWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/1932882538264956928/eGWQgxrm_normal.jpg"
+   },
+   "fullText": "Kolejne NFT, które warto mieć grając pod airdrop $OP oraz drop od @zora - \"Introducing Ink. Built on the Superchain\"\n\nMint z okazji pojawienia się nowej sieci na Superchain - @inkonchain od giełdy @krakenfx \n\nNFT promuje samo @Optimism \n\nChętnych zapraszam do mintu z mojego linku https://t.co/1NAoPyYGOB",
+   "likeCount": 43,
+   "viewCount": 11190
+  },
+  {
+   "id": "1849478254815494531",
+   "createdAt": "2024-10-24T15:49:12.000Z",
+   "author": {
+    "id": "1590117955085402112",
+    "username": "KarolinaKapsel",
+    "avatar": "https://pbs.twimg.com/profile_images/1950732840766746624/iI5lf3Mr_normal.jpg"
+   },
+   "fullText": "Mało ostatnio NFT na @zora mintujemy.\n\nTo jeszcze jedno do przytulenia od @Optimism \n\nhttps://t.co/1sXFXTv1Ot\n\nJest to NFT od kolejnej L2 @inkonchain \nJest to projekt od giełdy @krakenfx \n\nDC projektu:\nhttps://t.co/6liejcezCc\n\nGuild:\nhttps://t.co/0OGl0UY44w https://t.co/kCukV6HWQv",
+   "likeCount": 19,
+   "viewCount": 1295
+  },
+  {
+   "id": "1849479015574233571",
+   "createdAt": "2024-10-24T15:52:13.000Z",
+   "author": {
+    "id": "1628431584905814016",
+    "username": "0xFigen",
+    "avatar": "https://pbs.twimg.com/profile_images/1819344801801605120/WWivWicl_normal.jpg"
+   },
+   "fullText": "Just minted this NFT for @inkonchain airdrop 🪂\n\nMint the NFT and claim Ink OG Role. You have limited time ⌛️\n\n✅https://t.co/QTewpBSNIn\n✅ https://t.co/Lv2eOSdrdd\n\nCost: 0.25$",
+   "likeCount": 14,
+   "viewCount": 5460
+  },
+  {
+   "id": "1849479697593245906",
+   "createdAt": "2024-10-24T15:54:56.000Z",
+   "author": {
+    "id": "952954151977316352",
+    "username": "sinavkk",
+    "avatar": "https://pbs.twimg.com/profile_images/1864273813560598529/YW1Jgg7o_normal.jpg"
+   },
+   "fullText": "Yeni Superchain Doğuyor 🔥👀\n\nDostlar Kraken Borsası bugün @inkonchain Superchain projesini duyurdu. @Optimism bu konu hakkında resmi Twitter hesabında Zora ağında bir NFT paylaştı.\n\nNFT mintleyenler @inkonchain discordunda rol sahibi olacak. Bu yüzden mintledim. Bu sayede $Zora https://t.co/bKOKBRjsPe",
+   "likeCount": 37,
+   "viewCount": 3728
+  },
+  {
+   "id": "1849480210279813346",
+   "createdAt": "2024-10-24T15:56:58.000Z",
+   "author": {
+    "id": "1553051332080197632",
+    "username": "unsynned",
+    "avatar": "https://pbs.twimg.com/profile_images/2126348716550336512/DvKJHkkL_normal.jpg"
+   },
+   "fullText": "Alphas \n\n@cyphergenesisAI\n@Titano_V2 \n@ordosonchain\n@inkonchain \n@ethcoinorg\n@Pontis_official\n@RomeFi_AI\n@eunice_ai1",
+   "likeCount": 4,
+   "viewCount": 625
+  },
+  {
+   "id": "1849480849701388730",
+   "createdAt": "2024-10-24T15:59:30.000Z",
+   "author": {
+    "id": "1827620447241871360",
+    "username": "CryptDropit",
+    "avatar": "https://pbs.twimg.com/profile_images/1851295579953078272/3n91LzsD_normal.jpg"
+   },
+   "fullText": "🤓 @krakenfx  - L2 del CEX\n@inkonchain si aggiunge alla Superchain di @Optimism \n😍 Raised 122M\n\nAnche Kraken ha rilasciato oggi il suo L2 in collaborazione con Optimism. Mintiamo l’NFT ufficiale che durerà 24h per ottenere il role OG del progetto. https://t.co/mPdsHrQC3t",
+   "likeCount": 11,
+   "viewCount": 266
+  },
+  {
+   "id": "1849483254354612389",
+   "createdAt": "2024-10-24T16:09:04.000Z",
+   "author": {
+    "id": "1220275611744292864",
+    "username": "GenesisBchain",
+    "avatar": "https://pbs.twimg.com/profile_images/2007446886995705856/T7XjHCwE_normal.jpg"
+   },
+   "fullText": "Kripto para borsası Kraken (@krakenfx), kendi Katman 2 çözümü @inkonchain'i duyurdu. Ink, OP Stack'te geliştirilecek ve Superchain ekosistemine dahil olacak 💥\n\nDaha fazlası için ⚡ 👇🏻",
+   "likeCount": 8,
+   "viewCount": 142
+  },
+  {
+   "id": "1849483267382087771",
+   "createdAt": "2024-10-24T16:09:07.000Z",
+   "author": {
+    "id": "1182591601593454592",
+    "username": "gelatonetwork",
+    "avatar": "https://pbs.twimg.com/profile_images/1846206490459136000/zp2k2vlE_normal.jpg"
+   },
+   "fullText": "BREAKING : Kraken, the leading crypto exchange, announced its new Layer 2 chain @inkonchain using Gelato’s Rollup-as-a-Service platform!\n\nWhen is it launching?\nWhat is the use case?\n\nInsights ↓ https://t.co/Y5HArSZjnY",
+   "likeCount": 36,
+   "viewCount": 5331
+  },
+  {
+   "id": "1849483948361138493",
+   "createdAt": "2024-10-24T16:11:49.000Z",
+   "author": {
+    "id": "1252182761173127169",
+    "username": "HolAyau",
+    "avatar": "https://pbs.twimg.com/profile_images/2054226584811548672/mhAqjn-j_normal.jpg"
+   },
+   "fullText": "ไป mint NFT จาก @inkonchain 🔥\nฉลองการเปิดตัว Superchain ตัวใหม่บน @Optimism ครับ \n\nเหลือเวลาให้ mint อีก 21 ชั่วโมง\n(แนะนำว่า mint เชน Op เลยครับ)\n\nhttps://t.co/D3PjFTWEid\n\nเสร็จแล้วเข้า Discord แล้วไปรับ OG role ที่ Guild ก่อนครับ\n\n- https://t.co/gNn6J5ciAg\n- https://t.co/nUsM3zB5aq",
+   "likeCount": 23,
+   "viewCount": 5242
+  },
+  {
+   "id": "1849484604463288601",
+   "createdAt": "2024-10-24T16:14:26.000Z",
+   "author": {
+    "id": "1421105012487426049",
+    "username": "HappyGMI",
+    "avatar": "https://pbs.twimg.com/profile_images/1985381810377740288/newLhhaV_normal.jpg"
+   },
+   "fullText": "Kraken just announced their new L2 @inkonchain using @gelatonetwork RaaS.\n\nHere's what you need to know ↓\n\nMore info coming soon.\n https://t.co/Rlxtb4zrgf",
+   "likeCount": 21,
+   "viewCount": 893
+  },
+  {
+   "id": "1849485114876563877",
+   "createdAt": "2024-10-24T16:16:27.000Z",
+   "author": {
+    "id": "2166711024",
+    "username": "sreeramkannan",
+    "avatar": "https://pbs.twimg.com/profile_images/2114965727367323648/et2y65SM_normal.jpg"
+   },
+   "fullText": "Congrags @inkonchain @Optimism and @gelatonetwork!",
+   "likeCount": 24,
+   "viewCount": 2362
+  },
+  {
+   "id": "1849486074231328834",
+   "createdAt": "2024-10-24T16:20:16.000Z",
+   "author": {
+    "id": "1473223828553801736",
+    "username": "idnurey",
+    "avatar": "https://pbs.twimg.com/profile_images/1965410545793671168/TWIrDtjy_normal.jpg"
+   },
+   "fullText": "Archers: Alpha\n\nClaim Role (OG and Dev Role)\n\nWelcome to @inkonchain  : The Future of DeFi Starts\n\n@inkonchain is unleashed by Kraken, built on the @Optimism superchain and designed to bring secure, seamless bridge to DeFi for everyone! 🚀 https://t.co/WFguPo7CJs",
+   "likeCount": 4,
+   "viewCount": 134
+  },
+  {
+   "id": "1849486094334628287",
+   "createdAt": "2024-10-24T16:20:21.000Z",
+   "author": {
+    "id": "1361404597286424582",
+    "username": "airdropmhndsi",
+    "avatar": "https://pbs.twimg.com/profile_images/1630913260605112323/xw7DW2tH_normal.jpg"
+   },
+   "fullText": "🚨Hepinize iyi akşamlar dostlar! @Optimism tarafından resmi olarak paylaşılan bir NFT mint ile geldim.\n\n#Optimism, Kraken'in yeni Layer-2'si @inkonchain'i desteklediğini ve ardından #Zora üzerindeki NFT'sini duyurdu.\n\nBu NFT'yi mintlemek Optimism'in ilerideki #airdrop'ları için https://t.co/1jqzlxkjT6",
+   "likeCount": 15,
+   "viewCount": 7863
+  },
+  {
+   "id": "1849486268599570487",
+   "createdAt": "2024-10-24T16:21:02.000Z",
+   "author": {
+    "id": "1107518478",
+    "username": "JasonYanowitz",
+    "avatar": "https://pbs.twimg.com/profile_images/1998360163271553024/WmgtU3xy_normal.jpg"
+   },
+   "fullText": "Just recorded with Andrew Koller (Ink founder) and @hilmarxo \n\nNotes on Kraken's new L2: \n\n- 8 months from decision to launch @inkonchain \n- Ethereum as DA, also looked at Celestia and Eigen\n- L3 DA could explore more modular not just Ethereum\n- Could have more than one L2 in the https://t.co/ORMCq3858W",
+   "likeCount": 135,
+   "viewCount": 28968
+  },
+  {
+   "id": "1849486421918396791",
+   "createdAt": "2024-10-24T16:21:39.000Z",
+   "author": {
+    "id": "1645685171763691521",
+    "username": "FOMO_news",
+    "avatar": "https://pbs.twimg.com/profile_images/1645690123663863809/Bw85Gf0__normal.jpg"
+   },
+   "fullText": "🔥Crypto News Today 24.10🔥\n\n- @krakenfx  unveils its plans to launch the @Inkonchain blockchain early next year\n\n- @binance  listing $GOAT perps\n\n- @Rage_Trade launches airdrop checker\n\n- @Official_Upbit listed $SAFE \n\n- @BinanceLabs invested in @moonwalkfitness \n\n👇READ MORE👇 https://t.co/rin5BGJBUy",
+   "likeCount": 2,
+   "viewCount": 297
+  },
+  {
+   "id": "1849486883371495668",
+   "createdAt": "2024-10-24T16:23:29.000Z",
+   "author": {
+    "id": "1457683231440994304",
+    "username": "MaranDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1700916657961791488/_tSKmmQx_normal.jpg"
+   },
+   "fullText": "Ink chain 🪂\n\nInk chain will give us more chances like Base chain.\n\nHere's what going to happen\n\n➢ Expect apps like Warpcast on ink chain\n\n➢ Zora marketplace on ink chain\n\n➢ Ink chain users will get $OP airdrops\n\n➢ Big DApps like Uniswap support ink chain.\n\n👉 Short term NFT https://t.co/ZSsC9KeFhK",
+   "likeCount": 10,
+   "viewCount": 813
+  },
+  {
+   "id": "1849487617651540396",
+   "createdAt": "2024-10-24T16:26:24.000Z",
+   "author": {
+    "id": "3931402631",
+    "username": "hilmarxo",
+    "avatar": "https://pbs.twimg.com/profile_images/1829979551507607552/2mqyki2W_normal.jpg"
+   },
+   "fullText": "pod about @inkonchain dropping soon 🎤👇",
+   "likeCount": 11,
+   "viewCount": 821
+  },
+  {
+   "id": "1849488525428941006",
+   "createdAt": "2024-10-24T16:30:00.000Z",
+   "author": {
+    "id": "1218201754153750533",
+    "username": "coinacademy_fr",
+    "avatar": "https://pbs.twimg.com/profile_images/1476995654228623364/gJBeevrF_normal.jpg"
+   },
+   "fullText": "Kraken lance @inkonchain, son propre layer 2 Ethereum, en s’appuyant sur la technologie d’Optimism 👇\nhttps://t.co/WIufbqyhVu",
+   "likeCount": 5,
+   "viewCount": 3056
+  },
+  {
+   "id": "1849489138266898782",
+   "createdAt": "2024-10-24T16:32:27.000Z",
+   "author": {
+    "id": "236112767",
+    "username": "YuuLabs",
+    "avatar": "https://pbs.twimg.com/profile_images/2089643582420316160/VVNVX_6x_normal.jpg"
+   },
+   "fullText": "Zora x inkonchain\nMint commémoratif de la blockchain @inkonchain de Kraken (Superchain) \n\nhttps://t.co/T2if1KOggX",
+   "likeCount": 7,
+   "viewCount": 351
+  },
+  {
+   "id": "1849489808827277417",
+   "createdAt": "2024-10-24T16:35:06.000Z",
+   "author": {
+    "id": "967086256197791744",
+    "username": "xiaohuoche66",
+    "avatar": "https://pbs.twimg.com/profile_images/1815685351148843008/PyZJm3Ag_normal.jpg"
+   },
+   "fullText": "🛑非常早期，超级链INK @inkonchain\n🛑14天后测试网上线\n去拿创世身份OG，只有一天时间，目前还有21个小时结束。\n第一步：去打这个NFT，OP链https://t.co/lpxCwgYaiE\n0.28U一个\n第二步：打完以后去拿工会OG身份：https://t.co/cFYoP8t9uE\n目前要排队\n第三步：进DC，需要验证工会身份 https://t.co/fgzULNE4xM",
+   "likeCount": 3,
+   "viewCount": 1356
+  },
+  {
+   "id": "1849491127608737860",
+   "createdAt": "2024-10-24T16:40:21.000Z",
+   "author": {
+    "id": "1314684278605832193",
+    "username": "KriptoliaTR",
+    "avatar": "https://pbs.twimg.com/profile_images/1874199011957092352/l87BjMrG_normal.jpg"
+   },
+   "fullText": "🪂 Yüksek Potansiyelli Airdrop 🪂\n\nKraken'in resmi L2 projesi @inkonchain projesinde erkenci olarak #airdrop için konumlanalım! 🚀\n\nMaliyet: 0$ 💰\n\nRehberimizle airdrop için hızlıca yerinizi alın! 🧵👇\n\n📝 Airdrop işlemleri\n\nProje önde gelen borsalardan Kraken'in L2 ağı olacak, https://t.co/7vOtHqlQre",
+   "likeCount": 50,
+   "viewCount": 7428
+  },
+  {
+   "id": "1849492340106227740",
+   "createdAt": "2024-10-24T16:45:10.000Z",
+   "author": {
+    "id": "1539890382946947082",
+    "username": "isnotberlin",
+    "avatar": "https://pbs.twimg.com/profile_images/1960073323301249024/N8yHpxnY_normal.jpg"
+   },
+   "fullText": "⚡️ Introducing Ink. Built on the Superchain ✨\n\nHerkese merhaba,\n\n@Optimism 'in paylaştığı \"Introducing Ink. Built on the Superchain ✨\" NFT sini mintledim. \n\nMaliyet: 0.28$\n▪️  https://t.co/dCQRQcb4oH\n\nDaha sonra @inkonchain guild sayfasından rolünüzü almayı unutmayın.\n▪️ https://t.co/EfA7PpzkGv",
+   "likeCount": 30,
+   "viewCount": 9036
+  },
+  {
+   "id": "1849492666792206420",
+   "createdAt": "2024-10-24T16:46:28.000Z",
+   "author": {
+    "id": "1168877404598808577",
+    "username": "exploraX_",
+    "avatar": "https://pbs.twimg.com/profile_images/2098086248992931840/5KYpNM8S_normal.jpg"
+   },
+   "fullText": "tbvh, I’m bored of these l2s, I’m more interested in altVMs, that’s why I’ve been talking about Eclipse recently. \n\nnevertheless, I’ll claim OG role on @inkonchain. use @atoms_res guide to claim yours.",
+   "likeCount": 9,
+   "viewCount": 674
+  },
+  {
+   "id": "1849492938914779573",
+   "createdAt": "2024-10-24T16:47:33.000Z",
+   "author": {
+    "id": "466454329",
+    "username": "0xthesleeper",
+    "avatar": "https://pbs.twimg.com/profile_images/1897334290888982528/xIRQl1tA_normal.jpg"
+   },
+   "fullText": "ไม่บูลลิชยังไงไหว\nCEX ยักษ์ใหญ่ ย้ายมา onchain โดยใช้ OP Stack กันหมด\nล่าสุด @krakenfx ลอนช์ @inkonchain ด้วย SUPERCHAIN",
+   "likeCount": 15,
+   "viewCount": 1177
+  },
+  {
+   "id": "1849493431393059085",
+   "createdAt": "2024-10-24T16:49:30.000Z",
+   "author": {
+    "id": "3025949790",
+    "username": "frommvenus",
+    "avatar": "https://pbs.twimg.com/profile_images/1958178676702662656/FXvVWMe0_normal.jpg"
+   },
+   "fullText": "Counting down @inkonchain Testnet, will start in 17 days\n\nDiscord : https://t.co/BZ0uhH2caE\nWeb : https://t.co/tVIgFkHvFv https://t.co/5MC87tsH42",
+   "likeCount": 2,
+   "viewCount": 93
+  },
+  {
+   "id": "1849495187413926198",
+   "createdAt": "2024-10-24T16:56:29.000Z",
+   "author": {
+    "id": "1551799441925226498",
+    "username": "0xmediaco",
+    "avatar": "https://pbs.twimg.com/profile_images/2010235734192730116/6XDz49Hj_normal.jpg"
+   },
+   "fullText": "⚡️NEWS FLASH: @krakenfx has launched its Ethereum-based layer-2 network, Ink (@inkonchain), built on @Optimism's OP Stack. Set to roll out on testnet in November, Ink will offer on-chain wealth management tools and aims to be a hub for DeFi applications. \n\nAs part of Optimism's https://t.co/est0KPQMzx",
+   "likeCount": 3,
+   "viewCount": 108
+  },
+  {
+   "id": "1849499794722492418",
+   "createdAt": "2024-10-24T17:14:47.000Z",
+   "author": {
+    "id": "1795913207950827520",
+    "username": "learningcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1969830659536355328/KQ_PDs7n_normal.jpg"
+   },
+   "fullText": "🚨 Kraken just dropped a MASSIVE bombshell! Their New @inkonchain blockchain is launching soon and become part of the @optimism \"superchain\" network.\n\nWill it have a big impact on the DeFi Renaissance? https://t.co/RuHLkqL2Ez",
+   "likeCount": 34,
+   "viewCount": 1375
+  },
+  {
+   "id": "1849505051859091900",
+   "createdAt": "2024-10-24T17:35:41.000Z",
+   "author": {
+    "id": "1477523291111931975",
+    "username": "zayn4pf",
+    "avatar": "https://pbs.twimg.com/profile_images/2096586358982602754/Vxp-9lsh_normal.jpg"
+   },
+   "fullText": "“inkonchain” in 2025. https://t.co/nQXBlOqAGS",
+   "likeCount": 43,
+   "viewCount": 3449
+  },
+  {
+   "id": "1849506789240471644",
+   "createdAt": "2024-10-24T17:42:35.000Z",
+   "author": {
+    "id": "1504428758941552642",
+    "username": "Protext_io",
+    "avatar": "https://pbs.twimg.com/profile_images/1851253876403437569/BSx68uY8_normal.jpg"
+   },
+   "fullText": "Within the last two weeks, \n@Uniswap launched the @unichain L2\n@paradigm launched the @ithacaxyz L2\n@class_lambda launched the Rogue L2\n@krakenfx launched the @inkonchain L2\nEthereum remains the Bedrock of the Onchain Economy $ETH $UNI #CRYPTO https://t.co/ue9DH6uOTr",
+   "likeCount": 2,
+   "viewCount": 124
+  },
+  {
+   "id": "1849507341806567907",
+   "createdAt": "2024-10-24T17:44:47.000Z",
+   "author": {
+    "id": "1358688239037546500",
+    "username": "bsc_daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1816680958931939328/TMzjSL9F_normal.jpg"
+   },
+   "fullText": "📰Crypto Pulse: Last 24H Crypto News Recap\n\n▫️ Spot BTC ETFs October 23rd: +$192M\n▫️ Spot ETH ETFs October 23rd: +$1.266M\n▫️ $GOAT on #Binance Futures\n▫️ @xempiregame $X on #Bybit October 24\n▫️ @krakenfx to launch @inkonchain in 2025\n▫️ @ankr 🤝 @ton_blockchain\n▫️ @BotanixLabs https://t.co/8ziRZO1yAu",
+   "likeCount": 20,
+   "viewCount": 5107
+  },
+  {
+   "id": "1849507361268109563",
+   "createdAt": "2024-10-24T17:44:51.000Z",
+   "author": {
+    "id": "1365654402334400512",
+    "username": "GCryptoBen",
+    "avatar": "https://pbs.twimg.com/profile_images/1805914309303660545/En5j7wSl_normal.jpg"
+   },
+   "fullText": "⚡️ @krakenfx has unveiled its blockchain called @inkonchain, set to launch early next year\n👉 https://t.co/xsJGWmRofj\n\nG.Crypto: Next Generation of Crypto Media https://t.co/UwE3tdSwDD",
+   "likeCount": 3,
+   "viewCount": 306
+  },
+  {
+   "id": "1849508630015639637",
+   "createdAt": "2024-10-24T17:49:54.000Z",
+   "author": {
+    "id": "1447253082098786306",
+    "username": "OctavFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1988739027609010176/1c9cVkd2_normal.jpg"
+   },
+   "fullText": "In honor of @krakenfx announcing the launch of\n@inkonchain, we are happy to share again the benefit of the $op superchain.\n\n@Optimism rollups gaining popularity industry wide. You can be sure Octav will have support for these chains \n\nSpill the ink\n\nhttps://t.co/B8nJpYqqJS",
+   "likeCount": 4,
+   "viewCount": 269
+  },
+  {
+   "id": "1849509984029090165",
+   "createdAt": "2024-10-24T17:55:17.000Z",
+   "author": {
+    "id": "1727094621832986624",
+    "username": "OxNipsey",
+    "avatar": "https://pbs.twimg.com/profile_images/1944356020760801280/OVTlylS__normal.jpg"
+   },
+   "fullText": "----Time Sensitive----- \nKraken, the leading crypto exchange, just announced their L2 chain \"inkonchain\"\n\nMint link: https://t.co/r9qMk3tSho\nGas fees ⛽️: 0.25$ Only\nClaim OG Role: https://t.co/wd81Lr0L5f\n\nMint On Optimism Network Available For 24 Hours🚀🚀 https://t.co/Z58aOaPIjB",
+   "likeCount": 3,
+   "viewCount": 205
+  },
+  {
+   "id": "1849511445140000972",
+   "createdAt": "2024-10-24T18:01:05.000Z",
+   "author": {
+    "id": "1617492954234380290",
+    "username": "Alphapars",
+    "avatar": "https://pbs.twimg.com/profile_images/1916599593313185792/wspSrOZv_normal.jpg"
+   },
+   "fullText": "Selâm dostlar \n\n@krakenfx gibi bir dev borsa  \nKendi ağını oluşturmuş  ismi \n@inkonchain bu ağ ileride baya taleb göreceğini düşünüyorum kesinlikle takipe alacağım \n\nBeraber Fıratları yakalamaya çalışacağız 🚀",
+   "likeCount": 33,
+   "viewCount": 407
+  },
+  {
+   "id": "1849512171702784043",
+   "createdAt": "2024-10-24T18:03:58.000Z",
+   "author": {
+    "id": "1478026045647474690",
+    "username": "GeryPollak",
+    "avatar": "https://pbs.twimg.com/profile_images/1905308210824634368/lHURtU07_normal.jpg"
+   },
+   "fullText": "Great insights @JasonYanowitz ! Thanks for sharing! \nCongrats to the whole @krakenfx @inkonchain team!",
+   "likeCount": 2,
+   "viewCount": 91
+  },
+  {
+   "id": "1849513629017833571",
+   "createdAt": "2024-10-24T18:09:46.000Z",
+   "author": {
+    "id": "781622896984727553",
+    "username": "baltimore465",
+    "avatar": "https://pbs.twimg.com/profile_images/2091043642873933824/-xbHoGYW_normal.jpg"
+   },
+   "fullText": "Exciting News: @krakenfx joins the Superchain with @inkonchain! 🚨\n\nWhy is this INCREDIBLE? 👀 \n\nLet me break it down for you ⬇️🧵 https://t.co/J16o12KQsu",
+   "likeCount": 14,
+   "viewCount": 362
+  },
+  {
+   "id": "1849516142257144005",
+   "createdAt": "2024-10-24T18:19:45.000Z",
+   "author": {
+    "id": "1642372246449577984",
+    "username": "OktayEth",
+    "avatar": "https://pbs.twimg.com/profile_images/1804421842465116160/63jwVNjv_normal.jpg"
+   },
+   "fullText": "Kraken borsası kendi ağını çıkarmış burayı takibe alalım mutlaka güzel kazançlar çıkacaktır.\n@inkonchain",
+   "likeCount": 5,
+   "viewCount": 260
+  },
+  {
+   "id": "1849521031813468204",
+   "createdAt": "2024-10-24T18:39:11.000Z",
+   "author": {
+    "id": "1689282850959314944",
+    "username": "rectospace",
+    "avatar": "https://pbs.twimg.com/profile_images/1987211423093764096/KJLyXgDs_normal.jpg"
+   },
+   "fullText": "😱🪂Kraken, the leading crypto exchange, just announced their L2 chain \"inkonchain\"\n\nMint link:- https://t.co/IDt7RxfCIJ\n\nGas fees ⛽️:- 0.25$ Only\n\nClaim OG Role:-\n https://t.co/1MHK5OqOjb\n\nMint On Optimism Network Available For 24 Hours🚀\n\n#kraken #Inkonchain #Airdrops #Layer2 https://t.co/EFKvXzgXLK",
+   "likeCount": 2,
+   "viewCount": 213
+  },
+  {
+   "id": "1849521995265998925",
+   "createdAt": "2024-10-24T18:43:00.000Z",
+   "author": {
+    "id": "254759258",
+    "username": "diego_defi",
+    "avatar": "https://pbs.twimg.com/profile_images/2049476427507265536/itNQ8Oma_normal.jpg"
+   },
+   "fullText": "Primero fue @binance con @BNBCHAIN hace ya años…\n\nLuego gracias a la “superchain”:\n@coinbase con @base\n@Uniswap con @unichain \n\ny ahora se viene\n@krakenfx con @inkonchain \n\nQuien sigue en la lista 🤔\n\nOpinión personal, BASTA DE L2 🤡",
+   "likeCount": 8,
+   "viewCount": 767
+  },
+  {
+   "id": "1849529661627265458",
+   "createdAt": "2024-10-24T19:13:28.000Z",
+   "author": {
+    "id": "1448599060429086723",
+    "username": "PatrykosWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/2076406842289164288/mT_wByZG_normal.jpg"
+   },
+   "fullText": "Na ten moment w obrębie Superchain mamy już takie sieci jak: \n\n🔸Base \n🔸Mode\n🔸OP Mainnet\n🔸Zora\n🔸Fraxtal\n🔸Redstone\n\nA do całej układanki dochodzi nam: Ink ( @inkonchain ) który będzie siecią L2 budowaną przez Kraken przy wsparciu od OP. Piszę o tym nie ze względu na https://t.co/Qke0vj4Xsr",
+   "likeCount": 63,
+   "viewCount": 8792
+  },
+  {
+   "id": "1849529956763844751",
+   "createdAt": "2024-10-24T19:14:38.000Z",
+   "author": {
+    "id": "1552223400747274240",
+    "username": "kriptosensei0",
+    "avatar": "https://pbs.twimg.com/profile_images/2052481233276301313/qlZ0payJ_normal.jpg"
+   },
+   "fullText": "Herkese selam GN ✨\n\n@Optimism tarafından paylaşılan \"Introducing Ink. Built on the Superchain ✨\" NFT'sini mintledim.\n\nMaliyet: 0.28$ oldu \n🔹https://t.co/hAR4SHxC82\n\nAyrıca @inkonchain'in guild sayfasından rolünüzü alabilirsiniz.\n🔹 https://t.co/Gqezm5wKk1",
+   "likeCount": 300,
+   "viewCount": 4847
+  },
+  {
+   "id": "1849530306828611697",
+   "createdAt": "2024-10-24T19:16:02.000Z",
+   "author": {
+    "id": "3301771411",
+    "username": "vitorfragosoo1",
+    "avatar": "https://pbs.twimg.com/profile_images/2007781352855248897/sqPLrC3R_normal.jpg"
+   },
+   "fullText": "ALPHAA!!! 🔥\n\n@krakenfx Anuncia a criação da sua própria Blockchain.\n\n@inkonchain \n\nEles vão utilizar o OP Stack e se juntará à Superchain do @Optimism.\n\n• Façam o mint do NFT oficial e recebam o cargo de OG no discord.\n\nhttps://t.co/ygmQVCfJ6C\n\n• Visite https://t.co/IMdoZECwua",
+   "likeCount": 46,
+   "viewCount": 2180
+  },
+  {
+   "id": "1849533229633622041",
+   "createdAt": "2024-10-24T19:27:39.000Z",
+   "author": {
+    "id": "1361404597286424582",
+    "username": "airdropmhndsi",
+    "avatar": "https://pbs.twimg.com/profile_images/1630913260605112323/xw7DW2tH_normal.jpg"
+   },
+   "fullText": "🚨NFT mint ederken aşırı yoğunluk var. Biraz beklememiz gerekebiliyor. Başarılı bir şekilde mint edenler için #Discord rolünden bahsetmiştik. Katılamayanlar için adımları anlattık👇\n\nAşağıdaki bağlantıya tıklayarak @inkonchain'in resmi Discord'una gidin.",
+   "likeCount": 11,
+   "viewCount": 7976
+  },
+  {
+   "id": "1849538006710911055",
+   "createdAt": "2024-10-24T19:46:38.000Z",
+   "author": {
+    "id": "1379437123640647681",
+    "username": "criptomaniac_",
+    "avatar": "https://pbs.twimg.com/profile_images/2008585478421819393/su_ZLQ7O_normal.jpg"
+   },
+   "fullText": "Otra red en Superchain: @inkonchain  (Kraken)\n1⃣ Minteamos este NFT en Zora: https://t.co/073czHMkAX\n2⃣ Entramos a Guild y pillamos rol OG.\nhttps://t.co/uKwdr7bNmC https://t.co/iNZsuYVBMF",
+   "likeCount": 35,
+   "viewCount": 5732
+  },
+  {
+   "id": "1849539844877271479",
+   "createdAt": "2024-10-24T19:53:56.000Z",
+   "author": {
+    "id": "1311355909147373570",
+    "username": "BorderleSint",
+    "avatar": "https://pbs.twimg.com/profile_images/2081537026499751936/hfpHjPTy_normal.jpg"
+   },
+   "fullText": "E para essa semana temos uma nova L2 @inkonchain ! Por essa vocês não esperavam!\n\nDa galera da @krakenfx que inclusive respeito muito, os caras são ótimos OG.\n\nMais uma para lista da Superchain, que está realmente virando bixão.\n\nJá rola pegar \"NFT comemorativa\" lá com eles. https://t.co/s0EnBuai1O",
+   "likeCount": 25,
+   "viewCount": 1920
+  },
+  {
+   "id": "1849546475857928347",
+   "createdAt": "2024-10-24T20:20:17.000Z",
+   "author": {
+    "id": "1762484974312210432",
+    "username": "Umi_Network",
+    "avatar": "https://pbs.twimg.com/profile_images/2008194688629534721/H_Vr3U0k_normal.jpg"
+   },
+   "fullText": "Welcome to the Superchain, @inkonchain! 💜",
+   "likeCount": 5,
+   "viewCount": 1063
+  },
+  {
+   "id": "1849547705334305227",
+   "createdAt": "2024-10-24T20:25:10.000Z",
+   "author": {
+    "id": "278942149",
+    "username": "Anidoook",
+    "avatar": "https://pbs.twimg.com/profile_images/2022186565930557441/a97JT61G_normal.jpg"
+   },
+   "fullText": "☄️☄️ INK - New\n\n🟠Kraken exchange launching its Own L2\n\n➡️Mint NFT : https://t.co/imhIqK4Kjd\n( Only around 17Hrs Left )\n\n🟠Fee : $0.28 on OP mainnet\n\n🟠If minted Then Can Grab OG Role\n🟠Take Role here : https://t.co/UYFbMiAI1r\n\n@inkonchain #kraken #Eth #airdrop",
+   "likeCount": 1,
+   "viewCount": 486
+  },
+  {
+   "id": "1849549365414854714",
+   "createdAt": "2024-10-24T20:31:46.000Z",
+   "author": {
+    "id": "1490297396781367299",
+    "username": "Ibeh74",
+    "avatar": "https://pbs.twimg.com/profile_images/2076644389108039680/_Hq6_YWL_normal.jpg"
+   },
+   "fullText": "🃏Kraken plans to launch it's L2 [ @inkonchain ] in 2025\nIf you've got $0, you may interact \n\nKraken is a T1 Exchange like Binance, OKX\n\n🚦Interacting with Zora X INK  [Ends in 18H]\nhttps://t.co/oqZ9nvVkIY\n\n    ✨ Connect Wallet\n    ✨ Mint on Zora! \n\nCc: @mztacat\n👇👇 https://t.co/nipUGmAyWf",
+   "likeCount": 3,
+   "viewCount": 141
+  },
+  {
+   "id": "1849549999165546504",
+   "createdAt": "2024-10-24T20:34:17.000Z",
+   "author": {
+    "id": "1614216206",
+    "username": "matthewanietie",
+    "avatar": "https://pbs.twimg.com/profile_images/2132651765107396608/EDv_lV7i_normal.jpg"
+   },
+   "fullText": "Mint Kraken Nft &amp; Claim OG Role : Limited offer📢📢📢\n\nKraken, a leading crypto exchange, just announced their ethereumLayer 2 chain: inkonchain\n\n➡️ MINT Here  : https://t.co/VazUvgI9T8 (https://t.co/0qtoMKa9fc)\n\n📣  Mint On Optimism Network Available For 24 Hours Only",
+   "likeCount": 3,
+   "viewCount": 142
+  },
+  {
+   "id": "1849554913681916373",
+   "createdAt": "2024-10-24T20:53:49.000Z",
+   "author": {
+    "id": "1377357270732931073",
+    "username": "AddictCryptoBoy",
+    "avatar": "https://pbs.twimg.com/profile_images/2097802095219048448/nsUmIpRk_normal.jpg"
+   },
+   "fullText": "🪂 Kraken prévoit de lancer son L2 @inkonchain en 2025\n\nTrès très early ✌️\n\n👉 Vous avez encore 17h pour mint ce NFT : https://t.co/nQkrcRVwVT\n\n💰 Coût : 0.3$\n\n👉 Rejoignez leur discord : https://t.co/7wN2gYQgvj\n\n👉 Claim ce rôle sur le discord via Guild : https://t.co/ZOYlOubE8N https://t.co/vjFuTpiDXi",
+   "likeCount": 4,
+   "viewCount": 590
+  },
+  {
+   "id": "1849558171985338368",
+   "createdAt": "2024-10-24T21:06:45.000Z",
+   "author": {
+    "id": "1488577371049496581",
+    "username": "trustmachinesco",
+    "avatar": "https://pbs.twimg.com/profile_images/1689388963033919488/d-pF7q2U_normal.png"
+   },
+   "fullText": "It's been a (Good For Bitcoin) week! Join @marshallmixing, @aesthetekate and @longstreet_btc every Friday as they discuss all the latest Bitcoin news ↓\n\n🔸 .locker launches\n🔸 Mempool madness\n🔸 Kraken’s Ink L2\n🔸 Bitcoin Rights bill\n\nTUNE IN: https://t.co/0tp8m2qKGA https://t.co/fwXT9ISqSM",
+   "likeCount": 14,
+   "viewCount": 798
+  },
+  {
+   "id": "1849561371526259084",
+   "createdAt": "2024-10-24T21:19:28.000Z",
+   "author": {
+    "id": "1333357887830315009",
+    "username": "ERC20_News",
+    "avatar": "https://pbs.twimg.com/profile_images/1922954820568109056/WXt1DdKD_normal.jpg"
+   },
+   "fullText": "📣 @Optimism welcomes @inkonchain to the Superchain!\n\n🔗 @Krakenfx is releasing @inkonchain, powered by the OP Stack. Ink will provide a seamless onchain DeFi experience for the crypto-native and crypto-curious, contributing to the adoption of Ethereum.\n\n#ERC20NEWS https://t.co/5ZKZAaFAW7",
+   "likeCount": 25,
+   "viewCount": 7305
+  },
+  {
+   "id": "1849570245322895869",
+   "createdAt": "2024-10-24T21:54:44.000Z",
+   "author": {
+    "id": "1565295280589017089",
+    "username": "Crypto_Pranjal",
+    "avatar": "https://pbs.twimg.com/profile_images/2104270226120667136/QQzmfZCu_normal.jpg"
+   },
+   "fullText": "Grab Kraken’s New L2 \"Ink\" OG Role! 🔥\n\n@krakenfx, one of the largest exchanges, is gearing up to launch \"Ink\" [@inkonchain], an Ethereum L2 built on the Optimism Superchain.\n\nThe testnet is set to tentatively launch on November 11th. Mint the exclusive NFT on Zora and secure https://t.co/MtxkD60H9E",
+   "likeCount": 210,
+   "viewCount": 33331
+  },
+  {
+   "id": "1849571574958977182",
+   "createdAt": "2024-10-24T22:00:01.000Z",
+   "author": {
+    "id": "2730004565",
+    "username": "0xWeb3Arena",
+    "avatar": "https://pbs.twimg.com/profile_images/1880288474206531587/GJ0ZzqgQ_normal.jpg"
+   },
+   "fullText": "Kraken Exchange just announced it’s L2, INK.\n\n@inkonchain is a member of the superchain\n\n• Mint official NFT (mint just 1, you’d waste money by minting more)\n\nhttps://t.co/4sAH3JQHBm\n\nCost: $0.3\n\n• Visit https://t.co/iqUC7Wsyas to grab discord OG role\n\nEnds in few hours https://t.co/ve70DCwXCL",
+   "likeCount": 3,
+   "viewCount": 206
+  },
+  {
+   "id": "1849590611218776161",
+   "createdAt": "2024-10-24T23:15:40.000Z",
+   "author": {
+    "id": "1682217653044142082",
+    "username": "0xUzman",
+    "avatar": "https://pbs.twimg.com/profile_images/1761926257577512960/avfjMf3O_normal.jpg"
+   },
+   "fullText": "Herkese Selamlar 👋\n\n🟣.@krakenfx Borsasının L2'si @inkonchain 'in Discord OG ve Ink Apprentice Dev Rolünü Aldım !\n\n🟣OG Rolü İçin : \n\n🟣.@zora Üzerinde Mint Yapmamız Gerekiyor : \n🔗Link : https://t.co/hUV5h2HqcP\n\n🕔Claim'in 25/10/2024 Saat 02:14 İtibari ile tam 14 Saat 35 https://t.co/jiRNr0JF7J",
+   "likeCount": 27,
+   "viewCount": 2549
+  },
+  {
+   "id": "1849596931783409769",
+   "createdAt": "2024-10-24T23:40:47.000Z",
+   "author": {
+    "id": "1245534158534787073",
+    "username": "news_no_mori_",
+    "avatar": "https://pbs.twimg.com/profile_images/2050915055349514241/A3JURLRd_normal.jpg"
+   },
+   "fullText": "Kraken が開発する新たなL2  ink @inkonchain 登場\n・オフチェーンとオンチェーンの橋渡し\n・より簡素化されたDeFiの構築\n・Superchain の相互運用性により流動性の断片化を解決\n\n💎OGロールもらえるよ\n@zora で記念品 mint → Discord に入る → guild で認証\nリンクは引用👇 https://t.co/LAXgWzRlfI",
+   "likeCount": 45,
+   "viewCount": 7576
+  },
+  {
+   "id": "1849601528832626694",
+   "createdAt": "2024-10-24T23:59:03.000Z",
+   "author": {
+    "id": "1714231833850728448",
+    "username": "Eldervincent_",
+    "avatar": "https://pbs.twimg.com/profile_images/1906315820671660032/GUgK2wW0_normal.jpg"
+   },
+   "fullText": "ENDS SOON !!\n\nMint @inkonchain Zora NFT and claim OG role !!\n\nVisit -&gt; https://t.co/amzVIDrWlr\n\nMint cost -&gt; 0.2 USD (ARB, BASE, OP)\n\nAfter mint Visit -&gt; https://t.co/ylRUBRA4Bf (Join guild and claim OG)\n\nTestnet starts in 17 days !!! LFG !!! https://t.co/nB3BKPE6uO",
+   "likeCount": 3,
+   "viewCount": 643
+  },
   {
    "id": "1990813799163498993",
    "createdAt": "2025-11-18T16:06:11.000Z",
