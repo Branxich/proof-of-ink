@@ -25,7 +25,7 @@ async function test(){
  assert.equal(updated.length,1)
  assert.equal(updated[0].viewCount,123)
  assert.equal(updated[0].likeCount,8)
- if(require('../data/source.json').endDay==='2025-11-25'){process.env.FETCH_DATE='2025-11-26';await assert.rejects(main(async()=>{}),/Outside/)}
+ const {endDay}=require('../data/source.json'); if(endDay){process.env.FETCH_DATE=new Date(Date.parse(endDay)+86400000).toISOString().slice(0,10);await assert.rejects(main(async()=>{}),/Outside/)}
  console.log('OK')
 }
 test().finally(()=>{process.chdir(cwd);fs.rmSync(dir,{recursive:true})})
