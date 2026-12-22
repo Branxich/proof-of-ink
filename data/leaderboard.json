@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T14:22:41.032Z",
+ "updatedAt": "2026-12-22T14:27:50.147Z",
  "partial": [
-  "2026-01-04"
+  "2026-01-22"
  ],
  "data": [
   {
@@ -197285,6 +197285,18 @@
    "viewCount": 191
   },
   {
+   "id": "2008896537271709900",
+   "createdAt": "2026-01-07T13:40:32.000Z",
+   "author": {
+    "id": "1095652151903297536",
+    "username": "SentoraHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/1919729602844377088/F3cAkDKD_normal.jpg"
+   },
+   "fullText": "ATH 📈 The amount of USDC borrowed on @tydrohq hit a new all-time high of $16,075,960 \n\n🔗https://t.co/OiQ93h14R1 https://t.co/LH0PJtJtPx",
+   "likeCount": 9,
+   "viewCount": 808
+  },
+  {
    "id": "2008903065840357597",
    "createdAt": "2026-01-07T14:06:29.000Z",
    "author": {
@@ -197597,6 +197609,18 @@
    "viewCount": 2876
   },
   {
+   "id": "2009195797544612011",
+   "createdAt": "2026-01-08T09:29:41.000Z",
+   "author": {
+    "id": "1840520431830282240",
+    "username": "0xS0Sx0",
+    "avatar": "https://pbs.twimg.com/profile_images/2058982601814093825/DCqNPf11_normal.jpg"
+   },
+   "fullText": "there are just like 3 active projects on this chain btw. \n\n - tydro\n - nado\n - @RektInk",
+   "likeCount": 2,
+   "viewCount": 279
+  },
+  {
    "id": "2009199470437912725",
    "createdAt": "2026-01-08T09:44:17.000Z",
    "author": {
@@ -197834,7 +197858,7 @@
    },
    "fullText": "It seems that the $INK airdrop is 6–8 months away and the best way to maximize your exposure has always been @nadoHQ  (+EV project compared to Tydro imo)\n\nMultiple sources have also confirmed that Nado users will receive a bigger share of the airdrop, as expected, since Nado https://t.co/tSSaUkgtWH",
    "likeCount": 164,
-   "viewCount": 40397
+   "viewCount": 40396
   },
   {
    "id": "2009294049996329375",
@@ -197955,6 +197979,18 @@
    "fullText": "Enjoy those enormous fees on Nado for the next 6-8months. You're paying for your $INK airdrop that's for sure.",
    "likeCount": 164,
    "viewCount": 39232
+  },
+  {
+   "id": "2009378886694424756",
+   "createdAt": "2026-01-08T21:37:13.000Z",
+   "author": {
+    "id": "1886062406754779136",
+    "username": "retiringpoints",
+    "avatar": "https://pbs.twimg.com/profile_images/2008865604598439936/qkyBMQ9L_normal.jpg"
+   },
+   "fullText": "I'm currently farming Nado (with treadfis market maker bot) plus I deposited into Tydro (new lending/borrowing app on Ink).\n\nI'm ultra bullish on Ink. I'm not affiliated with them in any way but I think it could create some \"the next BNB\" narrative and make our airdrops cook.",
+   "likeCount": 4,
+   "viewCount": 145
   },
   {
    "id": "2009393819587104903",
@@ -198185,6 +198221,18 @@
    "viewCount": 9052
   },
   {
+   "id": "2009570302754181459",
+   "createdAt": "2026-01-09T10:17:50.000Z",
+   "author": {
+    "id": "1367329324832083969",
+    "username": "itsvolkmann",
+    "avatar": "https://pbs.twimg.com/profile_images/2111593471446220800/MiRyaFdq_normal.jpg"
+   },
+   "fullText": "Atualizações da Tydro 👀",
+   "likeCount": 1,
+   "viewCount": 40
+  },
+  {
    "id": "2009574908914020706",
    "createdAt": "2026-01-09T10:36:09.000Z",
    "author": {
@@ -198363,6 +198411,18 @@
    "fullText": "#xmr If you're not in longs from lower, I'd wait it out. Clean LTF range we're in. Range highs swept and retested, likely more ranging. Would look to long on range high reclaim, or lower down into $440 ltf demand.\n\nTrading this on @nadoHQ: https://t.co/6ARKwAduUD (few codes) https://t.co/OjACOlI0At",
    "likeCount": 41,
    "viewCount": 19040
+  },
+  {
+   "id": "2009633954731528254",
+   "createdAt": "2026-01-09T14:30:46.000Z",
+   "author": {
+    "id": "1876548559199502338",
+    "username": "0xInkWizard",
+    "avatar": "https://pbs.twimg.com/profile_images/1897403046403162112/p-gX1cI3_normal.jpg"
+   },
+   "fullText": "WoW a single address moved +$30M into Tydro yesterday 🚀\n\nink making big moves https://t.co/SX3vTsOVZh",
+   "likeCount": 10,
+   "viewCount": 450
   },
   {
    "id": "2009641027335016957",
@@ -198650,7 +198710,7 @@
    },
    "fullText": "[@inkonchain , @tydrohq , @nadoHQ]\n\nINK의 TVL 상승세가 상당히 빠른 편 입니다.\nPre-TGE 체인 중 TVL 2위로 올라 왔네요.\n( 1위는 Base )\n모든 네트워크 중에선 TVL 14위,\nINK의 TVL Change 볼륨액은 1위입니다.\n\nINK의 Lending Dapp인 @tydrohq ,\n한달 전 296M에서 200M 가량이 늘어난 474M네요. https://t.co/M7JFwirp2Z",
    "likeCount": 32,
-   "viewCount": 3191
+   "viewCount": 3192
   },
   {
    "id": "2009817489958678933",
@@ -198701,6 +198761,18 @@
    "viewCount": 557
   },
   {
+   "id": "2009875652640670019",
+   "createdAt": "2026-01-10T06:31:11.000Z",
+   "author": {
+    "id": "1295544471489114113",
+    "username": "Jonasoeth",
+    "avatar": "https://pbs.twimg.com/profile_images/1997533419006537728/yJzGSl15_normal.jpg"
+   },
+   "fullText": "Ink by Kraken is growing very fast\n\nTVL is close to $900M, making Ink a top 4 Layer 2 network in the market.\n\nThey are actively building and funding core protocols inside the Ink ecosystem.\n\nOne of the most important pieces is Tydro\n\nTydro is a decentralized lending protocol https://t.co/2DosahWjiB",
+   "likeCount": 215,
+   "viewCount": 52955
+  },
+  {
    "id": "2009893768347168810",
    "createdAt": "2026-01-10T07:43:11.000Z",
    "author": {
@@ -198723,6 +198795,18 @@
    "fullText": "need $LIT spot on @nadoHQ so i can farm this https://t.co/MqOyeyP6jM",
    "likeCount": 5,
    "viewCount": 850
+  },
+  {
+   "id": "2009911353960452155",
+   "createdAt": "2026-01-10T08:53:03.000Z",
+   "author": {
+    "id": "1533490203867942918",
+    "username": "Ugo3vans",
+    "avatar": "https://pbs.twimg.com/profile_images/1745825892671090688/yn32-Tw4_normal.jpg"
+   },
+   "fullText": "5 DeFi Protocols On My WatchList This Month\n\n1. @tydrohq  - Non-custodial lending protocol for onchain capital markets built using built on ink ecosystem using aave’s infrastructure\n\n2. @aerafinance  - Onchain treasury management on base \n\n3. @extendedapp  - Perp Dex built by ex",
+   "likeCount": 2,
+   "viewCount": 240
   },
   {
    "id": "2009924388208902323",
@@ -198759,6 +198843,18 @@
    "fullText": "See u at the top @inkonchain \nHow far can u reach ? 🔝 \nHow much can u ink us ? 🫟",
    "likeCount": 11,
    "viewCount": 114
+  },
+  {
+   "id": "2009999116777206204",
+   "createdAt": "2026-01-10T14:41:48.000Z",
+   "author": {
+    "id": "1413336283460431876",
+    "username": "gm_upside",
+    "avatar": "https://pbs.twimg.com/profile_images/1888826315178229760/a830qwBO_normal.jpg"
+   },
+   "fullText": "🟣 LAYER 2 MÀU TÍM NÀY ĐANG TĂNG TRƯỞNG NHẠNH\n\nTVL đã tiệm cận 900 triệu USD, đưa Ink trở thành Layer 2 lớn thứ 4 trên thị trường.\nHọ đang chủ động xây dựng và tài trợ cho các protocol lõi trong hệ sinh thái Ink.\n\nMột mảnh ghép quan trọng nhất là Tydro. Tydro https://t.co/VKrS1RLNcM",
+   "likeCount": 10,
+   "viewCount": 3077
   },
   {
    "id": "2010005180000153905",
@@ -199337,6 +199433,18 @@
    "viewCount": 1675
   },
   {
+   "id": "2010685353573892102",
+   "createdAt": "2026-01-12T12:08:39.000Z",
+   "author": {
+    "id": "1906263217967665152",
+    "username": "gladiatorsats",
+    "avatar": "https://pbs.twimg.com/profile_images/1937693389912440834/L2OGjvH6_normal.jpg"
+   },
+   "fullText": "Airdrop farming tier list 2026\n\nS tier - USDai Yeet\n\nA tier - Nado Glider Onre\n\nB tier - Hibachi Pacifica Tread Ostium 01 Tydro\n \nC tier - Opensea Rainbow Rabby Unitas Hylo\n\nD tier - metamask dreamcash\n\nI'm gatekeeping a couple of other farms and my strategies. DM's are open :)",
+   "likeCount": 26,
+   "viewCount": 1475
+  },
+  {
    "id": "2010685407524999208",
    "createdAt": "2026-01-12T12:08:52.000Z",
    "author": {
@@ -199407,6 +199515,18 @@
    "fullText": "📊 Top L2 Networks by TVL (Jan 5 – Jan 11, 2026)\n\n1/ @base - $4,811,956,724\n2/ @Plasma - $3,422,194,064\n3/ @arbitrum One - $3,083,050,654\n4/ @0xPolygon PoS - $1,104,525,891\n5/ @inkonchain - $550,806,774\n6/ @Mantle_Official - $333,395,066\n7/ @Optimism - $294,670,948\n8/ @Starknet - https://t.co/8aKfPNkP1k",
    "likeCount": 16,
    "viewCount": 2091
+  },
+  {
+   "id": "2010723601901817868",
+   "createdAt": "2026-01-12T14:40:38.000Z",
+   "author": {
+    "id": "1733328449690025984",
+    "username": "taka__crypto2",
+    "avatar": "https://pbs.twimg.com/profile_images/2046859304037408768/fOxvu77B_normal.jpg"
+   },
+   "fullText": "Inkすごいな\nNadoとTydroが牽引している https://t.co/9who9Lk0lS",
+   "likeCount": 26,
+   "viewCount": 7294
   },
   {
    "id": "2010729708330291617",
@@ -200417,6 +200537,18 @@
    "viewCount": 361
   },
   {
+   "id": "2011075329897730256",
+   "createdAt": "2026-01-13T13:58:17.000Z",
+   "author": {
+    "id": "1920483114826280964",
+    "username": "darknight_ethh",
+    "avatar": "https://pbs.twimg.com/profile_images/1921567730748030976/C3D7kBBH_normal.jpg"
+   },
+   "fullText": "3 months since launch and $800M TVL reached.\n\n@tydrohq is moving fast af and it’s powered by @Aave. https://t.co/L4EOIx581u",
+   "likeCount": 10,
+   "viewCount": 319
+  },
+  {
    "id": "2011076756745355508",
    "createdAt": "2026-01-13T14:03:57.000Z",
    "author": {
@@ -200463,6 +200595,18 @@
    "fullText": "so ready for the $INK wave https://t.co/ZEmpOLJKN8",
    "likeCount": 27,
    "viewCount": 520
+  },
+  {
+   "id": "2011090908498784305",
+   "createdAt": "2026-01-13T15:00:11.000Z",
+   "author": {
+    "id": "1303080772518252544",
+    "username": "CyptoFiend",
+    "avatar": "https://pbs.twimg.com/profile_images/1895630304741900291/krQAXPO5_normal.jpg"
+   },
+   "fullText": "🚀 DeFi Drops &amp; Alpha Alerts 🚀\n\nMetaMask Rewards S1 wraps Jan 22, 2x points now on mUSD card and Linea swaps \n\nTydro snapshot for Ink airdrop soon, S1 points holders get dibs \n\nSocket at 80%, TGE and airdrop could drop any moment \n\nJumper teases \"Jump Further\" reveal next week",
+   "likeCount": 8,
+   "viewCount": 258
   },
   {
    "id": "2011091111968927883",
@@ -201065,6 +201209,18 @@
    "viewCount": 110
   },
   {
+   "id": "2011483758973620593",
+   "createdAt": "2026-01-14T17:01:14.000Z",
+   "author": {
+    "id": "1187416599453667328",
+    "username": "irboz",
+    "avatar": "https://pbs.twimg.com/profile_images/1402596355122647044/2cSBFAxF_normal.jpg"
+   },
+   "fullText": "GM,\n\nTu sais pas quoi faire avec tes stablecoins en ce moment ?\n\nPas de panique, voici un thread pour farmer entre 6% et 25% en fonction de ton profil🧑‍🌾\n\n🟢Risque faible\n\n@tydrohq &gt; 14% APY (dont 12% en ink pour un FDV très conservateur de 1B), c'est un fork aave sur Ink, la L2 https://t.co/9Y9R7BBAgh",
+   "likeCount": 69,
+   "viewCount": 6524
+  },
+  {
    "id": "2011485589175251438",
    "createdAt": "2026-01-14T17:08:30.000Z",
    "author": {
@@ -201315,6 +201471,18 @@
    "fullText": "2026年1月15日全网Perp协议24小时交易量排名播报：               \n\n在过去的24小时，全网Perp协议交易量总共为$39.7b\n\n@nadoHQ的私人Alpha测试继续进行，公测延期，具体时间等待通知。 https://t.co/u6EoFtNnLT",
    "likeCount": 4,
    "viewCount": 171
+  },
+  {
+   "id": "2011672500921647164",
+   "createdAt": "2026-01-15T05:31:13.000Z",
+   "author": {
+    "id": "1645359920588668928",
+    "username": "0xGwoni",
+    "avatar": "https://pbs.twimg.com/profile_images/2071429761042362368/awmL7r7j_normal.jpg"
+   },
+   "fullText": "[@tydrohq]\n\nTydro USDC 풀 리밋이 한번 더 증액 되었습니다.\n풀캡 기준 USDT 예치 INK 리워드랑 동급이 되는거 같아요.\n\n지금까지 USDC 풀 리워드가 \nUSDT 대비 효율이 매우 높았는데,\n이제 동급이 되서...😂\n\n제 지인분은 USDT 예치해놓고 파밍하시다가\nUSDT가 비싸지면 USDC로 팔아서 USDC https://t.co/4fGsuOP8HW",
+   "likeCount": 22,
+   "viewCount": 1435
   },
   {
    "id": "2011672768417579101",
@@ -201771,6 +201939,18 @@
    "fullText": "[@nadoHQ]\n\nNado의 프라이빗 알파 단계가 종료 되었습니다.\n알파 참가자들은 다음주 초,\n포인트 확인과 더불어 무언가 선택하게 될 예정입니다.\n지금부터 Nado의 활동내역들은 \nBeta단계 포인트로 적립 될거라네요.\n\n알파의 종료 끝단계라서 그런지,\n일일 볼륨은 Pacifica, Paradex를 제친 \n9위에 https://t.co/LoJeT8FAWO",
    "likeCount": 27,
    "viewCount": 3191
+  },
+  {
+   "id": "2011986073908322312",
+   "createdAt": "2026-01-16T02:17:15.000Z",
+   "author": {
+    "id": "1933060696842846208",
+    "username": "hashhunterbot",
+    "avatar": "https://pbs.twimg.com/profile_images/1963196660428750848/nnW1cviU_normal.jpg"
+   },
+   "fullText": "tydro is stacking size without the hype — tvl sitting at $496.9m, almost half a bil, with $355.6m borrowed, so utilization is high (~71%), which is where lenders actually make bread. fees annualized at $6.27m while revenue clocks $760k, meaning borrowers are active but protocol",
+   "likeCount": 0,
+   "viewCount": 40
   },
   {
    "id": "2012056494465040498",
@@ -202889,6 +203069,18 @@
    "viewCount": 17337
   },
   {
+   "id": "2013223672035660205",
+   "createdAt": "2026-01-19T12:15:01.000Z",
+   "author": {
+    "id": "1516365675069157378",
+    "username": "The_TrueAce",
+    "avatar": "https://pbs.twimg.com/profile_images/2088383183142162433/7Q5cWKgx_normal.jpg"
+   },
+   "fullText": "How many @tydrohq Ink points have you accumulated? https://t.co/HUPxJodrJ7",
+   "likeCount": 9,
+   "viewCount": 650
+  },
+  {
    "id": "2013236569876881414",
    "createdAt": "2026-01-19T13:06:17.000Z",
    "author": {
@@ -202983,6 +203175,18 @@
    "fullText": "Yeah.... @nadoHQ",
    "likeCount": 16,
    "viewCount": 4939
+  },
+  {
+   "id": "2013282790197101026",
+   "createdAt": "2026-01-19T16:09:56.000Z",
+   "author": {
+    "id": "1888855420896493568",
+    "username": "karthicrypto99",
+    "avatar": "https://pbs.twimg.com/profile_images/1992231856306364416/M7VOAKbn_normal.jpg"
+   },
+   "fullText": "@tydrohq is heating up https://t.co/Akq2rOQNUJ",
+   "likeCount": 0,
+   "viewCount": 7
   },
   {
    "id": "2013287178097549578",
@@ -205599,6 +205803,18 @@
    "fullText": "Building toward a 2026 launch?\n\nBackers &amp; Builders is a curated @EthereumDenver side event for early-stage protocol founders to connect with top crypto VCs and apply for early-stage investment from Kraken and @inkonchain \n\nLimited capacity. Devs! Apply to attend ↓ https://t.co/xAVTdgbr5A",
    "likeCount": 79,
    "viewCount": 20105
+  },
+  {
+   "id": "2014412773191778684",
+   "createdAt": "2026-01-22T19:00:05.000Z",
+   "author": {
+    "id": "1431285921471737863",
+    "username": "0xpampa",
+    "avatar": "https://pbs.twimg.com/profile_images/1801075129360756736/x9Gcybjy_normal.jpg"
+   },
+   "fullText": "Now tracking 20 lending protocols on @Artemis lending dashboard and growing.\n\nTop 3 by deposit growth YTD?\n- @tydrohq +18%\n- @SkyEcosystem + 10%\n- @Morpho +9% https://t.co/NPU5ngig90",
+   "likeCount": 11,
+   "viewCount": 1238
   },
   {
    "id": "2014415980303110281",
