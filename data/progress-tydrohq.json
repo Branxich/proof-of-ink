@@ -1,6 +1,8 @@
 {
-  "pending": {},
+  "pending": {
+    "2026-01-04": "DAADDAABCgABG92eTo3aAYYKAAIb3JFmSRuRAgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdomVBkkAnEAoABh2iZUGSP9jwCwAHAAAASEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBUWIzWjVPamRvQmhodmRFOWtCbThFRUc5MVpsWWZic0o0YjNKRm1TUnVSQWc9PQAA"
+  },
   "terms": "(@tydrohq OR \"tydro\") -filter:replies",
   "emptyPages": {},
-  "nextDay": "2025-12-24"
+  "nextDay": "2026-01-04"
 }
