@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T05:35:46.264Z",
+ "updatedAt": "2026-12-22T05:43:51.582Z",
  "partial": [
-  "2025-11-29"
+  "2025-12-03"
  ],
  "data": [
   {
@@ -178217,6 +178217,66 @@
    "viewCount": 154
   },
   {
+   "id": "1994586253992284437",
+   "createdAt": "2025-11-29T01:56:35.000Z",
+   "author": {
+    "id": "1894705586010472448",
+    "username": "flameUZ",
+    "avatar": "https://pbs.twimg.com/profile_images/2018415200463147008/VIeSk4jV_normal.jpg"
+   },
+   "fullText": "the rails team is pretty interesting – satraj and megha bambra built blockeq, sold to coinsquare\n\nnow running perps on kraken's ink L2.\nthey've raised $20M total, including from kraken itself\n\nwhat i like is they're not trying to be the next hyperliquid or binance killer (they https://t.co/U2RY141GIf",
+   "likeCount": 4,
+   "viewCount": 338
+  },
+  {
+   "id": "1994604228183294266",
+   "createdAt": "2025-11-29T03:08:00.000Z",
+   "author": {
+    "id": "1269802118686236673",
+    "username": "0xairdropfarmer",
+    "avatar": "https://pbs.twimg.com/profile_images/1984517887177211904/4pbevlGq_normal.jpg"
+   },
+   "fullText": "Grails if you still  farm $INK\n\ndont minss $RAILS",
+   "likeCount": 3,
+   "viewCount": 444
+  },
+  {
+   "id": "1994624863873482992",
+   "createdAt": "2025-11-29T04:30:00.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 24H\n\nWhat do you like now? 👇\n\n$ANITA @ANITAONINKCTO\n$GHO @GHO\n$CAT @CatCallAgent\n$PURPLE @InkPurpleWave\n$AK47 @AndruKollor\n$Kraken @KrakenOnInk\n$Arch @Archivalonink\n$PSD @poseidononink\n$WATCH @WatchDogsOnInk\n$PENK @pepe_ink96060 https://t.co/7y4CMZ3C3y",
+   "likeCount": 12,
+   "viewCount": 143
+  },
+  {
+   "id": "1994653900763238553",
+   "createdAt": "2025-11-29T06:25:23.000Z",
+   "author": {
+    "id": "1879186357441974272",
+    "username": "rapidox_",
+    "avatar": "https://pbs.twimg.com/profile_images/1998190016485269504/6Gd2YlMc_normal.jpg"
+   },
+   "fullText": "Merhaba arkadaşlar👋bugün DeFi’nin kanayan yarası \"Hız vs Güvenlik\" konusunu gerçekten çözen bir altyapıdan, @rails_xyz projesinden bahsedelim.\n\nPiyasa genelde bizi bir seçime zorlar: Ya merkezi borsanın (CEX) hızı ya da cüzdanının (DEX) güvenliği. Rails, Ink Chain üzerindeki https://t.co/uLWNHrdwI8",
+   "likeCount": 45,
+   "viewCount": 1221
+  },
+  {
+   "id": "1994659302284386531",
+   "createdAt": "2025-11-29T06:46:51.000Z",
+   "author": {
+    "id": "1609566998605795332",
+    "username": "Topman77z0",
+    "avatar": "https://pbs.twimg.com/profile_images/1953786844597866496/m2R_wmkl_normal.jpg"
+   },
+   "fullText": "Excited to jump into @rails_xyz \nThe hybrid perps DEX delivering CEX-level execution (&lt;1ms) while keeping your assets fully on-chain on inkonchain. Backed by giants like @krakenfx and slow, RAILS is setting up one of the biggest community plays in the space:\n40% of the $RAILS https://t.co/b05iYTK0Zf",
+   "likeCount": 64,
+   "viewCount": 260
+  },
+  {
    "id": "1994684472051020280",
    "createdAt": "2025-11-29T08:26:52.000Z",
    "author": {
@@ -178505,6 +178565,30 @@
    "viewCount": 136
   },
   {
+   "id": "1994930332110352858",
+   "createdAt": "2025-11-30T00:43:49.000Z",
+   "author": {
+    "id": "1706321402213662720",
+    "username": "TimmyTee_T",
+    "avatar": "https://pbs.twimg.com/profile_images/1978861737655803912/SSNySdYW_normal.jpg"
+   },
+   "fullText": "Excited about @Rails_xyz revolutionizing perps trading! \n\nWith sub-ms execution speeds and full on-chain custody on Ink L2, it's the best of CEX efficiency meets DEX security. \nBeen practicing in Play mode, super intuitive UI and APIs for power users. \n\nCan't wait for $RAILS",
+   "likeCount": 3,
+   "viewCount": 27
+  },
+  {
+   "id": "1994959604795805836",
+   "createdAt": "2025-11-30T02:40:08.000Z",
+   "author": {
+    "id": "1403214957919956992",
+    "username": "adiharyadi05",
+    "avatar": "https://pbs.twimg.com/profile_images/2134340777132400640/zop1_ONA_normal.jpg"
+   },
+   "fullText": "GM FAM\n\n@rails_xyz is your next-level hybrid exchange\n\nCEX-grade execution in under 1ms enables super-fast trading without delay\n\nOn-chain custody via @inkonchain: user funds are held in audited on-chain smart contracts, so you retain full control of your assets\n\nAlready raised https://t.co/yycrAVtTnH",
+   "likeCount": 135,
+   "viewCount": 1368
+  },
+  {
    "id": "1994973002111619392",
    "createdAt": "2025-11-30T03:33:23.000Z",
    "author": {
@@ -178515,6 +178599,42 @@
    "fullText": "IT IS INSANE HOW MANY PERP DEXS ARE BEING LAUNCHED\n\nGot home from the weekend and noticed Kraken is pushing some perp DEXs with @inkonchain \n\nWe've got @nadoHQ and @rails_xyz and I'm sure there is probably more coming \n\nThis is starting to get ridiculous https://t.co/jv2D0zw44K",
    "likeCount": 24,
    "viewCount": 2003
+  },
+  {
+   "id": "1994990673846796454",
+   "createdAt": "2025-11-30T04:43:36.000Z",
+   "author": {
+    "id": "1568619317469806593",
+    "username": "YogiRK11",
+    "avatar": "https://pbs.twimg.com/profile_images/1992892236401639424/n2Gzuf9d_normal.jpg"
+   },
+   "fullText": "Morning Sunday say gRails 🙋 \n\n@rails_xyz is shaping up to be one of the few next-gen exchanges that actually feels next-gen\n The part most people overlook is the chain it’s built on @inkonchain That’s where the speed security and fully on-chain execution come from\n\nInkochain https://t.co/ox5KUm35vH",
+   "likeCount": 25,
+   "viewCount": 760
+  },
+  {
+   "id": "1994998211191476426",
+   "createdAt": "2025-11-30T05:13:33.000Z",
+   "author": {
+    "id": "1548759486491402240",
+    "username": "k2sbhai",
+    "avatar": "https://pbs.twimg.com/profile_images/2124511392070049792/5AnG6l7T_normal.jpg"
+   },
+   "fullText": "Nado just crossed $1B in trading volume. I’ll be sharing some codes soon\n\nGm @inkonchain $INK",
+   "likeCount": 15,
+   "viewCount": 460
+  },
+  {
+   "id": "1995008350988505595",
+   "createdAt": "2025-11-30T05:53:50.000Z",
+   "author": {
+    "id": "1808452525042872320",
+    "username": "Jayroxxx99",
+    "avatar": "https://pbs.twimg.com/profile_images/1996648082378051585/vOrshI_g_normal.jpg"
+   },
+   "fullText": "`@rails_xyz blends CEX grade speed with true onchain control on Kraken’s Ink L2. Any EVM wallet can connect settle, and sync seamlessly.\n\nIts ultra low latency engine and deep liquidity deliver a performance layer built for traders who expect precision and uncompromised execution https://t.co/BLYcIXGVqd",
+   "likeCount": 86,
+   "viewCount": 545
   },
   {
    "id": "1995014287903875496",
@@ -178529,6 +178649,114 @@
    "viewCount": 376
   },
   {
+   "id": "1995017440674402311",
+   "createdAt": "2025-11-30T06:29:58.000Z",
+   "author": {
+    "id": "1970362313237549056",
+    "username": "MagisDrone3958",
+    "avatar": "https://pbs.twimg.com/profile_images/1986673192040042496/2lU7_dRO_normal.jpg"
+   },
+   "fullText": "OMG @GhostQueenMagi has been gracious enough to let me match @Rosie_Goonette debt, so i am now also 924$ in debt\nIm such a lucky drone💜\nThank you so much queen magi\nYou all should join me and gather debt to queen magi its true bliss💜💜💜\n$ink\n$urrender\n$ubmit\n$erve\n$end https://t.co/keAT44xUPk",
+   "likeCount": 41,
+   "viewCount": 1013
+  },
+  {
+   "id": "1995028859901939890",
+   "createdAt": "2025-11-30T07:15:20.000Z",
+   "author": {
+    "id": "1924859302839517185",
+    "username": "ParizWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/2108989537506766848/4QIhHad__normal.jpg"
+   },
+   "fullText": "The Holy Grail of Perps: CEX Speed + DeFi Custody.\n\n​Most on-chain trading sacrifices performance for safety. \n@rails_xyz is solving the latency dilemma on @inkonchain.\n\n​The Thesis:\n▶️ Hybrid Architecture: Sub-millisecond execution (CEX grade) with full self-custody.\n▶️ https://t.co/s9LEqDodUK",
+   "likeCount": 41,
+   "viewCount": 315
+  },
+  {
+   "id": "1995033087512924550",
+   "createdAt": "2025-11-30T07:32:08.000Z",
+   "author": {
+    "id": "1884997427830145024",
+    "username": "T180697",
+    "avatar": "https://pbs.twimg.com/profile_images/2109513942418526208/Pc-NMV4r_normal.jpg"
+   },
+   "fullText": "Rails isn't just another perps DEX cope – they're engineering a hybrid perpetuals exchange that's CEX-fast but DeFi-secure, bolted onto Kraken's Ink L2.\n Launched mid-2025 with $20M total raised ($14M fresh token warrants in June from Kraken Ventures, Slow.\n$RAILS.\n@rails_xyz https://t.co/VKuuHenGdK",
+   "likeCount": 16,
+   "viewCount": 276
+  },
+  {
+   "id": "1995035633782591963",
+   "createdAt": "2025-11-30T07:42:15.000Z",
+   "author": {
+    "id": "1377487808038768642",
+    "username": "lamdz15",
+    "avatar": "https://pbs.twimg.com/profile_images/1963307714026901504/AZYDuG5W_normal.jpg"
+   },
+   "fullText": "Rails @rails_xyz là một sàn giao dịch hybrid kết hợp tốc độ CEX khớp lệnh dưới 1ms với tính an toàn của lưu ký onchain trên inkonchain.\n\n-Dự án đã Raised $20M và dành 40% tổng cung token cho cộng đồng thông qua Snaps, phần thưởng giao dịch và hệ thống điểm. https://t.co/xUyzSe2iTO",
+   "likeCount": 5,
+   "viewCount": 529
+  },
+  {
+   "id": "1995046422539022699",
+   "createdAt": "2025-11-30T08:25:07.000Z",
+   "author": {
+    "id": "1899008524182511616",
+    "username": "Noora_Web3",
+    "avatar": "https://pbs.twimg.com/profile_images/2067704048418271232/M8CnupZi_normal.jpg"
+   },
+   "fullText": "I think @rails_xyz is doing something most DEXs never dared to try:\nThey’ve turned trading into a visible truth.\n\nNo smoke. No backstage.\nYour fills, your funding, your pnl all of it breathes on Ink L2 in real time.\n\nIt feels less like using an exchange and more like opening a https://t.co/Ple3sQI1BO",
+   "likeCount": 69,
+   "viewCount": 2016
+  },
+  {
+   "id": "1995052802633253155",
+   "createdAt": "2025-11-30T08:50:29.000Z",
+   "author": {
+    "id": "1868674201919377408",
+    "username": "0xALLBOO",
+    "avatar": "https://pbs.twimg.com/profile_images/1990544267249348608/-JUSRXKR_normal.jpg"
+   },
+   "fullText": "Fast execution meets onchain security as traders get sub millisecond performance while keeping full control of their assets @rails_xyz  brings a hybrid model built on Ink L2 with secure smart contracts competitive fees and smooth leveraged perps for all users https://t.co/XePMSqI2lZ",
+   "likeCount": 69,
+   "viewCount": 212
+  },
+  {
+   "id": "1995052945868832881",
+   "createdAt": "2025-11-30T08:51:03.000Z",
+   "author": {
+    "id": "1667358457706455049",
+    "username": "Victor_Obinna1",
+    "avatar": "https://pbs.twimg.com/profile_images/2075585131486621696/cLUTVj-h_normal.jpg"
+   },
+   "fullText": "Trading all day shouldn’t drain your wallet.\n\n@rails_xyz runs on Ink L2, so you get fast execution with almost zero fees.\nNo heavy gas. No surprise costs. Just smooth, cheap trading.\n\nIf you’re tired of watching fees eat your profits,\nRails feels like a breath of fresh air. https://t.co/ROLGLhuH79",
+   "likeCount": 20,
+   "viewCount": 251
+  },
+  {
+   "id": "1995056456899387470",
+   "createdAt": "2025-11-30T09:05:00.000Z",
+   "author": {
+    "id": "1986550760000442369",
+    "username": "InkCheckXYZ",
+    "avatar": "https://pbs.twimg.com/profile_images/2048393599205642240/XkxcWKGO_normal.jpg"
+   },
+   "fullText": "Weekend Call to Action\nGM to @inkonchain builders 🌅\n\nGood weekend to:\n• Deploy your first smart contract\n• Earn a W(INK)ER or Lucky NFT\n• Start evolving a Rabbit\n\nAll possible in &lt;5 minutes on @InkCheckXYZ\n\nSometimes the best moves are the simplest ones.",
+   "likeCount": 4,
+   "viewCount": 91
+  },
+  {
+   "id": "1995072523734835376",
+   "createdAt": "2025-11-30T10:08:50.000Z",
+   "author": {
+    "id": "2254499464",
+    "username": "0xEchoOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1998142431972216832/WQiS-XJ0_normal.jpg"
+   },
+   "fullText": "Nado hitting $1B volume in private alpha is just the first signal.\nThe real wave hasn’t even started yet.\nThe ticker is $INK, remember it and don’t forget the mascot @ANITAONINKCTO 💎😉\nThis is only the beginning.\nEnjoy the show🚀🚀🚀🚀🚀",
+   "likeCount": 9,
+   "viewCount": 368
+  },
+  {
    "id": "1995073612173459502",
    "createdAt": "2025-11-30T10:13:10.000Z",
    "author": {
@@ -178539,6 +178767,18 @@
    "fullText": "New Perpdex arising ? @nadoHQ \n\nWas trying out the dex itself for a few days and it's overall quite nice. \n\nPros:\n🌟Very Fast Speed (5ms-15ms latency) \n🌟Backed by kraken's team\n🌟Unified Margin with Spot Market available now \n🌟Fee Rebates (The more you trade the lesser the fee) https://t.co/SGpgNg57h8",
    "likeCount": 2,
    "viewCount": 538
+  },
+  {
+   "id": "1995083659691557331",
+   "createdAt": "2025-11-30T10:53:05.000Z",
+   "author": {
+    "id": "1676271252309254145",
+    "username": "BiaLos",
+    "avatar": "https://pbs.twimg.com/profile_images/2071026545586556928/fHyIMLXK_normal.jpg"
+   },
+   "fullText": "BOIs know December will be a big month.\n\nINK continues to grow at impressive speeds daily. \n\nThe opportunity to be early is still present.\n\nDon't miss it.\n\nBOIs are INKed.\n\nBuy BOI: https://t.co/a8SkmxCyhY\nOur Club: https://t.co/EhJupbp2lb\nINK: @inkonchain\nSupport: @krakenfx https://t.co/kT0Mt0aYSg",
+   "likeCount": 4,
+   "viewCount": 89
   },
   {
    "id": "1995099017252913421",
@@ -178577,6 +178817,138 @@
    "viewCount": 1155
   },
   {
+   "id": "1995107129066192942",
+   "createdAt": "2025-11-30T12:26:21.000Z",
+   "author": {
+    "id": "1667358457706455049",
+    "username": "Victor_Obinna1",
+    "avatar": "https://pbs.twimg.com/profile_images/2075585131486621696/cLUTVj-h_normal.jpg"
+   },
+   "fullText": "Ethereum holders are angry because gas fees still feel like a luxury tax.\nYou can love the ecosystem and still hate paying $20 just to move $5.\n\nThat’s why a lot of traders are shifting to cheaper layers.\n@rails_xyz on Ink L2, for example, lets you trade all day without burning https://t.co/werUA5opYx",
+   "likeCount": 28,
+   "viewCount": 221
+  },
+  {
+   "id": "1995121691803226145",
+   "createdAt": "2025-11-30T13:24:13.000Z",
+   "author": {
+    "id": "1815038648913387520",
+    "username": "derik34719",
+    "avatar": "https://pbs.twimg.com/profile_images/1856700301933174785/5TYup1wQ_normal.jpg"
+   },
+   "fullText": "Valid points buddy but the Ink L2 integration is the real cheat code here coz Ink is part of the Optimism  Superchain and @rails_xyz isn't just an isolated L2 DEX It actually inherits liquidity and bridging from the entire OP Stack ecosystem from Day 1 \n\nactually the &lt;1ms",
+   "likeCount": 2,
+   "viewCount": 76
+  },
+  {
+   "id": "1995126808866648451",
+   "createdAt": "2025-11-30T13:44:33.000Z",
+   "author": {
+    "id": "1838552164534288384",
+    "username": "Dropnaut",
+    "avatar": "https://pbs.twimg.com/profile_images/2027420455892897792/kE4FEsEX_normal.jpg"
+   },
+   "fullText": "Good night! 🌙\n\nJust checked out @rails_xyz fast hybrid perps on @inkonchain w/ onchain custody? Backed by @krakenfx &amp; crew, 28K traders loving the vibe.\n\nToday's monkey meme reply had me grinning pure crypto fun keeping the community lit.\n\nReady for those perp gains! Who's in? https://t.co/UeQxvgR2uR",
+   "likeCount": 34,
+   "viewCount": 444
+  },
+  {
+   "id": "1995132763091927128",
+   "createdAt": "2025-11-30T14:08:13.000Z",
+   "author": {
+    "id": "1480677962504626177",
+    "username": "imyuk0",
+    "avatar": "https://pbs.twimg.com/profile_images/2099405669552340992/34idQ3Rh_normal.jpg"
+   },
+   "fullText": "Why @rails_xyz  is the Hybrid Perps King – Speed Meets Security\n\nTired of choosing between CEX lightning speed and DeFi true ownership? Rails says nah – you get BOTH. \n\nSub-1ms execution on a centralized matcher, but your funds? Locked in audited smart contracts on @inkonchain https://t.co/bx1OAA2GUa",
+   "likeCount": 3,
+   "viewCount": 285
+  },
+  {
+   "id": "1995149822211272713",
+   "createdAt": "2025-11-30T15:16:00.000Z",
+   "author": {
+    "id": "3078211361",
+    "username": "TimHaldorsson",
+    "avatar": "https://pbs.twimg.com/profile_images/2025517047107510272/UlP5Jfrv_normal.jpg"
+   },
+   "fullText": "Rails: Onchain combined with CEX perps\n\nthis is the brainchild of Kraken and their INK chain, then @rails_xyz aims to take the best of both worlds and bring it to their community of traders. \n\nthe little over $20 million raised so far is there to take this idea to market. \n\nwhy https://t.co/qJIu0AkqCN",
+   "likeCount": 70,
+   "viewCount": 2725
+  },
+  {
+   "id": "1995157068974583839",
+   "createdAt": "2025-11-30T15:44:48.000Z",
+   "author": {
+    "id": "1288294758",
+    "username": "unclebobcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1663665456798900224/Ts58-0Zf_normal.jpg"
+   },
+   "fullText": "$RAILS | @rails_xyz is basically the version of FTX people wished existed... \n\n(CEX-level speed with full on-chain custody. Fast, secure hybrid perps built on @inkonchain, and your funds stay in audited smart contracts instead of with a middleman.)\n\nTrades hit in under 1ms, every",
+   "likeCount": 17,
+   "viewCount": 3666
+  },
+  {
+   "id": "1995164105892901173",
+   "createdAt": "2025-11-30T16:12:45.000Z",
+   "author": {
+    "id": "1496896568947060736",
+    "username": "CryptoJapans",
+    "avatar": "https://pbs.twimg.com/profile_images/2037394075071156224/xTXaPPJ5_normal.jpg"
+   },
+   "fullText": "$RAILS | @rails_xyz is basically the version of FTX people wished existed... \n\n(CEX-level speed with full on-chain custody. Fast, secure hybrid perps built on @inkonchain, and your funds stay in audited smart contracts instead of with a middleman.)\n\nTrades hit in under 1ms, every",
+   "likeCount": 2,
+   "viewCount": 140
+  },
+  {
+   "id": "1995172460749377846",
+   "createdAt": "2025-11-30T16:45:57.000Z",
+   "author": {
+    "id": "1543219862792577024",
+    "username": "ConnyConny253",
+    "avatar": "https://pbs.twimg.com/profile_images/2079590852666744832/_HVg-HeE_normal.jpg"
+   },
+   "fullText": "&lt;&lt;RAILS IS ENTERING ITS FINAL RUNWAY- AND COOKIE JUST MADE IT COMPETITIVE&gt;&gt;\n\n@rails_xyz isn’t a “new hype project”, it’s a hybrid exchange designed to deliver sub-1ms execution while keeping custody fully onchain through InkOnChain. \n\nThe team has already raised $20M from major https://t.co/U1hGPSBVEs",
+   "likeCount": 36,
+   "viewCount": 1582
+  },
+  {
+   "id": "1995172870453121177",
+   "createdAt": "2025-11-30T16:47:35.000Z",
+   "author": {
+    "id": "584133045",
+    "username": "susu_binance",
+    "avatar": "https://pbs.twimg.com/profile_images/1970753087934787584/EkN-IYDM_normal.jpg"
+   },
+   "fullText": "good night Rails fam!\n\nstop choosing between getting rugged by a CEX or dealing with laggy on-chain UX\n\n\"users get the transparency of on-chain custody without giving up speed\", co-founder and CEO @MBambra \n\nrails (@rails_xyz) is flipping the script on Ink L2\n\nwe’re talking https://t.co/YPmWc6sGJj",
+   "likeCount": 22,
+   "viewCount": 323
+  },
+  {
+   "id": "1995174025845465549",
+   "createdAt": "2025-11-30T16:52:10.000Z",
+   "author": {
+    "id": "1875163543034638336",
+    "username": "9locx",
+    "avatar": "https://pbs.twimg.com/profile_images/2011174459533635584/YOBjtJPx_normal.jpg"
+   },
+   "fullText": "I was digging into @rails_xyz and here's something cool :\n\nThey're trying to fix trading, you get fast matching engine for excution but your funds stay in on-chain contracts you can verify yourself.\n\nNothing goes away, everything gets posted on Ink L2.\n\nShare your thoughts👇 https://t.co/b31cPGi7RS",
+   "likeCount": 46,
+   "viewCount": 677
+  },
+  {
+   "id": "1995174630672470121",
+   "createdAt": "2025-11-30T16:54:35.000Z",
+   "author": {
+    "id": "1941580773024260096",
+    "username": "ANITAONINKCTO",
+    "avatar": "https://pbs.twimg.com/profile_images/2133361147403235328/YiyLGesW_normal.png"
+   },
+   "fullText": "Ink just flipped katana. All before $INK even launches. \n\nBillions are coming 💜 https://t.co/JNSIv4yCOk",
+   "likeCount": 160,
+   "viewCount": 1853
+  },
+  {
    "id": "1995178565806280784",
    "createdAt": "2025-11-30T17:10:13.000Z",
    "author": {
@@ -178587,6 +178959,18 @@
    "fullText": "Cooked @nadoHQ",
    "likeCount": 17,
    "viewCount": 145
+  },
+  {
+   "id": "1995185310871740754",
+   "createdAt": "2025-11-30T17:37:01.000Z",
+   "author": {
+    "id": "1622206057387892742",
+    "username": "YungFutureYF",
+    "avatar": "https://pbs.twimg.com/profile_images/1980347815982215168/m0XTDOlB_normal.jpg"
+   },
+   "fullText": "Rails isn’t just fast  it’s honest.\n\nMost DEXs hide behind dashboards and delayed updates, but @rails_xyz puts everything on display\n\nLiterally everything like fills, funding, PnL, all breathing on Ink L2 in real time.\n\nIt doesn’t feel like using an exchange \nit feels like https://t.co/U0MP3LK9fJ",
+   "likeCount": 38,
+   "viewCount": 311
   },
   {
    "id": "1995188309321257029",
@@ -178613,6 +178997,54 @@
    "viewCount": 971
   },
   {
+   "id": "1995191646653153761",
+   "createdAt": "2025-11-30T18:02:12.000Z",
+   "author": {
+    "id": "945673601486938112",
+    "username": "0xifreqs",
+    "avatar": "https://pbs.twimg.com/profile_images/2072302201263788032/kbnSwPP9_normal.jpg"
+   },
+   "fullText": "Been keeping an eye on @rails_xyz, and it’s shaping up to be one of the most promising hybrid exchange plays going into 2026.\n\nUltra fast execution, onchain custody via @inkonchain, a strong set of backers, and a community first token model that’s actually worth tracking.\n\nIf https://t.co/WZxQ4qICdA",
+   "likeCount": 132,
+   "viewCount": 15140
+  },
+  {
+   "id": "1995217998815367504",
+   "createdAt": "2025-11-30T19:46:54.000Z",
+   "author": {
+    "id": "1845528279773507584",
+    "username": "LDerrieri",
+    "avatar": "https://pbs.twimg.com/profile_images/2028254266687737856/ZTLU4mzO_normal.jpg"
+   },
+   "fullText": "Day 30 of #hypnovember \n\n{programming $ubject 555}\n\n[=PROGRAM STATUS 100% COMPLETE]\n\n[ 100% OBEDIENCE APPLIED]\n[ 100% ADDICTION APPLIED]\n[ 100% BRAINWASHING COMPLETED]\n\n[=ALL PROGRAMS INSTALLED]\n[MANTRA APPLIED]\n$INK\n$END\n$ERVE\n$UBMIT\nWelcome Drone to ur new life as magis servant https://t.co/Aq7nB2VxQ2",
+   "likeCount": 44,
+   "viewCount": 1779
+  },
+  {
+   "id": "1995232229971185948",
+   "createdAt": "2025-11-30T20:43:27.000Z",
+   "author": {
+    "id": "1568354534220513280",
+    "username": "flaytfy",
+    "avatar": "https://pbs.twimg.com/profile_images/2008636748113272833/9l78NjDZ_normal.jpg"
+   },
+   "fullText": "It’s time to make your assets work for you instead of collecting dust on exchanges and in wallets as stablecoins!\n\n@rails_xyz is a hybrid platform for perpetual trading built on Ink L2 (from Kraken), with full on-chain custody through Inkonchain. \n\nKey characteristics: order",
+   "likeCount": 9,
+   "viewCount": 107
+  },
+  {
+   "id": "1995245795231326212",
+   "createdAt": "2025-11-30T21:37:22.000Z",
+   "author": {
+    "id": "1910091247106330624",
+    "username": "MisssAzure",
+    "avatar": "https://pbs.twimg.com/profile_images/2057399502399590401/d3sq-KFV_normal.jpg"
+   },
+   "fullText": "Give up \nDon't resist \nBecome mine \nBecome my toy \nBecome my object \nBecome my wallet \nGive up and join my dolls\n\nPRIME DOLLS \n$INK \n$END \n$UBMIT \n$URRENDER \n$ERVE \n$UFFER \n$UCK\n\nACCEPT YOUR PROPER PLACE OBJECTS~~\n\nMIND GONE\nWALLET DRAINED \nBODY MADE PERFECT \n\nOWNED AND DISPLAYED https://t.co/cJW983zuZF",
+   "likeCount": 74,
+   "viewCount": 1702
+  },
+  {
    "id": "1995256899361530190",
    "createdAt": "2025-11-30T22:21:29.000Z",
    "author": {
@@ -178637,6 +179069,90 @@
    "viewCount": 2465
   },
   {
+   "id": "1995282164263575979",
+   "createdAt": "2025-12-01T00:01:53.000Z",
+   "author": {
+    "id": "1715525093194104832",
+    "username": "gojo10satoru",
+    "avatar": "https://pbs.twimg.com/profile_images/1890442282504962048/JNHvMkCj_normal.jpg"
+   },
+   "fullText": "gm gm alpha gang\n\n@rails_xyz is perptual trading platfrom  for crypto combining centralized order processing for better speed &amp; with on chain custody for security purpose.\n\nit's based on ink chain layer 2.\n\norders are matching on centrally likely into off chain. https://t.co/yo640Bjhvj",
+   "likeCount": 3,
+   "viewCount": 39
+  },
+  {
+   "id": "1995341225067778186",
+   "createdAt": "2025-12-01T03:56:34.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 24H\n\nWhat are you into now? 👇\n\n$ANITA @ANITAONINKCTO\n$CAT @CatCallAgent\n$PURPLE @InkPurpleWave\n$GHO @GHO\n$AK47 @AndruKollor\n$Kraken @KrakenOnInk\n$Arch @Archivalonink\n$KRAKMASK @KrakMask\n$WATCH @WatchDogsOnInk\n$PSD @poseidononink https://t.co/OFpWPkMHwm",
+   "likeCount": 13,
+   "viewCount": 95
+  },
+  {
+   "id": "1995342667870605665",
+   "createdAt": "2025-12-01T04:02:18.000Z",
+   "author": {
+    "id": "1327934776150433793",
+    "username": "anggaurmerahXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2030592658583015424/LSg_RohP_normal.jpg"
+   },
+   "fullText": "Here's short summarize about @rails_xyz a hybrid crypto trading platform for perpetual futures. It mixes fast order speeds from centralized exchanges (CEX) with safe on-chain storage from decentralized exchanges (DEX). It uses Ink L2 blockchain for quick trades under 1 https://t.co/XcF1IHYHJg",
+   "likeCount": 16,
+   "viewCount": 294
+  },
+  {
+   "id": "1995343020997407007",
+   "createdAt": "2025-12-01T04:03:42.000Z",
+   "author": {
+    "id": "1780959363546681344",
+    "username": "Kiyomi_Crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1784510711697477632/zFwXzaxg_normal.jpg"
+   },
+   "fullText": "Wake up→ Spark up→ Level up\nGM squad!\n@rails_xyz another exchange with a new trading species.\n✓ Under-1ms execution that feels like pure CEX speed.\n✓ Our assets, our keys are fully onchain via @inkonchain.\n✓ $20M+ backing from serious believers.\n\nLike a frontier for traders. https://t.co/Xl5o0J3LNz",
+   "likeCount": 20,
+   "viewCount": 220
+  },
+  {
+   "id": "1995348608254972405",
+   "createdAt": "2025-12-01T04:25:54.000Z",
+   "author": {
+    "id": "1847440990501765120",
+    "username": "0xCryptoKaido",
+    "avatar": "https://pbs.twimg.com/profile_images/2004420227237662720/xyLu5GR3_normal.jpg"
+   },
+   "fullText": "GM CT 🌞\n\nYK what,\n\n@rails_xyz ain’t building just another perp DEX,\nthey’re killing the CEX vs DeFi trade‑off. \n\nHybrid engine that gives you sub‑ms execution\nwhile your funds sit fully on‑chain in audited smart contracts on Ink L2. \n\nIf you’re not farming mindshare while Rails https://t.co/lZSOEK1s4w",
+   "likeCount": 2,
+   "viewCount": 41
+  },
+  {
+   "id": "1995348661111599557",
+   "createdAt": "2025-12-01T04:26:07.000Z",
+   "author": {
+    "id": "1847440990501765120",
+    "username": "0xCryptoKaido",
+    "avatar": "https://pbs.twimg.com/profile_images/2004420227237662720/xyLu5GR3_normal.jpg"
+   },
+   "fullText": "GM CT 🌞\n\nYK what,\n\n@rails_xyz ain’t building just another perp DEX,\nthey’re killing the CEX vs DeFi trade‑off. \n\nHybrid engine that gives you sub‑ms execution\nwhile your funds sit fully on‑chain in audited smart contracts on Ink L2. \n\nIf you’re not farming mindshare while Rails https://t.co/3LE5YVrcT1",
+   "likeCount": 5,
+   "viewCount": 69
+  },
+  {
+   "id": "1995355833576874238",
+   "createdAt": "2025-12-01T04:54:37.000Z",
+   "author": {
+    "id": "1562099271574618112",
+    "username": "avarinjung",
+    "avatar": "https://pbs.twimg.com/profile_images/2121268819943673856/LCxuC9D7_normal.jpg"
+   },
+   "fullText": "สาวก inkonchain อยู่ไหนกันเอ่ยย\nPerp DEX ตัวแรกบน Ink และ Backed by Kraken \nเพิ่งเปิดตัวแบบสด ๆ ร้อน ๆ\n\nถ้าใครเคยอิน #AVNT\nเพราะเป็นลูก BASE\nหรือเคยเชียร์ #ASTER\nเพราะมีร่ม BINANCE บังอยู่…\n\nงั้นบอกเลยว่า ห้ามกะพริบตาใส่ @rails_xyz เด็ดขาด\nเพราะเค้าก็ถือป้าย \nBacked by Kraken https://t.co/1d3sFPHz4p",
+   "likeCount": 13,
+   "viewCount": 1003
+  },
+  {
    "id": "1995360730527445382",
    "createdAt": "2025-12-01T05:14:04.000Z",
    "author": {
@@ -178647,6 +179163,90 @@
    "fullText": "从没有做过合约，BTC一路hodl了4年。\n\n最近刷Nado学习了一下，配合着@Raxy2001 画的线，第一次在下跌的时候感受到会有收益的感觉还挺神奇😂。\n\n依旧不建议小伙伴们做高杠杆合约，合理交易合理撸空投！会玩perpdex的小伙伴，也建议大家不要错过 @nadoHQ 的这次封闭测试。 https://t.co/vKyU0WMR1Q",
    "likeCount": 15,
    "viewCount": 1320
+  },
+  {
+   "id": "1995369462275723372",
+   "createdAt": "2025-12-01T05:48:46.000Z",
+   "author": {
+    "id": "1531507158633721862",
+    "username": "cuyukebon_",
+    "avatar": "https://pbs.twimg.com/profile_images/1981420745105248256/VEnFz4vB_normal.jpg"
+   },
+   "fullText": "Rails is building a model that blends onchain security with the speed of CEX perpetuals.\n\nBorn out of Kraken’s INK chain ecosystem, @rails_xyz is trying to capture the strengths of both setups and package them for traders who want performance without giving up control.\n\nThey have https://t.co/PT1nYVDymj",
+   "likeCount": 53,
+   "viewCount": 617
+  },
+  {
+   "id": "1995371666030170179",
+   "createdAt": "2025-12-01T05:57:32.000Z",
+   "author": {
+    "id": "1756626454651998209",
+    "username": "rehan3735188",
+    "avatar": "https://pbs.twimg.com/profile_images/2010008112632344580/TeykvGQ5_normal.jpg"
+   },
+   "fullText": "$ink \n\nDecember has arrived. Will the @inkonchain token come this year? Everyone is waiting. Will this year end by giving us the best airdrop of the year. \n\n@krakenfx https://t.co/yo8kMoLd95",
+   "likeCount": 2,
+   "viewCount": 161
+  },
+  {
+   "id": "1995373573180133768",
+   "createdAt": "2025-12-01T06:05:06.000Z",
+   "author": {
+    "id": "1861767942251122688",
+    "username": "paddywealth1",
+    "avatar": "https://pbs.twimg.com/profile_images/2069545289640271872/y0d8Qt6r_normal.jpg"
+   },
+   "fullText": "G.rails\n\n@rails_xyz Looks solid. Rails is our next-level exchange: \n\n** Cex-grade execution under 1ms.\n** on-chain custody on Inkonchain.\n** $20m raised through Vcs &amp; Backers. \n \n Moreover, 40% of the token supply is reserved for the community through snaps, trading, Rails point. https://t.co/ZnSZNb51Rq",
+   "likeCount": 2,
+   "viewCount": 85
+  },
+  {
+   "id": "1995373798892433746",
+   "createdAt": "2025-12-01T06:06:00.000Z",
+   "author": {
+    "id": "1861767942251122688",
+    "username": "paddywealth1",
+    "avatar": "https://pbs.twimg.com/profile_images/2069545289640271872/y0d8Qt6r_normal.jpg"
+   },
+   "fullText": "G.rails\n\n@rails_xyz Looks solid. Rails is our next-level exchange: \n\n** Cex-grade execution under 1ms.\n** on-chain custody on Inkonchain.\n** $20m raised through Vcs &amp; Backers. \n \n Moreover, 40% of the token supply is reserved for the community through snaps, trading, Rails point. https://t.co/JsB4hWQuz6",
+   "likeCount": 7,
+   "viewCount": 155
+  },
+  {
+   "id": "1995376395271172308",
+   "createdAt": "2025-12-01T06:16:19.000Z",
+   "author": {
+    "id": "1673296963679207424",
+    "username": "Bw_banks",
+    "avatar": "https://pbs.twimg.com/profile_images/2075577958085836801/sqe5V747_normal.jpg"
+   },
+   "fullText": "I just realised something crazy. @rails_xyz might be the first exchange that finally fixes everything I’ve always hated about trading with its speed, transparency, custody, and trust. This hybrid model on Ink L2 is low-key the future… and nobody is talking about it yet\n\nThe more https://t.co/u4rVEtIvUs",
+   "likeCount": 28,
+   "viewCount": 223
+  },
+  {
+   "id": "1995379603477856423",
+   "createdAt": "2025-12-01T06:29:04.000Z",
+   "author": {
+    "id": "1147791129158586368",
+    "username": "IzhImon",
+    "avatar": "https://pbs.twimg.com/profile_images/2085390553664065536/-TqFImLT_normal.jpg"
+   },
+   "fullText": "$3 billion or more in 5 months \nKraken backed Ink L2 powered \n40% of $RAILS to community\n\nTGE → Q1 2026 Points farming + Cookie Snapper campaign is now live.  \n\nThe game's most generous pre token perp play. You're actually ngmi if you haven't yet learned to code in Rails. https://t.co/MAm4IMeg5S",
+   "likeCount": 27,
+   "viewCount": 695
+  },
+  {
+   "id": "1995386362086957127",
+   "createdAt": "2025-12-01T06:55:55.000Z",
+   "author": {
+    "id": "1947631626621431808",
+    "username": "Moeez_o",
+    "avatar": "https://pbs.twimg.com/profile_images/2135221909948338176/Q71QPZNU_normal.jpg"
+   },
+   "fullText": "Rails is not just another “exchange narrative.\n\nIt actually feels like the place where real traders are starting to gather.\n\n➜ CEX-level execution under 1ms,\n➜ On-chain custody through inkonchain,\n➜ And 40% of the entire token supply reserved for the community.\n\nWhat I like https://t.co/4OOUygxVdj",
+   "likeCount": 80,
+   "viewCount": 1837
   },
   {
    "id": "1995396601502715980",
@@ -178673,6 +179273,18 @@
    "viewCount": 494
   },
   {
+   "id": "1995409308993872355",
+   "createdAt": "2025-12-01T08:27:06.000Z",
+   "author": {
+    "id": "1815414204687609856",
+    "username": "ddaisysunny",
+    "avatar": "https://pbs.twimg.com/profile_images/2090083313033805824/uuxbeFH5_normal.jpg"
+   },
+   "fullText": "I trade on @rails_xyz and feel the CEX speed is lightning fast, custodial orders are processed in seconds, no gas fees, and I have never withdrawn form the wallet.\n\nwith supporters like inkonchain and krakenfx gives me confidence to scale on the modular DEX exchange.\n\nI am https://t.co/RDwoCM6o4B",
+   "likeCount": 73,
+   "viewCount": 753
+  },
+  {
    "id": "1995415209507442940",
    "createdAt": "2025-12-01T08:50:33.000Z",
    "author": {
@@ -178683,6 +179295,30 @@
    "fullText": "giga early farming opp. \"Welcome to the Perfect Dex storm called @nadoHQ on Ink chain backed by\n@krakenfx Team. \n\nI have only 1 Nado invite code they are extremely rare (need to trade 1M vol for 1 invite). Will only go to a serious trader. DM me.",
    "likeCount": 4,
    "viewCount": 511
+  },
+  {
+   "id": "1995415518418014405",
+   "createdAt": "2025-12-01T08:51:47.000Z",
+   "author": {
+    "id": "1333425105976795139",
+    "username": "duwic_",
+    "avatar": "https://pbs.twimg.com/profile_images/1997187134269411328/XLEp4pmf_normal.jpg"
+   },
+   "fullText": "Prediction Rails $20M raise marks turning point \n\nIn 2 years, most perp volume will be on hybrid models, not pure CEX or DEX.\n\nWhy? Post-custody-crisis, institutions need:\n✅ Proof of reserves\n✅ Performance\n✅ Familiar UX\n\n@rails_xyz on Ink L2 positioning for this.\n\nAgree or https://t.co/dBVRVSSR6w",
+   "likeCount": 55,
+   "viewCount": 556
+  },
+  {
+   "id": "1995424843366629561",
+   "createdAt": "2025-12-01T09:28:50.000Z",
+   "author": {
+    "id": "1480677962504626177",
+    "username": "imyuk0",
+    "avatar": "https://pbs.twimg.com/profile_images/2099405669552340992/34idQ3Rh_normal.jpg"
+   },
+   "fullText": "wow crazy project\n\n&gt; Speed\n&gt; Security \n&gt; Transparency\n\nI love the 1 click wallet and operating \n\nI'm curious to see @rails_xyz in the next month, because I think @inkonchain get us some alpha \n\ndo you have same alpha about #Rails?",
+   "likeCount": 5,
+   "viewCount": 273
   },
   {
    "id": "1995435257298915759",
@@ -178721,6 +179357,198 @@
    "viewCount": 2847
   },
   {
+   "id": "1995450714638999875",
+   "createdAt": "2025-12-01T11:11:38.000Z",
+   "author": {
+    "id": "1266643939378868225",
+    "username": "ashcotXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2098867996752302080/uDXSo1J7_normal.jpg"
+   },
+   "fullText": "Quick review about @rails_xyz \n\nCheck out Rails - it's this hybrid perps DEX that's actually pretty wild. They've managed to hit sub-1ms speeds (basically CEX-level fast) while keeping everything on-chain with full custody. Built on Kraken's Ink L2, which is solid infrastructure. https://t.co/BypjM62Qiu",
+   "likeCount": 24,
+   "viewCount": 466
+  },
+  {
+   "id": "1995451076779065633",
+   "createdAt": "2025-12-01T11:13:05.000Z",
+   "author": {
+    "id": "3826385259",
+    "username": "0xemre",
+    "avatar": "https://pbs.twimg.com/profile_images/1563455030434230275/hR5ox9sX_normal.jpg"
+   },
+   "fullText": "Ink tarafında @tydrohq'nin APY oranları düşük olmasına rağmen likidite çekme başarısı gerçekten etkileyici.\n\n@inkonchain, DeFi tarafında daha fazla seçenek sunup aktiviteyi arttırabilirse potansiyeli çok yüksek.",
+   "likeCount": 3,
+   "viewCount": 389
+  },
+  {
+   "id": "1995454721897775268",
+   "createdAt": "2025-12-01T11:27:34.000Z",
+   "author": {
+    "id": "79288016",
+    "username": "evthin_online",
+    "avatar": "https://pbs.twimg.com/profile_images/1871960215278465024/vdqmG5U9_normal.jpg"
+   },
+   "fullText": "Are you scared of Leverage? Don't worry, with @rails_xyz you win either way! 🚄\n\nIf you win, you earn rewards\n\nIf you lose, you earn rewards\n\nWhat do you have to lose? NOTHING!\n\nRails is making it easy for everyone to win on @inkonchain !\n\nAre you willing to try? You can't lose! https://t.co/URj6LXEXb3",
+   "likeCount": 5,
+   "viewCount": 49
+  },
+  {
+   "id": "1995460338050027928",
+   "createdAt": "2025-12-01T11:49:53.000Z",
+   "author": {
+    "id": "1838552164534288384",
+    "username": "Dropnaut",
+    "avatar": "https://pbs.twimg.com/profile_images/2027420455892897792/kE4FEsEX_normal.jpg"
+   },
+   "fullText": "Good evening frens \n\nJust spent some time digging into @rails_xyz — super clean hybrid perps vision on @inkonchain, proper onchain custody, backed by heavyweights like Kraken &amp; Slow.  \n\nThe timeline is quiet today (classic calm-before-the-storm vibes in crypto), but everything https://t.co/03K7X87VBz",
+   "likeCount": 27,
+   "viewCount": 550
+  },
+  {
+   "id": "1995462441434488894",
+   "createdAt": "2025-12-01T11:58:14.000Z",
+   "author": {
+    "id": "3502151116",
+    "username": "dogacan",
+    "avatar": "https://pbs.twimg.com/profile_images/2134263889403551745/j4eXqdSM_normal.png"
+   },
+   "fullText": "Rails is targeting the biggest unresolved problem in the perps market because it removes the forced trade off between CEX level speed and onchain level security. You no longer need to sacrifice one to get the other.\n\n@rails_xyz keeps all user funds in a smart contract on Ink L2, https://t.co/TbJzHSpjjC",
+   "likeCount": 151,
+   "viewCount": 9434
+  },
+  {
+   "id": "1995464135732064767",
+   "createdAt": "2025-12-01T12:04:58.000Z",
+   "author": {
+    "id": "1478083217915842575",
+    "username": "MaiaDAOEco",
+    "avatar": "https://pbs.twimg.com/profile_images/1976300710716182528/KaQfhx_2_normal.jpg"
+   },
+   "fullText": "Let's recap what bigger part of November brought for the Maians ⤵️\n\n🌀 @inkonchain Ink Chain expansion https://t.co/qeevSIphtn\n🌀 @boopthecoin Anywhere in the Omnichain https://t.co/imHDCOG7aL\n🌀 @HyperliquidX's HyperEVM Chain expansion https://t.co/uaEW5jLdCG\n🌀 @arbitrum https://t.co/4sYKfK9ocW",
+   "likeCount": 10,
+   "viewCount": 601
+  },
+  {
+   "id": "1995468789304213724",
+   "createdAt": "2025-12-01T12:23:28.000Z",
+   "author": {
+    "id": "1347080235905212418",
+    "username": "idk_z3r0",
+    "avatar": "https://pbs.twimg.com/profile_images/2063086837716172800/6-K7xnc6_normal.jpg"
+   },
+   "fullText": "너도? 나도 @inkonchain CLOB Dex 하자\n\n대 펍덱의 시대. \n살아남을 친구들만 살아남을 것이다. \n\n하리? 이미 너무 잘된놈이다. \n우리 코린이들은 잘된 건 잘 안쳐보지 않나? \n엣지 라이터 등등 좋은 친구들 많다. \n\n하지만 Kraken inkchain 팀이 정성껏 키우고 있는 친구\nNado가 누적 거래량 800밀 https://t.co/wQCBBrngyx",
+   "likeCount": 4,
+   "viewCount": 300
+  },
+  {
+   "id": "1995470857305468956",
+   "createdAt": "2025-12-01T12:31:41.000Z",
+   "author": {
+    "id": "1869066990553575424",
+    "username": "yogeshdil160394",
+    "avatar": "https://pbs.twimg.com/profile_images/2042260448251453440/rN4IOS4L_normal.jpg"
+   },
+   "fullText": "$RAILS just dropped sub-1ms hybrid perps on Ink L2, backed by Kraken + $20M. 40% to community, top snappers eat 0.5%. Old DEXs are stuck in 2024, this is 2026. Board the train or get rekt. @rails_xyz https://t.co/w5cFiyfnu9",
+   "likeCount": 12,
+   "viewCount": 205
+  },
+  {
+   "id": "1995490755679555705",
+   "createdAt": "2025-12-01T13:50:45.000Z",
+   "author": {
+    "id": "1878464330448211968",
+    "username": "lightweb_3",
+    "avatar": "https://pbs.twimg.com/profile_images/2109294708895952896/W0kVRh2n_normal.jpg"
+   },
+   "fullText": "wondering if @rails_xyz drops token this month\n\nbeen live since June platform working fine now token rollout next\n\nbuilt on Krakens Ink L2 so its fast, you keep full custody\n\nfeels like this gonna be one of the smoother perp launches this year ngl https://t.co/21pJV6BbY1",
+   "likeCount": 15,
+   "viewCount": 150
+  },
+  {
+   "id": "1995496960577724757",
+   "createdAt": "2025-12-01T14:15:24.000Z",
+   "author": {
+    "id": "2900144985",
+    "username": "mastermojo83",
+    "avatar": "https://pbs.twimg.com/profile_images/1985327158034661376/q-lfFWu7_normal.png"
+   },
+   "fullText": "@CryptoClash_ink on @inkonchain  has been really enjoyable to play since its started\n\nALOT is coming down the pipeline, and I am VERY excited for it 🔥 \n\nReally worth checking out gents",
+   "likeCount": 2,
+   "viewCount": 177
+  },
+  {
+   "id": "1995522109162815609",
+   "createdAt": "2025-12-01T15:55:20.000Z",
+   "author": {
+    "id": "1915453304974213120",
+    "username": "CryptoClash_ink",
+    "avatar": "https://pbs.twimg.com/profile_images/1987951667656945664/scztDEEX_normal.jpg"
+   },
+   "fullText": "GM Clashers! ⚔️🔥\n\nSeason 2 is LIVE! \n\nCrypto Clash, the Trading Card game on Ink Chain, has reset the leaderboard. All to play for!\n\nSeason ends Dec 31\n\nPrizes:\n- 1st 🏆 3x Patrons + 40,000 $CLASH\n- 2nd 🏆 2x Patrons + 25,000 $CLASH\n- 3rd 🏆 1x Patron + 15,000 $CLASH\n- 4–10: https://t.co/ZuuzFKWklx",
+   "likeCount": 9,
+   "viewCount": 447
+  },
+  {
+   "id": "1995531256529076384",
+   "createdAt": "2025-12-01T16:31:41.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 7D\n\nWhat’s mooning right now?👇\n\n$CAT $PURPLE $KRAKEN $ANITA $KRAKMASK $ARCH $AK47 $SHROOMY $WORM $IKA $WATCH $RCN $WAGMI $PENK $PSD $POWER https://t.co/ajUUuYWqZW",
+   "likeCount": 9,
+   "viewCount": 100
+  },
+  {
+   "id": "1995541210656546976",
+   "createdAt": "2025-12-01T17:11:14.000Z",
+   "author": {
+    "id": "804653900666114048",
+    "username": "sparrowcaptain0",
+    "avatar": "https://pbs.twimg.com/profile_images/1995538986748510209/MB5Bhm1A_normal.jpg"
+   },
+   "fullText": "Gates are open on $INK bullish still early",
+   "likeCount": 2,
+   "viewCount": 89
+  },
+  {
+   "id": "1995572413124501714",
+   "createdAt": "2025-12-01T19:15:13.000Z",
+   "author": {
+    "id": "1873371144163655680",
+    "username": "CatOnInkChain",
+    "avatar": "https://pbs.twimg.com/profile_images/2019883306624385024/LlbvWLBV_normal.jpg"
+   },
+   "fullText": "Colorado got its first snow and I said, “Nope.” Off to Dubai, where the only thing falling is the heat. 😺🔥\n\nSee you soon, Team Purple @krakenfx @inkonchain, and Team Yellow @binance. https://t.co/jOMBrXDffv",
+   "likeCount": 3,
+   "viewCount": 773
+  },
+  {
+   "id": "1995577601168195675",
+   "createdAt": "2025-12-01T19:35:50.000Z",
+   "author": {
+    "id": "1436924739918958592",
+    "username": "layerswap",
+    "avatar": "https://pbs.twimg.com/profile_images/1635993072327639041/G_YIQ-G1_normal.jpg"
+   },
+   "fullText": ".@USDC transfers via CCTP V2 on @inkonchain – live on Layerswap!\n\nSwap up to 1,000,000 $USDC with fees so low it feels like a glitch (it’s not)\n\nCheck it out: https://t.co/vq2tAJCiOS https://t.co/exLcszoRDQ",
+   "likeCount": 14,
+   "viewCount": 2715
+  },
+  {
+   "id": "1995596224439750712",
+   "createdAt": "2025-12-01T20:49:50.000Z",
+   "author": {
+    "id": "1856904798001664000",
+    "username": "kappybruh",
+    "avatar": "https://pbs.twimg.com/profile_images/1856905807172177925/0hUM5BnM_normal.jpg"
+   },
+   "fullText": "A few days back I noticed a fresh campaign on cookie from @rails_xyz and that \n\nSo Rails is shaping up to be one of the biggest plays in crypto right now. A hybrid exchange that executes trades in under a millisecond like a CEX, builds onchain incubation through Inkonchain and https://t.co/Gj0O8TxSig",
+   "likeCount": 4,
+   "viewCount": 359
+  },
+  {
    "id": "1995597445498372392",
    "createdAt": "2025-12-01T20:54:42.000Z",
    "author": {
@@ -178731,6 +179559,18 @@
    "fullText": "New perps dexes overwiew:\n\n1. @nadoHQ \n\n- Daily volume: 290M\n- Fees: 3,5bps taker, 1bps maker\n- Airdrop maths :\n1515$ per 1M volume = 4,33x return on taker fees\n\nData for calculations:\n2B FDV, 4% $INK airdrop towards Nado, 6 months campaign, fixed amount of points distributed https://t.co/vOiBV0uJeW",
    "likeCount": 128,
    "viewCount": 14847
+  },
+  {
+   "id": "1995598179191120146",
+   "createdAt": "2025-12-01T20:57:36.000Z",
+   "author": {
+    "id": "1591849659772829697",
+    "username": "lAmiin00",
+    "avatar": "https://pbs.twimg.com/profile_images/1998794838804721664/Yo3zVmSd_normal.png"
+   },
+   "fullText": "Ink will be a success story\n\n@inkonchain @ANITAONINKCTO",
+   "likeCount": 5,
+   "viewCount": 36
   },
   {
    "id": "1995598314092593247",
@@ -178745,6 +179585,42 @@
    "viewCount": 152
   },
   {
+   "id": "1995603493533741434",
+   "createdAt": "2025-12-01T21:18:44.000Z",
+   "author": {
+    "id": "1206755619765657600",
+    "username": "cryptoalkash420",
+    "avatar": "https://pbs.twimg.com/profile_images/2133235425518977024/4VMz-FQp_normal.jpg"
+   },
+   "fullText": "I just said GM on @inkonchain🌅\n\nCome Tap to GM! 👋 https://t.co/cJVUhX5Ers https://t.co/RsMVRUG9p4",
+   "likeCount": 3,
+   "viewCount": 64
+  },
+  {
+   "id": "1995644205906231769",
+   "createdAt": "2025-12-02T00:00:30.000Z",
+   "author": {
+    "id": "1640367180226392064",
+    "username": "fs_dekao",
+    "avatar": "https://pbs.twimg.com/profile_images/1912330265256435712/Y1n9ZFyz_normal.jpg"
+   },
+   "fullText": "Rails is a hybrid perps exchange giving you CEX-speed execution with full onchain self-custody on Ink L2.\n\n🚀 Think of it as “trade like a pro on a CEX, settle like a degen on-chain”, one venue, no compromise.🔐​\n\nRails is built for serious perps traders: sub-ms matching engine, https://t.co/vxtEW2hX3l",
+   "likeCount": 87,
+   "viewCount": 274
+  },
+  {
+   "id": "1995658909458001957",
+   "createdAt": "2025-12-02T00:58:56.000Z",
+   "author": {
+    "id": "1882648937128947712",
+    "username": "OGfrant",
+    "avatar": "https://pbs.twimg.com/profile_images/1940618394169917440/IIuelkmO_normal.jpg"
+   },
+   "fullText": "The CEX speed vs DEX trust dilemma is dying. ⚰️\n\n@rails_xyz on @inkonchain gives you both:\n⚡️ sub-1ms execution (CEX feel)\n🛡️ self-custody (DEX security)\n\nAlpha side:\n• Backed by Kraken Ventures ($20M+)\n• 3M points campaign live for traders\n• Big chunk of supply aimed at the",
+   "likeCount": 70,
+   "viewCount": 611
+  },
+  {
    "id": "1995674949894504655",
    "createdAt": "2025-12-02T02:02:40.000Z",
    "author": {
@@ -178755,6 +179631,30 @@
    "fullText": "Gm\n\nJust playing with @nadoHQ dex, launch 10 days ago for 4x-5x return on fees by being very early.\n\nMonk's Strategy:\n\n- Max volume\n- pair trading \n- preserve capital + PnL\n- 4x-5x return ($1.5k-2k every 1m volume) on fees\n- focus on first 2-3 weeks \n\nDm for code(ultra limited) https://t.co/0cr4BfBWVY",
    "likeCount": 6,
    "viewCount": 485
+  },
+  {
+   "id": "1995712376717672754",
+   "createdAt": "2025-12-02T04:31:23.000Z",
+   "author": {
+    "id": "1639550816850702336",
+    "username": "Wuffydotcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1941341188101120000/NO7fPZDK_normal.jpg"
+   },
+   "fullText": "There is an ongoing event in Rails That you will get share of 3000000 points\n\nBut this is not our content\n\n\"Why was Rails built on Ink chain?\"\n\nTo answer that question, First we have learn about Ink chain.\n\nInk is a layer 2 blockchain that built top on the optimism stack. It is",
+   "likeCount": 9,
+   "viewCount": 113
+  },
+  {
+   "id": "1995715351938826662",
+   "createdAt": "2025-12-02T04:43:13.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 24H\n\nWhat do you like now? 👇\n\n$ANITA @ANITAONINKCTO\n$GHO @GHO\n$CAT @CatCallAgent\n$PURPLE @InkPurpleWave\n$AK47 @AndruKollor\n$Kraken @KrakenOnInk\n$KRAKMASK @KrakMask\n$Arch @Archivalonink\n$IKA @KaijinIka\n$BERT @BertOnInk\n$CHAD @InkSuperchad\n$PSD https://t.co/jnaeoeWnXR",
+   "likeCount": 10,
+   "viewCount": 70
   },
   {
    "id": "1995735674276770005",
@@ -178769,6 +179669,114 @@
    "viewCount": 603
   },
   {
+   "id": "1995736521841000471",
+   "createdAt": "2025-12-02T06:07:20.000Z",
+   "author": {
+    "id": "1783868748371521536",
+    "username": "Oxleeth",
+    "avatar": "https://pbs.twimg.com/profile_images/1953083431501303808/JOl2iBv__normal.jpg"
+   },
+   "fullText": "4 projects I’m watching closely for 2025 🚀\n\n1️⃣ @Astra__Nova  \nAI-powered Web3 entertainment ecosystem  \n$RVV token | #1 trending on CMC | 458K+ community  \n\n2️⃣ @rails_xyz  \nHybrid perps on Kraken’s Ink L2  \nOn-chain custody + insane speed  \nTrade now = points + future $RAILS https://t.co/JrMex6vo9b",
+   "likeCount": 54,
+   "viewCount": 1316
+  },
+  {
+   "id": "1995737604390818286",
+   "createdAt": "2025-12-02T06:11:38.000Z",
+   "author": {
+    "id": "1686753727644884992",
+    "username": "ShorolX",
+    "avatar": "https://pbs.twimg.com/profile_images/2100804217300713472/vDbpjlXh_normal.jpg"
+   },
+   "fullText": "There is currently a hype going on in the crypto world \nabout DEX, and @rails_xyz  is one of them.\nIt is a hybrid exchange that can execute trades in \nmilliseconds like CEX and offers onchain incubation \nfacilities with Inkonchain.\n\nRails recently raised $20 million in seed https://t.co/exkTEjdA0A",
+   "likeCount": 17,
+   "viewCount": 3113
+  },
+  {
+   "id": "1995738251114447116",
+   "createdAt": "2025-12-02T06:14:12.000Z",
+   "author": {
+    "id": "1756626454651998209",
+    "username": "rehan3735188",
+    "avatar": "https://pbs.twimg.com/profile_images/2010008112632344580/TeykvGQ5_normal.jpg"
+   },
+   "fullText": "$ink\n\nVery soon, @inkonchain  is going to surpass Solana in the crypto market and make its place in the top 4. https://t.co/bcZbEtO9Hp",
+   "likeCount": 3,
+   "viewCount": 168
+  },
+  {
+   "id": "1995746289984704927",
+   "createdAt": "2025-12-02T06:46:09.000Z",
+   "author": {
+    "id": "1327934776150433793",
+    "username": "anggaurmerahXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2030592658583015424/LSg_RohP_normal.jpg"
+   },
+   "fullText": "testing the algo\n\nrails just went hybrid mode on INK, hybrid hybrid hybrid, fast as flash safe as fort knox bro\n\nINK INK INK hybrid fast safe INK INK INK INK\n\nmet a sheep on the INK chain, sheep goes “where rails where rails”\ni said “ @rails_xyz living hybrid in INK, fast af safe https://t.co/BUhDDcAoKR",
+   "likeCount": 12,
+   "viewCount": 205
+  },
+  {
+   "id": "1995750105954291991",
+   "createdAt": "2025-12-02T07:01:19.000Z",
+   "author": {
+    "id": "2199160309",
+    "username": "0xskyruler",
+    "avatar": "https://pbs.twimg.com/profile_images/2130294974801645568/GBpFtwHR_normal.jpg"
+   },
+   "fullText": "\"hybrid perps dont work\" is the biggest myth in DeFi. @rails_xyz just proved why everyone got it wrong.\n\nhere's the real story behind why they chose Kraken's Ink L2 and why it changes everything for perpetuals:\n\nmost perps platforms force a choice. either you get CEX speed with https://t.co/L9CQ15xgyk",
+   "likeCount": 12,
+   "viewCount": 166
+  },
+  {
+   "id": "1995757454127497298",
+   "createdAt": "2025-12-02T07:30:31.000Z",
+   "author": {
+    "id": "1740483688344043520",
+    "username": "neko18666",
+    "avatar": "https://pbs.twimg.com/profile_images/2073894564235182080/WdPegT4l_normal.jpg"
+   },
+   "fullText": "饼干少年们 🍪 @cookiedotfun 下午好\n\n今天一起来嘴🗣️ $RAILS @rails_xyz \n\n🌟\n\n作为下一代混合交易平台\n$Rails @rails_xyz 非常有实力和亮点\n\n简单总结🏷️\n\n• CEX级极速执行，延迟控制在1毫秒内\n\n• 依托@inkonchain实现链上安全托管\n\n• 已完成2000万美元风险投资融资 https://t.co/SLnH2M4785",
+   "likeCount": 32,
+   "viewCount": 10433
+  },
+  {
+   "id": "1995765314035089596",
+   "createdAt": "2025-12-02T08:01:45.000Z",
+   "author": {
+    "id": "1466731450238214154",
+    "username": "BhagkiratSingh",
+    "avatar": "https://pbs.twimg.com/profile_images/1983893282292936704/uQFM6GEC_normal.jpg"
+   },
+   "fullText": "🚨 ATTENTION CRYPTO COMMUNITY: RAILS IS HERE TO DISRUPT THE SPACE 🚨  \n  \n🔥 Rails is not just another exchange—it’s a next-level hybrid platform built for speed, security, and community power.  \n  \n⚡ CEX-grade execution under 1ms\n🔐 On-chain custody via @inkonchain\n💸 $20M https://t.co/FKL0K0PFSV",
+   "likeCount": 5,
+   "viewCount": 52
+  },
+  {
+   "id": "1995770730034700778",
+   "createdAt": "2025-12-02T08:23:16.000Z",
+   "author": {
+    "id": "1676271252309254145",
+    "username": "BiaLos",
+    "avatar": "https://pbs.twimg.com/profile_images/2071026545586556928/fHyIMLXK_normal.jpg"
+   },
+   "fullText": "Happy Holidays BOIs.\n\nIt's time to celebrate what we have in front of us. \n\nEnjoy past memories, and to make new ones.\n\nWishing you all the best.\n\nBOIs are INKed.\n\nBuy BOI: https://t.co/kV6aGXoGBB\nOur Club: https://t.co/EhJupbouvD\nINK: @inkonchain\nSupport: @krakenfx https://t.co/rODY6NK77W",
+   "likeCount": 10,
+   "viewCount": 121
+  },
+  {
+   "id": "1995775598812073996",
+   "createdAt": "2025-12-02T08:42:37.000Z",
+   "author": {
+    "id": "1719884338219646976",
+    "username": "notKooki_",
+    "avatar": "https://pbs.twimg.com/profile_images/2016647335380484096/HdT9ackA_normal.jpg"
+   },
+   "fullText": "Rails didn’t just pick any L2 to build on they went with Kraken’s Ink Layer 2. And honestly, that choice says a lot about what they’re trying to build.\n\nChoosing a L2 is basically choosing a partner.\nBy going with @inkonchain, @rails_xyz is signaling two things: they’re aiming https://t.co/P6BJftZ8PC",
+   "likeCount": 5,
+   "viewCount": 54
+  },
+  {
    "id": "1995776672201933260",
    "createdAt": "2025-12-02T08:46:53.000Z",
    "author": {
@@ -178779,6 +179787,138 @@
    "fullText": "What if you could farm airdrops from @pacifica_fi @nadoHQ @Lighter_xyz and soon @extendedapp @variational_io @Polymarket right from the comfort of your porch, without lifting a single finger?\n\nThis is what $FARMTARDIO is.\n\nWe're an automated farming protocol that offers highly https://t.co/pB0iEWAg1o",
    "likeCount": 33,
    "viewCount": 8310
+  },
+  {
+   "id": "1995790832205480223",
+   "createdAt": "2025-12-02T09:43:09.000Z",
+   "author": {
+    "id": "1952763681848119297",
+    "username": "InkBunniesNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2017562853859815425/OmYpLZrN_normal.jpg"
+   },
+   "fullText": "gmINK 🐰\n\nWho's feeling positive about $INK?\n\nhttps://t.co/F6ysLtMNjy",
+   "likeCount": 34,
+   "viewCount": 1000
+  },
+  {
+   "id": "1995792179474956631",
+   "createdAt": "2025-12-02T09:48:30.000Z",
+   "author": {
+    "id": "1229375581889781762",
+    "username": "Justin_77_",
+    "avatar": "https://pbs.twimg.com/profile_images/1791520817031086081/9LQz-IPY_normal.jpg"
+   },
+   "fullText": "Only 1 post and my rank is showing \nthat's great 🥹 feeling good \n\n💠 do you know what is @rails_xyz ❓\n\nRails is your next-level hybrid exchange\n\n🔸 CEX-grade execution under 1ms.\n🔸 Onchain custody on @inkonchain.\n•🔸$20M raised through VCs &amp; backers\n\nyou can earn rails points https://t.co/FO4Fm3nVXY",
+   "likeCount": 9,
+   "viewCount": 183
+  },
+  {
+   "id": "1995795336577908923",
+   "createdAt": "2025-12-02T10:01:02.000Z",
+   "author": {
+    "id": "1680999662810202114",
+    "username": "king_tegg",
+    "avatar": "https://pbs.twimg.com/profile_images/2029981232021536768/WcYVo9tm_normal.jpg"
+   },
+   "fullText": "One of the biggest headaches in perps has always been the choice you’re forced to make\n\nDo you want CEX-like speed or onchain security?\n\nRails says, why not both?\n\nWith @rails_xyz , funds stay in a smart contract on Ink L2, meaning users hold control of their assets at all times https://t.co/8wcRyM1W5s",
+   "likeCount": 41,
+   "viewCount": 2395
+  },
+  {
+   "id": "1995803134304608466",
+   "createdAt": "2025-12-02T10:32:02.000Z",
+   "author": {
+    "id": "1575097446199435268",
+    "username": "silasdavid078",
+    "avatar": "https://pbs.twimg.com/profile_images/2129567934070534144/KOdbkKuE_normal.jpg"
+   },
+   "fullText": "As you all know that\n$Cpen launch first token though it was not that cooked to the less balance participants \n\nNow they've prepared to list their second token $INK hopefully this \nSecond might cook for it's community \nYou can join now👇\nhttps://t.co/dpgANOy2IC\nCode: Davidsilas https://t.co/sCMobKqJIh",
+   "likeCount": 24,
+   "viewCount": 1248
+  },
+  {
+   "id": "1995810224264093969",
+   "createdAt": "2025-12-02T11:00:12.000Z",
+   "author": {
+    "id": "1503246278087835648",
+    "username": "vanthanh097",
+    "avatar": "https://pbs.twimg.com/profile_images/1970470652990910464/Sd_RTqRx_normal.jpg"
+   },
+   "fullText": "Felt like points season was over, then @rails_xyz flipped my mindset. Hybrid perps with CEX snap and funds locked on Ink L2 is already nice, but the grind is where it clicks\n\n100M fixed supply, 40% to users. Points convert to $RAILS in Q1 2026. Weekly boards drop 300k points. https://t.co/WiTcFzoznX",
+   "likeCount": 1,
+   "viewCount": 49
+  },
+  {
+   "id": "1995816779000807825",
+   "createdAt": "2025-12-02T11:26:15.000Z",
+   "author": {
+    "id": "1645359920588668928",
+    "username": "0xGwoni",
+    "avatar": "https://pbs.twimg.com/profile_images/2071429761042362368/awmL7r7j_normal.jpg"
+   },
+   "fullText": "[@inkonchain , @tydrohq]\n파밍하고 있는 곳 중 한곳인 INK (Tydro) 에 대한 포스트입니다.\n\nTydro의 INK Campaign은\n총 13주간 진행 예정이며,\n현재 6주차에 접어들었습니다.\n\n10월16일 아래 포스트로 소개 드렸었는데,\nhttps://t.co/YrAJYwVyfN\n지금까지도 파밍하고 있는 곳 중 한곳입니다.\n위 https://t.co/fPSjV2b1tL",
+   "likeCount": 46,
+   "viewCount": 8020
+  },
+  {
+   "id": "1995824926520213685",
+   "createdAt": "2025-12-02T11:58:37.000Z",
+   "author": {
+    "id": "1781135785884045312",
+    "username": "pradanaenggar47",
+    "avatar": "https://pbs.twimg.com/profile_images/2121288933929779200/efOSh8-H_normal.jpg"
+   },
+   "fullText": "Rails is one of the few crypto projects solving a real problem: Trust.\n\nMost exchanges ask you to believe them.\n@rails_xyz  lets you verify everything balances, custody, data all on-chain.\n\nAdd EVM compatibility + Kraken Ink L2 speed…\nand suddenly you’re looking at https://t.co/6ptc0RNhX4",
+   "likeCount": 31,
+   "viewCount": 297
+  },
+  {
+   "id": "1995825615191056801",
+   "createdAt": "2025-12-02T12:01:21.000Z",
+   "author": {
+    "id": "1585135056946855936",
+    "username": "cryptoDimka070X",
+    "avatar": "https://pbs.twimg.com/profile_images/1972437085668691969/XgIkeQoL_normal.jpg"
+   },
+   "fullText": "Rails pulled around 20 million on the idea that hybrid perps on Ink L2 can become normal for derivatives. The team not playing in a small sandbox this is a bet on a setup where speed moves offchain and real control of money sits in smart contracts.\n\nThe open question is how this https://t.co/DENJkYTpYr",
+   "likeCount": 14,
+   "viewCount": 193
+  },
+  {
+   "id": "1995826575208825215",
+   "createdAt": "2025-12-02T12:05:10.000Z",
+   "author": {
+    "id": "1739233849370873856",
+    "username": "MR_Itachi185",
+    "avatar": "https://pbs.twimg.com/profile_images/1991470562712121346/AsSzoDH4_normal.jpg"
+   },
+   "fullText": "What is @rails_xyz  and why Traders Talking About this $Rails is building One Of The best hybrid Perp Exchange With CEX Levels Speed And \nOn chain Custody in @inkonchain \n\nWhy Everyone Talk about this Project \nLet me gives you small Details \n\n1. Hybrid Exchange Model\n\nRails https://t.co/5gEnI9clGe",
+   "likeCount": 3,
+   "viewCount": 77
+  },
+  {
+   "id": "1995836477096493469",
+   "createdAt": "2025-12-02T12:44:31.000Z",
+   "author": {
+    "id": "1562013955949985792",
+    "username": "jethlal8",
+    "avatar": "https://pbs.twimg.com/profile_images/1995837404553641984/mk7VYb3f_normal.jpg"
+   },
+   "fullText": "Everyone talking about @rails_xyz 👀 and for good reason.\n\n$RAILS is building one of the most powerful hybrid perp exchanges in crypto:\n✅ CEX-level speed (1ms) + on-chain self-custody on @inkonchain\nTrade fast while your funds stay safe in smart contracts.",
+   "likeCount": 3,
+   "viewCount": 45
+  },
+  {
+   "id": "1995847498045550671",
+   "createdAt": "2025-12-02T13:28:19.000Z",
+   "author": {
+    "id": "1953111861257486344",
+    "username": "souravxfr",
+    "avatar": "https://pbs.twimg.com/profile_images/2084368303297040384/vLhlRIvX_normal.jpg"
+   },
+   "fullText": "Most perp platforms force you to choose CEX speed with custody risk OR DeFi safety with 5 second delays and front running. Rails @rails_xyz\n ends the trade off. Sub millisecond execution from a centralized matching engine + 100% onchain custody on Ink L2. Your funds never leave https://t.co/oRbJE0evGy",
+   "likeCount": 5,
+   "viewCount": 67
   },
   {
    "id": "1995849301491417488",
@@ -178805,6 +179945,42 @@
    "viewCount": 1237
   },
   {
+   "id": "1995855473778831467",
+   "createdAt": "2025-12-02T14:00:00.000Z",
+   "author": {
+    "id": "1549105840631709705",
+    "username": "HermesOmnichain",
+    "avatar": "https://pbs.twimg.com/profile_images/1976301829131587584/CjubBRg3_normal.jpg"
+   },
+   "fullText": "Opt in various @inkonchain OFTs from over dozen chains.\n\nOne swap+bridge smooth flow.\n\nNo juggling chains.\n\n🎥⤵️ https://t.co/OBnoQ7wkzF",
+   "likeCount": 48,
+   "viewCount": 4151
+  },
+  {
+   "id": "1995856001275494727",
+   "createdAt": "2025-12-02T14:02:06.000Z",
+   "author": {
+    "id": "1707302676202229760",
+    "username": "KelpDAO",
+    "avatar": "https://pbs.twimg.com/profile_images/2026633020942499840/7aPfbguV_normal.jpg"
+   },
+   "fullText": "Supply caps on the wrsETH @tydrohq market on @inkonchain have maxed out!\n\nCaps increasing soon.\n\n⚓ https://t.co/2d4WDK6aEw https://t.co/L8xmEYsBsn",
+   "likeCount": 31,
+   "viewCount": 14199
+  },
+  {
+   "id": "1995863273254654331",
+   "createdAt": "2025-12-02T14:31:00.000Z",
+   "author": {
+    "id": "1985726277710725126",
+    "username": "thedropfarmer",
+    "avatar": "https://pbs.twimg.com/profile_images/1992268984708894720/rWZwRbLK_normal.jpg"
+   },
+   "fullText": "2026 isn't far!\n\nand $INK is the next airdrop you should be watching.\n\nbtw, farming this Kraken's new token has already started on @tydrohq (an powered lending market run by the @inkonchain).\n\nHere's how to get in 👇\n\nHow INK points work:\nYou earn points daily based on:\n- how https://t.co/GARxU0YqYt",
+   "likeCount": 5,
+   "viewCount": 436
+  },
+  {
    "id": "1995874088552988687",
    "createdAt": "2025-12-02T15:13:58.000Z",
    "author": {
@@ -178825,8 +180001,8 @@
     "avatar": "https://pbs.twimg.com/profile_images/1988994397526986752/DyNumut6_normal.jpg"
    },
    "fullText": "What is @nadoHQ and why are people suddenly trading on it?\n\nI’ll keep the thesis simple, @nadoHQ is INK’s (@inkonchain) flagship perp dex, INK is Kraken’s (600M revenue q3) chain, nado points will convert to INK at tge\n\nBinance - &gt; BNB - &gt; 120B\nCoinbase - &gt; COIN - &gt; 60B\nKraken  - https://t.co/uqcfibepHx",
-   "likeCount": 39,
-   "viewCount": 6642
+   "likeCount": 40,
+   "viewCount": 6648
   },
   {
    "id": "1995879803246039236",
@@ -178877,6 +180053,90 @@
    "viewCount": 1710
   },
   {
+   "id": "1995894452049859030",
+   "createdAt": "2025-12-02T16:34:53.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Biggest projects on INK chain\n\nWhich gem are you picking today?👇\n\n$CAT @CatCallAgent\n$ANITA @ANITAONINKCTO\n$PURPLE @InkPurpleWave\n$KRAKEN @KrakenOnInk\n$KRAKMASK @KrakMask\n$ARCH @Archivalonink\n$AK47 @AndruKollor\n$SHROOMY @ShroomyProject\n$IKA @KaijinIka https://t.co/RQ0iH7uiqj",
+   "likeCount": 8,
+   "viewCount": 85
+  },
+  {
+   "id": "1995897950103634322",
+   "createdAt": "2025-12-02T16:48:47.000Z",
+   "author": {
+    "id": "1511770076738990082",
+    "username": "VelodromeFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1691796621825015808/Fg8OvCnf_normal.jpg"
+   },
+   "fullText": "Velodrome Slipstream LP Rewards - Ink\n\n• $USDT0 - $WETH: ~490%\n• $kBTC - $USDG: ~435%\n• $WETH - $kBTC: ~212%\n\nDeposit on @inkonchain and starting earning today 🚴 https://t.co/uomnA0NXuq",
+   "likeCount": 39,
+   "viewCount": 3761
+  },
+  {
+   "id": "1995903663391527026",
+   "createdAt": "2025-12-02T17:11:30.000Z",
+   "author": {
+    "id": "1934960487554273280",
+    "username": "matchametaxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2074308554337714176/cCUfyBxr_normal.jpg"
+   },
+   "fullText": "Moving tokens on, to, or from @inkonchain? Stay close. Devs working on new chain support ⛓️",
+   "likeCount": 6,
+   "viewCount": 361
+  },
+  {
+   "id": "1995913603744935998",
+   "createdAt": "2025-12-02T17:51:00.000Z",
+   "author": {
+    "id": "54877875",
+    "username": "TokenDru1d",
+    "avatar": "https://pbs.twimg.com/profile_images/1988230610226188288/W01lXzhG_normal.jpg"
+   },
+   "fullText": "I just said GM on @inkonchain! 🌅\n\n@annareddhead  There is your way tap to GM! 👋\n\nhttps://t.co/6XQexCyCO1",
+   "likeCount": 3,
+   "viewCount": 48
+  },
+  {
+   "id": "1995915805939343446",
+   "createdAt": "2025-12-02T17:59:45.000Z",
+   "author": {
+    "id": "862328141561319424",
+    "username": "sdsonjoy30",
+    "avatar": "https://pbs.twimg.com/profile_images/2044507294659186688/gUXgn22W_normal.jpg"
+   },
+   "fullText": "December $INK @inkonchain @krakenfx @arjunsethi 👇👇👇 https://t.co/08yNwBJsy3",
+   "likeCount": 14,
+   "viewCount": 262
+  },
+  {
+   "id": "1995938376919531633",
+   "createdAt": "2025-12-02T19:29:26.000Z",
+   "author": {
+    "id": "1311575531167518720",
+    "username": "ITzINSANE_NFTs",
+    "avatar": "https://pbs.twimg.com/profile_images/2078008394078879744/X__3-hyh_normal.jpg"
+   },
+   "fullText": "Imagine trying to catch a market move that lasts just seconds… but your platform can’t keep up. That frustration ends with @Rails_xyz\n\nThey’ve built a system where your funds stay completely under your control on Ink L2 while trades execute in milliseconds fast enough to ride https://t.co/iVL85Olc9c",
+   "likeCount": 90,
+   "viewCount": 9325
+  },
+  {
+   "id": "1995939518894260731",
+   "createdAt": "2025-12-02T19:33:58.000Z",
+   "author": {
+    "id": "1204315977720221696",
+    "username": "tokenterminal",
+    "avatar": "https://pbs.twimg.com/profile_images/1594678659222306817/SMum_RcQ_normal.jpg"
+   },
+   "fullText": "The outstanding supply of @global_dollar Network's USDG stablecoin surpasses $1 billion, up ~30x since the start of the year.\n\nUSDG is currently deployed on @solana, @ethereum, @inkonchain, and @XLayerOfficial &amp; will expand to new permissionless L1 &amp; L2 blockchains over time. https://t.co/i6KaeNmcP6",
+   "likeCount": 13,
+   "viewCount": 3152
+  },
+  {
    "id": "1995939646765961279",
    "createdAt": "2025-12-02T19:34:29.000Z",
    "author": {
@@ -178887,6 +180147,30 @@
    "fullText": "Introducing the @nadoHQ Affiliate Program powered by @fuul_xyz infra ⚡\n\nNado designed an affiliate program to control access to their private beta, using invite codes to onboard traders selectively through trusted referrers\n\nSee how it works 👇",
    "likeCount": 8,
    "viewCount": 869
+  },
+  {
+   "id": "1995947891152863281",
+   "createdAt": "2025-12-02T20:07:14.000Z",
+   "author": {
+    "id": "1934960487554273280",
+    "username": "matchametaxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2074308554337714176/cCUfyBxr_normal.jpg"
+   },
+   "fullText": "henlo @inkonchain which pengu should I wear for the new chain launch on @matchametaxyz? https://t.co/ToVvhjyqUX",
+   "likeCount": 5,
+   "viewCount": 228
+  },
+  {
+   "id": "1995955483006697679",
+   "createdAt": "2025-12-02T20:37:24.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "Fact check: Rekt Ink is the first NFT project on @Inkonchain and is therefore the first 'OG' https://t.co/4GIm2Hmezl",
+   "likeCount": 8,
+   "viewCount": 775
   },
   {
    "id": "1995956068128841778",
@@ -178901,6 +180185,30 @@
    "viewCount": 1169
   },
   {
+   "id": "1995961529833791793",
+   "createdAt": "2025-12-02T21:01:26.000Z",
+   "author": {
+    "id": "1325431674",
+    "username": "Picolas_Caged",
+    "avatar": "https://pbs.twimg.com/profile_images/1714161791784058880/35k0e4CC_normal.jpg"
+   },
+   "fullText": "If you want to use the old school methodology of farming airdrops such as:\n\nTVL\nTXN COUNT\nBRIDGING\n\nI think the best, wildcard kinda 'f*ck it i'll try it and see what happens but truly expect nothing' would be:\n\n$INK\nSoneium \nAnd maybe like Relay but idk.\n\nProbably just INK +",
+   "likeCount": 41,
+   "viewCount": 1913
+  },
+  {
+   "id": "1995962122002665823",
+   "createdAt": "2025-12-02T21:03:47.000Z",
+   "author": {
+    "id": "1113120697176301568",
+    "username": "Ponzinomix",
+    "avatar": "https://pbs.twimg.com/profile_images/1938525285936205824/83mKjL-V_normal.jpg"
+   },
+   "fullText": "I would be farming $INK.\n\nNo doubt in my mind that Kraken will funnel these tokenized stocks onto their own L2. $INK is perfectly poised to benefit from RWA's with utility. \n\nImagine being able to borrow against your Tesla or Nvidia stock on Tydro.\n\nBullish $INK",
+   "likeCount": 1,
+   "viewCount": 365
+  },
+  {
    "id": "1995978460997828655",
    "createdAt": "2025-12-02T22:08:43.000Z",
    "author": {
@@ -178911,6 +180219,54 @@
    "fullText": "I traded over 8 million volumes on @nadoHQ myself, and my friends and those who managed to get my code made another 3 million volumes this week. Just think, this is just closed alpha, what’s next? In just two weeks, the platform has already reached over 1.5 billion volumes… 🚀 https://t.co/tWPtyS98Hx",
    "likeCount": 3,
    "viewCount": 189
+  },
+  {
+   "id": "1996043601776877573",
+   "createdAt": "2025-12-03T02:27:34.000Z",
+   "author": {
+    "id": "1586585904076189696",
+    "username": "Cryptoiti",
+    "avatar": "https://pbs.twimg.com/profile_images/2122905820895879168/R1eeQX8r_normal.jpg"
+   },
+   "fullText": "Good morning, \n\nMarkets dipping, \n\nBut I'm all in on @rails_xyz pushing to claim a leaderboard spot with non stop effort.\n\nRails crushes speed + safety. \n\nControl you asset's, centralized matching, \n\nBinance fast on Kraken's Ink L2, funds safe on-chain.\n\nWhy Rails for you? https://t.co/s7jFmLFToD",
+   "likeCount": 5,
+   "viewCount": 81
+  },
+  {
+   "id": "1996048462736228695",
+   "createdAt": "2025-12-03T02:46:52.000Z",
+   "author": {
+    "id": "1697843649608880128",
+    "username": "nawyahtar01",
+    "avatar": "https://pbs.twimg.com/profile_images/1974742560041304064/pqnYfIRQ_normal.jpg"
+   },
+   "fullText": "🧐It’s coming or next year? Who knows 🫢\nBullish on ink anyway 🫟 @inkonchain",
+   "likeCount": 12,
+   "viewCount": 138
+  },
+  {
+   "id": "1996068136496599129",
+   "createdAt": "2025-12-03T04:05:03.000Z",
+   "author": {
+    "id": "1964982527829123073",
+    "username": "INK_HubHB",
+    "avatar": "https://pbs.twimg.com/profile_images/1964984922223046657/rUBWFEnV_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 24H\n\nWhat do you like right now?👇\n\n$ANITA @ANITAONINKCTO\n$CAT @CatCallAgent\n$GHO @GHO\n$PURPLE @InkPurpleWave\n$IKA @KaijinIka\n$AK47 @AndruKollor\n$Kraken @KrakenOnInk\n$KRAKMASK @KrakMask\n$Arch @Archivalonink\n$BERT @BertOnInk https://t.co/Tqxt5UBVdq",
+   "likeCount": 6,
+   "viewCount": 90
+  },
+  {
+   "id": "1996069688367890457",
+   "createdAt": "2025-12-03T04:11:13.000Z",
+   "author": {
+    "id": "1585135056946855936",
+    "username": "cryptoDimka070X",
+    "avatar": "https://pbs.twimg.com/profile_images/1972437085668691969/XgIkeQoL_normal.jpg"
+   },
+   "fullText": "infrastructure for hybrid perps ready but positioning matters.\n\nRails raised 20M from Slow Ventures and Kraken building on Ink L2. architecture separates custody from matching which lets institutions get speed without giving up control. zero-knowledge proofs built in for privacy https://t.co/zSf2GcaGfH",
+   "likeCount": 6,
+   "viewCount": 204
   },
   {
    "id": "1996073266390368758",
@@ -178961,6 +180317,54 @@
    "viewCount": 64
   },
   {
+   "id": "1996135467373478255",
+   "createdAt": "2025-12-03T08:32:36.000Z",
+   "author": {
+    "id": "1595056299695300614",
+    "username": "coinlover21",
+    "avatar": "https://pbs.twimg.com/profile_images/2039332704001589248/56XZK-Vx_normal.jpg"
+   },
+   "fullText": "As @base and @inkonchain  TGE arc\nDeploye Smart Contract on $INK AND $BASE \nTo make eligbale for drop Join Below \n\nJoin me on OnChainGM and start your daily Web3 ritual! https://t.co/rsocQcn8U4 \n\n#Crypto #Smart #Base #Ink #AirdropCrypto #GM",
+   "likeCount": 1,
+   "viewCount": 81
+  },
+  {
+   "id": "1996141618622013698",
+   "createdAt": "2025-12-03T08:57:03.000Z",
+   "author": {
+    "id": "3502151116",
+    "username": "dogacan",
+    "avatar": "https://pbs.twimg.com/profile_images/2134263889403551745/j4eXqdSM_normal.png"
+   },
+   "fullText": "Anyone here actually trading on @rails_xyz yet?\nMan this thing is stupid clean.\n\nYou’re getting straight-up Binance fill times (0.4-0.8 ms, sometimes dipping under 1 ms) but your money never touches their wallets, not even for a second. Deposit goes straight to the Ink L2 https://t.co/5KiRrqCByX",
+   "likeCount": 247,
+   "viewCount": 15966
+  },
+  {
+   "id": "1996159963623035160",
+   "createdAt": "2025-12-03T10:09:56.000Z",
+   "author": {
+    "id": "1379765466919546884",
+    "username": "hero_phatan",
+    "avatar": "https://pbs.twimg.com/profile_images/2085553233028902912/rTWAfRWJ_normal.jpg"
+   },
+   "fullText": "Early alpha!!\n\nThe first-ever OG PFP NFT Collection is coming to @inkonchain \n\nOnly 500 people will enter the @Nekoverseonink \n\nDon't miss out! Fill out the form 👇\n\n https://t.co/Zn0fsbcfVq\n\nFollowed by @inkonchain https://t.co/0LRY8XEQY3",
+   "likeCount": 24,
+   "viewCount": 444
+  },
+  {
+   "id": "1996165618240831878",
+   "createdAt": "2025-12-03T10:32:25.000Z",
+   "author": {
+    "id": "413828220",
+    "username": "ZNSConnect",
+    "avatar": "https://pbs.twimg.com/profile_images/2126992620853379072/tynnF1Wy_normal.jpg"
+   },
+   "fullText": "🧵 ZNS Ecosystem Partners — The Identity Layer of Web3\n\n1️⃣ @ZNSConnect identity across Web3.\n\nHundreds of thousands of domains.\nMillions of interactions.\nDozens of ecosystem partners — including\n@inkonchain  @unichain  @soneium  @zen_chain  @arc  @BitgetWallet  @botanix  + more https://t.co/YCrYhDNoti",
+   "likeCount": 24,
+   "viewCount": 1264
+  },
+  {
    "id": "1996166500672237847",
    "createdAt": "2025-12-03T10:35:55.000Z",
    "author": {
@@ -178985,6 +180389,66 @@
    "viewCount": 5940
   },
   {
+   "id": "1996189593054707886",
+   "createdAt": "2025-12-03T12:07:41.000Z",
+   "author": {
+    "id": "1586585904076189696",
+    "username": "Cryptoiti",
+    "avatar": "https://pbs.twimg.com/profile_images/2122905820895879168/R1eeQX8r_normal.jpg"
+   },
+   "fullText": "Good afternoon\n\nMost people wake up to slow fills and painful gasless.\n\nI start my day with sub millisecond execution and on-chain custody on @rails_xyz.\n\nRails on Kraken’s Ink L2 gives CEX speed\n\nDeFi self custody and soon a single Rails ID card for your whole on-chain footprint https://t.co/2sNN1Mf9gM",
+   "likeCount": 2,
+   "viewCount": 54
+  },
+  {
+   "id": "1996198276551348426",
+   "createdAt": "2025-12-03T12:42:11.000Z",
+   "author": {
+    "id": "1740036861366812672",
+    "username": "Valva_nft1",
+    "avatar": "https://pbs.twimg.com/profile_images/1985682431769276416/iE9MWLj2_normal.jpg"
+   },
+   "fullText": "Imagine spotting a move that lasts only a few seconds.\nbut your platform freezes or lags\n\nThat pain disappears with @Rails_xyz.\n Rails is built so your funds stay fully in your control on Ink L2, while trades fire off in milliseconds fast enough to catch even the quickest market https://t.co/pE7IQ2JaOj",
+   "likeCount": 70,
+   "viewCount": 284
+  },
+  {
+   "id": "1996199855581016242",
+   "createdAt": "2025-12-03T12:48:27.000Z",
+   "author": {
+    "id": "1942993468046921728",
+    "username": "Shellies_NFTs",
+    "avatar": "https://pbs.twimg.com/profile_images/1948768160733175808/aNFNH1IH_normal.jpg"
+   },
+   "fullText": "🚀 New Raffle Added!\n\nWe just added @InkPurpleWave  Memecoin to our Shellies raffle platform! 💜\n\n🎁 Prize: 200,000 $PURPLE\n\n🆓 Entry: FREE — you only pay the @inkonchain  network fee\n\n🎟️ Entry: Requires at least 1 point\n\nIf you're not a Shellies holder, you can:\n\n✅ Claim 1 https://t.co/tLdTFyejdQ",
+   "likeCount": 25,
+   "viewCount": 1826
+  },
+  {
+   "id": "1996206590974972344",
+   "createdAt": "2025-12-03T13:15:13.000Z",
+   "author": {
+    "id": "1435206520195616768",
+    "username": "skysmilectx",
+    "avatar": "https://pbs.twimg.com/profile_images/2122518411905560576/gM5mhsOF_normal.jpg"
+   },
+   "fullText": "Rails：链上永续交易的极速铁轨\n\n在加密交易的世界里，速度与安全往往如鱼与熊掌，不可兼得。但 @rails_xyz 如同一列高速列车，巧妙地将两者融为一体。作为一家构建在@inkonchain https://t.co/k7i0VACL3N",
+   "likeCount": 28,
+   "viewCount": 2664
+  },
+  {
+   "id": "1996207383723581552",
+   "createdAt": "2025-12-03T13:18:22.000Z",
+   "author": {
+    "id": "1756679089975328768",
+    "username": "Cryptotoi",
+    "avatar": "https://pbs.twimg.com/profile_images/1996909523424993280/xPLtc6BG_normal.jpg"
+   },
+   "fullText": "℔                             ~Day 54~\n\nI still strongly believe $INK is coming next year. All signs point to next year.\n\nAnd the things going on in the chain, launching now might be a bit early.\n\nBut the fact is anything can happen. https://t.co/R5PZoEGY4E",
+   "likeCount": 9,
+   "viewCount": 1503
+  },
+  {
    "id": "1996213045086081224",
    "createdAt": "2025-12-03T13:40:52.000Z",
    "author": {
@@ -178995,6 +180459,30 @@
    "fullText": "⭐️Conversation with the @nadoHQ  team \n\nSince Kraken is building Ink as a DeFi-specialized L2, it seems they’re really putting weight behind @nadoHQ .\n\nBullish on NADO WITH @inkonchain \n\n1️⃣ In the previous general chat, it was mentioned that there won’t be a $NADO token, and that https://t.co/Z7r5c4Itd7",
    "likeCount": 3,
    "viewCount": 742
+  },
+  {
+   "id": "1996219293264970058",
+   "createdAt": "2025-12-03T14:05:42.000Z",
+   "author": {
+    "id": "1684138099775766529",
+    "username": "sweep_haus",
+    "avatar": "https://pbs.twimg.com/profile_images/1904465717136629760/NSC9W1yQ_normal.jpg"
+   },
+   "fullText": "Ink Pass is now live for public minting on the @inkonchain Network!\n\n➡️ Link : https://t.co/NkkpgVvC1t\n\nThe Ink Pass is a special NFT created by Sweep on the Ink Network, designed to bring long-term value to its holders across the Ink ecosystem. Here’s a quick overview of the https://t.co/rHBJSo4zVH",
+   "likeCount": 619,
+   "viewCount": 49706
+  },
+  {
+   "id": "1996224402514497559",
+   "createdAt": "2025-12-03T14:26:00.000Z",
+   "author": {
+    "id": "1934960487554273280",
+    "username": "matchametaxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2074308554337714176/cCUfyBxr_normal.jpg"
+   },
+   "fullText": "Final touches for @inkonchain going live in a few hours https://t.co/kCDCCO4RJg",
+   "likeCount": 4,
+   "viewCount": 217
   },
   {
    "id": "1996226121030041977",
@@ -179021,6 +180509,42 @@
    "viewCount": 446
   },
   {
+   "id": "1996230064053359078",
+   "createdAt": "2025-12-03T14:48:30.000Z",
+   "author": {
+    "id": "1589481346405371904",
+    "username": "CongHtc",
+    "avatar": "https://pbs.twimg.com/profile_images/2078064758826336256/cyPUFtGC_normal.jpg"
+   },
+   "fullText": "Ồi mọi người ơi, đúng là trời thương Nhi thật sự luôn á!  \n\nHôm nay đang ngồi buồn thiu vì EdgeX nó       lỏ thì đụng ngay @rails_xyz luôn!  \n\nMà trùng hợp hơn nữa là nó cũng là DEX Perp, lại còn build trên @inkonchain cái chain mà Kraken nó đẻ ra, Nhi theo cũng lâu https://t.co/RvRgAStc4r",
+   "likeCount": 18,
+   "viewCount": 373
+  },
+  {
+   "id": "1996232263919378882",
+   "createdAt": "2025-12-03T14:57:14.000Z",
+   "author": {
+    "id": "1636391104689094656",
+    "username": "growthepie_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/1733218142044758018/58vzNXwy_normal.jpg"
+   },
+   "fullText": "🥧 @inkonchain now has a stablecoin supply of over $150 million\n\nSearch: \"Ink\" on growthepie https://t.co/YufMppfZZY",
+   "likeCount": 54,
+   "viewCount": 5004
+  },
+  {
+   "id": "1996235075202256947",
+   "createdAt": "2025-12-03T15:08:24.000Z",
+   "author": {
+    "id": "862328141561319424",
+    "username": "sdsonjoy30",
+    "avatar": "https://pbs.twimg.com/profile_images/2044507294659186688/gUXgn22W_normal.jpg"
+   },
+   "fullText": "wen $INK? \n@inkonchain https://t.co/UBgJwMRCbg",
+   "likeCount": 12,
+   "viewCount": 217
+  },
+  {
    "id": "1996238597733675402",
    "createdAt": "2025-12-03T15:22:24.000Z",
    "author": {
@@ -179045,6 +180569,42 @@
    "viewCount": 2038
   },
   {
+   "id": "1996251089482526843",
+   "createdAt": "2025-12-03T16:12:02.000Z",
+   "author": {
+    "id": "804653900666114048",
+    "username": "sparrowcaptain0",
+    "avatar": "https://pbs.twimg.com/profile_images/1995538986748510209/MB5Bhm1A_normal.jpg"
+   },
+   "fullText": "$INK top 3 by monthly growth !!!\nwell it should tell u something where it's headed.",
+   "likeCount": 2,
+   "viewCount": 113
+  },
+  {
+   "id": "1996256599456002500",
+   "createdAt": "2025-12-03T16:33:56.000Z",
+   "author": {
+    "id": "862328141561319424",
+    "username": "sdsonjoy30",
+    "avatar": "https://pbs.twimg.com/profile_images/2044507294659186688/gUXgn22W_normal.jpg"
+   },
+   "fullText": "$INK TGE December 2025 ?? \n- Your Prediction ??\n @inkonchain https://t.co/aZjJFldRPd",
+   "likeCount": 13,
+   "viewCount": 1009
+  },
+  {
+   "id": "1996261663717085195",
+   "createdAt": "2025-12-03T16:54:04.000Z",
+   "author": {
+    "id": "1419663586725613571",
+    "username": "Ed12534479",
+    "avatar": "https://pbs.twimg.com/profile_images/2036030488947671040/kee_0ZXz_normal.jpg"
+   },
+   "fullText": "Ive been following the signals  and @rails_xyz might just be the real answer to one of Web3 oldest problems: “fast trading or real custody”.\n\nThey raised $14 M (backed by Kraken, Slow Ventures &amp; more), built on Kraken Ink L2  and launched a hybrid perps exchange with: https://t.co/K06JT0GFBM",
+   "likeCount": 23,
+   "viewCount": 177
+  },
+  {
    "id": "1996265605284893002",
    "createdAt": "2025-12-03T17:09:43.000Z",
    "author": {
@@ -179057,6 +180617,18 @@
    "viewCount": 143
   },
   {
+   "id": "1996278911194566951",
+   "createdAt": "2025-12-03T18:02:36.000Z",
+   "author": {
+    "id": "1934960487554273280",
+    "username": "matchametaxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2074308554337714176/cCUfyBxr_normal.jpg"
+   },
+   "fullText": "🆕⛓️ @inkonchain is now live on @matchametaxyz https://t.co/WMOPzPm5HX",
+   "likeCount": 14,
+   "viewCount": 677
+  },
+  {
    "id": "1996279634304852465",
    "createdAt": "2025-12-03T18:05:28.000Z",
    "author": {
@@ -179067,6 +180639,78 @@
    "fullText": "what’s the alpha on @nadoHQ ?\n\nWho can give me an invite please?",
    "likeCount": 2,
    "viewCount": 176
+  },
+  {
+   "id": "1996294615389896741",
+   "createdAt": "2025-12-03T19:05:00.000Z",
+   "author": {
+    "id": "1665447673132990465",
+    "username": "elsandro",
+    "avatar": "https://pbs.twimg.com/profile_images/2102226611886010368/VQxSEWd2_normal.jpg"
+   },
+   "fullText": "Why choose between CEX speed and DeFi control? \n \n@rails_xyz does both: hybrid perps on Ink L2, tokenized $RAILS dropping Q1 '26 for governance &amp; fees.  \n\nCommunity farming rewards, leaderboard vibes live.  \nInstitutional edge for retail traders. https://t.co/GFkjeGolHW",
+   "likeCount": 31,
+   "viewCount": 368
+  },
+  {
+   "id": "1996303592769077673",
+   "createdAt": "2025-12-03T19:40:40.000Z",
+   "author": {
+    "id": "804653900666114048",
+    "username": "sparrowcaptain0",
+    "avatar": "https://pbs.twimg.com/profile_images/1995538986748510209/MB5Bhm1A_normal.jpg"
+   },
+   "fullText": "maybe im a small account and no one see what i post, doesn't mean im gonna stop bull posting $INK 🙂\nthis is just the beginning !!!",
+   "likeCount": 8,
+   "viewCount": 285
+  },
+  {
+   "id": "1996308776300015799",
+   "createdAt": "2025-12-03T20:01:16.000Z",
+   "author": {
+    "id": "1500794935859159041",
+    "username": "BlessingObasiu1",
+    "avatar": "https://pbs.twimg.com/profile_images/2012398871750524928/sEv-SLEb_normal.jpg"
+   },
+   "fullText": "GN CT \n\nTrading often forces a choice: centralized exchanges for speed or DeFi for control. @rails_xyz bridges that gap. Its hybrid perpetuals on Ink L2 combine near-instant execution with decentralized custody, letting you keep control of your assets.\n\nThe upcoming $RAILS token https://t.co/xQY2oNHys6",
+   "likeCount": 6,
+   "viewCount": 2189
+  },
+  {
+   "id": "1996309476908142811",
+   "createdAt": "2025-12-03T20:04:03.000Z",
+   "author": {
+    "id": "1866209715752939520",
+    "username": "TheDeep_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1900025258536501248/xQtnXQei_normal.jpg"
+   },
+   "fullText": "New rewards just dropped for $kBTC/USDT0 and $wETH/USDT0 vaults for Phase II of Hydrothermal.\n\nDon't miss the juicy APRs!\n\nSame structure: deposit, earn, compound to keep your assets working across @inkonchain. https://t.co/tpwm7ffdDi",
+   "likeCount": 7,
+   "viewCount": 203
+  },
+  {
+   "id": "1996310503577280793",
+   "createdAt": "2025-12-03T20:08:08.000Z",
+   "author": {
+    "id": "1680999662810202114",
+    "username": "king_tegg",
+    "avatar": "https://pbs.twimg.com/profile_images/2029981232021536768/WcYVo9tm_normal.jpg"
+   },
+   "fullText": "Been playing around with @rails_xyz and I’m actually impressed\n\nYou get the kind of fill speeds you’d expect from a top CEX, but your funds never leave your wallet’s control\n\nDeposits go straight into the Ink L2 contract, withdrawals hit instantly. No middleman holding your https://t.co/dVlnyU7tCp",
+   "likeCount": 70,
+   "viewCount": 1459
+  },
+  {
+   "id": "1996328524773552197",
+   "createdAt": "2025-12-03T21:19:44.000Z",
+   "author": {
+    "id": "862328141561319424",
+    "username": "sdsonjoy30",
+    "avatar": "https://pbs.twimg.com/profile_images/2044507294659186688/gUXgn22W_normal.jpg"
+   },
+   "fullText": "@krakenfx Waiting for a tweet like this👇👇\n$INK @inkonchain 🙄 https://t.co/KGTkCs4D3l",
+   "likeCount": 9,
+   "viewCount": 161
   },
   {
    "id": "1996331492964716642",
