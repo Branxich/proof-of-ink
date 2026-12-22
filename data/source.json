@@ -1,15 +1,21 @@
 {
-    "handle": "queue",
-    "projects": [
-        {
-            "handle": "krakenpro",
-            "startDay": "2026-04-13",
-            "endDay": "2026-12-20"
-        },
-        {
-            "handle": "tydrohq",
-            "startDay": "2025-10-15",
-            "endDay": "2026-12-20"
-        }
-    ]
+  "handle": "daily",
+  "projects": [
+    {
+      "handle": "nadohq",
+      "startDay": "2025-11-18"
+    },
+    {
+      "handle": "krakenpro",
+      "startDay": "2026-04-13"
+    },
+    {
+      "handle": "tydrohq",
+      "startDay": "2025-10-15"
+    },
+    {
+      "handle": "inkonchain",
+      "startDay": "2024-10-24"
+    }
+  ]
 }
