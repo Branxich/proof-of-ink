@@ -1,8 +1,6 @@
 {
-  "pending": {
-    "2026-04-26": "DAADDAABCgABHG3BrcCWQG0KAAIcbKwqoBaBngAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdoj4hYMAnEAoABh2iPiFgv9jwCwAHAAAAnEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBd2NiWGZLZ1phQmpCeHNyQ3FnRm9HZUhHMjVqaUJhOE8wY2JhRys4VmJRZnh4cyt6Wk8yNURkSEd6TlkwWFhNUHdjYlRBdUlkWlJhQnh0aWQ4ekYxRktIRzBtSkFJVzBiWWNiVFpRTVJlUW94eHRyb1B5MXlGZUhHM0JyY0NXUUcwPQAA"
-  },
+  "pending": {},
   "terms": "(@krakenpro OR \"krakenpro\" OR \"kraken pro\") -filter:replies",
   "emptyPages": {},
-  "nextDay": "2026-04-26"
+  "nextDay": "2026-04-29"
 }
