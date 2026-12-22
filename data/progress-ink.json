@@ -1,6 +1,6 @@
 {
   "pending": {},
-  "nextDay": "2026-12-02",
+  "nextDay": "2026-12-12",
   "terms": "(@inkonchain OR \"ink l2\" OR \"ink chain\" OR \"inkonchain\" OR $INK) -filter:replies",
   "emptyPages": {}
 }
