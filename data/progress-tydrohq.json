@@ -1,6 +1,8 @@
 {
-  "pending": {},
+  "pending": {
+    "2026-04-08": "DAADDAABCgABHFa6CQPXYdoKAAIcVfJkeZrx6gAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdonRaWUAnEAoABh2idFpZP9jwCwAHAAAAfEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBa2NWcm9KQTlkaDJoeFdFRzVLRjlITUhGWmRzZjlXWWZJY1ZmSmtlWnJ4Nmh4V210ZFJGb0EvSEZaOWhEU1hBRmtjVnFHTWZsckJKeHhXWXJIQ1Z6QWZIRmFhcVcyV0lEWT0AAA"
+  },
   "terms": "(@tydrohq OR \"tydro\") -filter:replies",
   "emptyPages": {},
-  "nextDay": "2026-03-31"
+  "nextDay": "2026-04-08"
 }
