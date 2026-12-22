@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T16:13:15.342Z",
+ "updatedAt": "2026-12-22T16:17:32.696Z",
  "partial": [
-  "2026-08-08"
+  "2026-08-25"
  ],
  "data": [
   {
@@ -310313,6 +310313,18 @@
    "viewCount": 1103
   },
   {
+   "id": "2086288415952089568",
+   "createdAt": "2026-08-09T03:08:14.000Z",
+   "author": {
+    "id": "1367543406",
+    "username": "Luandierison",
+    "avatar": "https://pbs.twimg.com/profile_images/2059317750917459968/WRQuLE1Q_normal.jpg"
+   },
+   "fullText": "Em maio, a Tydro precisava de feeds de preço em menos de 48h ou o protocolo ficava offline. A RedStone entregou. Agora essa história de emergência virou parceria oficial. Aqui o que aconteceu e o que vem por aí 👇 https://t.co/slRvaoRVq0",
+   "likeCount": 6,
+   "viewCount": 62
+  },
+  {
    "id": "2086308345934389741",
    "createdAt": "2026-08-09T04:27:26.000Z",
    "author": {
@@ -310347,6 +310359,18 @@
    "fullText": "First payout from @krakenpro. $3,461.31. 💰\n\nSitting by the pool in Croatia right now. This one covers the trip. 🌍\n\nNot financial advice. My journal, my process. 📊 https://t.co/OEl6dsrlGs",
    "likeCount": 39,
    "viewCount": 3908
+  },
+  {
+   "id": "2086404334758117401",
+   "createdAt": "2026-08-09T10:48:51.000Z",
+   "author": {
+    "id": "1637449269043970050",
+    "username": "chokhrich1",
+    "avatar": "https://pbs.twimg.com/profile_images/2101613371850412032/CFfMPmKE_normal.jpg"
+   },
+   "fullText": "48 hours.\nFrom blackout to https://t.co/v3izCIzPXZ just became Tydro’s official failsafe on Ink.Real resilience starts here \n\n@redstone_defi https://t.co/cVjXTGkGOd",
+   "likeCount": 5,
+   "viewCount": 424
   },
   {
    "id": "2086408685312418085",
@@ -310481,6 +310505,30 @@
    "viewCount": 31
   },
   {
+   "id": "2086558048102027486",
+   "createdAt": "2026-08-09T20:59:39.000Z",
+   "author": {
+    "id": "1746997934854709248",
+    "username": "sussyshocker024",
+    "avatar": "https://pbs.twimg.com/profile_images/2038387373827137536/iD6zfMhx_normal.jpg"
+   },
+   "fullText": "How a 48-hour emergency deployment turned into a long-term oracle partnership between RedStone and Tydro. https://t.co/Iv87sycYh0",
+   "likeCount": 10,
+   "viewCount": 119
+  },
+  {
+   "id": "2086566621980573750",
+   "createdAt": "2026-08-09T21:33:43.000Z",
+   "author": {
+    "id": "3343115032",
+    "username": "Viniciu28117250",
+    "avatar": "https://pbs.twimg.com/profile_images/2038312893079302145/1ariCtZK_normal.jpg"
+   },
+   "fullText": "Maio de 2026. A Chaos Labs, provedora de preços da Tydro, sofre um ataque cibernético e suspende operações.\n\nSem oráculo confiável, o maior protocolo de lending da Ink (L2 da Kraken) fica exposto.\n\nA @redstone_defi entra e sobe feeds de preço do zero em menos de 48 horas. https://t.co/K1M7n7a7lb",
+   "likeCount": 8,
+   "viewCount": 107
+  },
+  {
    "id": "2086574086231081336",
    "createdAt": "2026-08-09T22:03:23.000Z",
    "author": {
@@ -310601,6 +310649,18 @@
    "viewCount": 1620
   },
   {
+   "id": "2086787365255995468",
+   "createdAt": "2026-08-10T12:10:53.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "🚨 Risk tranching is coming to @tydrohq v2, powered by @strata_markets. Supply positions will be split into Senior and Junior claims, offering protected yield or leveraged yield exposure. https://t.co/zSg9EImz7p",
+   "likeCount": 24,
+   "viewCount": 518
+  },
+  {
    "id": "2086791902578233795",
    "createdAt": "2026-08-10T12:28:54.000Z",
    "author": {
@@ -310719,6 +310779,18 @@
    "fullText": "Moving my @inkonchain #AI agent from a silent background script to an autonomous social agent\n\nWired up X v2 API + Telegram webhooks inside Cursor so the agent can broadcast execution logs and system health directly to my feed.\n\n[08-10 14:20] social_router: X API v2 authenticated https://t.co/8cNhLtZx8M",
    "likeCount": 11,
    "viewCount": 276
+  },
+  {
+   "id": "2086893594502111567",
+   "createdAt": "2026-08-10T19:13:00.000Z",
+   "author": {
+    "id": "2052336144558243845",
+    "username": "YeeldsAi",
+    "avatar": "https://pbs.twimg.com/profile_images/2059371052833079296/O3hmUz12_normal.jpg"
+   },
+   "fullText": "Ink (Kraken) is shipping chain and asset-level security/compliance upgrades with Aave, Chainlink, Hypernative and others. Tydro v2 details next.\n\nhttps://t.co/MKkeEsILgL",
+   "likeCount": 6,
+   "viewCount": 357
   },
   {
    "id": "2086894387653411092",
@@ -311273,6 +311345,18 @@
    "viewCount": 7231
   },
   {
+   "id": "2087368516357984637",
+   "createdAt": "2026-08-12T02:40:10.000Z",
+   "author": {
+    "id": "1295544471489114113",
+    "username": "Jonasoeth",
+    "avatar": "https://pbs.twimg.com/profile_images/1997533419006537728/yJzGSl15_normal.jpg"
+   },
+   "fullText": "The @tydrohq case is a pretty good example of how an integration can start from an incident and gradually turn into long-term infrastructure.\n\nBack in May, when Tydro’s oracle provider ran into issues, @redstone_defi was called in and deployed price feeds on Ink in under 48 https://t.co/ShGmexPkFm",
+   "likeCount": 53,
+   "viewCount": 7286
+  },
+  {
    "id": "2087399055379026323",
    "createdAt": "2026-08-12T04:41:31.000Z",
    "author": {
@@ -311667,6 +311751,18 @@
    "fullText": "@inkonchain is loading",
    "likeCount": 3,
    "viewCount": 88
+  },
+  {
+   "id": "2087773545908908496",
+   "createdAt": "2026-08-13T05:29:36.000Z",
+   "author": {
+    "id": "1577146870601695232",
+    "username": "OnTheBitcoin",
+    "avatar": "https://pbs.twimg.com/profile_images/2120452924312858625/PBv8S18n_normal.jpg"
+   },
+   "fullText": "Ink is Kraken’s high-performance Ethereum L2 on the OP Stack, built as the DeFi home of the Superchain.\n1-second blocks, sub-cent gas, seamless Kraken bridging, and full self-custody.\nVelodrome, Tydro, and Nado power deep liquidity, stacked yields, and CEX-speed trading.",
+   "likeCount": 10,
+   "viewCount": 753
   },
   {
    "id": "2087785165305303166",
@@ -312665,6 +312761,18 @@
    "viewCount": 255
   },
   {
+   "id": "2088600524182409446",
+   "createdAt": "2026-08-15T12:15:43.000Z",
+   "author": {
+    "id": "1501972590440685568",
+    "username": "0xfeliszka",
+    "avatar": "https://pbs.twimg.com/profile_images/2111868658582470657/tNkQCz3i_normal.jpg"
+   },
+   "fullText": "When your oracle goes dark, you don’t want to be alone. 🤝\n\n@redstone_defi  × @tydrohq \n\nTydro is bringing RedStone in as a backup price data layer for its main markets on Ink.\n\nWhy does that matter?\n\nIf the main price feed goes down, RedStone is there to keep things running. https://t.co/PsCUmCtJDV",
+   "likeCount": 15,
+   "viewCount": 167
+  },
+  {
    "id": "2088620753746788511",
    "createdAt": "2026-08-15T13:36:07.000Z",
    "author": {
@@ -313539,6 +313647,18 @@
    "fullText": "The only one hyping $INK tge in inkonchain community and what the @inkonchain do these days is uncle @Tonysoprick \nKeep posting mate 🤘",
    "likeCount": 5,
    "viewCount": 275
+  },
+  {
+   "id": "2089387424703283351",
+   "createdAt": "2026-08-17T16:22:35.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "The DeFi capital allocator behind avUSD is partnering with Tydro and Ink to launch a flagship yield product.\n\nThe partnership makes @avantprotocol the first new capital partner for @tydrohq v2. https://t.co/wjmctpBovx",
+   "likeCount": 16,
+   "viewCount": 347
   },
   {
    "id": "2089387781147574783",
@@ -314775,6 +314895,18 @@
    "fullText": "$INK tember",
    "likeCount": 78,
    "viewCount": 3638
+  },
+  {
+   "id": "2090079406421131412",
+   "createdAt": "2026-08-19T14:12:16.000Z",
+   "author": {
+    "id": "1499351820354916353",
+    "username": "KeyringResearch",
+    "avatar": "https://pbs.twimg.com/profile_images/1813137385791664128/I1sPeBi4_normal.jpg"
+   },
+   "fullText": "Excited to apply our research to @tydrohq",
+   "likeCount": 6,
+   "viewCount": 279
   },
   {
    "id": "2090089842805817580",
@@ -318845,6 +318977,30 @@
    "viewCount": 5556
   },
   {
+   "id": "2091572320099860921",
+   "createdAt": "2026-08-23T17:04:35.000Z",
+   "author": {
+    "id": "1456076663645564931",
+    "username": "itsgleninnit",
+    "avatar": "https://pbs.twimg.com/profile_images/2132862728112893953/XPI2-nQ0_normal.jpg"
+   },
+   "fullText": "I can get positive slippage quotes for @xStocksFi on @tydrohq, on a Sunday??  \n\ngud tek on the Ink Chain https://t.co/EHDpucs21l",
+   "likeCount": 50,
+   "viewCount": 1887
+  },
+  {
+   "id": "2091575349079584908",
+   "createdAt": "2026-08-23T17:16:37.000Z",
+   "author": {
+    "id": "1455097136865964035",
+    "username": "undeadnftdegen",
+    "avatar": "https://pbs.twimg.com/profile_images/2126942899564920832/8xU9v99y_normal.jpg"
+   },
+   "fullText": "Only 3 official ways to earn $INK\n\nNado (they launched NFT potential airdrop)\nTydro \nAnd kraken",
+   "likeCount": 32,
+   "viewCount": 4351
+  },
+  {
    "id": "2091581125479035383",
    "createdAt": "2026-08-23T17:39:34.000Z",
    "author": {
@@ -320213,6 +320369,18 @@
    "viewCount": 15340
   },
   {
+   "id": "2091811577968329207",
+   "createdAt": "2026-08-24T08:55:18.000Z",
+   "author": {
+    "id": "1519038555791577088",
+    "username": "0xAizek",
+    "avatar": "https://pbs.twimg.com/profile_images/2111053639037140992/1VsdwyqN_normal.jpg"
+   },
+   "fullText": "Ink is Kraken's own chain, and it blew up on the timeline since yesterday.\n\nFunny part: Tydro, the main lending app on Ink where you park assets and earn yield, runs on Aave's code. Kraken is already using Aave's tech. And back in June, reports said Kraken wanted 15% of the https://t.co/r85Sgx3qVV",
+   "likeCount": 23,
+   "viewCount": 451
+  },
+  {
    "id": "2091812672371368270",
    "createdAt": "2026-08-24T08:59:39.000Z",
    "author": {
@@ -320234,7 +320402,7 @@
    },
    "fullText": "So there is a rumor of $INK coming next month \n\n      Personally I have 12,000 @nadoHQ points and around 6 months of liquidity provision on @tydrohq \n     Other than that I didn't minted any nfts or this kind of shi**   ....FREE airdrop era is over imo so no point doing that https://t.co/vpvMFAlr92",
    "likeCount": 46,
-   "viewCount": 2554
+   "viewCount": 2555
   },
   {
    "id": "2091816060681109751",
@@ -320283,6 +320451,18 @@
    "fullText": "Coming soon to @inkonchain.\n\nSecure your early spot and turn on notifications.🔔",
    "likeCount": 133,
    "viewCount": 2164
+  },
+  {
+   "id": "2091825253202964728",
+   "createdAt": "2026-08-24T09:49:39.000Z",
+   "author": {
+    "id": "1602317121295638529",
+    "username": "ayamm1195",
+    "avatar": "https://pbs.twimg.com/profile_images/2082222116464951296/ltXXOYpH_normal.jpg"
+   },
+   "fullText": "Early LP  in @tydrohq cooking 🔥\n\n@inkonchain ?????\n\n#Inkonchain\n#INK https://t.co/jz689i9NYg",
+   "likeCount": 7,
+   "viewCount": 135
   },
   {
    "id": "2091826878101266500",
@@ -320355,6 +320535,18 @@
    "fullText": "Buy $Dog on @krakenpro",
    "likeCount": 36,
    "viewCount": 269
+  },
+  {
+   "id": "2091851990943035695",
+   "createdAt": "2026-08-24T11:35:54.000Z",
+   "author": {
+    "id": "1906263217967665152",
+    "username": "gladiatorsats",
+    "avatar": "https://pbs.twimg.com/profile_images/1937693389912440834/L2OGjvH6_normal.jpg"
+   },
+   "fullText": "I really hope $INK TGE is next month\n\nI have 18,000 $NADO points\n\nAnd 600 Tydro points\n\nAm I gonna make it?",
+   "likeCount": 52,
+   "viewCount": 6192
   },
   {
    "id": "2091852744428818909",
@@ -320621,6 +320813,18 @@
    "viewCount": 5995
   },
   {
+   "id": "2091944248065282446",
+   "createdAt": "2026-08-24T17:42:29.000Z",
+   "author": {
+    "id": "1415795914153893888",
+    "username": "Nic0lato",
+    "avatar": "https://pbs.twimg.com/profile_images/2093464501530038272/43oFKsvL_normal.jpg"
+   },
+   "fullText": "In a crowded L2 market where every chain promises faster blocks and cheaper gas, tech alone stopped being a differentiator a long time ago.\n\nInk’s real edge sits elsewhere:  \na ready-made DeFi stack (Nado, Tydro and friends) plus the most valuable distribution channel an https://t.co/tXr0zStDdN",
+   "likeCount": 4,
+   "viewCount": 158
+  },
+  {
    "id": "2091948718006116770",
    "createdAt": "2026-08-24T18:00:15.000Z",
    "author": {
@@ -320655,6 +320859,18 @@
    "fullText": "Exploring the Ink ecosystem @tydrohq &amp; @nadoHQ = real action.\n\nAt a time when Discord's role is less effective for the community, will @inkonchain bring a breath of fresh air and still remember the early supporters?\n\nWhat is your opinion? https://t.co/7VAYNGUK8q",
    "likeCount": 2,
    "viewCount": 61
+  },
+  {
+   "id": "2091957838591496227",
+   "createdAt": "2026-08-24T18:36:30.000Z",
+   "author": {
+    "id": "1441176790471348232",
+    "username": "0xskr_",
+    "avatar": "https://pbs.twimg.com/profile_images/2134658690758180864/PP-DkdFG_normal.png"
+   },
+   "fullText": "Love seeing new eyes finally land on Ink.\n\n@inkonchain has been doing what it was supposed to do the whole time, building quietly, with Kraken behind it and an ecosystem growing around Nado, Tydro, xStocks, Beholder and more.\n\nNot every chain needs to scream for attention while https://t.co/afWgK0XG8p",
+   "likeCount": 33,
+   "viewCount": 331
   },
   {
    "id": "2091962563646939506",
@@ -320727,6 +320943,18 @@
    "fullText": "Secured 8 GTD WL Spots for @InkersonInk upcoming NFT on Ink Chain\n\nGiving away the 8 GTD spots to my community.\n\nTo enter:\n\n• Follow @InkersonInk @JohnPaul_Val \n\n• Like and retweet \n\n• Drop Evm wallet address \n\nEnds in 10 hours. https://t.co/JI9xIieAAm",
    "likeCount": 127,
    "viewCount": 3535
+  },
+  {
+   "id": "2091999397500580310",
+   "createdAt": "2026-08-24T21:21:38.000Z",
+   "author": {
+    "id": "1687217221922099200",
+    "username": "Tonysoprick",
+    "avatar": "https://pbs.twimg.com/profile_images/1723651895816790016/1ce9XQKO_normal.jpg"
+   },
+   "fullText": "testnet, mainnet, Gm, Nado, Tydro, farmers,...\n$INK https://t.co/jl3E4fBZqA",
+   "likeCount": 34,
+   "viewCount": 5202
   },
   {
    "id": "2092001549354508778",
@@ -321785,6 +322013,18 @@
    "viewCount": 31011
   },
   {
+   "id": "2092280912130244958",
+   "createdAt": "2026-08-25T16:00:16.000Z",
+   "author": {
+    "id": "1166383103507451904",
+    "username": "CredoraNetwork",
+    "avatar": "https://pbs.twimg.com/profile_images/2125543914669043713/iLWAtHGs_normal.jpg"
+   },
+   "fullText": ".@tydrohq, the leading lending protocol on @inkonchain with $61M+ TVL, runs on @aave v3.\n\nThe contracts were licensed. Aave's listing and parameter votes, Risk Stewards, and Umbrella backstop stayed with Aave.\n\nTydro runs its own risk process. Credora ratings will be part of it. https://t.co/aLRvQtJ1If",
+   "likeCount": 31,
+   "viewCount": 1911
+  },
+  {
    "id": "2092282440911880375",
    "createdAt": "2026-08-25T16:06:21.000Z",
    "author": {
@@ -321807,6 +322047,30 @@
    "fullText": "TOP 10 INK PROTOCOLS BY TVL 📊\n\nTVL is increasingly consolidating around the leading protocols on @inkonchain. 📈👇\n\n▫️@veda_labs\n▫️@SentoraHQ\n▫️@tydrohq\n▫️@nadoHQ\n▫️@VelodromeFi\n▫️@inkyswap\n▫️@DYORSWAPDEX\n▫️@vfat_io\n▫️@TheDeep_xyz\n▫️@hyperlane https://t.co/nLRMzl8uWp",
    "likeCount": 16,
    "viewCount": 489
+  },
+  {
+   "id": "2092283680106385842",
+   "createdAt": "2026-08-25T16:11:16.000Z",
+   "author": {
+    "id": "2053873195904614400",
+    "username": "defillama_res",
+    "avatar": "https://pbs.twimg.com/profile_images/2054938227308453888/0xDO2E9S_normal.jpg"
+   },
+   "fullText": "On May 4th, @tydrohq suspended every market after its price provider flagged a suspected attack. No funds were lost, but the incident raised a few considerations about white-label Aave deployments.\n\nA licensed Aave V3 instance doesn't get:\n→ Aave DAO governance over listings and",
+   "likeCount": 24,
+   "viewCount": 4426
+  },
+  {
+   "id": "2092292144627106176",
+   "createdAt": "2026-08-25T16:44:54.000Z",
+   "author": {
+    "id": "1689442026746454016",
+    "username": "tavares_web3",
+    "avatar": "https://pbs.twimg.com/profile_images/2115520594015924224/JvGPzYt9_normal.jpg"
+   },
+   "fullText": "@tydrohq usando @redstone_defi é oooooutra parada!\n\nÉ nesse caso que vemos o que é eficiente, e o que é marketing. Welcome home!\n\nBy builders, for builders!\n\n$RED @redstone_ptbr https://t.co/0K04EK5uuN",
+   "likeCount": 5,
+   "viewCount": 110
   },
   {
    "id": "2092299261094383875",
@@ -321939,6 +322203,18 @@
    "fullText": "And yet , bellscoin:native is still missing from the major exchanges. 🔔\n@krakenpro @krakenlistings @krakenfx",
    "likeCount": 22,
    "viewCount": 569
+  },
+  {
+   "id": "2092376501257662720",
+   "createdAt": "2026-08-25T22:20:07.000Z",
+   "author": {
+    "id": "1866875363072024576",
+    "username": "Kay0x0b",
+    "avatar": "https://pbs.twimg.com/profile_images/2107528997315772416/am2SJLBA_normal.jpg"
+   },
+   "fullText": "Acabei de postar meu primeiro vídeo em inglês no YouTube! 🎥🇺🇸\n\nO tema é sobre o post da Defillama abaixo. O caso da Tydro e o que acontece quando um protocolo DeFi perde acesso aos seus dados de preço.\n\nFoi um desafio fazer meu primeiro vídeo em inglês, mas estou feliz com o https://t.co/7uQfsJGkgi",
+   "likeCount": 49,
+   "viewCount": 2787
   },
   {
    "id": "2092388375156191269",
