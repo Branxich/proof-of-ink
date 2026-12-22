@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T15:39:35.603Z",
+ "updatedAt": "2026-12-22T15:44:43.855Z",
  "partial": [
-  "2026-04-14"
+  "2026-05-05"
  ],
  "data": [
   {
@@ -249482,7 +249482,7 @@
    },
    "fullText": "【Kraken海妖的“3块积分版图” -项目跟进】\n\n1️⃣积分版图(截止到今天)：\n❶Kraken Pro交易所端。\n❷Nado Per-DEX端。\n❸Tydro 借贷协议端。\n2️⃣目前这“3块积分版图”的积分不通用，但是都指向Ink链的INK代币。\n(Nado的部分不敢百分百保证空投INK代币) https://t.co/Xj8nQLEIdZ",
    "likeCount": 9,
-   "viewCount": 17158
+   "viewCount": 17165
   },
   {
    "id": "2044263379930325398",
@@ -249494,7 +249494,7 @@
    },
    "fullText": "海妖交易所平台代币交互大全—— @krakenpro \n\n欢迎使用我的链接：https://t.co/U8cQCbBVR2\n1⃣注册交易所，大陆身份证可以过KYC\n\n链接：https://t.co/CspXVAJdi1\n2⃣绑定交易所、钱包账户进行验证\n\n链接：https://t.co/gw55Jwdusr\n3⃣桥接eth到ink主网，进行链上交互\n\n4⃣链上交互重点\n1. @tydrohq https://t.co/JkNZMfwGPD",
    "likeCount": 2,
-   "viewCount": 1614
+   "viewCount": 1616
   },
   {
    "id": "2044265012404072569",
@@ -249579,6 +249579,18 @@
    "fullText": "Gm $INK https://t.co/OFEpNfQW2l",
    "likeCount": 51,
    "viewCount": 1853
+  },
+  {
+   "id": "2044296248262570223",
+   "createdAt": "2026-04-15T06:06:21.000Z",
+   "author": {
+    "id": "1283907445668974592",
+    "username": "siyue930",
+    "avatar": "https://pbs.twimg.com/profile_images/1967891141644439552/ZnKXOJed_normal.jpg"
+   },
+   "fullText": "最近翻 L2 数据的时候发现一条增长曲线挺猛的链，Kraken 自研的 Ink。\n说实话之前对交易所自建链这事儿兴趣不大，大多数都是蹭热点的半成品。但 Ink 的几个数据点让我改观了：TVL 从去年10月的 700 万涨到现在突破 5 亿，四个月翻了 70 倍以上；链上月收入从 50 万到了 577 万刀。生态里的 Tydro（Aave https://t.co/3KvkDNJI2l",
+   "likeCount": 42,
+   "viewCount": 3856
   },
   {
    "id": "2044298825297281238",
@@ -250875,6 +250887,18 @@
    "fullText": "People ask me why I'm bullish on @nadoHQ and $INK\n\n&gt; Ink has no VCs. It's been funded by an Optimism grant and by Kraken itself = bigger allocation for the community\n\n&gt; Kraken has confidentially filed for an IPO and a strong Ink valuation could potentially boost Kraken’s stock",
    "likeCount": 45,
    "viewCount": 5602
+  },
+  {
+   "id": "2044711782736920795",
+   "createdAt": "2026-04-16T09:37:32.000Z",
+   "author": {
+    "id": "1892944446414528513",
+    "username": "Absoluto92",
+    "avatar": "https://pbs.twimg.com/profile_images/2007424312232247296/Gj-kx8qT_normal.jpg"
+   },
+   "fullText": "Deposited $550 into @tydrohq \n   Borrowed $25 \n\n    After 1 week all I got is 0.59 #INK points??? 😂\n\n    Also I can't buy xStocks because it says it's restricted in my Region\n\n   Should I leave it like this or just move the funds??? https://t.co/NHwNLlapkM",
+   "likeCount": 16,
+   "viewCount": 608
   },
   {
    "id": "2044715793221366046",
@@ -253169,6 +253193,30 @@
    "viewCount": 337
   },
   {
+   "id": "2045710803027025935",
+   "createdAt": "2026-04-19T03:47:17.000Z",
+   "author": {
+    "id": "936525520333807616",
+    "username": "viwashi_",
+    "avatar": "https://pbs.twimg.com/profile_images/1545505218976428032/6XeHTl6q_normal.jpg"
+   },
+   "fullText": "Tydroは無事でありますように…\nTydroは無事でありますように…！",
+   "likeCount": 0,
+   "viewCount": 237
+  },
+  {
+   "id": "2045725112465494272",
+   "createdAt": "2026-04-19T04:44:09.000Z",
+   "author": {
+    "id": "1363110936198873089",
+    "username": "yellgon_norfolk",
+    "avatar": "https://pbs.twimg.com/profile_images/2098357882488229888/qosS-t-v_normal.jpg"
+   },
+   "fullText": "KelpDaoのrsETHのexploitの件で\nInkチェーンでTydroに、RelayのvaultsにサプライしてたETHが引き出せなくなった…\nAIの進化でおハックしやすくなったならAIでおハック回避能力もあげられるはずでは？？？ハッカーのほうが一枚上手若しくは働き者ってことですか🥹",
+   "likeCount": 3,
+   "viewCount": 202
+  },
+  {
    "id": "2045725530322858482",
    "createdAt": "2026-04-19T04:45:48.000Z",
    "author": {
@@ -253217,6 +253265,18 @@
    "viewCount": 103
   },
   {
+   "id": "2045762289131991410",
+   "createdAt": "2026-04-19T07:11:52.000Z",
+   "author": {
+    "id": "2250598513",
+    "username": "0xAllen",
+    "avatar": "https://pbs.twimg.com/profile_images/1932237760435478528/7Qtx48xK_normal.jpg"
+   },
+   "fullText": "INK 的 Tydro 谁存了\n他们的资金是放在aave的\n现在已经不能提款了\n艹",
+   "likeCount": 9,
+   "viewCount": 9652
+  },
+  {
    "id": "2045762301765017926",
    "createdAt": "2026-04-19T07:11:55.000Z",
    "author": {
@@ -253251,6 +253311,18 @@
    "fullText": "GM💜to everyone except the guy who faded @RektInk at mint 😂  \n\nWoke up, checked the floor, still $30. Checked my bag, still 10x.  \n\nAsian whales buying, I’m buying coffee. We are NOT the same.  \nThe future is ours $INK ☕🚀\n\nDisclaimer: this is not a paid promotion always dyor. https://t.co/O5EAVWWOVP",
    "likeCount": 8,
    "viewCount": 336
+  },
+  {
+   "id": "2045784369336635648",
+   "createdAt": "2026-04-19T08:39:37.000Z",
+   "author": {
+    "id": "1443928928410767366",
+    "username": "cheungsiujoeng",
+    "avatar": "https://pbs.twimg.com/profile_images/2040810091658829824/2RQ1XHVL_normal.jpg"
+   },
+   "fullText": "周末吓一跳，@ink 上的借贷tydro被干崩，eth被冻结还不能提取，说eth被借完了。还有这样操作的吗！？请问什么时候能提取 @tydrohq https://t.co/oMq4lbduMJ",
+   "likeCount": 3,
+   "viewCount": 254
   },
   {
    "id": "2045787490829648290",
@@ -253457,6 +253529,18 @@
    "viewCount": 25
   },
   {
+   "id": "2045849678953246732",
+   "createdAt": "2026-04-19T12:59:08.000Z",
+   "author": {
+    "id": "955317413091749889",
+    "username": "vvinyll",
+    "avatar": "https://pbs.twimg.com/profile_images/1668937066582011904/J0y6VjeG_normal.png"
+   },
+   "fullText": "← 昨日数ヶ月ぶりにAave(Tydro)にDepositを追加した人",
+   "likeCount": 7,
+   "viewCount": 874
+  },
+  {
    "id": "2045852933711884514",
    "createdAt": "2026-04-19T13:12:04.000Z",
    "author": {
@@ -253491,6 +253575,18 @@
    "fullText": "Esse airdrop de $INK tô indo só no sapatinho:\n\n- Sem volume artificial\n\n- Uma merreca na @tydrohq, tenho evitado deixar mt money em protocolo \n\n- Trade na @nadoHQ só quando vejo oportunidade mesmo\n\n- KrakenPro coloquei uma grana lá em staking por ser uma corretora realmente",
    "likeCount": 9,
    "viewCount": 726
+  },
+  {
+   "id": "2045867919821930986",
+   "createdAt": "2026-04-19T14:11:37.000Z",
+   "author": {
+    "id": "1373788838250876928",
+    "username": "Flowslikeosmo",
+    "avatar": "https://pbs.twimg.com/profile_images/2096373312196947968/87MhkfTD_normal.jpg"
+   },
+   "fullText": "The rsETH hack is so damaging because of how deeply integrated it is across DeFi.\n\n91% of all lending protocols are seeing outflows simultaneously.\n\nHere's the outflows over the past 24 hours:\n\n1. Aave $4,920M –25.4%\n2. Morpho V1 $608M –8.5%\n3. Maple $1.7B $183M –10.7%\n4. Tydro",
+   "likeCount": 107,
+   "viewCount": 42569
   },
   {
    "id": "2045879030834987210",
@@ -253659,6 +253755,18 @@
    "fullText": "Jeśli działałeś pod dropa $INK i wrzuciłeś swoje środki na Tydro to najprawdopodobniej nie możesz ich wypłacić.   Środki zamrożono przez exploita na KelpDAO o którym pisałem wam wcześniej. \n\nTeam odniósł się do całej sytuacji i na bieżąco informuję o postępach. Napisali, że",
    "likeCount": 11,
    "viewCount": 3493
+  },
+  {
+   "id": "2045937983828918543",
+   "createdAt": "2026-04-19T18:50:01.000Z",
+   "author": {
+    "id": "1777076101044752385",
+    "username": "heygurix",
+    "avatar": "https://pbs.twimg.com/profile_images/2038669580860801024/yK5ESuw6_normal.jpg"
+   },
+   "fullText": "DeFi situation looking scary. \n\nMy own 0.32 ETH worth $732 is stuck in Tydro (Aave on InkChain).\n\nI feel like big parties are going to step up and save DeFi protocols, and I’m hoping it will save the day for plebs like us. \n\n+ $1.1b lost in crypto hacks this year is scary... https://t.co/8xr8m0pDOw",
+   "likeCount": 9,
+   "viewCount": 405
   },
   {
    "id": "2045938999861088677",
@@ -253841,6 +253949,18 @@
    "viewCount": 169
   },
   {
+   "id": "2046033469730632131",
+   "createdAt": "2026-04-20T01:09:27.000Z",
+   "author": {
+    "id": "1322306341541539842",
+    "username": "YessahBlessahCC",
+    "avatar": "https://pbs.twimg.com/profile_images/2117448368767348736/dMHNh3DC_normal.jpg"
+   },
+   "fullText": "91% of ALL Lending Protocols are Seeing Outflows…\n\nHere's the outflows over the past 24 hours:\n\n1. Aave $4,920M –25.4%\n2. Morpho V1 $608M –8.5%\n3. Maple $1.7B $183M –10.7%\n4. Tydro $246M $97M –39.6%\n5. Fluid Lending $84M –11.4%\n6. Jupiter Lend $72M –7.9%\n7. Kamino Lend $71M https://t.co/1tVv3ESMjl",
+   "likeCount": 5,
+   "viewCount": 347
+  },
+  {
    "id": "2046046245039530371",
    "createdAt": "2026-04-20T02:00:13.000Z",
    "author": {
@@ -253961,6 +254081,18 @@
    "viewCount": 324
   },
   {
+   "id": "2046125512192671956",
+   "createdAt": "2026-04-20T07:15:11.000Z",
+   "author": {
+    "id": "1581077374686199808",
+    "username": "Incenzee",
+    "avatar": "https://pbs.twimg.com/profile_images/2070706569894051840/zUjw-kGO_normal.jpg"
+   },
+   "fullText": "Heard yall were complaining how we don’t have high yields.\n\nNow that we have 13% for stables, how about yall deposit into @tydrohq \n\nYou also get to farm the ink airdrop as well",
+   "likeCount": 12,
+   "viewCount": 292
+  },
+  {
    "id": "2046126032676143376",
    "createdAt": "2026-04-20T07:17:16.000Z",
    "author": {
@@ -253983,6 +254115,18 @@
    "fullText": "Pro Mode for the @grvt_io, @extendedapp and @nadoHQ MM bot is now live!\n\nYou can now trade using Pro Mode — everything is pre-configured for you. It’s the fastest and most optimized setup for generating volume on GRVT.\n\nLFG\n\nhttps://t.co/fXQcGUwrtX\nInvite codes in comments https://t.co/xcYr7jTRuT",
    "likeCount": 10,
    "viewCount": 324
+  },
+  {
+   "id": "2046131309882577307",
+   "createdAt": "2026-04-20T07:38:14.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "Tydro (@tydrohq) rsETH &amp; wETH markets on Ink paused following a @LayerZero_Core bridge exploit\n\n⭐️ Ink users are protected ⭐️\n\nAttackers blacklisted before any damage. Stablecoins &amp; BTC safe. Remediation plan incoming.\n\nWe're \"monitoring the situation\" closely👁️",
+   "likeCount": 55,
+   "viewCount": 4475
   },
   {
    "id": "2046139124382613590",
@@ -254165,6 +254309,18 @@
    "viewCount": 51
   },
   {
+   "id": "2046191319052144918",
+   "createdAt": "2026-04-20T11:36:41.000Z",
+   "author": {
+    "id": "1377202490643517444",
+    "username": "pnxgrp",
+    "avatar": "https://pbs.twimg.com/profile_images/1386747489341018116/oxDuMbWt_normal.jpg"
+   },
+   "fullText": "💰 @KELPDAO EXPLOIT BIGGEST TVL DROPS\n\n#Aave #Sentora #Maple #Euler #Tydro #Reservoir #VaultBridge #Treehouse #Dolomite #Seamless https://t.co/IbXi3awGCz",
+   "likeCount": 5,
+   "viewCount": 519
+  },
+  {
    "id": "2046194476901904560",
    "createdAt": "2026-04-20T11:49:14.000Z",
    "author": {
@@ -254343,6 +254499,18 @@
    "fullText": "OOF i just remembered i had USDC on ink's aave (to farm $INK)\n\ncan't withdraw now\n\nthey really froze everything jfc https://t.co/YL2pDvHzCC",
    "likeCount": 95,
    "viewCount": 14507
+  },
+  {
+   "id": "2046243580298318318",
+   "createdAt": "2026-04-20T15:04:21.000Z",
+   "author": {
+    "id": "1298965664233791490",
+    "username": "Max_zhuu1",
+    "avatar": "https://pbs.twimg.com/profile_images/2043234580808048640/S65DiZ6M_normal.jpg"
+   },
+   "fullText": "Are you really willing to lose your money even after so many DeFi platforms have been hacked just for some points on INK?\nYou’re hoping for an airdrop, but you don’t realize how big the risk actually is.\n\nEven @tydrohq  currently doesn’t have enough liquidity. Are you ready to https://t.co/DBrCPB10gi",
+   "likeCount": 9,
+   "viewCount": 242
   },
   {
    "id": "2046245441780568129",
@@ -254765,6 +254933,18 @@
    "viewCount": 276
   },
   {
+   "id": "2046464142626968052",
+   "createdAt": "2026-04-21T05:40:47.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "🚨 Must-read for every Tydro WETH supplier.\n\n@CatOnInkChain breaks down the rsETH exploit:\n✅ Uniform socialization → ~2.23% haircut\n❌ L2 isolation → ~25.57% haircut\n~$18M difference. \n\nWe hope to see the right outcome for all rsETH holders . 🤝",
+   "likeCount": 21,
+   "viewCount": 2968
+  },
+  {
    "id": "2046469745730372079",
    "createdAt": "2026-04-21T06:03:03.000Z",
    "author": {
@@ -254799,6 +254979,18 @@
    "fullText": "@RektInk is the biggest 30D gainer for @Inkonchain NFTs!\n\nArt will always have it's place as a store of value!\n\nSee you at 100x \n$INK AIRDROP SOON https://t.co/AN1gC22ugY",
    "likeCount": 18,
    "viewCount": 472
+  },
+  {
+   "id": "2046477896043356233",
+   "createdAt": "2026-04-21T06:35:26.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "🚨 Tydro has updated the rsETH situation &amp; provided a resolution path for users.\n\nHowever, more details will be available once a decision is made about rsETH NAV accounting across different networks. \n\nPlease stay tuned as we monitor the situation further.",
+   "likeCount": 26,
+   "viewCount": 5766
   },
   {
    "id": "2046479207782551832",
@@ -255509,6 +255701,18 @@
    "viewCount": 48
   },
   {
+   "id": "2046714087652896945",
+   "createdAt": "2026-04-21T22:13:59.000Z",
+   "author": {
+    "id": "1337018967106482177",
+    "username": "TRTtheSalad",
+    "avatar": "https://pbs.twimg.com/profile_images/1927394779488292864/-8far3J3_normal.jpg"
+   },
+   "fullText": "Shoutout to the @avantisfi team for stepping in with an OTC that helped unwind my USDT0/USDe position on Tydro.\n\nSmooth exit on both sides, I’m now fully out, no more exposure to Tydro/Aave.\n\nIf you’re a USDT0 / USDC / USDe lender, don’t hesitate to reach out to them on Discord.",
+   "likeCount": 10,
+   "viewCount": 963
+  },
+  {
    "id": "2046715723636953368",
    "createdAt": "2026-04-21T22:20:29.000Z",
    "author": {
@@ -255747,6 +255951,30 @@
    "fullText": "อิหยังละนั้น @inkonchain GM แบบใหม่รึ\n\nธรรมดาโลกไม่จำ!! ต้อง GM+ \nลองกดดูละ เสียตังด้วยนะ\n0.0005 ETH ประมาณ $1.2\nสรุป...ผมจะลองสักครั้ง\nแล้วรอกดแบบธรรมดาไม่พิเศษดีกว่า🤣\n\nแถมไม่พอมี AI Agent ไว้ check in ด้วย\nคือยังไงให้บอททำแทนงี้ เอาเรื่อง \n\n...ว่าแต่เพื่อไรเนี้ยยย https://t.co/6vnU4yFJVM",
    "likeCount": 13,
    "viewCount": 1499
+  },
+  {
+   "id": "2046843586357108990",
+   "createdAt": "2026-04-22T06:48:34.000Z",
+   "author": {
+    "id": "1558297726965915649",
+    "username": "diora_anr",
+    "avatar": "https://pbs.twimg.com/profile_images/2003463854668582912/Nb-KQqdm_normal.jpg"
+   },
+   "fullText": "Alhamdulillah dah ada liquidity kemarin sempet gak bisa di tarik karena aave..\n\nYang punya aset di ink dan di suply ke tydro bisa di cabut tuh. Dah ada liquidity.. https://t.co/yFs0si7dgM",
+   "likeCount": 49,
+   "viewCount": 1954
+  },
+  {
+   "id": "2046845589636460990",
+   "createdAt": "2026-04-22T06:56:31.000Z",
+   "author": {
+    "id": "1449727709953679368",
+    "username": "CRYPTO_KFA",
+    "avatar": "https://pbs.twimg.com/profile_images/2083958268930703360/GHrdqqdL_normal.jpg"
+   },
+   "fullText": "速度跑 流动性来了 @tydrohq https://t.co/wTJG0cDHXu",
+   "likeCount": 2,
+   "viewCount": 117
   },
   {
    "id": "2046847115775918580",
@@ -256421,6 +256649,18 @@
    "viewCount": 1191
   },
   {
+   "id": "2047144171669159955",
+   "createdAt": "2026-04-23T02:42:59.000Z",
+   "author": {
+    "id": "1245534158534787073",
+    "username": "news_no_mori_",
+    "avatar": "https://pbs.twimg.com/profile_images/2050915055349514241/A3JURLRd_normal.jpg"
+   },
+   "fullText": "TydroからようやくUSDT0 脱出成功…\nタイミング良ければ抜けるよ",
+   "likeCount": 11,
+   "viewCount": 1792
+  },
+  {
    "id": "2047153865133551808",
    "createdAt": "2026-04-23T03:21:30.000Z",
    "author": {
@@ -256671,6 +256911,18 @@
    "fullText": "Started a week ago on @krakenpro, already at 504 Ink Points.\n\nNothing special, just staying active:\n-placing maker orders\n-adding deposits when it feels right\n-taking a few spot and futures trades\n\nEach week has a different boost, so you just follow the flow and adjust.\n\nIt https://t.co/8f3pyzpLU0",
    "likeCount": 37,
    "viewCount": 269
+  },
+  {
+   "id": "2047288743095320720",
+   "createdAt": "2026-04-23T12:17:27.000Z",
+   "author": {
+    "id": "1057119284835414016",
+    "username": "Nanativeman",
+    "avatar": "https://pbs.twimg.com/profile_images/1906016031535239168/JftXRYXp_normal.jpg"
+   },
+   "fullText": "とりま一旦tydroからは抜いておく\n最悪とは人が安心した時にこそ牙を剥くものなのだから…",
+   "likeCount": 2,
+   "viewCount": 221
   },
   {
    "id": "2047289984940732542",
@@ -257045,6 +257297,18 @@
    "viewCount": 1173
   },
   {
+   "id": "2047447015274246156",
+   "createdAt": "2026-04-23T22:46:22.000Z",
+   "author": {
+    "id": "1462873559168999425",
+    "username": "lugeweb3",
+    "avatar": "https://pbs.twimg.com/profile_images/1880080931744280579/zy6kBKsu_normal.jpg"
+   },
+   "fullText": "Aave开启自救模式：\n\nAave创始人Stani个人向DeFi United捐赠5000个ETH，目前价值1166wu @StaniKulechov \n\nTydro 和 Ink 基金会也宣称一起作出贡献 @tydrohq @inkfndhq \n\nGolem 基金会和 Golem Factory将共同捐赠1000个ETH ，目前价值233wu @golemproject @golemfoundation",
+   "likeCount": 8,
+   "viewCount": 1920
+  },
+  {
    "id": "2047450081062732238",
    "createdAt": "2026-04-23T22:58:33.000Z",
    "author": {
@@ -257055,6 +257319,18 @@
    "fullText": "So what are people up 2?\nI just picked up some of @inkonchain first nft the @RektInk and its giving early vibes. Got some grails 2.\n\nGet ur chance to experience \"first\" on a new one urself. On opensea\n\nFun  with em Nft spaces and spread out and find cool stuff ngl!\n\nNFT NFT NFT https://t.co/I1Ecfwf1s9",
    "likeCount": 21,
    "viewCount": 507
+  },
+  {
+   "id": "2047452528628191251",
+   "createdAt": "2026-04-23T23:08:17.000Z",
+   "author": {
+    "id": "1431010028605960192",
+    "username": "ethdaily",
+    "avatar": "https://pbs.twimg.com/profile_images/1998512567724158978/MTUZUeky_normal.jpg"
+   },
+   "fullText": "DeFi United 🤝\n\nEtherFi: 5,000 ETH\nStani: 5,000 ETH\nLido: 2,500 ETH\nGolem: 1,000 ETH\nInk / Tydro: TBA\nEthena: TBA\nLayerZero: TBA\n\nTag projects you think should be on this list 👇",
+   "likeCount": 37,
+   "viewCount": 1167
   },
   {
    "id": "2047466482062205319",
@@ -257117,6 +257393,18 @@
    "viewCount": 10024
   },
   {
+   "id": "2047506614404739269",
+   "createdAt": "2026-04-24T02:43:12.000Z",
+   "author": {
+    "id": "1426697517668847618",
+    "username": "y_cryptoanalyst",
+    "avatar": "https://pbs.twimg.com/profile_images/1940912893202944000/CGNonSFc_normal.jpg"
+   },
+   "fullText": "KelpDAO 救援事件极具戏剧性的一幕：\n\nLido 支援2500枚stETH\nEtherFi 支援5000枚ETH\nAave 创始人自掏腰包支援5000枚ETH\nGolem Foundation &amp; Factory 支援1000枚ETH\nEthena/ LayerZero/ Tydro/ Frax/ Ink Foundation 均宣布加入救援计划，金额暂未披露\n\nCircle: 建议修改Aave 核心池参数\n\n？？？",
+   "likeCount": 25,
+   "viewCount": 21742
+  },
+  {
    "id": "2047509044399591910",
    "createdAt": "2026-04-24T02:52:51.000Z",
    "author": {
@@ -257127,6 +257415,18 @@
    "fullText": "UNFADEABLE MARKETS w/ CHASE &amp; @krakenpro \n\nLIVE NOW!\n\nhttps://t.co/0e0BzFtmgi",
    "likeCount": 129,
    "viewCount": 26181
+  },
+  {
+   "id": "2047512688428044339",
+   "createdAt": "2026-04-24T03:07:20.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "🚨 Big Update on the Tydro situation:\n\nINK Foundation - @inkfndhq has issued an official statement regarding the recent rsETH incident, announcing a coordinated relief effort alongside @aave &amp; @tydrohq.\n\nThe foundation has acknowledged community concerns and confirmed it is https://t.co/pLDgjohuJR",
+   "likeCount": 42,
+   "viewCount": 3568
   },
   {
    "id": "2047512708724265470",
@@ -257151,6 +257451,18 @@
    "fullText": "What happened to @nadoHQ NLP vault?\n\n-18% APR? https://t.co/eG4kl1miWJ",
    "likeCount": 9,
    "viewCount": 652
+  },
+  {
+   "id": "2047542852289200307",
+   "createdAt": "2026-04-24T05:07:12.000Z",
+   "author": {
+    "id": "999656756996444160",
+    "username": "lodelascripto",
+    "avatar": "https://pbs.twimg.com/profile_images/1445886574496030721/vNzBTyP9_normal.jpg"
+   },
+   "fullText": "@inkfndhq y @tydrohq se suman también a aportar ETH y  desde @Mantle_Official  facilitarían un préstamo de 30k ETH para dar liquidez a AAVE también. Mantle es la red más afectada por esta situación. \n\nEn algún sitio he leído que es Bybit quien presta esos 30k. Pero no lo veo en https://t.co/2Xm3fakLJu",
+   "likeCount": 12,
+   "viewCount": 1235
   },
   {
    "id": "2047542893670207796",
@@ -257189,6 +257501,18 @@
    "viewCount": 1762
   },
   {
+   "id": "2047575552786071764",
+   "createdAt": "2026-04-24T07:17:08.000Z",
+   "author": {
+    "id": "1785222236833738752",
+    "username": "MRadarCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1787761011749236736/LOFBCBuH_normal.jpg"
+   },
+   "fullText": "🚨 Solidarité DeFi en action pour @aave !\n\nFace à l’incident rsETH, la communauté répond présente :\n\n✅ Mantle → prêt de trésorerie\n✅ Tydro + Ink → contribution relief\n✅ Frax Finance → proposition DAO stabilité\n✅ Golem → 1 000 ETH\n✅ Ethena → soutien backing\n✅ Ether. fi https://t.co/bZl2zHydRq",
+   "likeCount": 20,
+   "viewCount": 1378
+  },
+  {
    "id": "2047589588592656664",
    "createdAt": "2026-04-24T08:12:54.000Z",
    "author": {
@@ -257211,6 +257535,30 @@
    "fullText": "So early to $ink \n\nWill @krakenfx give us what we deserve?\n\nThe early OG ones remember discord and Guild\n\n@inkfndhq",
    "likeCount": 3,
    "viewCount": 197
+  },
+  {
+   "id": "2047591801087766844",
+   "createdAt": "2026-04-24T08:21:42.000Z",
+   "author": {
+    "id": "1407680776121073667",
+    "username": "kbourcrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1877015930200260608/ymN_glL7_normal.png"
+   },
+   "fullText": "🔥Face à l’incident $rsETH, la communauté répond présente :\n\n✅ @Mantle_Official  → prêt de trésorerie de 30 000 ETH à @aave  pour couvrir les mauvaises dettes\n✅ Tydro + Ink → contribution au fonds de soutien\n✅ @Frax  Finance → proposition via la DAO pour stabiliser la https://t.co/iI0L91SI2F",
+   "likeCount": 9,
+   "viewCount": 314
+  },
+  {
+   "id": "2047593288966775240",
+   "createdAt": "2026-04-24T08:27:37.000Z",
+   "author": {
+    "id": "1646149339012530179",
+    "username": "AltcoinsFrance",
+    "avatar": "https://pbs.twimg.com/profile_images/2093781426009505793/pafYLNUW_normal.jpg"
+   },
+   "fullText": "🚨 $AAVE : SOLIDARITÉ DEFI… OU SIGNE D’UN SYSTÈME FRAGILE ?\n\nce qu’on voit depuis hier est assez inédit\n\nplusieurs acteurs majeurs de la DeFi viennent soutenir Aave après l’incident rsETH\n\nconcrètement :\n\n• Mantle → prêt de trésorerie\n• Tydro + Ink → contribution\n• Frax → https://t.co/5wS2B5hiEe",
+   "likeCount": 25,
+   "viewCount": 3824
   },
   {
    "id": "2047593890614571041",
@@ -257259,6 +257607,18 @@
    "fullText": "Mnfh that's it~...\n\nYou're doing such a good job, 𝖑𝖔𝖘𝖊𝖗!\n\nLet your hands $ink into my tempting tits~...\n\nEvery grope...\nEvery touch...\n\nMaking you dumber for me~ 💞\n\nYou didn't need to think anyways, babe 😵‍💫\n\nFin$ubs aren't made for thinking, they're made for $ending~ 💋💸 https://t.co/1qpKu0vbey",
    "likeCount": 27,
    "viewCount": 786
+  },
+  {
+   "id": "2047601582045646937",
+   "createdAt": "2026-04-24T09:00:34.000Z",
+   "author": {
+    "id": "1018900159424425984",
+    "username": "GAmitej",
+    "avatar": "https://pbs.twimg.com/profile_images/1943157047983509504/Szn37vtj_normal.jpg"
+   },
+   "fullText": "Grateful for the collaboration and the shared commitment by @StaniKulechov and @aave team to doing right by users.\n\nIt is humbling to see @ether_fi @ethena @LidoFinance @inkfndhq @tydrohq @golemproject @Mantle_Official @fraxfinance contributing towards the DeFi United recovery",
+   "likeCount": 7,
+   "viewCount": 1044
   },
   {
    "id": "2047604340785832251",
@@ -257355,6 +257715,18 @@
    "fullText": "after i completed a “quest,” i joined the @nadohq discord and got the alpha role\n\nhoping this gets an extra ink allocation 😅\n\n@inkonchain, in general, is getting traction, and the $ink airdrop has been gaining a lot of hype lately\n\nstart now on nado and get as many points as you https://t.co/KyNxAY0syt",
    "likeCount": 6,
    "viewCount": 188
+  },
+  {
+   "id": "2047631642613915989",
+   "createdAt": "2026-04-24T11:00:01.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "🚨 The Ink Foundation joins @aave, @tydroHQ, and others in a coordinated DeFi relief effort following the rsETH incident. https://t.co/ug0cgbGVrb",
+   "likeCount": 33,
+   "viewCount": 894
   },
   {
    "id": "2047635681707524218",
@@ -257499,6 +257871,18 @@
    "fullText": "been farming a few plays that could turn into decent airdrops if they decide to reward early users\n\n@RelayProtocol bridging + payments, typical setup for retroactive rewards\n\n@inkonchain new on superchain, early positioning kinda makes sense here\n\n@Polymarket heavy usage + real https://t.co/1soiks8Yei",
    "likeCount": 31,
    "viewCount": 214
+  },
+  {
+   "id": "2047675678812668384",
+   "createdAt": "2026-04-24T13:55:00.000Z",
+   "author": {
+    "id": "1223363119826833409",
+    "username": "CryptoLorento",
+    "avatar": "https://pbs.twimg.com/profile_images/1908556836778721280/PW3EzNND_normal.jpg"
+   },
+   "fullText": "paranız varsa çekebilrisiniz bu salaklığı bidaha yapmazlar bence ben @tydrohq için içerde bırakıcam  günlük 3 puan kazabliyorum şuan 150 tydro puan var 30 gün daha farm yapsam 250 puan olur puan başı 25 50 ink arası verdiklerinde en kötü 6 11k araso ink alırım bura önemli",
+   "likeCount": 1,
+   "viewCount": 332
   },
   {
    "id": "2047677110622572910",
@@ -257801,6 +258185,18 @@
    "viewCount": 794
   },
   {
+   "id": "2047730173928161354",
+   "createdAt": "2026-04-24T17:31:33.000Z",
+   "author": {
+    "id": "1345863142652456960",
+    "username": "Artem_Oak",
+    "avatar": "https://pbs.twimg.com/profile_images/2051240117377888256/o6Qz_lKl_normal.jpg"
+   },
+   "fullText": "Yeah I've got mixed feelings about public donations tbh.\n\nBefore making this address available for the public, I would've loved:\n\n- disclosure on the amount from Ethena, LayerZero, Aave DAO/Labs (not stani), Frax, Ink &amp; Tydro, as well as fucking Kelp who, to this day, haven't",
+   "likeCount": 35,
+   "viewCount": 3205
+  },
+  {
    "id": "2047734106671177868",
    "createdAt": "2026-04-24T17:47:10.000Z",
    "author": {
@@ -257871,6 +258267,18 @@
    "fullText": "INK CHAIN TVL 👇\n\nTVL stayed flat for months… then exploded to ~$500M+ in a short time.\n\nThat kind of growth doesn’t happen without a reason.\nAirdrop expectations around $INK are likely driving early liquidity.\n\nIf momentum holds, this could attract even more capital.\n\nDo Your https://t.co/lYvnouDpHK",
    "likeCount": 49,
    "viewCount": 1288
+  },
+  {
+   "id": "2047746842016809179",
+   "createdAt": "2026-04-24T18:37:47.000Z",
+   "author": {
+    "id": "1373788838250876928",
+    "username": "Flowslikeosmo",
+    "avatar": "https://pbs.twimg.com/profile_images/2096373312196947968/87MhkfTD_normal.jpg"
+   },
+   "fullText": "Kelp is not getting enough credit for the work they've put in over the past week to make their community whole.\n\nSo far, we have Mantle, Ethena, Lido, Stani, Golem, Ink, Tydro, Frax, and LayerZero committing to the recovery efforts.\n\nKelp has recovered 43,000 ETH\nArbitrum https://t.co/tSeTu5PZGd",
+   "likeCount": 45,
+   "viewCount": 5387
   },
   {
    "id": "2047754001156837781",
@@ -258137,6 +258545,18 @@
    "viewCount": 221
   },
   {
+   "id": "2047955931112374743",
+   "createdAt": "2026-04-25T08:28:37.000Z",
+   "author": {
+    "id": "2250598513",
+    "username": "0xAllen",
+    "avatar": "https://pbs.twimg.com/profile_images/1932237760435478528/7Qtx48xK_normal.jpg"
+   },
+   "fullText": "看了一下未来几期的期权交割点位，5月中市场极度看好的防守位是70000到72000，5月底是68000，极限是66000。\n\n所以加了一张68000的低买双币赢，至此整个5月的计划收益已经安排完成。多出来的时间和外加收益都是多赚。\n\n今天还挪了Tydro里面的USDG去Kraken https://t.co/K9R7WozGeA",
+   "likeCount": 7,
+   "viewCount": 2205
+  },
+  {
    "id": "2047963784216527132",
    "createdAt": "2026-04-25T08:59:50.000Z",
    "author": {
@@ -258303,6 +258723,18 @@
    "fullText": "Weekend energy unlocked 🌟\n\nWhile the market moves wild, smart money stays calm @Xpert_Fi is still delivering steady yield on @inkonchain.",
    "likeCount": 33,
    "viewCount": 168
+  },
+  {
+   "id": "2048014044137746857",
+   "createdAt": "2026-04-25T12:19:33.000Z",
+   "author": {
+    "id": "1345863142652456960",
+    "username": "Artem_Oak",
+    "avatar": "https://pbs.twimg.com/profile_images/2051240117377888256/o6Qz_lKl_normal.jpg"
+   },
+   "fullText": "We got confirmation that Ethena and Ink/Tydro have sent their financial commitment\n\nStill waiting for @LayerZero_Core or @KelpDAO to announce what their *actual* contribution will be\n\nBoth companies confirmed that they will be participating financially",
+   "likeCount": 47,
+   "viewCount": 4805
   },
   {
    "id": "2048025515169402893",
@@ -258603,6 +259035,18 @@
    "fullText": "A lot of people sleeping on @Inkonchain and the $INK airdrop. Personally I think it will be HUGE since they are backed by @krakenfx \n\nThe price action of @RektInk NFTs has been amazing. A lot of hype is building on this chain.\n\nhttps://t.co/3sL0HToMWx https://t.co/mZI9LxOgPT",
    "likeCount": 26,
    "viewCount": 1547
+  },
+  {
+   "id": "2048225946503729467",
+   "createdAt": "2026-04-26T02:21:34.000Z",
+   "author": {
+    "id": "1325237240725958663",
+    "username": "MTheMoneyApe",
+    "avatar": "https://pbs.twimg.com/profile_images/2121126683407257600/EeOevQwc_normal.jpg"
+   },
+   "fullText": "Always being silly, i like that rate\n\nOnly on @tydrohq 😉 https://t.co/Gio8kZQX2Y",
+   "likeCount": 5,
+   "viewCount": 102
   },
   {
    "id": "2048232977277374506",
@@ -260549,6 +260993,18 @@
    "viewCount": 54
   },
   {
+   "id": "2049172541370196319",
+   "createdAt": "2026-04-28T17:03:00.000Z",
+   "author": {
+    "id": "1401125502933508100",
+    "username": "0xBobdbldr",
+    "avatar": "https://pbs.twimg.com/profile_images/2130022439069396992/rVzuaLJr_normal.png"
+   },
+   "fullText": "One of the cool tools we launched at Spreads was 'Smart dollar-cost averaging'. why smart? \n\n- Earn yield while you DCA (currently 20% APR) - powered by @tydrohq \n\n- Optimize your entries based on ticker's EMA (less buying tops more buying buttons) - powered by @spreads_fi https://t.co/cGhyG4oDfX",
+   "likeCount": 6,
+   "viewCount": 682
+  },
+  {
    "id": "2049178455317557624",
    "createdAt": "2026-04-28T17:26:30.000Z",
    "author": {
@@ -261065,6 +261521,18 @@
    "viewCount": 2739
   },
   {
+   "id": "2049529902098194586",
+   "createdAt": "2026-04-29T16:43:01.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "DeFi United — Protocols that usually compete stood on the same side today!\n\n- Total Raised: $302.95M (~132,706 ETH)\n- 126,000 contributions from 116,000 wallets\n\nContributors include:\n▫️ @inkfndhq + @tydrohq\n▫️ @arbitrum\n▫️ @Consensys + @ethereumJoseph\n▫️ @Mantle_Official\n▫️ https://t.co/R02v96o1iL",
+   "likeCount": 22,
+   "viewCount": 1597
+  },
+  {
    "id": "2049537374968049948",
    "createdAt": "2026-04-29T17:12:43.000Z",
    "author": {
@@ -261269,6 +261737,18 @@
    "viewCount": 105
   },
   {
+   "id": "2049623620142416181",
+   "createdAt": "2026-04-29T22:55:25.000Z",
+   "author": {
+    "id": "999656756996444160",
+    "username": "lodelascripto",
+    "avatar": "https://pbs.twimg.com/profile_images/1445886574496030721/vNzBTyP9_normal.jpg"
+   },
+   "fullText": "Tydro desbloquea por fin ETH,",
+   "likeCount": 7,
+   "viewCount": 772
+  },
+  {
    "id": "2049624736766836940",
    "createdAt": "2026-04-29T22:59:52.000Z",
    "author": {
@@ -261315,6 +261795,18 @@
    "fullText": "You can get $LOBO on @krakenpro https://t.co/VAkN9NStDf",
    "likeCount": 26,
    "viewCount": 154
+  },
+  {
+   "id": "2049671270623535318",
+   "createdAt": "2026-04-30T02:04:46.000Z",
+   "author": {
+    "id": "1383714867119464458",
+    "username": "GhassemiKiarash",
+    "avatar": "https://pbs.twimg.com/profile_images/2092540376330485760/XCyKhzX5_normal.jpg"
+   },
+   "fullText": "Glad to see the @tydrohq team has finally resolved the issue and things are moving back to normal without losses for users\n\nAppreciate the effort to make things right, and it’s good to hear that additional Ink Points may be distributed to those who stayed patient and couldn’t",
+   "likeCount": 3,
+   "viewCount": 215
   },
   {
    "id": "2049693315524678041",
@@ -261389,6 +261881,18 @@
    "viewCount": 475
   },
   {
+   "id": "2049728078633373961",
+   "createdAt": "2026-04-30T05:50:30.000Z",
+   "author": {
+    "id": "1379437123640647681",
+    "username": "criptomaniac_",
+    "avatar": "https://pbs.twimg.com/profile_images/2008585478421819393/su_ZLQ7O_normal.jpg"
+   },
+   "fullText": "Good news from Tydro.",
+   "likeCount": 6,
+   "viewCount": 439
+  },
+  {
    "id": "2049743891587285181",
    "createdAt": "2026-04-30T06:53:20.000Z",
    "author": {
@@ -261399,6 +261903,18 @@
    "fullText": "UP ONLY\n$INK ONLY https://t.co/lbS8FeDpLr",
    "likeCount": 27,
    "viewCount": 1320
+  },
+  {
+   "id": "2049748869638918225",
+   "createdAt": "2026-04-30T07:13:07.000Z",
+   "author": {
+    "id": "1379437123640647681",
+    "username": "criptomaniac_",
+    "avatar": "https://pbs.twimg.com/profile_images/2008585478421819393/su_ZLQ7O_normal.jpg"
+   },
+   "fullText": "📊 Tydro Ink Points:\n• Max supply: 1,000,000,000\n• Holders: ~10k wallets hold just ~0.6% of the supply 👀 https://t.co/68bzIoJSaZ",
+   "likeCount": 6,
+   "viewCount": 615
   },
   {
    "id": "2049767498753667461",
@@ -261905,6 +262421,18 @@
    "viewCount": 240
   },
   {
+   "id": "2049914737446862966",
+   "createdAt": "2026-04-30T18:12:13.000Z",
+   "author": {
+    "id": "1260898749590597634",
+    "username": "kasoutuu",
+    "avatar": "https://pbs.twimg.com/profile_images/2043085299161718784/IiR-P-2K_normal.jpg"
+   },
+   "fullText": "vaultのAPRがマイナスなことで有名なNadoがディスコードをようやくオープン。テレグラムに入ってた人はalphaロールをもらえるらしい（期間限定）\nついでにink、xstocks、tydroあたりもディスコードオープンしてもらえる？",
+   "likeCount": 6,
+   "viewCount": 1628
+  },
+  {
    "id": "2049921882598895840",
    "createdAt": "2026-04-30T18:40:37.000Z",
    "author": {
@@ -262325,6 +262853,18 @@
    "viewCount": 164
   },
   {
+   "id": "2050208980639609152",
+   "createdAt": "2026-05-01T13:41:26.000Z",
+   "author": {
+    "id": "2938520749",
+    "username": "0xMohii",
+    "avatar": "https://pbs.twimg.com/profile_images/2109204901876166656/ayfOHj4x_normal.jpg"
+   },
+   "fullText": "The $292M KelpDAO exploit didn't just break #rsETH . It sent a massive shockwave straight into the heart of the Ink network. 🚨🐙\n​If you are using @tydrohq or @aave , you need to read this right now. 👇🧵\n\n​Last week, North Korean linked hackers drained 116,500 rsETH via the https://t.co/3yRJ9DVSxj",
+   "likeCount": 5,
+   "viewCount": 135
+  },
+  {
    "id": "2050216368163663959",
    "createdAt": "2026-05-01T14:10:48.000Z",
    "author": {
@@ -262371,6 +262911,18 @@
    "fullText": "May is a special month for the @inkonchain family! ✨\n\nI wonder why! 🤔",
    "likeCount": 2,
    "viewCount": 32
+  },
+  {
+   "id": "2050250493142663326",
+   "createdAt": "2026-05-01T16:26:24.000Z",
+   "author": {
+    "id": "2938520749",
+    "username": "0xMohii",
+    "avatar": "https://pbs.twimg.com/profile_images/2109204901876166656/ayfOHj4x_normal.jpg"
+   },
+   "fullText": "Tydro officially announced that ETH deposits and withdrawals are \"unpaused\". \nBut when you hit that withdraw button, the transaction fails.\n\nDid they lie to you? 🤔\n\nNot exactly. But they are definitely playing with words. Here is the brutal truth about why your $ETH is still",
+   "likeCount": 2,
+   "viewCount": 76
   },
   {
    "id": "2050251896024166811",
@@ -264317,6 +264869,18 @@
    "viewCount": 2302
   },
   {
+   "id": "2051298679781478454",
+   "createdAt": "2026-05-04T13:51:31.000Z",
+   "author": {
+    "id": "1057119284835414016",
+    "username": "Nanativeman",
+    "avatar": "https://pbs.twimg.com/profile_images/1906016031535239168/JftXRYXp_normal.jpg"
+   },
+   "fullText": "tydroのTVLがkelpハッキング前時点にほぼ戻ってる\nINKファーマーは怖い物知らずだな",
+   "likeCount": 2,
+   "viewCount": 375
+  },
+  {
    "id": "2051300752644067695",
    "createdAt": "2026-05-04T13:59:45.000Z",
    "author": {
@@ -264773,6 +265337,18 @@
    "viewCount": 768
   },
   {
+   "id": "2051414046218322111",
+   "createdAt": "2026-05-04T21:29:56.000Z",
+   "author": {
+    "id": "187375232",
+    "username": "Peri_83",
+    "avatar": "https://pbs.twimg.com/profile_images/2117698149762433024/0wrHtcJH_normal.jpg"
+   },
+   "fullText": "Otra vez problemillas en @tydrohq 🫣\nhttps://t.co/ZkRDiYWDYa",
+   "likeCount": 3,
+   "viewCount": 375
+  },
+  {
    "id": "2051423678152249595",
    "createdAt": "2026-05-04T22:08:13.000Z",
    "author": {
@@ -264821,6 +265397,18 @@
    "viewCount": 2299
   },
   {
+   "id": "2051454276199977337",
+   "createdAt": "2026-05-05T00:09:48.000Z",
+   "author": {
+    "id": "46669772",
+    "username": "hiddenmatteria",
+    "avatar": "https://pbs.twimg.com/profile_images/2037074032705888258/khSw3eXL_normal.jpg"
+   },
+   "fullText": "tydro getting reports of issues with which third-party oracle?",
+   "likeCount": 3,
+   "viewCount": 590
+  },
+  {
    "id": "2051462393340084355",
    "createdAt": "2026-05-05T00:42:03.000Z",
    "author": {
@@ -264831,6 +265419,30 @@
    "fullText": "I'm still waiting for Something sweets From @inkonchain",
    "likeCount": 8,
    "viewCount": 229
+  },
+  {
+   "id": "2051471722835304869",
+   "createdAt": "2026-05-05T01:19:07.000Z",
+   "author": {
+    "id": "1583918537487179776",
+    "username": "neko_smg",
+    "avatar": "https://pbs.twimg.com/profile_images/2021666397609512960/u5vkgUd9_normal.jpg"
+   },
+   "fullText": "Tydro 入出金などすべて出来ません。\n第三者オラクルに問題があったので停止したとのこと。\n\nドキュメント見た感じ、オラクルはChaos Labs使ってる。Chaos Labsの顧客は大きいところが多いのでもし何かあったら被害は大きいかも。\n\n今のところ問題にはなってませんが念のため、注意で！ https://t.co/SLd7rRRU02",
+   "likeCount": 29,
+   "viewCount": 6316
+  },
+  {
+   "id": "2051475280494207228",
+   "createdAt": "2026-05-05T01:33:16.000Z",
+   "author": {
+    "id": "1727830171070464000",
+    "username": "coin_huan",
+    "avatar": "https://pbs.twimg.com/profile_images/1843804474542043137/FY8Iltp-_normal.jpg"
+   },
+   "fullText": "Tydro tạm thời tạm dừng tất cả các thị trường để cẩn trọng quá mức sau các báo cáo về vấn đề với một oracle bên thứ ba. Quỹ của người dùng an toàn.\n\nDefi trên #Ink có biến , anh em xem lại cẩn thận 👀 \n\nTiếp tục tương tác mùa 5 @RiverdotInc @River4fun",
+   "likeCount": 2,
+   "viewCount": 221
   },
   {
    "id": "2051477106954276904",
@@ -264855,6 +265467,18 @@
    "fullText": "pre-tge perp dex tier list:\n\ntier s:\n@variational_io \n\ntier a:\n@nadoHQ @extendedapp @grvt_io \n\ntier b:\n@ProprXYZ @risextrade @pacifica_fi @StandX_Official\n\ntier c:\n@liquidtrading @Dreamcash @hibachi_xyz @01Exchange @cascade_xyz @etherealdex @reya_xyz \n\ntier d:\n@DecibelTrade",
    "likeCount": 54,
    "viewCount": 3227
+  },
+  {
+   "id": "2051489365042565552",
+   "createdAt": "2026-05-05T02:29:14.000Z",
+   "author": {
+    "id": "1445957849230688261",
+    "username": "Yuu__jiro",
+    "avatar": "https://pbs.twimg.com/profile_images/2005886999509753859/1UyExwFc_normal.jpg"
+   },
+   "fullText": "Tydroはink狙いで触らなあかんなぁ…と思ってたらなんか色々起きてて様子見してた\n\nそして今は入出金できないらしい\n問題なくなく解決するといいけどねぇ",
+   "likeCount": 4,
+   "viewCount": 1298
   },
   {
    "id": "2051490332949512625",
@@ -264941,6 +265565,18 @@
    "viewCount": 2107
   },
   {
+   "id": "2051542644879233273",
+   "createdAt": "2026-05-05T06:00:57.000Z",
+   "author": {
+    "id": "1865391178826342400",
+    "username": "Ebuz042",
+    "avatar": "https://pbs.twimg.com/profile_images/2048146685805924352/PsdTZ1x-_normal.jpg"
+   },
+   "fullText": "Ink ecosystem protocol Tydro has suspended all markets after receiving a report of a third-party oracle issue, and user funds are safe.\nCc @tydrohq https://t.co/izigO3YsHG",
+   "likeCount": 2,
+   "viewCount": 274
+  },
+  {
    "id": "2051559747162341645",
    "createdAt": "2026-05-05T07:08:54.000Z",
    "author": {
@@ -264975,6 +265611,18 @@
    "fullText": "現在刷交易積分的人都散了嗎?上周接近 51 才開始刷 @krakenpro  昨晚睡覺前直接從 20分到加 1.4k 👀\n\n給不知道的小夥伴說下，海妖每周都有積分加成活動。上週是在移動設備上交易加成。本周則是掛單可以有 2 倍積分加成\n\n周末還用 claude 手搓了個和 @nadoHQ 對沖的 bot https://t.co/SZmOJLMxBG",
    "likeCount": 17,
    "viewCount": 813
+  },
+  {
+   "id": "2051572878299345388",
+   "createdAt": "2026-05-05T08:01:05.000Z",
+   "author": {
+    "id": "1057119284835414016",
+    "username": "Nanativeman",
+    "avatar": "https://pbs.twimg.com/profile_images/1906016031535239168/JftXRYXp_normal.jpg"
+   },
+   "fullText": "最近やろっかなーって思うとこ全部ハッキングリスク感じてなんもやれてない\nとりまperpをダラダラ触ってるだけ\netherealに再入金しようかと思ったけど2重の意味であそこ怖いし\nsolana系はderiftのせいでなんもできんし\ninkはtydro再度ロックだしnadoのvaultはボロボロだし\nmegaethは今さらだし",
+   "likeCount": 4,
+   "viewCount": 450
   },
   {
    "id": "2051573432282718415",
@@ -265046,7 +265694,7 @@
    },
    "fullText": "15 hours and zero updates provided. All markets are stopped. \n\n@tydrohq @inkonchain You guys seemed to be one of the only responsible adults left in the room.\n\nVery disappointing to see no comms",
    "likeCount": 54,
-   "viewCount": 1013
+   "viewCount": 1014
   },
   {
    "id": "2051627955797762118",
@@ -265181,6 +265829,18 @@
    "viewCount": 1186
   },
   {
+   "id": "2051672098393735619",
+   "createdAt": "2026-05-05T14:35:21.000Z",
+   "author": {
+    "id": "1979885367315615744",
+    "username": "Defi_Avenue_85",
+    "avatar": "https://pbs.twimg.com/profile_images/1979888322177601536/9Ao41_kh_normal.jpg"
+   },
+   "fullText": "🚨 Important news from @tydrohq \n\nThey announced:\n   All markets have been temporarily paused. (Withdrawals and deposits have been frozen!)\n\n⚫ Reason: A problem has been reported with the oracle.\n   They stated that users' funds are 100% safe and secure! https://t.co/pnqhV0NK5F",
+   "likeCount": 2,
+   "viewCount": 203
+  },
+  {
    "id": "2051673645534396837",
    "createdAt": "2026-05-05T14:41:30.000Z",
    "author": {
@@ -265203,6 +265863,18 @@
    "fullText": "The r/r for having money in DeFi is gone.\n\nJust after the ethereum:0xa1290d69c65a6fe4df752f95823fae25cb99e5a7 exploit, Tydro/Aave on $INK froze their markets.\n\nOnce they open again, we’ll probably see a good amount of outflows.\n\nCurrent TVL: $247M https://t.co/n0q8J5P1ep",
    "likeCount": 15,
    "viewCount": 946
+  },
+  {
+   "id": "2051677981580702054",
+   "createdAt": "2026-05-05T14:58:43.000Z",
+   "author": {
+    "id": "930034888148840448",
+    "username": "david1989_zhu",
+    "avatar": "https://pbs.twimg.com/profile_images/2040326983285190657/Ibu1wxDu_normal.jpg"
+   },
+   "fullText": "DeFi根本不是去中心化，是去责任化。\n\nTydro这次事故又证明了一件事：你们迷信的\"去中心化\"，其实脆弱得可怜。预言机第三方一挂，整个协议跟着躺平，可笑的是没人提前预警。\n\n我看到3个本质问题：\n\n1.",
+   "likeCount": 4,
+   "viewCount": 178
   },
   {
    "id": "2051679246045659213",
@@ -265323,6 +265995,18 @@
    "fullText": "How many $INK points have you already managed to collect? https://t.co/Hkcg6ZqMGz",
    "likeCount": 18,
    "viewCount": 311
+  },
+  {
+   "id": "2051703076881391838",
+   "createdAt": "2026-05-05T16:38:26.000Z",
+   "author": {
+    "id": "1413898058",
+    "username": "AZKCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2128447596293197825/hn8jB3kP_normal.jpg"
+   },
+   "fullText": "Si vous avez des approbations sur Tydro, révoquez les !",
+   "likeCount": 6,
+   "viewCount": 1728
   },
   {
    "id": "2051706446069256250",
