@@ -1,6 +1,8 @@
 {
- "updatedAt": "2026-12-22T13:32:15.033Z",
- "partial": [],
+ "updatedAt": "2026-12-22T13:50:41.721Z",
+ "partial": [
+  "2025-11-01"
+ ],
  "data": [
   {
    "id": "1849309407651278891",
@@ -162411,6 +162413,30 @@
    "viewCount": 301
   },
   {
+   "id": "1978475986019635358",
+   "createdAt": "2025-10-15T15:00:08.000Z",
+   "author": {
+    "id": "963767159536209921",
+    "username": "TheBlockCo",
+    "avatar": "https://pbs.twimg.com/profile_images/1944749695525425152/9babG7Df_normal.jpg"
+   },
+   "fullText": "Kraken-incubated Ethereum L2 Ink rolls out Tydro, a white-label instance of Aave v3 that supports the INK token https://t.co/Z4xNJWxyOG",
+   "likeCount": 216,
+   "viewCount": 34337
+  },
+  {
+   "id": "1978476080445939763",
+   "createdAt": "2025-10-15T15:00:30.000Z",
+   "author": {
+    "id": "1056886464280215553",
+    "username": "cryptounfolded",
+    "avatar": "https://pbs.twimg.com/profile_images/2023413364454490112/3xhCTAz9_normal.jpg"
+   },
+   "fullText": "Kraken-incubated Ethereum L2 Ink rolls out Tydro, a white-label instance of Aave v3 that supports the INK token",
+   "likeCount": 5,
+   "viewCount": 1407
+  },
+  {
    "id": "1978478465755001236",
    "createdAt": "2025-10-15T15:09:59.000Z",
    "author": {
@@ -162495,6 +162521,30 @@
    "viewCount": 379
   },
   {
+   "id": "1978483672358752436",
+   "createdAt": "2025-10-15T15:30:40.000Z",
+   "author": {
+    "id": "1624286098737483778",
+    "username": "HashNewsHK",
+    "avatar": "https://pbs.twimg.com/profile_images/1897427981754359810/Bl4BZtTt_normal.jpg"
+   },
+   "fullText": "Kraken支持的以太坊L2项目Ink推出Tydro贷款协议\n\n哈世链闻消息，Kraken支持的以太坊Layer 2网络Ink正式上线白标借贷协议Tydro，该协议基于Aave",
+   "likeCount": 0,
+   "viewCount": 1696
+  },
+  {
+   "id": "1978483934892875938",
+   "createdAt": "2025-10-15T15:31:43.000Z",
+   "author": {
+    "id": "955536993307504640",
+    "username": "kyo999power",
+    "avatar": "https://pbs.twimg.com/profile_images/2050626961383297024/CrAASY4N_normal.jpg"
+   },
+   "fullText": "🚀 Huge news for the InkChain ecosystem! Tydro sounds like a game-changer for on-chain capital markets and DeFi. Love seeing the integration with Kraken and the focus on key assets. This is big! 🔥",
+   "likeCount": 4,
+   "viewCount": 155
+  },
+  {
    "id": "1978485290097606666",
    "createdAt": "2025-10-15T15:37:06.000Z",
    "author": {
@@ -162507,6 +162557,18 @@
    "viewCount": 1993
   },
   {
+   "id": "1978485344958845043",
+   "createdAt": "2025-10-15T15:37:19.000Z",
+   "author": {
+    "id": "963478781347409920",
+    "username": "off_magnum",
+    "avatar": "https://pbs.twimg.com/profile_images/2121026604805525504/nprWRYuv_normal.jpg"
+   },
+   "fullText": "@tydrohq is making history today https://t.co/GXwk35vocB",
+   "likeCount": 7,
+   "viewCount": 145
+  },
+  {
    "id": "1978485465805103307",
    "createdAt": "2025-10-15T15:37:48.000Z",
    "author": {
@@ -162517,6 +162579,18 @@
    "fullText": "🔥 @aave's engine. @krakenfx's reach. @inkonchain's execution.\n\nCongrats to the teams on bringing @tydrohq live!",
    "likeCount": 243,
    "viewCount": 24499
+  },
+  {
+   "id": "1978485741060563053",
+   "createdAt": "2025-10-15T15:38:53.000Z",
+   "author": {
+    "id": "1516365675069157378",
+    "username": "The_TrueAce",
+    "avatar": "https://pbs.twimg.com/profile_images/2088383183142162433/7Q5cWKgx_normal.jpg"
+   },
+   "fullText": "Pivot to @tydrohq https://t.co/AcA8h3DOZR",
+   "likeCount": 2,
+   "viewCount": 83
   },
   {
    "id": "1978486973045395629",
@@ -162579,6 +162653,18 @@
    "viewCount": 1176
   },
   {
+   "id": "1978490310494654647",
+   "createdAt": "2025-10-15T15:57:03.000Z",
+   "author": {
+    "id": "1160105691102744576",
+    "username": "DefiOverview",
+    "avatar": "https://pbs.twimg.com/profile_images/1679160319413821443/bqUL0Snu_normal.jpg"
+   },
+   "fullText": "📈#Crypto Market Overview 15.10.2025👇\n\n🔥#Brevis achieves unprecedented 99% proving speed on #Ethereum (CryptoNews)\n\n⬆️#Kraken-incubated #Ethereum L2 ink rolls out Tydro (TheBlock)\n\n🔥#Coinbase announces investment in #Indian crypto exchange #coinDCX (CryptoNews)",
+   "likeCount": 2,
+   "viewCount": 58
+  },
+  {
    "id": "1978490666800816397",
    "createdAt": "2025-10-15T15:58:28.000Z",
    "author": {
@@ -162588,7 +162674,7 @@
    },
    "fullText": "Just deployed funds to @tydrohq \n\nTydro is a decentralized, non-custodial liquidity protocol built on Ink @inkonchain  and powered by Aave @aave .\n\nAirdrop confirmed for early participants. We're so early 💜 https://t.co/bStxzZZJDy",
    "likeCount": 9,
-   "viewCount": 382
+   "viewCount": 383
   },
   {
    "id": "1978491503073726919",
@@ -162637,6 +162723,18 @@
    "fullText": "🚀 Exciting news about Ink Chain 🎉 \n\nJust hours ago, @inkonchain launched @tydrohq , their native lending &amp; borrowing protocol, powered by @aave and governed by $INK. \n\nIntegrated with Kraken, it’s live with assets like USDT0, wETH, and kBTC. More coming soon 💜\n\n⬩ Lend, https://t.co/Xwc8sl6kQJ",
    "likeCount": 75,
    "viewCount": 2322
+  },
+  {
+   "id": "1978499338360779121",
+   "createdAt": "2025-10-15T16:32:55.000Z",
+   "author": {
+    "id": "1876548559199502338",
+    "username": "0xInkWizard",
+    "avatar": "https://pbs.twimg.com/profile_images/1897403046403162112/p-gX1cI3_normal.jpg"
+   },
+   "fullText": "SUPER BREAKING: FINALLY INK'S AAVE WHITE LABEL @tydrohq IS LIVE.\n\nLink and more info 👇",
+   "likeCount": 28,
+   "viewCount": 1447
   },
   {
    "id": "1978501112631050597",
@@ -162733,6 +162831,18 @@
    "fullText": "The @inkonchain team is building all the primitives needed for a thriving onchain ecosystem. \n\n@tydrohq is the first @aave white-label instance completely powered by @chaoslabs Oracles across price, risk, and soon, reserves.\n\nRoadmap is sick, excited to see it come to life!",
    "likeCount": 105,
    "viewCount": 18461
+  },
+  {
+   "id": "1978513974284190035",
+   "createdAt": "2025-10-15T17:31:05.000Z",
+   "author": {
+    "id": "18031093",
+    "username": "arjunsethi",
+    "avatar": "https://pbs.twimg.com/profile_images/2134189941936828416/0spsnh_r_normal.jpg"
+   },
+   "fullText": "The future of @krakenfx lives onchain.\n\n@tydrohq is step 1 towards expanding liquidity, creating a foundation for builders, and connecting DeFi directly to our ecosystem. The @inkfndhq has partnered with @Aave to bring the best protocol to Ink.\n\nKraken is building towards a world",
+   "likeCount": 379,
+   "viewCount": 61045
   },
   {
    "id": "1978514404963467769",
@@ -162951,6 +163061,30 @@
    "viewCount": 474
   },
   {
+   "id": "1978590626678477235",
+   "createdAt": "2025-10-15T22:35:40.000Z",
+   "author": {
+    "id": "1783900174630150145",
+    "username": "leakmealpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2075875000406417409/omMdmyOc_normal.jpg"
+   },
+   "fullText": "Top Projects/Accounts followed by Twitter KOLs in the last 6h:\n\n1. Tydro (@tydrohq)\n2. Polymarket Traders (@polymarkettrade)\n3. ██ WANGCAI (@unrevealedbnb)\n4. Liquid (@liquidtrading)\n5. Fogo (@fogo)\n6. OkinawaMoongazer (@joeybeastmarket)\n7. Brevis (@brevis_zk)\n8. Aggr News https://t.co/d8TW2Uj7vw",
+   "likeCount": 3,
+   "viewCount": 1006
+  },
+  {
+   "id": "1978592452689740053",
+   "createdAt": "2025-10-15T22:42:55.000Z",
+   "author": {
+    "id": "989186913264390144",
+    "username": "0xsubugatai",
+    "avatar": "https://pbs.twimg.com/profile_images/1896414935883673600/_0hlvibY_normal.jpg"
+   },
+   "fullText": "Come get free borrows on @tydrohq https://t.co/HbYBYZzNfe",
+   "likeCount": 18,
+   "viewCount": 4313
+  },
+  {
    "id": "1978602222251610319",
    "createdAt": "2025-10-15T23:21:45.000Z",
    "author": {
@@ -162973,6 +163107,18 @@
    "fullText": "Wow! @Inkonchain just flipped @AbstractChain in TVL! https://t.co/wkqsXyL0ld",
    "likeCount": 27,
    "viewCount": 2522
+  },
+  {
+   "id": "1978619317093843433",
+   "createdAt": "2025-10-16T00:29:40.000Z",
+   "author": {
+    "id": "1366221161667784706",
+    "username": "MarsBit2022",
+    "avatar": "https://pbs.twimg.com/profile_images/1819270081727148032/pl7eYk5G_normal.png"
+   },
+   "fullText": "火星早报 | Coinbase将BNB加入上市路线图，BNB已从高点下跌超12%\n\nCoinbase新增BNB和YB上线计划，BPN获5000万美元融资，Bitfarms申请3亿美元债券，美联储降息预期升温，Ink推出借贷协议Tydro。\n\nhttps://t.co/y85piYlW7Y",
+   "likeCount": 0,
+   "viewCount": 240
   },
   {
    "id": "1978622469394382878",
@@ -163056,7 +163202,7 @@
    },
    "fullText": "어제 포스트 드렸던 @inkonchain , @tydrohq \n파밍 캠페인이 시작 되었습니다.\nhttps://t.co/4ZTINQ83xP\n\nINK는 Kraken CEX의 L2 네트워크로써,\n개인적으로 TGE 시점 $4B FDV의 기댓값을 지니고 있습니다.\n\n아직 언급 된 곳이 없는거 같긴 한데,\nTydro가 Aave의 Whitelabel이라, https://t.co/2D6E0Kq0uc",
    "likeCount": 30,
-   "viewCount": 6641
+   "viewCount": 6642
   },
   {
    "id": "1978652541589033429",
@@ -163155,6 +163301,42 @@
    "viewCount": 5958
   },
   {
+   "id": "1978681224697712753",
+   "createdAt": "2025-10-16T04:35:40.000Z",
+   "author": {
+    "id": "1783900174630150145",
+    "username": "leakmealpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2075875000406417409/omMdmyOc_normal.jpg"
+   },
+   "fullText": "Top Projects/Accounts followed by Twitter KOLs in the last 6h:\n\n1. Satoshi Ancap (@satoshiancap)\n2. https://t.co/vD5K0QtN9J (@dmdotfun)\n3. Dromos (@dromoslabs)\n4. Tydro (@tydrohq)\n5. Polymarket Traders (@polymarkettrade)\n6. Paxos (@paxos)\n7. OkinawaMoongazer (@joeybeastmarket)\n8. https://t.co/ISO8KqtGS5",
+   "likeCount": 4,
+   "viewCount": 1076
+  },
+  {
+   "id": "1978688965013025138",
+   "createdAt": "2025-10-16T05:06:26.000Z",
+   "author": {
+    "id": "1456168592832147457",
+    "username": "AresLabs_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1577555504137633793/X4Ie768S_normal.png"
+   },
+   "fullText": "New project:@tydrohq\n(follower 1148)       \nBio:Tydro is a decentralized, non-custodial liquidity protocol built on Ink and powered by Aave. Not financial advice.\nalert follower:@StaniKulechov https://t.co/lDJW9LieRf",
+   "likeCount": 3,
+   "viewCount": 1089
+  },
+  {
+   "id": "1978697464577208358",
+   "createdAt": "2025-10-16T05:40:12.000Z",
+   "author": {
+    "id": "1364966498876477443",
+    "username": "gKukkui",
+    "avatar": "https://pbs.twimg.com/profile_images/1963041271465017344/LMWU84_H_normal.jpg"
+   },
+   "fullText": "สำหรับใครที่อยากไปสุดทางกับ INK on chain ควรไปแปะๆไว้หน่อยฮับ\n\nเมื่อคืน INK +  INK fdn ออกมาทวีตถึงโปรเจคนี้เองและยังบอกว่ามีแต้มเกี่ยวกับแอร์ดรอปด้วย!!!! ก็เลยคิดว่าคงต้องไปแปะทิ้งไว้สักหน่อยที่ Tydro\n\n&gt;&gt; ทางไปอยู่ในเม้นทนะฮับ\nคิดว่าน่าจะใกล้ของใกล้แล้วว (เดาล้วนๆจัพ) https://t.co/HEYClZdhS9",
+   "likeCount": 42,
+   "viewCount": 4479
+  },
+  {
    "id": "1978723809411608980",
    "createdAt": "2025-10-16T07:24:53.000Z",
    "author": {
@@ -163189,6 +163371,18 @@
    "fullText": "~DAY 6~\n            Tydro on INk 📊\n\nBack in June, @inkfndhq talked about launching $INK and how it’s not going to govern ink L2, but says \n\n   “The first $INK-powered primitive will be a liquidity protocol powered by @aave, a foundational building block for Ink’s onchain capital https://t.co/P95nq5g4X0",
    "likeCount": 3,
    "viewCount": 234
+  },
+  {
+   "id": "1978739398498783474",
+   "createdAt": "2025-10-16T08:26:50.000Z",
+   "author": {
+    "id": "1371491209034801158",
+    "username": "CryptolenzHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/1758168291388846080/lrui4Ddl_normal.jpg"
+   },
+   "fullText": "Ink has unveiled a new decentralised liquidity protocol called Tydro.\n\n#Crypto #CryptoNews #INK #Tydro #AAVE https://t.co/UNJ7Fgl8Sz",
+   "likeCount": 0,
+   "viewCount": 207
   },
   {
    "id": "1978740328321429846",
@@ -163239,6 +163433,18 @@
    "viewCount": 23705
   },
   {
+   "id": "1978745793080107476",
+   "createdAt": "2025-10-16T08:52:15.000Z",
+   "author": {
+    "id": "1413898058",
+    "username": "AZKCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2128447596293197825/hn8jB3kP_normal.jpg"
+   },
+   "fullText": "Oh wow déjà 100M$ de TVL sur @tydrohq !\n\nLes baleines sont de sortie 🐳 https://t.co/FgSiK7g5JX",
+   "likeCount": 3,
+   "viewCount": 479
+  },
+  {
    "id": "1978747562938003538",
    "createdAt": "2025-10-16T08:59:17.000Z",
    "author": {
@@ -163261,6 +163467,30 @@
    "fullText": "Meet @tydrohq — Ink’s native lending &amp; borrowing hub powered by Aave.\n\nSupply assets, stack yield + TydroInkPoints tied to the $INK airdrop.\n\nInk it → https://t.co/erDK5YYxkX https://t.co/iZR4tNYoxs",
    "likeCount": 65,
    "viewCount": 6427
+  },
+  {
+   "id": "1978749654855508442",
+   "createdAt": "2025-10-16T09:07:35.000Z",
+   "author": {
+    "id": "1876548559199502338",
+    "username": "0xInkWizard",
+    "avatar": "https://pbs.twimg.com/profile_images/1897403046403162112/p-gX1cI3_normal.jpg"
+   },
+   "fullText": "Next Tydro lending coming to Kraken wallet and Kraken exchange!",
+   "likeCount": 30,
+   "viewCount": 1465
+  },
+  {
+   "id": "1978753672029819151",
+   "createdAt": "2025-10-16T09:23:33.000Z",
+   "author": {
+    "id": "3404878546",
+    "username": "EthBoi_",
+    "avatar": "https://pbs.twimg.com/profile_images/2103137007769640960/aGVGmFDx_normal.jpg"
+   },
+   "fullText": "Update on Tydro deposits🌀👀\n\n$116 MILLION UNITED STATES DOLLARS \n\nIn less then 24 hours Tydro has brought an insane amount of liquidity to Ink.\n\nTydro is the liquidity storm.\n\nInktober is here!\n\nps. deploying more capital. 💰 https://t.co/rFY3zsF2pP",
+   "likeCount": 28,
+   "viewCount": 1547
   },
   {
    "id": "1978763010291220885",
@@ -163515,6 +163745,30 @@
    "viewCount": 25155
   },
   {
+   "id": "1978824600780976265",
+   "createdAt": "2025-10-16T14:05:24.000Z",
+   "author": {
+    "id": "1278681996445618178",
+    "username": "DefiSparco",
+    "avatar": "https://pbs.twimg.com/profile_images/1929977262012542976/PU105QNR_normal.jpg"
+   },
+   "fullText": "@tydrohq \nWould you mind to come inbox 📥?",
+   "likeCount": 0,
+   "viewCount": 4
+  },
+  {
+   "id": "1978824640001671370",
+   "createdAt": "2025-10-16T14:05:33.000Z",
+   "author": {
+    "id": "1278681996445618178",
+    "username": "DefiSparco",
+    "avatar": "https://pbs.twimg.com/profile_images/1929977262012542976/PU105QNR_normal.jpg"
+   },
+   "fullText": "@tydrohq \nCome inbox let's talk 📥",
+   "likeCount": 0,
+   "viewCount": 3
+  },
+  {
    "id": "1978828401751298243",
    "createdAt": "2025-10-16T14:20:30.000Z",
    "author": {
@@ -163537,6 +163791,18 @@
    "fullText": "That’s some massive move under 24hr\n\n$INK is here to stay! https://t.co/2xN4ktifOW",
    "likeCount": 3,
    "viewCount": 131
+  },
+  {
+   "id": "1978831870964941058",
+   "createdAt": "2025-10-16T14:34:17.000Z",
+   "author": {
+    "id": "1859324327486795776",
+    "username": "thetalisman_Oi",
+    "avatar": "https://pbs.twimg.com/profile_images/1886065374153572352/pcpXnnxf_normal.jpg"
+   },
+   "fullText": "You can now earn TydrolnkPoints by supplying assets on @tydrohq and participating in the Merkl reward campaign.\n\n✘ To participate in the campaign, you will need the supported tokens and that’s where ShroomySwap plays it part. \n\n✘ @tydrohq supports, KBTC, GHO, USDTO, WETH USDG. https://t.co/CyUwXlQkYa",
+   "likeCount": 7,
+   "viewCount": 877
   },
   {
    "id": "1978832150578303276",
@@ -163695,6 +163961,18 @@
    "viewCount": 83
   },
   {
+   "id": "1978852911003136464",
+   "createdAt": "2025-10-16T15:57:53.000Z",
+   "author": {
+    "id": "1967525331176226816",
+    "username": "_ethbro",
+    "avatar": "https://pbs.twimg.com/profile_images/1967881304692723712/dNCG_9cQ_normal.jpg"
+   },
+   "fullText": "ETHEREUM NEWS FROM YESTERDAY\n\n- Jovay Network by Alibaba is building an ETH L2\n\n- Bitmine added 104,336 ETH ($417M) to its treasury yesterday during market dip \n\n- Ink launched Tydro, Ink’s native lending protocol powered by Aave\n\n- Zora launched Believe fund to allocate 20M Zora https://t.co/68ZGjfzfdQ",
+   "likeCount": 4,
+   "viewCount": 1058
+  },
+  {
    "id": "1978854403462631581",
    "createdAt": "2025-10-16T16:03:49.000Z",
    "author": {
@@ -163705,6 +163983,18 @@
    "fullText": "Ai đang cày @inkonchain  thì theo dõi nha.\nLiquidity là nền tảng của mọi thị trường phát triển!  \nTheo @tydrohq , Tydro – giao thức lending native trên @inkonchain  (powered by Aave) – đang biến tài sản nhàn rỗi như \nUSDT0, USDG, wETH thành dòng chảy vốn động, giúp https://t.co/891zmr4L9w",
    "likeCount": 3,
    "viewCount": 162
+  },
+  {
+   "id": "1978858248296866003",
+   "createdAt": "2025-10-16T16:19:06.000Z",
+   "author": {
+    "id": "459155643",
+    "username": "setyamickala",
+    "avatar": "https://pbs.twimg.com/profile_images/2043512760819187712/iwHlYvS__normal.jpg"
+   },
+   "fullText": "Retroactive before ink drops.\nBridge your ETH to InkoChain, lend it to Tydro,\nthen borrow USDT0.",
+   "likeCount": 172,
+   "viewCount": 16980
   },
   {
    "id": "1978867810068787492",
@@ -164007,6 +164297,18 @@
    "viewCount": 170
   },
   {
+   "id": "1978940413265481917",
+   "createdAt": "2025-10-16T21:45:36.000Z",
+   "author": {
+    "id": "307075121",
+    "username": "Apo_pd2",
+    "avatar": "https://pbs.twimg.com/profile_images/2130655400416710656/NSGwscCB_normal.jpg"
+   },
+   "fullText": "Ink上のTydroローンチ発表まとめ\n\nInk Layer-2エコシステムの新プロトコル「Tydro」のローンチを発表しています。TydroはAave v3をベースとした借入・貸付プロトコルで、$INKトークンによるガバナンスを採用し、Krakenの製品に統合される点が特徴です。",
+   "likeCount": 6,
+   "viewCount": 408
+  },
+  {
    "id": "1978941704221696102",
    "createdAt": "2025-10-16T21:50:43.000Z",
    "author": {
@@ -164029,6 +164331,18 @@
    "fullText": "$INK TGE",
    "likeCount": 8,
    "viewCount": 344
+  },
+  {
+   "id": "1978955218743066692",
+   "createdAt": "2025-10-16T22:44:26.000Z",
+   "author": {
+    "id": "1421597043752153091",
+    "username": "Badro4472",
+    "avatar": "https://pbs.twimg.com/profile_images/1995645153000706048/PGz7djZt_normal.jpg"
+   },
+   "fullText": "🚀 The future is now with Ink, Kraken’s purpose-built L2 on the Superchain. Built for DeFi, powered by innovation, and driving real growth.\n\nIn just 24 hours, Tydro, Ink’s white-label lending protocol built on Aave v3, saw explosive adoption.\nWith support for wETH, kBTC, USDG, https://t.co/1BY6Od49Ht",
+   "likeCount": 11,
+   "viewCount": 423
   },
   {
    "id": "1978957989588447261",
@@ -164101,6 +164415,30 @@
    "fullText": "used @inkonchain before to swap and minted NFTs like I told?\n\n we are early kraken😉\n\nalpha for $INK airdrop\n\n→use @tydrohq \n\n→early lps earn points for future $INK drop\n\n→sybil resistant system ensures fair distribution\n\n→powered by aave\n\ncheckout @MathOfFinance for more",
    "likeCount": 2,
    "viewCount": 1478
+  },
+  {
+   "id": "1979030254321610872",
+   "createdAt": "2025-10-17T03:42:35.000Z",
+   "author": {
+    "id": "211798273",
+    "username": "batersxx",
+    "avatar": "https://pbs.twimg.com/profile_images/1975266934338838528/RcCO7qpD_normal.jpg"
+   },
+   "fullText": "Your journey starts with the Tydro. Verified. Rewarded. On-chain.   Tydro — your gateway to the Web3 journey. @iexilium @tydrohq \n#tydro \nhttps://t.co/gbXQcXgXVf\nYour journey starts with the Tydro. Verified. Rewarded. On-chain.",
+   "likeCount": 2,
+   "viewCount": 60
+  },
+  {
+   "id": "1979034529563099589",
+   "createdAt": "2025-10-17T03:59:35.000Z",
+   "author": {
+    "id": "1383688591512006657",
+    "username": "Cryptolaxy",
+    "avatar": "https://pbs.twimg.com/profile_images/2042345412162359296/sMtAL_bR_normal.jpg"
+   },
+   "fullText": "CRYPTOMARKET DAILY OVERVIEW\n\n#Bitcoin $BTC -2.2%; #Ethereum $ETH -2.5%\n\nHot projects: \n🔹General market: $CREAM $ZKC $BEL $LINEA \n🔹#DeFi &amp; #NFT markets: #Ink #Astar #Tydro #Moonbirds #Cryptopunks #RarePepe https://t.co/25o6LPoNW2",
+   "likeCount": 10,
+   "viewCount": 1667
   },
   {
    "id": "1979039110997147795",
@@ -164257,6 +164595,30 @@
    "fullText": "Still day 1 \n💭IMAGINE\n💭BELIEVE\n$INK\n$ANITA",
    "likeCount": 12,
    "viewCount": 454
+  },
+  {
+   "id": "1979124495098020334",
+   "createdAt": "2025-10-17T09:57:04.000Z",
+   "author": {
+    "id": "1552670790",
+    "username": "melin3eth",
+    "avatar": "https://pbs.twimg.com/profile_images/1607618964523294721/hyye_4I8_normal.jpg"
+   },
+   "fullText": "Uzunca bir zamandır 5-8M USD civarlarında gezinen Ink ağındaki TVL @aave destekli @tydrohq protokolünün açılışı ile birlikte 2 günde 140M USD'ye fırladı.\n\nBen de bir miktar WETH supply ettim kendilerine. \n\nAyrıca supply ve borrow oranları çok düşük ve bu inanılmaz fırsatlar",
+   "likeCount": 4,
+   "viewCount": 45
+  },
+  {
+   "id": "1979124658424193313",
+   "createdAt": "2025-10-17T09:57:43.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "You will farm your @tydrohq points and you will like it https://t.co/dqZRDPpqbj",
+   "likeCount": 15,
+   "viewCount": 855
   },
   {
    "id": "1979131512298590394",
@@ -164523,6 +164885,18 @@
    "viewCount": 629
   },
   {
+   "id": "1979240600852406433",
+   "createdAt": "2025-10-17T17:38:26.000Z",
+   "author": {
+    "id": "1439608646",
+    "username": "Crypto_Dep",
+    "avatar": "https://pbs.twimg.com/profile_images/1929463495285714944/swKmfrNW_normal.jpg"
+   },
+   "fullText": "⚡️Crypto News Digest: Key Updates You Need to Know\n\nThe current report features updates of OpenSea, MegaETH, Tether, YZi Labs, Uniswap, Zerobase, Ethena, Tydro, Jupiter, Li Lin, 0G, and FIFA.\n\n$SEA $MEGA $USDT $BNB #BNBChain #BNB $UNI $ZBT $ENA $JUP #0G https://t.co/aCcjufX1Bm",
+   "likeCount": 14,
+   "viewCount": 8055
+  },
+  {
    "id": "1979242138769723834",
    "createdAt": "2025-10-17T17:44:33.000Z",
    "author": {
@@ -164667,6 +165041,18 @@
    "viewCount": 486
   },
   {
+   "id": "1979282012528652785",
+   "createdAt": "2025-10-17T20:22:59.000Z",
+   "author": {
+    "id": "952921795316912133",
+    "username": "StaniKulechov",
+    "avatar": "https://pbs.twimg.com/profile_images/2040150832155668480/NuKn2fQi_normal.jpg"
+   },
+   "fullText": "Ink growing the tentacles.\n\nIf you are exploring Ink, try @tydrohq, powered by @aave.",
+   "likeCount": 105,
+   "viewCount": 13300
+  },
+  {
    "id": "1979300743342420394",
    "createdAt": "2025-10-17T21:37:25.000Z",
    "author": {
@@ -164751,6 +165137,54 @@
    "viewCount": 51
   },
   {
+   "id": "1979372763774398653",
+   "createdAt": "2025-10-18T02:23:36.000Z",
+   "author": {
+    "id": "1222706575",
+    "username": "ajayuhapa1990",
+    "avatar": "https://pbs.twimg.com/profile_images/1912117221498748929/qZ-wZJBA_normal.jpg"
+   },
+   "fullText": "ink应该还要段时间才TGE，毕竟tydro才出来。\n所以除了ink外剩余空闲的时间就在刷lighter和aster\naster S2太卷没做，S3反而不卷了，决定开始做\nlighter从公测才开始做的，由于积分规则不是以量取胜所以决定做一下，目前64w交易量给了7分出头\n每天就aster和lighter对刷，一天开2-3单不秒关，会拿一段时间",
+   "likeCount": 1,
+   "viewCount": 385
+  },
+  {
+   "id": "1979385686013939739",
+   "createdAt": "2025-10-18T03:14:57.000Z",
+   "author": {
+    "id": "1823210836158009344",
+    "username": "x804ai",
+    "avatar": "https://pbs.twimg.com/profile_images/2133768582555127808/XEFW3BbZ_normal.jpg"
+   },
+   "fullText": "Just see my @tydrohq LP  point on merkl\ngINK https://t.co/Estr7jQQ5g",
+   "likeCount": 0,
+   "viewCount": 25
+  },
+  {
+   "id": "1979391579518546287",
+   "createdAt": "2025-10-18T03:38:22.000Z",
+   "author": {
+    "id": "1830057619211632640",
+    "username": "likangping123",
+    "avatar": "https://pbs.twimg.com/profile_images/1976328872745664514/OS5zohfC_normal.jpg"
+   },
+   "fullText": "很奇怪的现象，这个 @inkonchain 没有人做吗，怎么没有人说的，看见大家都不做那我就放心做了😄😄😄，那我帮兄弟们先去试试什么情况\n\n最近刚出原生借贷协议 @tydrohq 已经上线，ink基金会明确提供流动性会有 $INK 代币奖励，如果你还担心你之前做的公会任务得不到奖励的可以试一下做这个借贷市场 https://t.co/yWuLK5NXgd",
+   "likeCount": 1,
+   "viewCount": 232
+  },
+  {
+   "id": "1979393400362119488",
+   "createdAt": "2025-10-18T03:45:36.000Z",
+   "author": {
+    "id": "1845204847433224196",
+    "username": "AndroOxinu",
+    "avatar": "https://pbs.twimg.com/profile_images/2134560218361049088/RFYcqx8W_normal.jpg"
+   },
+   "fullText": "Kraken-incubated Ethereum L2 Ink rolls out Tydro, a white-label instance of Aave v3 that supports the INK token | The Block https://t.co/emJKQNBtBy",
+   "likeCount": 0,
+   "viewCount": 40
+  },
+  {
    "id": "1979398029536039143",
    "createdAt": "2025-10-18T04:04:00.000Z",
    "author": {
@@ -164823,6 +165257,18 @@
    "viewCount": 107
   },
   {
+   "id": "1979439583097131118",
+   "createdAt": "2025-10-18T06:49:07.000Z",
+   "author": {
+    "id": "395393753",
+    "username": "OutmanShowmore",
+    "avatar": "https://pbs.twimg.com/profile_images/2059095553187917824/7uvjMDeU_normal.jpg"
+   },
+   "fullText": "Ink surges 80%with Tydro on Aave. Sentora launches RWA strategies boosting Aave institutional TVL. Aave Horizon RWA hits $300M ATH deposits. OpenSea SEA token Q1 2026 with community claim &amp; buybacks. As BD-Web3/AI shifter, takeaway: DeFi expansion, RWA booms, and NFT tokenization",
+   "likeCount": 0,
+   "viewCount": 31
+  },
+  {
    "id": "1979440365267726803",
    "createdAt": "2025-10-18T06:52:13.000Z",
    "author": {
@@ -164845,6 +165291,18 @@
    "fullText": "It Means $INK Is Inkoming 🫟",
    "likeCount": 2,
    "viewCount": 107
+  },
+  {
+   "id": "1979457342665019849",
+   "createdAt": "2025-10-18T07:59:41.000Z",
+   "author": {
+    "id": "1187416599453667328",
+    "username": "irboz",
+    "avatar": "https://pbs.twimg.com/profile_images/1402596355122647044/2cSBFAxF_normal.jpg"
+   },
+   "fullText": "La blockchain de kraken (ink) propose de l'incentive en futur token sur leur propre projet aave @tydrohq \n\nCa peut être interssant pour être exposé sur un mastodonte du secteur \n\nLien pour voir l'incentive : https://t.co/mlq8QFlzF8 https://t.co/XOVKTusM2V",
+   "likeCount": 17,
+   "viewCount": 2955
   },
   {
    "id": "1979457351263621326",
@@ -165024,7 +165482,7 @@
    },
    "fullText": "~ Day 8~\n   Addressing the recent FUD on $INK\n\nI know @inkonchain hasn't mentioned anything about rewarding early users/believers.\n\nThe main focus right now is to bring more people and liquidity to INK and the recent launch of @tydrohq it's working.\n\nAnd it's understandable if https://t.co/rGheAB3flj",
    "likeCount": 59,
-   "viewCount": 7252
+   "viewCount": 7253
   },
   {
    "id": "1979506891752607983",
@@ -165171,6 +165629,18 @@
    "viewCount": 64
   },
   {
+   "id": "1979563408405225761",
+   "createdAt": "2025-10-18T15:01:09.000Z",
+   "author": {
+    "id": "1481568237624393730",
+    "username": "Eli5defi",
+    "avatar": "https://pbs.twimg.com/profile_images/2125101563417108480/9duCVWCy_normal.jpg"
+   },
+   "fullText": "⚛️ Project Spotlight - Week 43/2025 ⚛️\n\nHere are 9 handpicked projects you'll want to explore.\n\n➢ @arch_prime\n➢ @TroveMarkets\n➢ @legendtrade\n➢ @liquidtrading\n➢ @questflow\n➢ @nunchitrade\n➢ @bpn_network\n➢ @tydrohq\n➢ @robinmarketsxyz\n\nPowered by  @arbusai, @getmoni_io and https://t.co/Zd7Z6dLy86",
+   "likeCount": 127,
+   "viewCount": 14037
+  },
+  {
    "id": "1979563723992789286",
    "createdAt": "2025-10-18T15:02:24.000Z",
    "author": {
@@ -165181,6 +165651,18 @@
    "fullText": "ANITA says: market up, market down, it doesn’t matter when you believe in $INK https://t.co/xZcIBGW2ad",
    "likeCount": 207,
    "viewCount": 2265
+  },
+  {
+   "id": "1979564697264484386",
+   "createdAt": "2025-10-18T15:06:17.000Z",
+   "author": {
+    "id": "307075121",
+    "username": "Apo_pd2",
+    "avatar": "https://pbs.twimg.com/profile_images/2130655400416710656/NSGwscCB_normal.jpg"
+   },
+   "fullText": "触った履歴だけでも、、、\nと少額ですが入れてみました\nTydro https://t.co/N6DUwuaXdb",
+   "likeCount": 4,
+   "viewCount": 177
   },
   {
    "id": "1979568959234957429",
@@ -165241,6 +165723,18 @@
    "fullText": "Whale game for $INK !!\nThis wallet active for 1 day in Inkonchain explorer and deposited around 145 ETH.\nCommunity in the TGE day will see how many $INK token this wallet going to get as reward but the loyal community for a year activity will get nothing!\nhttps://t.co/HjtrkgSPMV",
    "likeCount": 9,
    "viewCount": 729
+  },
+  {
+   "id": "1979593311091675385",
+   "createdAt": "2025-10-18T16:59:59.000Z",
+   "author": {
+    "id": "1756679089975328768",
+    "username": "Cryptotoi",
+    "avatar": "https://pbs.twimg.com/profile_images/1996909523424993280/xPLtc6BG_normal.jpg"
+   },
+   "fullText": "Higher 🔥🚀\n\nTydro. 🥂 https://t.co/E4sA1ZpY9f",
+   "likeCount": 12,
+   "viewCount": 262
   },
   {
    "id": "1979602337346793673",
@@ -165363,6 +165857,18 @@
    "viewCount": 36
   },
   {
+   "id": "1979688034473054315",
+   "createdAt": "2025-10-18T23:16:22.000Z",
+   "author": {
+    "id": "952921795316912133",
+    "username": "StaniKulechov",
+    "avatar": "https://pbs.twimg.com/profile_images/2040150832155668480/NuKn2fQi_normal.jpg"
+   },
+   "fullText": "Bragging rights for grabs to cross the 200M @tydrohq Aave market. https://t.co/UATiFYYYR6",
+   "likeCount": 197,
+   "viewCount": 17812
+  },
+  {
    "id": "1979691210773066179",
    "createdAt": "2025-10-18T23:29:00.000Z",
    "author": {
@@ -165385,6 +165891,18 @@
    "fullText": "gmINK @inkonchain @inkfndhq \n\nspent for this!\n $INK will be used to bootstrap liquidity for Tydro @tydrohq  and reward early users https://t.co/CYYTjCZ1am",
    "likeCount": 1,
    "viewCount": 140
+  },
+  {
+   "id": "1979756962071130372",
+   "createdAt": "2025-10-19T03:50:16.000Z",
+   "author": {
+    "id": "307075121",
+    "username": "Apo_pd2",
+    "avatar": "https://pbs.twimg.com/profile_images/2130655400416710656/NSGwscCB_normal.jpg"
+   },
+   "fullText": "Velodromeで金利を貰う\n➡\nTydroにETHで入れる\n➡\nBorrowしたUSDTをBaseにブリッジ\n➡\nAvantisのVaultに入れる\n\nというのをやってみようか悩み中\ninkはKYCで厳しいような気もしつつ https://t.co/gJc1p3t2fT",
+   "likeCount": 9,
+   "viewCount": 387
   },
   {
    "id": "1979760298610540814",
@@ -165999,6 +166517,18 @@
    "viewCount": 866
   },
   {
+   "id": "1980177220531302524",
+   "createdAt": "2025-10-20T07:40:13.000Z",
+   "author": {
+    "id": "788792292480020480",
+    "username": "Nikitont",
+    "avatar": "https://pbs.twimg.com/profile_images/2070834348647919616/7aL2pEdC_normal.jpg"
+   },
+   "fullText": "Alpha!… New airdrop criteria by @inkonchain 👀\n\nINK has launched the native lending &amp; borrowing protocol 👇\nhttps://t.co/Fmj5S0MqJX\n\nProject: @tydroHQ | Powered by @aave. Governed by $INK.\n\n✓ Potential benefit: $500-$1000\n✓ Cost: $5-10\n✓ Time: ~5 min\n\nAt launch, it supports: https://t.co/Bg42Ic4C2O",
+   "likeCount": 36,
+   "viewCount": 2840
+  },
+  {
    "id": "1980185026873692492",
    "createdAt": "2025-10-20T08:11:15.000Z",
    "author": {
@@ -166011,6 +166541,18 @@
    "viewCount": 44
   },
   {
+   "id": "1980207130092122228",
+   "createdAt": "2025-10-20T09:39:04.000Z",
+   "author": {
+    "id": "1853168271895465984",
+    "username": "DeFi_Perryy",
+    "avatar": "https://pbs.twimg.com/profile_images/1861312851522265089/PC4U5CNd_normal.jpg"
+   },
+   "fullText": "DeFi is heating up again: \n\n🔹@tydroHQ the lending &amp; borrowing protocol is now live on Ink.\n🔹@Alipay has launched @JovayNetwork, a Layer 2 blockchain built on Ethereum.\n🔹@aave's Horizon RWA market reached $300M net deposits.\n🔹@Featherlend is LIVE on @SeiNetwork powered by https://t.co/Jy841o5Gtw",
+   "likeCount": 28,
+   "viewCount": 2169
+  },
+  {
    "id": "1980207170093223990",
    "createdAt": "2025-10-20T09:39:14.000Z",
    "author": {
@@ -166021,6 +166563,18 @@
    "fullText": "Tydro (@tydrohq) reached +$215M in deposits and +$41M in borrows within less than a week of launch.\n\nBuilt by @inkonchain and powered by @aave, Tydro is the network’s native lending protocol. A whitelabel Aave v3 deployment governed by $INK holders and integrated into @krakenfx https://t.co/Ju2T3gOYoL",
    "likeCount": 7,
    "viewCount": 15026
+  },
+  {
+   "id": "1980212400230899818",
+   "createdAt": "2025-10-20T10:00:01.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "Tydro launched as Ink’s native lending protocol built on Aave v3.\n\nToday's DeFi alpha - all in one place:\nhttps://t.co/1SWrz1LMVP",
+   "likeCount": 5,
+   "viewCount": 1457
   },
   {
    "id": "1980219945116922237",
@@ -166081,6 +166635,18 @@
    "fullText": "🎉 Big news: @inkonchain  is now live on @ConftApp  DApps!\nCelebrate by bridging, checking your score, and minting your coPet — earn XP &amp; unlock exclusive rewards!\nStart here: https://t.co/ny5ot69Ja1 https://t.co/gIVH2MWT1j",
    "likeCount": 196,
    "viewCount": 23041
+  },
+  {
+   "id": "1980241699097202896",
+   "createdAt": "2025-10-20T11:56:26.000Z",
+   "author": {
+    "id": "195088961",
+    "username": "anthonylindo",
+    "avatar": "https://pbs.twimg.com/profile_images/2027401161553162240/GpPGzYMl_normal.jpg"
+   },
+   "fullText": "Just a day after I deposited USDT on Tydro, @zerion began to show the deposits.\n\nZerion is the best Wallet, it tracks most of your deposits and LPs, making it easy for you to know where your assets are.\n\nUse zerion today",
+   "likeCount": 2,
+   "viewCount": 80
   },
   {
    "id": "1980259997071126749",
@@ -166371,6 +166937,18 @@
    "viewCount": 72
   },
   {
+   "id": "1980369676317426116",
+   "createdAt": "2025-10-20T20:24:58.000Z",
+   "author": {
+    "id": "1339694846",
+    "username": "opmichael_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/1767906215781175296/fTO0PrKk_normal.jpg"
+   },
+   "fullText": "With the deployment of @tydrohq, Ink has just gone 25x their defi TVL in a couple days.\n\nAnd this is without TGE.\n\nOP Stack chains continue to dominate https://t.co/lkRLqrjnvl",
+   "likeCount": 4,
+   "viewCount": 840
+  },
+  {
    "id": "1980403492947915006",
    "createdAt": "2025-10-20T22:39:21.000Z",
    "author": {
@@ -166503,6 +167081,18 @@
    "viewCount": 1298
   },
   {
+   "id": "1980471099990167632",
+   "createdAt": "2025-10-21T03:08:00.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "Tydro, Hyperswap, and Opensea announced important updates.\n\nFull details and more news in yesterday's letter:\nhttps://t.co/yqvYVJ14xK",
+   "likeCount": 5,
+   "viewCount": 1286
+  },
+  {
    "id": "1980478189421105228",
    "createdAt": "2025-10-21T03:36:10.000Z",
    "author": {
@@ -166597,6 +167187,18 @@
    "fullText": "🔝 TOP PUBLIC CHAINS BY TVL GROWTH\n\n@inkonchain +58.0%\n@Injective +39.9%\n@build_on_bob +22.5%\n@FlareNetworks +9.75%\n@Neutron_org +9.53%\n@Starknet +8.13%\n@0xPolygon +6.51%\n@AbstractChain +3.86%\n@etherlink +2.75%\n@katana +2.14%\n\n$INK $INJ $FLR $NTRN $STRK $MATIC https://t.co/U7aRBnqG3f",
    "likeCount": 8,
    "viewCount": 1262
+  },
+  {
+   "id": "1980592702082228602",
+   "createdAt": "2025-10-21T11:11:12.000Z",
+   "author": {
+    "id": "1103459924",
+    "username": "thegreatola",
+    "avatar": "https://pbs.twimg.com/profile_images/2111135417466527744/b_uTlIiw_normal.jpg"
+   },
+   "fullText": "𝐍𝐞𝐰 𝐚𝐥𝐩𝐡𝐚 𝐟𝐨𝐫 𝐲𝐨𝐮 \n\n• Prysm - Stable infra \n• Button - Doing more with your Bitcoin \n• Tydro - Non-custodial LP on ink &amp; powered by Aave  \n• Neutrl - Get yield on your crypto \n• BPN Network - multi-stable coin payment infrastructure on Bnb chain. $50M funding",
+   "likeCount": 142,
+   "viewCount": 4781
   },
   {
    "id": "1980595187207598581",
@@ -166729,6 +167331,18 @@
    "fullText": "To be honest, the $INK team never promised or even hinted at an airdrop. Everyone who did the Guild, Layer3, and Discord tasks did it purely on trust and belief in the project since it's a promising one. And now the team are building brick by brick a strong ecosystem. \n\nAll u",
    "likeCount": 25,
    "viewCount": 4597
+  },
+  {
+   "id": "1980663280583733343",
+   "createdAt": "2025-10-21T15:51:39.000Z",
+   "author": {
+    "id": "3404878546",
+    "username": "EthBoi_",
+    "avatar": "https://pbs.twimg.com/profile_images/2103137007769640960/aGVGmFDx_normal.jpg"
+   },
+   "fullText": "Self repaying loans.\n\nThat's it, that's the tweet.\n\nTydro.",
+   "likeCount": 3,
+   "viewCount": 381
   },
   {
    "id": "1980664932275548414",
@@ -167139,6 +167753,18 @@
    "viewCount": 122
   },
   {
+   "id": "1980986879521763540",
+   "createdAt": "2025-10-22T13:17:31.000Z",
+   "author": {
+    "id": "1756679089975328768",
+    "username": "Cryptotoi",
+    "avatar": "https://pbs.twimg.com/profile_images/1996909523424993280/xPLtc6BG_normal.jpg"
+   },
+   "fullText": "Ω                              ~Day 12~\n                 TydroInk point update \n\nSome days ago, I said the point campaign on @tydrohq will probably end on the 21st of October 2025 (yesterday)\n\nBut fortunately, the campaign has been extended from 21st to 28th of October 2025. https://t.co/g2ohs7lqpS",
+   "likeCount": 16,
+   "viewCount": 2097
+  },
+  {
    "id": "1980989041152827416",
    "createdAt": "2025-10-22T13:26:07.000Z",
    "author": {
@@ -167161,6 +167787,18 @@
    "fullText": "Successfully minted my INK Bunnies #121. @InkBunniesNFT @inkonchain \nLFG https://t.co/PRkzhwjeVB",
    "likeCount": 7,
    "viewCount": 724
+  },
+  {
+   "id": "1981004576900993366",
+   "createdAt": "2025-10-22T14:27:51.000Z",
+   "author": {
+    "id": "1450498482050158599",
+    "username": "sealaunch_",
+    "avatar": "https://pbs.twimg.com/profile_images/2041904982438334464/guZPXmxg_normal.jpg"
+   },
+   "fullText": "2 days after and @tydrohq,  Ink's native lending &amp; borrowing protocol powered by @aave has surpassed $300M in deposits. https://t.co/GUvst8jUVO",
+   "likeCount": 55,
+   "viewCount": 30012
   },
   {
    "id": "1981005077902180611",
@@ -167487,6 +168125,18 @@
    "viewCount": 583
   },
   {
+   "id": "1981171415752523938",
+   "createdAt": "2025-10-23T01:30:48.000Z",
+   "author": {
+    "id": "952921795316912133",
+    "username": "StaniKulechov",
+    "avatar": "https://pbs.twimg.com/profile_images/2040150832155668480/NuKn2fQi_normal.jpg"
+   },
+   "fullText": "Early success for Kraken’s Tydro market powered by @aave.\n\nHigher.",
+   "likeCount": 113,
+   "viewCount": 12615
+  },
+  {
    "id": "1981199266287931794",
    "createdAt": "2025-10-23T03:21:28.000Z",
    "author": {
@@ -167736,7 +168386,7 @@
    },
    "fullText": "we made it BOIs. Our marketplace was officially added to @inkonchain apps! New cool features coming soon\n@krakenfx @tydrohq https://t.co/uAY3VmoSdy",
    "likeCount": 33,
-   "viewCount": 1672
+   "viewCount": 1673
   },
   {
    "id": "1981353844740120842",
@@ -167773,6 +168423,18 @@
    "fullText": "When you have such strong fundamentals, trust, and continuous growth, nothing can stop you. That’s exactly what @krakenfx embodies.\n\nANITA is highly bullish on @inkonchain, which will drive Kraken’s onchain expansion 💜 https://t.co/CdLR6BAkiJ",
    "likeCount": 189,
    "viewCount": 2643
+  },
+  {
+   "id": "1981359957556560276",
+   "createdAt": "2025-10-23T14:00:00.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "Tydro launched its Ink Points rewards program for supplying assets like USDT0, USDG, GHO, ETH, and kBTC.\n\nYour daily dose of DeFi alpha, all in one place:\nhttps://t.co/nEwlAn8HX4",
+   "likeCount": 5,
+   "viewCount": 885
   },
   {
    "id": "1981362428865634800",
@@ -167821,6 +168483,18 @@
    "fullText": "builders always rise on @inkonchain",
    "likeCount": 12,
    "viewCount": 940
+  },
+  {
+   "id": "1981434428787224805",
+   "createdAt": "2025-10-23T18:55:55.000Z",
+   "author": {
+    "id": "2900144985",
+    "username": "mastermojo83",
+    "avatar": "https://pbs.twimg.com/profile_images/1985327158034661376/q-lfFWu7_normal.png"
+   },
+   "fullText": "🔴@GonnaEth just released the Cycle 44 @Optimism Grants finalists, and the following applicants got approved: \n\n@ExtraFi_io \n@tydrohq \n@StrandsFinance \n@spicenet \n@HydrexFi \n@GetYieldFi \n@okutrade \n@CurveFinance \nQuintes\n\nCongrats all! 🔴 https://t.co/mshBkpSPvJ",
+   "likeCount": 24,
+   "viewCount": 4181
   },
   {
    "id": "1981438608553689418",
@@ -168001,6 +168675,18 @@
    "fullText": "Rekt Ink #3637 just sold for 0.0061 Eth on @Inkonchain our NFTs are growing just like INK TVL. 📈 https://t.co/iBlAIlZ3Z9",
    "likeCount": 17,
    "viewCount": 1229
+  },
+  {
+   "id": "1981525577334165718",
+   "createdAt": "2025-10-24T00:58:07.000Z",
+   "author": {
+    "id": "1504968360567615488",
+    "username": "gideonfip",
+    "avatar": "https://pbs.twimg.com/profile_images/2046927030420467712/pJ5o6nIh_normal.png"
+   },
+   "fullText": "I still have some funds on Ink, and I deposited them into Tydro for some points.\n\nThey're 'powered by Aave' so it's somewhat safe, but I'm still skeptical of new lending-borrowing platforms since I've been burnt before. https://t.co/FHucFBIvWh",
+   "likeCount": 33,
+   "viewCount": 3715
   },
   {
    "id": "1981580368366170263",
@@ -168337,6 +169023,18 @@
    "fullText": "Supplied some more stables on @inkonchain. \nI hope $ink cooks cause I have been very early on ink \nSupplying $2500 right now https://t.co/RUvAV9vpvS",
    "likeCount": 9,
    "viewCount": 540
+  },
+  {
+   "id": "1982033568944869848",
+   "createdAt": "2025-10-25T10:36:41.000Z",
+   "author": {
+    "id": "1466499943393288196",
+    "username": "Asad30391661",
+    "avatar": "https://pbs.twimg.com/profile_images/1994204269927649280/J55hvx1R_normal.jpg"
+   },
+   "fullText": "The total TVL locked on @tydrohq is 310M $ https://t.co/RRfsFBrLnX",
+   "likeCount": 2,
+   "viewCount": 60
   },
   {
    "id": "1982037452396376402",
@@ -168735,6 +169433,18 @@
    "viewCount": 252
   },
   {
+   "id": "1982676414462873706",
+   "createdAt": "2025-10-27T05:11:08.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "Last week's DeFi launches and updates:\n\nTydro launched as Ink’s native Aave v3-based lending protocol, offering supply and borrowing markets for assets like USDT0, wETH, and GHO.\n\nEthereal launched Mainnet Alpha, enabling USDe-based perpetuals and rewarding early users with https://t.co/fotMTc6zZM",
+   "likeCount": 4,
+   "viewCount": 1394
+  },
+  {
    "id": "1982686121604837379",
    "createdAt": "2025-10-27T05:49:42.000Z",
    "author": {
@@ -168915,6 +169625,18 @@
    "viewCount": 298
   },
   {
+   "id": "1982852108979450096",
+   "createdAt": "2025-10-27T16:49:17.000Z",
+   "author": {
+    "id": "31471175",
+    "username": "entrepreneur_cm",
+    "avatar": "https://pbs.twimg.com/profile_images/1518409838220525568/pyfnUQpZ_normal.jpg"
+   },
+   "fullText": "The surge is led by a single protocol, Tydro, launched by Ink itself. https://t.co/1pFpB3v3wT #Crypto #Blockchain #DeFi #Layer2 #Kraken",
+   "likeCount": 2,
+   "viewCount": 74
+  },
+  {
    "id": "1982859136426766790",
    "createdAt": "2025-10-27T17:17:12.000Z",
    "author": {
@@ -168973,6 +169695,18 @@
    "fullText": "If you’re seeing this tweet, you’re early to @inkonchain 💜 https://t.co/2Gdylp8wkI",
    "likeCount": 229,
    "viewCount": 2383
+  },
+  {
+   "id": "1982924722947121577",
+   "createdAt": "2025-10-27T21:37:49.000Z",
+   "author": {
+    "id": "307075121",
+    "username": "Apo_pd2",
+    "avatar": "https://pbs.twimg.com/profile_images/2130655400416710656/NSGwscCB_normal.jpg"
+   },
+   "fullText": "資金的に戦いきれないけれども少しだけでも😊\n👇🏻\n10月28日より、新たなポイントウィークが始まります。\n\ntydroのサプライヤーの皆様へ、423,070 Tydroインクポイントをプレゼントいたします。@merkl_xyz からお受け取りいただけます。\n\n今週の内訳：\n\n- USDTO: 47% (198,850)\n- USDG: 10% (42,300)\n-",
+   "likeCount": 2,
+   "viewCount": 168
   },
   {
    "id": "1982941143806685283",
@@ -169899,6 +170633,18 @@
    "viewCount": 56
   },
   {
+   "id": "1984103558027895131",
+   "createdAt": "2025-10-31T03:42:05.000Z",
+   "author": {
+    "id": "1889848881669627904",
+    "username": "ChapatinRitz",
+    "avatar": "https://pbs.twimg.com/profile_images/2119440423433191424/jo8IQlHA_normal.jpg"
+   },
+   "fullText": "ja tou farmando  to the lua #tydro",
+   "likeCount": 3,
+   "viewCount": 97
+  },
+  {
    "id": "1984107604663226709",
    "createdAt": "2025-10-31T03:58:10.000Z",
    "author": {
@@ -170127,6 +170873,18 @@
    "viewCount": 29
   },
   {
+   "id": "1984345929944875050",
+   "createdAt": "2025-10-31T19:45:11.000Z",
+   "author": {
+    "id": "1889848881669627904",
+    "username": "ChapatinRitz",
+    "avatar": "https://pbs.twimg.com/profile_images/2119440423433191424/jo8IQlHA_normal.jpg"
+   },
+   "fullText": "vou tenta não é 100% , produzir um video pra quem quer entra na @tydrohq renda ultra passiva e ainda farma pontos e fora seguranda do protocolo @aave !",
+   "likeCount": 4,
+   "viewCount": 127
+  },
+  {
    "id": "1984349203204850131",
    "createdAt": "2025-10-31T19:58:12.000Z",
    "author": {
@@ -170161,6 +170919,18 @@
    "fullText": "here is what i am doing on @inkonchain \n\n&gt; supplied $1K on @tydrohq \n&gt; borrowed $500\n&gt; deployed $500 on @TheDeep_xyz vaults\n\ni have earned about 3 tydro ink points so far, which will convert into $INK tokens\n\nthe kBTC/USDT0 vault on deep is providing 170% APR which is pretty good https://t.co/bSwpI1Wnyi",
    "likeCount": 4,
    "viewCount": 1103
+  },
+  {
+   "id": "1984383909896077629",
+   "createdAt": "2025-10-31T22:16:06.000Z",
+   "author": {
+    "id": "1889848881669627904",
+    "username": "ChapatinRitz",
+    "avatar": "https://pbs.twimg.com/profile_images/2119440423433191424/jo8IQlHA_normal.jpg"
+   },
+   "fullText": "fiz o video sobre o defi da inkochain @tydrohq via celular .",
+   "likeCount": 5,
+   "viewCount": 106
   },
   {
    "id": "1984399870149448105",
