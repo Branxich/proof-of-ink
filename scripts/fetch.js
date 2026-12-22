@@ -16,11 +16,15 @@ function parseDay(s){
  if(!Number.isFinite(t)||label(t)!==s||t>=midnight())throw Error('Expected a completed UTC day YYYY-MM-DD')
  return t
 }
+function excludedCreator(name,id){
+ return 'cpencoreteam deep_on_ink gelatonetwork tenet_network ethbeat_org vindicatedchidi inkcurrency'.split(' ').includes(String(name).toLowerCase()) ||
+ '1182591601593454592 1664019145715855362 1872241443139698688 1653572407364288513 843511366451380224 1413088055162978306 926361325'.split(' ').includes(String(id))
+}
 function clean(p){
  if(p.isReply||p.isRetweet||p.isPromoted)return
  const {username,id:uid,avatar}=p.author||{},text=p.fullText||p.text||''
  if(!/^\w{1,15}$/.test(username||'')||handles.includes(username.toLowerCase()))return
- if(!mention.test(text))return
+ if(excludedCreator(username,uid)||!mention.test(text))return
  if(typeof p.id!=='string'||!/^\d+$/.test(p.id)||!Number.isFinite(Date.parse(p.createdAt)))throw Error('Invalid post ID or date')
  const metric=x=>Number.isSafeInteger(+x)&&+x>=0?+x:0
  return {id:p.id,createdAt:p.createdAt,author:{id:uid,username,avatar:avatar||''},fullText:text,likeCount:p.likeCount==null?undefined:metric(p.likeCount),viewCount:p.viewCount==null?undefined:metric(p.viewCount)}
