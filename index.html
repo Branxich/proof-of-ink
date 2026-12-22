@@ -52,7 +52,23 @@ dialog.profile{width:min(610px,96vw);padding:16px;background:#0d0b14;scrollbar-w
 #savecard:disabled{opacity:.55}
 .photo{display:flex;gap:10px;align-items:center;font-size:13px;color:#c7bfd9;margin-bottom:18px;flex-wrap:wrap}
 .photo label{cursor:pointer;text-decoration:underline;color:#cdb6ff}
-#scope{background:#211b30;color:white;border:1px solid #413352;padding:8px;border-radius:9px}
+.projectPicker{position:relative}
+#pickProject,#pickList button{float:none;display:flex;align-items:center;gap:9px;color:#f6f4ff;font:600 14px Satoshi,Arial,sans-serif;text-align:left}
+#pickProject{min-width:146px;border:1px solid #514365;border-radius:13px;background:linear-gradient(115deg,#2b213e,#191623);padding:8px 12px}
+#pickProject:hover,#pickProject[aria-expanded=true]{border-color:#ae82ff;box-shadow:0 0 0 3px #935aff20}
+#pickProject:after{content:'';margin-left:auto;width:7px;height:7px;border:solid #c6aaff;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .16s}
+#pickProject[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+.projectPicker img,.pickAll{width:23px;height:23px;border-radius:50%;object-fit:cover}
+.pickAll{display:grid;place-items:center;background:linear-gradient(135deg,#a976ff,#6023db);color:white;font-size:16px}
+#pickList{position:absolute;inset:calc(100% + 7px) 0 auto auto;z-index:6;box-sizing:border-box;width:188px;margin:0;padding:6px;background:linear-gradient(150deg,#241c35,#14111e 75%);border:1px solid #534269;border-radius:17px;box-shadow:0 16px 36px #000a,inset 0 1px #ffffff0a;overflow:auto;overscroll-behavior:contain}
+#pickList[hidden]{display:none}
+#pickList.above{inset:auto 0 calc(100% + 7px) auto}
+#pickList button{width:100%;border:none;border-radius:11px;padding:10px;background:transparent}
+#pickList button:hover,#pickList button:focus-visible{background:#ffffff10;outline:none}
+#pickList button[aria-checked=true]{background:#7840e53d;color:#e3d4ff}
+#pickList button[aria-checked=true]:after{content:'✓';color:#cbaaff;margin-left:auto;font-size:17px;line-height:1}
+#pickList button:focus-visible{outline:1px solid #ba90ff;outline-offset:-1px}
+@media(max-width:420px){#pickProject{min-width:130px;font-size:13px;padding:8px;gap:6px}.postline strong{font-size:17px}}
 .postline{display:flex;align-items:center;justify-content:space-between;margin:14px 0 8px}
 .post{display:block;border-top:1px solid #2e283c;padding:14px 2px;color:#f4efff;text-decoration:none;overflow-wrap:anywhere;line-height:1.45}
 a.post:hover{background:#241c37}
@@ -273,13 +289,60 @@ function detail(i){
  const covered=parts.filter(p=>p.count>0).length
  const overallScore=inkScore(total,covered)
  box.classList.add('profile')
- show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
+ show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><div class="projectPicker"><input type="hidden" id="scope"><button id="pickProject" aria-haspopup="menu" aria-expanded="false" aria-controls="pickList"></button><div id="pickList" role="menu" aria-label="Projects" hidden></div></div></div><p>By impressions</p><div id="best"></div>')
  box.scrollTop=0
  $('bodytext').scrollTop=0
  const can=$('portrait'),btn=$('savecard'),scope=$('scope')
  can.setAttribute('aria-label','@'+name+' · '+fmt(total.views)+' impressions · '+fmt(total.likes)+' likes · '+total.count+' posts · First post '+dateLabel(total.first))
- for(let t of ['All',...displayOrder.filter(j=>parts[j].count>0).map(j=>projects[j])])scope.add(new Option(t,t))
- scope.value=filter
+ const trigger=$('pickProject'),menu=$('pickList'),pane=$('bodytext')
+ const choices=['All',...displayOrder.filter(j=>parts[j].count>0).map(j=>projects[j])]
+ const tabs=[...$('tabs').querySelectorAll('button')]
+ function selectProject(t){
+  scope.value=t
+  const option=menu.children[choices.indexOf(t)]
+  for(const b of menu.children)b.setAttribute('aria-checked',String(b===option))
+  trigger.replaceChildren(...Array.from(option.childNodes,node=>node.cloneNode(true)))
+  trigger.setAttribute('aria-label','Project for top posts: '+t)
+ }
+ function hideProjects(focus=false){
+  menu.hidden=true
+  trigger.setAttribute('aria-expanded','false')
+  if(focus)trigger.focus({preventScroll:true})
+ }
+ for(const t of choices){
+  const b=document.createElement('button')
+  b.type='button';b.setAttribute('role','menuitemradio')
+  const logo=tabs.find(x=>x.textContent.trim()===t)?.querySelector('img')
+  if(logo)b.append(logo.cloneNode())
+  else b.innerHTML='<span class="pickAll" aria-hidden="true">✦</span>'
+  b.append(t)
+  b.onclick=()=>{selectProject(t);hideProjects(true);best()}
+  menu.append(b)
+ }
+ selectProject(choices.includes(filter)?filter:'All')
+ trigger.onclick=()=>{
+  if(!menu.hidden)return hideProjects()
+  const r=trigger.getBoundingClientRect(),p=pane.getBoundingClientRect()
+  const below=p.bottom-r.bottom-12,above=r.top-p.top-12-(innerWidth<=740?52:0)
+  menu.classList.toggle('above',below<choices.length*43+14&&above>below)
+  menu.style.maxHeight=Math.max(55,Math.max(above,below))+'px'
+  menu.hidden=false
+  trigger.setAttribute('aria-expanded','true')
+  menu.querySelector('[aria-checked=true]').focus({preventScroll:true})
+ }
+ pane.onpointerdown=e=>{if(!e.target.closest('.projectPicker'))hideProjects()}
+ pane.onfocusout=e=>{if(e.relatedTarget&&!e.relatedTarget.closest('.projectPicker'))hideProjects()}
+ pane.onkeydown=e=>{
+  if(menu.hidden){
+   if(e.target===trigger&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();trigger.click()}
+   return
+  }
+  if(e.key==='Escape'){e.preventDefault();e.stopPropagation();hideProjects(true);return}
+  const i=[...menu.children].indexOf(document.activeElement),n=choices.length
+  const next={ArrowDown:(i+1)%n,ArrowUp:(i+n-1)%n,Home:0,End:n-1}[e.key]
+  if(next!==undefined){e.preventDefault();menu.children[next].focus()}
+ }
+ box.addEventListener('close',()=>{pane.onpointerdown=pane.onfocusout=pane.onkeydown=null},{once:true})
  function best(){
  let list=posts.filter(p=>scope.value==='All'||p.topics.includes(scope.value)).slice(0,5),area=$('best')
  area.replaceChildren()
@@ -292,7 +355,7 @@ function detail(i){
  meta.append(views);item.append(meta,document.createTextNode(p.text));area.append(item)
  })
  }
- scope.onchange=best;best()
+ best()
  btn.onclick=()=>{let a=document.createElement('a');a.href=can.toDataURL('image/png');a.download='Proof-of-Ink-'+name+'.png';a.click()}
  const share=$('shareX'),hint=$('shareHint')
  const filename='Proof-of-Ink-'+name+'.png'
