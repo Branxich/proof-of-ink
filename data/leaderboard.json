@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T15:54:57.688Z",
+ "updatedAt": "2026-12-22T16:03:03.047Z",
  "partial": [
-  "2026-06-09"
+  "2026-06-28"
  ],
  "data": [
   {
@@ -290045,6 +290045,18 @@
    "viewCount": 556
   },
   {
+   "id": "2065783146273210717",
+   "createdAt": "2026-06-13T13:07:37.000Z",
+   "author": {
+    "id": "1026077165966643200",
+    "username": "2AkuqpZMLTmvHBW",
+    "avatar": "https://pbs.twimg.com/profile_images/1954862822980251648/f_Xnp4K__normal.jpg"
+   },
+   "fullText": "Tydro、一時のAaveハッキングで抜いちゃったけど、入れるかどうかずっと迷ってます😇",
+   "likeCount": 2,
+   "viewCount": 1031
+  },
+  {
    "id": "2065801812297519602",
    "createdAt": "2026-06-13T14:21:47.000Z",
    "author": {
@@ -290067,6 +290079,18 @@
    "fullText": "@NBdotbot  is now tracked on Nado Explorer.\nYou can follow the builder’s @nadoHQ  activity in one place: volume, users, fees, fills, markets, revenue share, and cohort behavior.\n\nLive builder page:\nhttps://t.co/9POyngEqvm https://t.co/Gn7oOEjHt3",
    "likeCount": 3,
    "viewCount": 24
+  },
+  {
+   "id": "2065811183572263210",
+   "createdAt": "2026-06-13T14:59:01.000Z",
+   "author": {
+    "id": "1583918537487179776",
+    "username": "neko_smg",
+    "avatar": "https://pbs.twimg.com/profile_images/2021666397609512960/u5vkgUd9_normal.jpg"
+   },
+   "fullText": "昨日のxStocks SpaceX IPO事件。\n公式はこの件に触れないまま別のポストをしている。\n\nxStocksの運営元であるKrakenは、Ink（Nado・Tydro）とも深く関わっている。 \n信頼が薄れたことによって、Ink関連にも影響が出ると思う。\n\n提携先にも迷惑かけてるし、あまり良くないね。",
+   "likeCount": 28,
+   "viewCount": 8225
   },
   {
    "id": "2065815743816438019",
