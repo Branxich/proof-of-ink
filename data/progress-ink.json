@@ -1,8 +1,6 @@
 {
-  "pending": {
-    "2025-07-15": "DAADDAABCgABGv76BYkXMLcKAAIa_pAbG5rhCAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdocEPhYAnEAoABh2hwQ-Ff9jwCwAHAAAA8EVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFCUWEvcEFiRzVyaENCcitxRldQR3VEcEd2N01xSm1hNFMwYS9xMGR5cGNSYUJyK3JJS2VHdUJmR3Y2cUhqRFd3QWdhL3MyMHFOZWhIeHIrdWF4SUd1QXNHdjZmUDIvWFlkc2Evcm8zTk5ZUURCcit2YTNUbHFCdkd2NmVtbzFXWU1jYS9xamkrZGRSRWhyKzIvZ3YxaUFCR3Y2NUIwcVdrVGdhL3ZvRmlSY3d0eHIrNWorcTIyQ21HdjZ0N1V0VzhZc2EvdTMxNnBkQVRocisyeGhCbXVGYwAA"
-  },
-  "nextDay": "2025-07-15",
+  "pending": {},
+  "nextDay": "2025-07-22",
   "terms": "(@inkonchain OR \"ink l2\" OR \"ink chain\" OR \"inkonchain\" OR $INK) -filter:replies",
   "emptyPages": {}
 }
