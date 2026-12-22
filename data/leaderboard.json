@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T15:44:43.855Z",
+ "updatedAt": "2026-12-22T15:49:51.780Z",
  "partial": [
-  "2026-05-05"
+  "2026-05-23"
  ],
  "data": [
   {
@@ -266405,6 +266405,18 @@
    "viewCount": 1233
   },
   {
+   "id": "2052033239015981174",
+   "createdAt": "2026-05-06T14:30:23.000Z",
+   "author": {
+    "id": "18455455",
+    "username": "simonc11",
+    "avatar": "https://pbs.twimg.com/profile_images/1362392318138064898/L1pqhghH_normal.jpg"
+   },
+   "fullText": "Tydro is currently paused and locked for all markets, for caution on a faulty oracle. It's inconvenient but for now my funds are safe. I do expect some update soon.\n\n@tydrohq",
+   "likeCount": 5,
+   "viewCount": 162
+  },
+  {
    "id": "2052033387687194888",
    "createdAt": "2026-05-06T14:30:59.000Z",
    "author": {
@@ -266561,6 +266573,18 @@
    "viewCount": 422
   },
   {
+   "id": "2052113742972784794",
+   "createdAt": "2026-05-06T19:50:17.000Z",
+   "author": {
+    "id": "15510786",
+    "username": "ChrisBarrett",
+    "avatar": "https://pbs.twimg.com/profile_images/2106431495648768000/4VKGik4L_normal.jpg"
+   },
+   "fullText": "DeFi will win \n\nChainlink 🤝 Tydro",
+   "likeCount": 148,
+   "viewCount": 2587
+  },
+  {
    "id": "2052114161409364330",
    "createdAt": "2026-05-06T19:51:57.000Z",
    "author": {
@@ -266655,6 +266679,30 @@
    "fullText": "🔥 On May 17th the Kraken Classic 3 will be at Chino and Letty's Place in Tifton, GA.🔥\n\n🏆$3K &amp; the Cash in Hand Championship is on the line.🏆\n\n‼️Angel Del la Muerte is no stranger to wild odds in Kraken Pro-Wrestling, on May 17th his eyes are on the Gold, Money, and Power.‼️ https://t.co/aQ4NRh2Llb",
    "likeCount": 6,
    "viewCount": 89
+  },
+  {
+   "id": "2052125053085704591",
+   "createdAt": "2026-05-06T20:35:13.000Z",
+   "author": {
+    "id": "1509581395634569219",
+    "username": "0xJosepMore",
+    "avatar": "https://pbs.twimg.com/profile_images/1904964835512586241/Q8swcZvS_normal.jpg"
+   },
+   "fullText": "Tydro 🔗 Chainlink\n\nThe old oracle broke. The protocol paused.\n\nThe fix? Upgrade to Chainlink \n\nChainlink is the chosen infrastructure when security matters\n\nJust use Chainlink",
+   "likeCount": 69,
+   "viewCount": 1291
+  },
+  {
+   "id": "2052126802823524851",
+   "createdAt": "2026-05-06T20:42:11.000Z",
+   "author": {
+    "id": "1903465565483675649",
+    "username": "0xMakima_",
+    "avatar": "https://pbs.twimg.com/profile_images/1939881656845828096/SCMzgtsS_normal.jpg"
+   },
+   "fullText": "to be fair @omeragoldberg writes good post mortems as his now primary job after losing the aave gig\n\nbut they fucked up wstETH CAPO and now something else is fucked up at @tydrohq \n\nhe should write a solid post mortem for themselves",
+   "likeCount": 4,
+   "viewCount": 309
   },
   {
    "id": "2052131842166321171",
@@ -266787,6 +266835,30 @@
    "fullText": "Oracle architecture matters more than people realize.\n\nA month after Chaos Labs exited Aave — with their request to be sole price oracle rejected — we're seeing a price oracle attack hit on @tydrohq and @inkonchain.\n\nDual-oracle (prior was Chaos + Chainlink on Aave, and now Aave",
    "likeCount": 12,
    "viewCount": 1354
+  },
+  {
+   "id": "2052255960161558573",
+   "createdAt": "2026-05-07T05:15:24.000Z",
+   "author": {
+    "id": "2014235926369894400",
+    "username": "Trueo_",
+    "avatar": "https://pbs.twimg.com/profile_images/2014747690622504960/yBOj09tQ_normal.png"
+   },
+   "fullText": "ORACLE MIGRATION WATCH 🔗 \n\nTYDRO STAYS PAUSED AS IT SWAPS ITS LEGACY ORACLE FOR CHAINLINK.",
+   "likeCount": 9,
+   "viewCount": 440
+  },
+  {
+   "id": "2052256689710072020",
+   "createdAt": "2026-05-07T05:18:18.000Z",
+   "author": {
+    "id": "989860338681212928",
+    "username": "Swisscrypt0",
+    "avatar": "https://pbs.twimg.com/profile_images/2061782202178736128/21Mv-4SK_normal.jpg"
+   },
+   "fullText": "Welcome in the @chainlink Ecosystem @tydrohq \n\nDeFi will win",
+   "likeCount": 14,
+   "viewCount": 372
   },
   {
    "id": "2052263521002360958",
@@ -266933,6 +267005,18 @@
    "viewCount": 2733
   },
   {
+   "id": "2052327077203120215",
+   "createdAt": "2026-05-07T09:58:00.000Z",
+   "author": {
+    "id": "1323762343302615040",
+    "username": "BSCNews",
+    "avatar": "https://pbs.twimg.com/profile_images/1740337106512187392/o0KBpMEp_normal.jpg"
+   },
+   "fullText": "CHAINLINK SELECTED BY TYDRO FOR MAJOR ORACLE UPGRADE\n\nTydro (@tydrohq) says it is migrating from its legacy oracle provider to Chainlink (@chainlink) Data Feeds.\n\nThe protocol confirmed markets remain paused during the upgrade process.\n\nUser funds remain safe, liquidations are https://t.co/TC47B9Tabx",
+   "likeCount": 204,
+   "viewCount": 16008
+  },
+  {
    "id": "2052343632569524450",
    "createdAt": "2026-05-07T11:03:47.000Z",
    "author": {
@@ -266967,6 +267051,18 @@
    "fullText": "这个是给 $DOG 军团的。  \n\n将 Kraken MCP 添加到 Cursor、Claude 或 Codex 中。  \n@krakenpro \n的Agent将直接访问 Kraken：现货交易、期货、WebSocket 流媒体，一切开箱即用。  \n\n先进行模拟交易。准备好时再上线。\n\n这真是太棒了，试用开始，",
    "likeCount": 56,
    "viewCount": 1964
+  },
+  {
+   "id": "2052357847137018123",
+   "createdAt": "2026-05-07T12:00:16.000Z",
+   "author": {
+    "id": "1427666259978637319",
+    "username": "RealAllinCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1995507404834770944/o1kF8ppZ_normal.jpg"
+   },
+   "fullText": "🚨ANOTHER $LINK INTEGRATION🚨\n\n@tydrohq, the largest lending protocol on Ink, is officially migrating from its legacy oracle provider to @chainlink  Data Feeds.\n\nMore DeFi protocols are choosing Chainlink for secure, reliable infrastructure every single day! https://t.co/Ke4HQwi6WZ",
+   "likeCount": 63,
+   "viewCount": 2192
   },
   {
    "id": "2052358181813149934",
@@ -267041,6 +267137,18 @@
    "viewCount": 1762
   },
   {
+   "id": "2052377280316617174",
+   "createdAt": "2026-05-07T13:17:29.000Z",
+   "author": {
+    "id": "1287669336102952962",
+    "username": "SaurabhDhekale",
+    "avatar": "https://pbs.twimg.com/profile_images/1802764029506818048/chaWCuy2_normal.jpg"
+   },
+   "fullText": "INK is one of the most interesting ecosystems right now \n\nINK has it's own perp dex through NADO\n\nLending protocol with Tydro \n\nMost chains rent their infrastructure. INK is building it in-house\n\nPossibly its own stablecoin with this acquisition now",
+   "likeCount": 2,
+   "viewCount": 340
+  },
+  {
    "id": "2052377765245006181",
    "createdAt": "2026-05-07T13:19:25.000Z",
    "author": {
@@ -267101,6 +267209,30 @@
    "viewCount": 524
   },
   {
+   "id": "2052388715717124210",
+   "createdAt": "2026-05-07T14:02:56.000Z",
+   "author": {
+    "id": "1851026184538136576",
+    "username": "OAK_Res",
+    "avatar": "https://pbs.twimg.com/profile_images/2061444067922153474/xZtcT_MY_normal.jpg"
+   },
+   "fullText": "🔴 OAK Research received an update from one of our sources on the @tydrohq situation\n\n1 - No funds lost, markets have been frozen to prevent it and should become operational shortly\n2 - The Chaos Labs oracle was compromised (most probably by North Korea)\n3 - The full situation",
+   "likeCount": 49,
+   "viewCount": 15545
+  },
+  {
+   "id": "2052389753551536637",
+   "createdAt": "2026-05-07T14:07:03.000Z",
+   "author": {
+    "id": "1352267594028490754",
+    "username": "OAK_Res_FR",
+    "avatar": "https://pbs.twimg.com/profile_images/2061443943884095488/seQwlmqq_normal.jpg"
+   },
+   "fullText": "🔴 OAK Research a reçu un update de l'une de nos sources concernant la situation de @tydrohq\n\n1 - Aucun fonds perdu, les marchés ont été freeze pour éviter tout risque et devraient redevenir opérationnels prochainement\n 2 - L'oracle Chaos Labs a été compromis (très probablement",
+   "likeCount": 8,
+   "viewCount": 722
+  },
+  {
    "id": "2052391042113028205",
    "createdAt": "2026-05-07T14:12:10.000Z",
    "author": {
@@ -267123,6 +267255,18 @@
    "fullText": "$DOG love @krakenpro 🥰",
    "likeCount": 36,
    "viewCount": 513
+  },
+  {
+   "id": "2052395370307629487",
+   "createdAt": "2026-05-07T14:29:22.000Z",
+   "author": {
+    "id": "1291333330949083136",
+    "username": "Cryptopotato_TR",
+    "avatar": "https://pbs.twimg.com/profile_images/1751992721068175360/PUhuN2LD_normal.jpg"
+   },
+   "fullText": "🤝 Tydro, Oracle Altyapısını Chainlink'e Taşıyor\n\n🔗 https://t.co/S2eH51lroA\n\n#Chainlink #LINK ethereum:0x514910771af9ca656af840dff83e8264ecf986ca",
+   "likeCount": 3,
+   "viewCount": 256
   },
   {
    "id": "2052396154730545537",
@@ -267425,6 +267569,30 @@
    "viewCount": 269
   },
   {
+   "id": "2052461763992392126",
+   "createdAt": "2026-05-07T18:53:12.000Z",
+   "author": {
+    "id": "981827161937141761",
+    "username": "MarcinRedStone",
+    "avatar": "https://pbs.twimg.com/profile_images/2027132236185714688/V1UtY70U_normal.jpg"
+   },
+   "fullText": "A nation-state-level attack pattern was flagged on Tydro’s oracle infrastructure on May 4th. Markets on Ink paused within hours. No bad prices pushed. No user positions impacted. Then came the harder part: get a new oracle provider live. Fast.\n\nIn less than 48 hours, RedStone had",
+   "likeCount": 89,
+   "viewCount": 8869
+  },
+  {
+   "id": "2052461991009415414",
+   "createdAt": "2026-05-07T18:54:06.000Z",
+   "author": {
+    "id": "1583918537487179776",
+    "username": "neko_smg",
+    "avatar": "https://pbs.twimg.com/profile_images/2021666397609512960/u5vkgUd9_normal.jpg"
+   },
+   "fullText": "Tydro @tydrohq のマーケットが停止されている件で進展がありました。\n---------------\n5月4日📅\nオラクルのChaos Labsから「国家レベルの攻撃者と類似パターンの攻撃を受けた。情報が得られるまですべての市場を一時停止するように」助言されたため、停止。",
+   "likeCount": 10,
+   "viewCount": 1727
+  },
+  {
    "id": "2052462674273821061",
    "createdAt": "2026-05-07T18:56:49.000Z",
    "author": {
@@ -267471,6 +267639,42 @@
    "fullText": "💡Fun fact: Veda's TVL on @inkonchain is our vaults powering Kraken DeFi Earn. \n\n→ $225 million in deposits across 3 Veda vaults\n→ 43,000 active depositors\n→ $1.5 million in net yield generated",
    "likeCount": 60,
    "viewCount": 7755
+  },
+  {
+   "id": "2052464328180449585",
+   "createdAt": "2026-05-07T19:03:23.000Z",
+   "author": {
+    "id": "2014675604952784896",
+    "username": "RedStone_BN",
+    "avatar": "https://pbs.twimg.com/profile_images/2015119257248428032/zo_6wkiu_normal.jpg"
+   },
+   "fullText": "আমাদের টিম জরুরি Oracle support-এর প্রয়োজন সম্পর্কে জানতে পারে।আমরা উচ্চ সিকিউরিটি স্ট্যান্ডার্ড মেনে, Tydro-এর প্রয়োজনীয় স্পিডেই কাজ করেছি।\n৪৮ ঘণ্টার কম সময়ে প্রয়োজনীয় সব push feed Ink-এ লাইভ হয়।\n\nআপনি যদি reliable Oracle infrastructure চান, RedStone প্রস্তুত। https://t.co/X9Oyv0fWI5",
+   "likeCount": 4,
+   "viewCount": 127
+  },
+  {
+   "id": "2052467006075703346",
+   "createdAt": "2026-05-07T19:14:01.000Z",
+   "author": {
+    "id": "1851026184538136576",
+    "username": "OAK_Res",
+    "avatar": "https://pbs.twimg.com/profile_images/2061444067922153474/xZtcT_MY_normal.jpg"
+   },
+   "fullText": "Full update is now available on @tydrohq's official account. So here are some additional details:\n\n- @chainlink becomes the official oracle for Tydro with @redstone_defi as a fallback oracle. In case one of these is down, the markets should not be frozen.\n- Chaos Labs' oracle was",
+   "likeCount": 41,
+   "viewCount": 4252
+  },
+  {
+   "id": "2052470528716501097",
+   "createdAt": "2026-05-07T19:28:01.000Z",
+   "author": {
+    "id": "1345863142652456960",
+    "username": "Artem_Oak",
+    "avatar": "https://pbs.twimg.com/profile_images/2051240117377888256/o6Qz_lKl_normal.jpg"
+   },
+   "fullText": "Some thoughts on what happened recently with the rsETH hack and Tydro oracle situation:\n\nI may have been harsh in my communications. I pressed multiple protocols several times on my account to get more responses and provide as much clarity as I could through @OAK_Res.\n\nI have no",
+   "likeCount": 26,
+   "viewCount": 1755
   },
   {
    "id": "2052471277047427564",
@@ -267533,6 +267737,18 @@
    "viewCount": 289
   },
   {
+   "id": "2052491608126374336",
+   "createdAt": "2026-05-07T20:51:47.000Z",
+   "author": {
+    "id": "1144758563459555328",
+    "username": "Gatonotelhado1",
+    "avatar": "https://pbs.twimg.com/profile_images/2015957811365036032/KINuUQzf_normal.jpg"
+   },
+   "fullText": "Tydro needed urgent oracle support. @redstone_defi  delivered it fast and secure. Building something? You can count on RedStone. https://t.co/twmBnHhocn",
+   "likeCount": 23,
+   "viewCount": 2651
+  },
+  {
    "id": "2052498269440229418",
    "createdAt": "2026-05-07T21:18:15.000Z",
    "author": {
@@ -267555,6 +267771,30 @@
    "fullText": "First NFT collection on @inkonchain \n+1 hodler\n\nHow many points is it ? https://t.co/ZM86nIZqIM",
    "likeCount": 6,
    "viewCount": 223
+  },
+  {
+   "id": "2052517022748287320",
+   "createdAt": "2026-05-07T22:32:46.000Z",
+   "author": {
+    "id": "43500160",
+    "username": "0x_Abdul",
+    "avatar": "https://pbs.twimg.com/profile_images/2110697172480208897/QbFMpCWs_normal.jpg"
+   },
+   "fullText": "this is a messy situation for a lending protocol to be in because of a solo oracle dependency\n\nesp bad for tydro depositors since the protocol has been offline and the unfreeze will liquidate positions (with a 4hr grace period)\n\ngood decision by tydro to migrate to chainlink",
+   "likeCount": 29,
+   "viewCount": 4614
+  },
+  {
+   "id": "2052527648535089229",
+   "createdAt": "2026-05-07T23:15:00.000Z",
+   "author": {
+    "id": "296606110",
+    "username": "josefabregab",
+    "avatar": "https://pbs.twimg.com/profile_images/1889822163835715584/PGrXlrzB_normal.jpg"
+   },
+   "fullText": "Huge week for @chainlink.\n\n&gt; @KelpDAO migrated from LayerZero to CCIP\n&gt; @SolvProtocol migrated from LayerZero to CCIP\n&gt; @tydrohq migrated from Chaos to Chainlink price feeds\n\nThat’s ~$2.1B rotating into Chainlink-powered infrastructure in the last 48 hours.\n\nSecurity matters. https://t.co/H3wx9aMtZU",
+   "likeCount": 198,
+   "viewCount": 10473
   },
   {
    "id": "2052537603316924549",
@@ -267725,6 +267965,18 @@
    "viewCount": 7533
   },
   {
+   "id": "2052657559929000250",
+   "createdAt": "2026-05-08T07:51:13.000Z",
+   "author": {
+    "id": "1820505097740115968",
+    "username": "martina_mcr",
+    "avatar": "https://pbs.twimg.com/profile_images/2042177090800254976/u3pNAA3w_normal.jpg"
+   },
+   "fullText": "8 days into May and @chainlink keeps winning:\n\n@SolvProtocol, @StateStreetIM, @galaxyhq, @BridgeTowerCap, @Polymarket, @predictdotfun, @KelpDAO, @tydrohq, @BermudaMonetary.\n\nSecurity matters.\nDeFi will win.",
+   "likeCount": 128,
+   "viewCount": 4219
+  },
+  {
    "id": "2052662323978850698",
    "createdAt": "2026-05-08T08:10:09.000Z",
    "author": {
@@ -267734,7 +267986,7 @@
    },
    "fullText": "Nado is Kraken's native perp DEX on Ink. Unified cross-margin for spot, perps, and lending 5–15ms latency. One of only two protocols confirmed for the $INK airdrop (alongside @tydrohq). No separate raise, no VC pure Kraken ecosystem play",
    "likeCount": 2,
-   "viewCount": 313
+   "viewCount": 315
   },
   {
    "id": "2052685965563728076",
@@ -267797,6 +268049,18 @@
    "viewCount": 297
   },
   {
+   "id": "2052708036330848443",
+   "createdAt": "2026-05-08T11:11:47.000Z",
+   "author": {
+    "id": "1817933516589715456",
+    "username": "redstone_ptbr",
+    "avatar": "https://pbs.twimg.com/profile_images/2036626827364745216/xzQAOlc9_normal.jpg"
+   },
+   "fullText": "Quando a pressão apareceu, a RedStone respondeu como infraestrutura de verdade deve responder: rápida, segura e comprometida com os protocolos e usuários.\n\nEm poucas horas, novos push feeds já estavam ativos para atender a necessidade urgente da Tydro após o alerta da Chaos Labs.",
+   "likeCount": 20,
+   "viewCount": 543
+  },
+  {
    "id": "2052713041800647108",
    "createdAt": "2026-05-08T11:31:41.000Z",
    "author": {
@@ -267819,6 +268083,18 @@
    "fullText": "gmINK @inkonchain 💜 https://t.co/BxySHGZtIV",
    "likeCount": 12,
    "viewCount": 311
+  },
+  {
+   "id": "2052719427406238025",
+   "createdAt": "2026-05-08T11:57:03.000Z",
+   "author": {
+    "id": "1435272308994842624",
+    "username": "memevacio",
+    "avatar": "https://pbs.twimg.com/profile_images/1927602127305572352/9YkqknzD_normal.png"
+   },
+   "fullText": "Buen video de @PastanagaCrypto a ver si solucionan el tema de @tydrohq y volvemos a entrar con todo.",
+   "likeCount": 4,
+   "viewCount": 201
   },
   {
    "id": "2052721085595209736",
@@ -267905,6 +268181,18 @@
    "viewCount": 700
   },
   {
+   "id": "2052738532167328207",
+   "createdAt": "2026-05-08T13:12:58.000Z",
+   "author": {
+    "id": "15510786",
+    "username": "ChrisBarrett",
+    "avatar": "https://pbs.twimg.com/profile_images/2106431495648768000/4VKGik4L_normal.jpg"
+   },
+   "fullText": "Over $2B moving toward Chainlink across Kelp, Solv, Tydro, and now Re.\n\nThe market is making the same point over and over:\n\nWhen real value is at stake, security theater stops being cute.\n\nInstitutions and serious protocols do not want vibes. They want infrastructure with a track",
+   "likeCount": 197,
+   "viewCount": 4722
+  },
+  {
    "id": "2052742073573601499",
    "createdAt": "2026-05-08T13:27:03.000Z",
    "author": {
@@ -267915,6 +268203,18 @@
    "fullText": "From pen sketch to AI-assisted ✍️ 💜 \n\nsoon on @inkonchain 🐘💜 https://t.co/1DaHoKQQEM",
    "likeCount": 12,
    "viewCount": 342
+  },
+  {
+   "id": "2052742244558676451",
+   "createdAt": "2026-05-08T13:27:43.000Z",
+   "author": {
+    "id": "1811025164718800896",
+    "username": "redstone_indo",
+    "avatar": "https://pbs.twimg.com/profile_images/1878661579358756864/zwYVnK5g_normal.png"
+   },
+   "fullText": "Tim kami mendapat pemberitahuan tentang kebutuhan mendesak akan dukungan Oracle.\nKami beroperasi dengan standar keamanan tertinggi dan dengan kecepatan yang dibutuhkan Tydro. Dalam waktu kurang dari 48 jam, semua push feed yang dibutuhkan sudah aktif di Ink.\n\nJika Anda sedang https://t.co/Idy6nWezBK",
+   "likeCount": 5,
+   "viewCount": 90
   },
   {
    "id": "2052750095146258735",
@@ -267941,6 +268241,18 @@
    "viewCount": 92
   },
   {
+   "id": "2052755129208623217",
+   "createdAt": "2026-05-08T14:18:55.000Z",
+   "author": {
+    "id": "296606110",
+    "username": "josefabregab",
+    "avatar": "https://pbs.twimg.com/profile_images/1889822163835715584/PGrXlrzB_normal.jpg"
+   },
+   "fullText": "~$2.5B rotated into @Chainlink infrastructure this week alone.\n\n&gt; @KelpDAO, @SolvProtocol, and now @re migrated from LayerZero to CCIP ($2.3B)\n\n&gt; @tydrohq migrated from Chaos Labs to Chainlink price feeds ($200M)\n\nGood to see protocols prioritizing stronger security assumptions. https://t.co/F0gFD1l5X2",
+   "likeCount": 103,
+   "viewCount": 3959
+  },
+  {
    "id": "2052757966600778213",
    "createdAt": "2026-05-08T14:30:12.000Z",
    "author": {
@@ -267965,6 +268277,18 @@
    "viewCount": 219
   },
   {
+   "id": "2052760118672929016",
+   "createdAt": "2026-05-08T14:38:45.000Z",
+   "author": {
+    "id": "1866875363072024576",
+    "username": "Kay0x0b",
+    "avatar": "https://pbs.twimg.com/profile_images/2107528997315772416/am2SJLBA_normal.jpg"
+   },
+   "fullText": "Resposta rápida e segura. A atuação da RedStone mostrou eficiência, resiliência e confiança sob pressão. 🚀\n\nEm menos de 48h, a RedStone conseguiu entregar toda a infraestrutura necessária para manter o ecossistema da @tydrohq protegido e preparado para a retomada. Transparência,",
+   "likeCount": 6,
+   "viewCount": 128
+  },
+  {
    "id": "2052761725980545180",
    "createdAt": "2026-05-08T14:45:08.000Z",
    "author": {
@@ -267975,6 +268299,30 @@
    "fullText": "- 333 Followers\n- 128,000 $inkPEG minted\n\n@inkonchain + JPEG = $inkPEG\nLet's GO $inkPEG!",
    "likeCount": 8,
    "viewCount": 880
+  },
+  {
+   "id": "2052767068395557054",
+   "createdAt": "2026-05-08T15:06:22.000Z",
+   "author": {
+    "id": "1407410508467212288",
+    "username": "SecretoDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1612792831663276032/4wAW_-Ot_normal.jpg"
+   },
+   "fullText": "Cuidado, Tydro acaba de pausar TODOS sus mercados ⏸️\n\nEl equipo ha publicado oficialmente que han congelado todos los mercados (depósitos, préstamos, retiros) por precaución, el motivo es un posible problema con un oracle de terceros\n\nDicen que los fondos de los usuarios están https://t.co/dUHmmK2zmg",
+   "likeCount": 12,
+   "viewCount": 5281
+  },
+  {
+   "id": "2052767574081839529",
+   "createdAt": "2026-05-08T15:08:22.000Z",
+   "author": {
+    "id": "1809711980393164800",
+    "username": "Vega_DeFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1992595371034394624/iGq8R_HT_normal.jpg"
+   },
+   "fullText": "KelpDAO, Tydro, and Solv have fully migrated from LayerZero to Chainlink CCIP after the April 2026 exploit ($292M rsETH stolen)\n\nSolv has already migrated over $700M in tokenized BTC\n\nCCIP: 16 independent nodes and a separate risk management network make much safer (but 3–5 times",
+   "likeCount": 6,
+   "viewCount": 744
   },
   {
    "id": "2052772965419475001",
@@ -268037,6 +268385,30 @@
    "viewCount": 3539
   },
   {
+   "id": "2052786598522028131",
+   "createdAt": "2026-05-08T16:23:58.000Z",
+   "author": {
+    "id": "1366046863657496579",
+    "username": "doxe_0x",
+    "avatar": "https://pbs.twimg.com/profile_images/2051721073767432197/qHX3JgZq_normal.jpg"
+   },
+   "fullText": "Rare W. An attack got caught before it drained a protocol.\n\n&gt; May 4 - Chaos Labs flags nation-state pattern  \n&gt; Same day - Tydro pauses all markets\n&gt; May 6 - migration to Chainlink starts\n&gt; May 9 - timelock ends, markets resume\n\nrsETH paid $292M for this lesson. Drift paid $295M.",
+   "likeCount": 4,
+   "viewCount": 428
+  },
+  {
+   "id": "2052790758491705701",
+   "createdAt": "2026-05-08T16:40:30.000Z",
+   "author": {
+    "id": "1290239278413262848",
+    "username": "Ceazor7",
+    "avatar": "https://pbs.twimg.com/profile_images/2123242985383182336/cslsRnK__normal.jpg"
+   },
+   "fullText": "Everyone's Talking Bout - Migrating form LZ to CL\n\n@LayerZero_Fndn @chainlink @SolvProtocol @KelpDAO @martina_mcr @StateStreetIM @galaxyhq @BridgeTowerCap @Polymarket @predictdotfun @tydrohq @BermudaMonetary @ChainLinkGod https://t.co/v4ie0JhzUb",
+   "likeCount": 6,
+   "viewCount": 286
+  },
+  {
    "id": "2052791263368499490",
    "createdAt": "2026-05-08T16:42:30.000Z",
    "author": {
@@ -268073,6 +268445,18 @@
    "viewCount": 31
   },
   {
+   "id": "2052794404516286877",
+   "createdAt": "2026-05-08T16:54:59.000Z",
+   "author": {
+    "id": "916368788395716608",
+    "username": "heygal_z",
+    "avatar": "https://pbs.twimg.com/profile_images/1918124670756532224/S2EtMicZ_normal.jpg"
+   },
+   "fullText": "The great migration is here and it’s powered by @chainlink ⬇️ \n\n-&gt; @KelpDAO, @SolvProtocol, &amp; @re to CCIP  \n\n-&gt; @tydrohq to price feeds \n\nChoose Chainlink.",
+   "likeCount": 79,
+   "viewCount": 1191
+  },
+  {
    "id": "2052796234533118111",
    "createdAt": "2026-05-08T17:02:16.000Z",
    "author": {
@@ -268085,6 +268469,18 @@
    "viewCount": 2255
   },
   {
+   "id": "2052799156117217508",
+   "createdAt": "2026-05-08T17:13:52.000Z",
+   "author": {
+    "id": "1202185773325410304",
+    "username": "chainlinkesp",
+    "avatar": "https://pbs.twimg.com/profile_images/2062959211789590528/BVsy6V2E_normal.jpg"
+   },
+   "fullText": "En 4 días, 4 protocolos líderes con un TVL combinado de más de 3000 millones de dólares han dejado de utilizar sus oráculos y bridges heredados y están migrando a Chainlink.\n\n⬡ @KelpDAO\n⬡ @SolvProtocol\n⬡ @re\n⬡ @tydrohq\n\nDeFi ganará. https://t.co/p4d7zvDv6K",
+   "likeCount": 13,
+   "viewCount": 287
+  },
+  {
    "id": "2052801192057815513",
    "createdAt": "2026-05-08T17:21:58.000Z",
    "author": {
@@ -268095,6 +268491,18 @@
    "fullText": "Points day on @nadoHQ \n\nTier5 - Tornado 🌪️\n- Earned 688 points this week and ranked 183\n- All time points 2383\n- All time rank 1066\n\n1 Nado point = $5 ? \n\nHow did you do this week? https://t.co/cUjOAaSAOH",
    "likeCount": 7,
    "viewCount": 878
+  },
+  {
+   "id": "2052804457738420339",
+   "createdAt": "2026-05-08T17:34:56.000Z",
+   "author": {
+    "id": "1903547146432909312",
+    "username": "DoCryptoBred",
+    "avatar": "https://pbs.twimg.com/profile_images/2078010461170065408/uaOn7CXg_normal.jpg"
+   },
+   "fullText": "Chainlink says four leading protocols with more than $3B in combined TVL have decommissioned legacy oracles or bridges and are migrating to Chainlink infrastructure over the past four days.\n\nThe list includes KelpDAO, Solv Protocol, Re and Tydro.\n\nKelpDAO is moving rsETH https://t.co/E9gN1oKfJT",
+   "likeCount": 50,
+   "viewCount": 545
   },
   {
    "id": "2052806917865500993",
@@ -268169,6 +268577,18 @@
    "viewCount": 6193
   },
   {
+   "id": "2052841029381054925",
+   "createdAt": "2026-05-08T20:00:16.000Z",
+   "author": {
+    "id": "1645424947806740480",
+    "username": "usePicnicBR",
+    "avatar": "https://pbs.twimg.com/profile_images/2074147928688529408/DpSx-Gwt_normal.jpg"
+   },
+   "fullText": "DeFi will win.\n\nEm 4 dias, US$ 3 bi em TVL saíram da LayerZero pra Chainlink CCIP.\n\nA @chainlink confirmou os 4 protocolos:\n— KelpDAO (rsETH) — 5/mai\n— Solv Protocol (US$ 700M+ em SolvBTC e xSolvBTC) — 7/mai\n— Renzo (rezETH) — 8/mai\n— Tydro — 8/mai\n\nMotivo: arquitetura https://t.co/zeeTxPrEtc",
+   "likeCount": 5,
+   "viewCount": 333
+  },
+  {
    "id": "2052841171551203554",
    "createdAt": "2026-05-08T20:00:49.000Z",
    "author": {
@@ -268227,6 +268647,18 @@
    "fullText": "Gm $INK\n@RektInk was the first NFT project on the chain. Heard the $INK airdrop will be 5 figures. https://t.co/Ei2eAppCA7",
    "likeCount": 15,
    "viewCount": 705
+  },
+  {
+   "id": "2052878628250165367",
+   "createdAt": "2026-05-08T22:29:40.000Z",
+   "author": {
+    "id": "1663109600969900034",
+    "username": "RedStone_France",
+    "avatar": "https://pbs.twimg.com/profile_images/2027027729292423168/ChrZsQ_o_normal.jpg"
+   },
+   "fullText": "Un oracle c'est aussi un service, et c'est dans les moments d'urgence qu'on en descelle la qualité. \nRedStone répondu à la requête de @tydrohq  avec rapidité, sécurité et dans le respect des protocoles et des utilisateurs.\n\nEn quelques heures seulement, de nouveaux flux push",
+   "likeCount": 7,
+   "viewCount": 151
   },
   {
    "id": "2052880902540140887",
@@ -268337,6 +268769,18 @@
    "viewCount": 1155
   },
   {
+   "id": "2052945768768540849",
+   "createdAt": "2026-05-09T02:56:27.000Z",
+   "author": {
+    "id": "1199068021421170688",
+    "username": "DefiAphrodite",
+    "avatar": "https://pbs.twimg.com/profile_images/1845579398444965888/EDu7wlq9_normal.jpg"
+   },
+   "fullText": "In just 4 days, protocols with $3B+ combined TVL migrated from legacy bridges &amp; oracles to Chainlink.\n\n⬡ @KelpDAO $KELP\n⬡ @SolvProtocol $SOLV\n⬡ @reresearch $RE\n⬡ @tydrohq $TYDRO\n\nLegacy bridges &amp; oracles are losing ground fast.\n\n#Chainlink #DeFi https://t.co/akHdwStrqD",
+   "likeCount": 62,
+   "viewCount": 466
+  },
+  {
    "id": "2052987319150645658",
    "createdAt": "2026-05-09T05:41:34.000Z",
    "author": {
@@ -268371,6 +268815,18 @@
    "fullText": "5日前からxStocks @xStocksFi 開始した参考ポイントです🙄\nポイントデイリースピンが楽しい😀\n\n…今更ですが” $INK エアドロ期待”でNADO頑張っているならやぱxStocksやるべきかーと思い😅\nNADOでperp取引、xStocksでRWA利用。\n\n↓（画像2枚目詳細） https://t.co/46cXg1Silj",
    "likeCount": 19,
    "viewCount": 6642
+  },
+  {
+   "id": "2052995733104517184",
+   "createdAt": "2026-05-09T06:15:00.000Z",
+   "author": {
+    "id": "1383839576951644164",
+    "username": "mat_cz1",
+    "avatar": "https://pbs.twimg.com/profile_images/2011814166319996928/MoEtC6aG_normal.jpg"
+   },
+   "fullText": "Moments like this show why reliable oracle infrastructure actually matters.\n\nWhen @tydrohq needed urgent support, @redstone_defi  delivered new push feeds on Ink in under 48 hours while maintaining high security standards.\n\nFast response, real redundancy and infrastructure built",
+   "likeCount": 9,
+   "viewCount": 108
   },
   {
    "id": "2053003736222765108",
@@ -268431,6 +268887,18 @@
    "fullText": "Monthly Stats (April) ➖Feel free to quote this post with your results 🫡\n     \n        Total Cost: -$756 (including fees, spread, slippage, funding and my organic trading)\n      Estimate worth: +$3,750- 8,000$\n\n@variational_io ➖30 Points\n\n@nadoHQ ➖ 2070 points https://t.co/ml4BvUUocl",
    "likeCount": 45,
    "viewCount": 1767
+  },
+  {
+   "id": "2053032932768416050",
+   "createdAt": "2026-05-09T08:42:49.000Z",
+   "author": {
+    "id": "1468621807771029510",
+    "username": "yichuan_drive",
+    "avatar": "https://pbs.twimg.com/profile_images/2108634230569701376/kpAldIoa_normal.jpg"
+   },
+   "fullText": "Updates we were waiting for. So, basically tmr this time, we finally can Withdraw/Deposit funds on Tydro! \n\nStill Curious if points will be recalculated, cause I see $USDT APY still accumulating 🤔 https://t.co/ma2sEyEHqQ",
+   "likeCount": 17,
+   "viewCount": 362
   },
   {
    "id": "2053036146163343608",
@@ -268505,6 +268973,18 @@
    "viewCount": 11250
   },
   {
+   "id": "2053051801297944731",
+   "createdAt": "2026-05-09T09:57:47.000Z",
+   "author": {
+    "id": "1530456585348296705",
+    "username": "SharkyWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/2006820482893459456/4GlEjMuq_normal.jpg"
+   },
+   "fullText": "This week in crypto security:\n\n→ Tether froze $515M in 30 days\n→ Bitcoin Core bug: 43% nodes vulnerable\n→ Tydro: nation-state oracle attack\n→ Lazarus Group: still active\n\nThe attack surface keeps growing.\nThe defenders keep building.\n\n@quipnetwork is building\nthe post-quantum",
+   "likeCount": 9,
+   "viewCount": 140
+  },
+  {
    "id": "2053055479874818098",
    "createdAt": "2026-05-09T10:12:24.000Z",
    "author": {
@@ -268553,6 +269033,18 @@
    "viewCount": 45
   },
   {
+   "id": "2053065590357549095",
+   "createdAt": "2026-05-09T10:52:35.000Z",
+   "author": {
+    "id": "1696906453947228160",
+    "username": "bit_crypt0",
+    "avatar": "https://pbs.twimg.com/profile_images/2015823077095944192/CobVoBv4_normal.jpg"
+   },
+   "fullText": "Existia risco, mas a RedStone foi lá e concertou.\nTydro está segura agora.",
+   "likeCount": 9,
+   "viewCount": 129
+  },
+  {
    "id": "2053070156599791694",
    "createdAt": "2026-05-09T11:10:44.000Z",
    "author": {
@@ -268575,6 +269067,18 @@
    "fullText": "My top 3 tickers this year.\n1. $BASE \n2. $INK \n3. $POLY \nWe need to win this year fam.\n@Polymarket  @base @inkonchain",
    "likeCount": 7,
    "viewCount": 445
+  },
+  {
+   "id": "2053075529889423554",
+   "createdAt": "2026-05-09T11:32:05.000Z",
+   "author": {
+    "id": "964675814078861313",
+    "username": "swfaaaa",
+    "avatar": "https://pbs.twimg.com/profile_images/2009787475682897920/uqXtq8AA_normal.jpg"
+   },
+   "fullText": "Tydro三天后也暂停了，预言机这根神经比想象中更脆弱\n\n5月5日，基于Aave的Ink链借贷协议Tydro暂停了所有市场。原因不是合约被攻破，是第三方预言机服务商出了问题。Tydro管理着2.47亿美元的存款，协议本身没有安全缺陷，但它依赖一个外部组件，那个组件坏了，整个协议就得停。 https://t.co/OIbbHrEUKy",
+   "likeCount": 10,
+   "viewCount": 224
   },
   {
    "id": "2053080234379931902",
@@ -268647,6 +269151,18 @@
    "fullText": "What the Tydro attack teaches about safe airdrop farming\n\n@Tydrohq on @inkonchain was the target of a sophisticated oracle attack on May 4. No one lost money. But the incident teaches something important about how to airdrop farming safely. 🧵",
    "likeCount": 2,
    "viewCount": 27
+  },
+  {
+   "id": "2053102184569401623",
+   "createdAt": "2026-05-09T13:18:00.000Z",
+   "author": {
+    "id": "1323762343302615040",
+    "username": "BSCNews",
+    "avatar": "https://pbs.twimg.com/profile_images/1740337106512187392/o0KBpMEp_normal.jpg"
+   },
+   "fullText": "FOUR MAJOR PROTOCOLS DUMP PARTNERS FOR CHAINLINK\n\nIn the past week, some four well-known crypto platforms in...\n\n@re\n@KelpDAO \n@tydrohq \n@SolvProtocol \n\n... have abandoned their existing oracle and bridge components to choose @chainlink's infrastructure instead.\n\n$LINK recently https://t.co/bURkrfwa7l",
+   "likeCount": 329,
+   "viewCount": 14616
   },
   {
    "id": "2053104817032069554",
@@ -268961,6 +269477,54 @@
    "viewCount": 1638
   },
   {
+   "id": "2053278371044270467",
+   "createdAt": "2026-05-10T00:58:06.000Z",
+   "author": {
+    "id": "1403418642461696002",
+    "username": "Benny_mozart",
+    "avatar": "https://pbs.twimg.com/profile_images/1989678962016968704/Fb8juBe6_normal.jpg"
+   },
+   "fullText": "The oracle migration of tydro has  been completed. All the Markets have been unpaused and withdrawals are enabled.\n\nTVL roughly 437m as of now lets see what hapens in thr next 24 hrs. I'm guessing there will be a sharp decline on TVL. https://t.co/Zb1AQGox9n",
+   "likeCount": 2,
+   "viewCount": 114
+  },
+  {
+   "id": "2053313044785308090",
+   "createdAt": "2026-05-10T03:15:53.000Z",
+   "author": {
+    "id": "1688013608008228865",
+    "username": "tradergoodluck",
+    "avatar": "https://pbs.twimg.com/profile_images/1886992783107649538/HWN6ZjnR_normal.jpg"
+   },
+   "fullText": "Tydro đang cho rút $ . Anh em có dep $ bên này thì rút nhé .\n\nCòn không sợ thì cứ để đó khả năng mấy ngày nữa mới fix hoàn thiệt \n\nMình rút hết cho chắc rồi đợi xem thế nào 😱",
+   "likeCount": 5,
+   "viewCount": 189
+  },
+  {
+   "id": "2053343175411167235",
+   "createdAt": "2026-05-10T05:15:36.000Z",
+   "author": {
+    "id": "1486425282022379520",
+    "username": "saizyo_crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2102745814095503360/LsAcaRiB_normal.jpg"
+   },
+   "fullText": "Tydroポイントここで見れたのか👀\n\nちょっとずつ貯まってる😋\n#ink https://t.co/vNwqGxDNBw",
+   "likeCount": 2,
+   "viewCount": 660
+  },
+  {
+   "id": "2053343295909052850",
+   "createdAt": "2026-05-10T05:16:05.000Z",
+   "author": {
+    "id": "1468621807771029510",
+    "username": "yichuan_drive",
+    "avatar": "https://pbs.twimg.com/profile_images/2108634230569701376/kpAldIoa_normal.jpg"
+   },
+   "fullText": "So, Tydro opened up the markets, but $USDT market is filled so badly... No available liquidity to withdraw 🥱\n\nSupplied 71.64M with total borrowed of 71.64M... Even so, APY on USDT should be insane, instead there's only 13% APY 🤡 https://t.co/P7yf7B7Mx9",
+   "likeCount": 22,
+   "viewCount": 779
+  },
+  {
    "id": "2053354186801029240",
    "createdAt": "2026-05-10T05:59:22.000Z",
    "author": {
@@ -269031,6 +269595,18 @@
    "fullText": "Do not fade @nadoHQ 👀",
    "likeCount": 13,
    "viewCount": 238
+  },
+  {
+   "id": "2053383750344434158",
+   "createdAt": "2026-05-10T07:56:50.000Z",
+   "author": {
+    "id": "1468621807771029510",
+    "username": "yichuan_drive",
+    "avatar": "https://pbs.twimg.com/profile_images/2108634230569701376/kpAldIoa_normal.jpg"
+   },
+   "fullText": "So, got ma Funds from Tydro on INK back... \n\nWhile u're seeking for a safe bridge to move it somewhere, I know exactly where to go n what to use for bridging 🐐\n\n✍️ Don't overpay, 1:1 $USD₮0 execution on @CashmereLabs, Damn, I'm so hard baby 🤣\n\nGOAT-MAXxing 🤘 https://t.co/wFpHn7p2XA",
+   "likeCount": 25,
+   "viewCount": 455
   },
   {
    "id": "2053383814068502847",
@@ -269189,6 +269765,18 @@
    "viewCount": 59
   },
   {
+   "id": "2053440276006408213",
+   "createdAt": "2026-05-10T11:41:27.000Z",
+   "author": {
+    "id": "1379437123640647681",
+    "username": "criptomaniac_",
+    "avatar": "https://pbs.twimg.com/profile_images/2008585478421819393/su_ZLQ7O_normal.jpg"
+   },
+   "fullText": "🔥 Tydro withdrawals are enabled.",
+   "likeCount": 3,
+   "viewCount": 265
+  },
+  {
    "id": "2053445740802818106",
    "createdAt": "2026-05-10T12:03:10.000Z",
    "author": {
@@ -269213,6 +269801,18 @@
    "viewCount": 113
   },
   {
+   "id": "2053454554918723666",
+   "createdAt": "2026-05-10T12:38:11.000Z",
+   "author": {
+    "id": "1659108817341231104",
+    "username": "Didier3748",
+    "avatar": "https://pbs.twimg.com/profile_images/1882558985418481664/hirWGr9Z_normal.jpg"
+   },
+   "fullText": "RedStone delivers when it matters. ⏱️\n\nUrgent oracle need from Tydro ? \n\n👉Secure, custom push feeds live on Ink in less than 48h.\nSpeed + reliability + builder-first mindset. No shortcuts, just execution.\n\nThat’s why teams trust @redstone_defi when it’s critical.",
+   "likeCount": 7,
+   "viewCount": 131
+  },
+  {
    "id": "2053463285320614162",
    "createdAt": "2026-05-10T13:12:53.000Z",
    "author": {
@@ -269223,6 +269823,18 @@
    "fullText": "Gm $INK https://t.co/8QsgWJDOqK",
    "likeCount": 28,
    "viewCount": 735
+  },
+  {
+   "id": "2053471440830435783",
+   "createdAt": "2026-05-10T13:45:17.000Z",
+   "author": {
+    "id": "1479085463818616834",
+    "username": "ara_ok_ry",
+    "avatar": "https://pbs.twimg.com/profile_images/2127374253070897152/1ri5G7fq_normal.jpg"
+   },
+   "fullText": "TydroからETH出金できたしBaseのETHもAAVEから出金できてよかった💸(全額ではないけど)",
+   "likeCount": 9,
+   "viewCount": 356
   },
   {
    "id": "2053475143100272840",
@@ -269247,6 +269859,18 @@
    "fullText": "GM/GN!   \n\nDay 329 of posting $stupid to $1-10. \n\nFind a community you resonate with, have fun, and believe in something $stupid.  \n\n How strong is your conviction for $stupid?\n@Stupid__CTO \n\nAre you a $stupid crypto maxi?? When moon? @krakenpro \n\nCa: https://t.co/mdqty5xZ5u",
    "likeCount": 6,
    "viewCount": 365
+  },
+  {
+   "id": "2053488575195578509",
+   "createdAt": "2026-05-10T14:53:22.000Z",
+   "author": {
+    "id": "1103218563383549952",
+    "username": "travladd",
+    "avatar": "https://pbs.twimg.com/profile_images/2122422836002451456/LJtlwOsI_normal.jpg"
+   },
+   "fullText": "Chainlink adoption continues with 4 protocols with $3B+ TVL chose to migrate to Chainlink.\n\n@KelpDAO @SolvProtocol @re @tydrohq \n\n$LINK",
+   "likeCount": 146,
+   "viewCount": 9602
   },
   {
    "id": "2053489046941245942",
@@ -269367,6 +269991,18 @@
    "fullText": "gm $INK\n\nReminder: \n\nPioneers are always rewarded https://t.co/0i0hLEwO3W",
    "likeCount": 19,
    "viewCount": 388
+  },
+  {
+   "id": "2053522185059234048",
+   "createdAt": "2026-05-10T17:06:56.000Z",
+   "author": {
+    "id": "56432409",
+    "username": "twojewoda",
+    "avatar": "https://pbs.twimg.com/profile_images/1943739792035921920/7SuBR8UC_normal.jpg"
+   },
+   "fullText": "@tydrohq not cool, wallet support is behind basic. https://t.co/H2O1shzLjT",
+   "likeCount": 0,
+   "viewCount": 58
   },
   {
    "id": "2053528744069853546",
@@ -269585,6 +270221,18 @@
    "viewCount": 363
   },
   {
+   "id": "2053630163276198171",
+   "createdAt": "2026-05-11T00:16:00.000Z",
+   "author": {
+    "id": "1417134220758056961",
+    "username": "ChainlinkCN",
+    "avatar": "https://pbs.twimg.com/profile_images/1797871088619388928/RPzyaYDV_normal.jpg"
+   },
+   "fullText": "近期多个项目在24条不同的链上完成了涉及6项Chainlink服务的10个集成。\n\n新集成的项目包括：@BermudaMonetary, @galaxyhq, @KelpDAO, @re, @StateStreetIM, @SolvProtocol 和 @tydrohq. https://t.co/JrCVfIWxgl",
+   "likeCount": 14,
+   "viewCount": 232
+  },
+  {
    "id": "2053643407185137833",
    "createdAt": "2026-05-11T01:08:37.000Z",
    "author": {
@@ -269607,6 +270255,18 @@
    "fullText": "Later today when $INK scores for the previous week @krakenpro update, \nall referred users please DM me with a screenshot of your points for the last week so I can identify and announce the winner of the NFT\n\nhttps://t.co/qtfHS6X17C",
    "likeCount": 6,
    "viewCount": 455
+  },
+  {
+   "id": "2053665053833036253",
+   "createdAt": "2026-05-11T02:34:38.000Z",
+   "author": {
+    "id": "1417134220758056961",
+    "username": "ChainlinkCN",
+    "avatar": "https://pbs.twimg.com/profile_images/1797871088619388928/RPzyaYDV_normal.jpg"
+   },
+   "fullText": "在短短4天内，4个总TVL超过30亿美元的头部协议已弃用其原有预言机与跨链桥，并迁移至Chainlink。\n\n⬡@KelpDAO\n⬡@SolvProtocol\n⬡@re\n⬡@tydrohq\n\nDeFi will win. https://t.co/86PwszQrxr",
+   "likeCount": 12,
+   "viewCount": 255
   },
   {
    "id": "2053672189057261823",
@@ -269765,6 +270425,18 @@
    "viewCount": 38728
   },
   {
+   "id": "2053757118789079302",
+   "createdAt": "2026-05-11T08:40:28.000Z",
+   "author": {
+    "id": "1260898749590597634",
+    "username": "kasoutuu",
+    "avatar": "https://pbs.twimg.com/profile_images/2043085299161718784/IiR-P-2K_normal.jpg"
+   },
+   "fullText": "xStocks、EVM側でもMorphoには入れることにようやく気づいた。inkおさわりと兼ねてTydro待機してたんだけど、Tydroはダメそうな雰囲気なのでMorphoの方が安心かな。\n\nたぶんsolanaとevmのポイントをあとで統合するなんていうハイレベルなことはこの運営にはできないと思うんだ。 https://t.co/jUAyQZSAwu",
+   "likeCount": 8,
+   "viewCount": 1188
+  },
+  {
    "id": "2053765909496340882",
    "createdAt": "2026-05-11T09:15:24.000Z",
    "author": {
@@ -269895,6 +270567,18 @@
    "fullText": "各Perp dexのVault 比較\n\n1, dango @dango \nAPY68% +ポイント\nかなり波ある\n\nhttps://t.co/UaAKU7OkmZ\n\n2, Hibachi @hibachi_xyz \nAPRで330%, 48%とポイント\n330の方には入れれない\n\nhttps://t.co/syMJKn6c78\n\n3, Grvt @grvt_io \nAPY16.7%とポイント\n\nhttps://t.co/KcOqihBlSw\n\n4, Nado @nadoHQ \nAPR https://t.co/l74ORE6cfj",
    "likeCount": 16,
    "viewCount": 4249
+  },
+  {
+   "id": "2053813783659970848",
+   "createdAt": "2026-05-11T12:25:38.000Z",
+   "author": {
+    "id": "1724241205066956800",
+    "username": "ChainlinkKR",
+    "avatar": "https://pbs.twimg.com/profile_images/1729407364649062400/WG58G_VP_normal.jpg"
+   },
+   "fullText": "단 4일 만에, 총 TVL 30억 달러 이상의 4개 주요 프로토콜이 기존 오라클과 브릿지를 종료하고 @chainlink 로 마이그레이션했습니다.\n\n⬡ @KelpDAO\n⬡ @SolvProtocol\n⬡ @re\n⬡ @tydrohq \n\nDeFi will win. https://t.co/fXcjWUAp0m",
+   "likeCount": 6,
+   "viewCount": 195
   },
   {
    "id": "2053816409193316816",
@@ -270521,6 +271205,18 @@
    "viewCount": 1411
   },
   {
+   "id": "2053939191093055847",
+   "createdAt": "2026-05-11T20:43:58.000Z",
+   "author": {
+    "id": "1866875363072024576",
+    "username": "Kay0x0b",
+    "avatar": "https://pbs.twimg.com/profile_images/2107528997315772416/am2SJLBA_normal.jpg"
+   },
+   "fullText": "Após um possível ataque identificado, a Tydro @tydrohq pausou seus mercados preventivamente, sem impacto nas posições dos usuários.\n\nDurante a resposta ao incidente, a integração rápida com @redstone_defi foi essencial para disponibilizar novos feeds de oráculo na Ink e reforçar",
+   "likeCount": 8,
+   "viewCount": 124
+  },
+  {
    "id": "2053952590841573506",
    "createdAt": "2026-05-11T21:37:12.000Z",
    "author": {
@@ -270567,6 +271263,18 @@
    "fullText": "just use @krakenpro https://t.co/NaAn1YlKTo",
    "likeCount": 1,
    "viewCount": 60
+  },
+  {
+   "id": "2054036340078191092",
+   "createdAt": "2026-05-12T03:10:00.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "What happened last week in DeFi?\n\nDeFi Updates🚀:\n- Aave advances Phase II rsETH recovery\n- Arbitrum approves frozen ETH transfer\n- Tydro resumes after oracle attack scare\n\nStablecoins🪙:\n- Liminal launches Hyperliquid-native limUSD stablecoin\n- Yuzu launches institutional Monad https://t.co/wIkgr6OQbh",
+   "likeCount": 4,
+   "viewCount": 766
   },
   {
    "id": "2054045758840873260",
@@ -270639,6 +271347,18 @@
    "fullText": "📊 Weekly @Inkonchain Ecosystem Stats (Part 1/2)\n\n▫️ $293m TVL (-9% in 7d!)\n▫️ $219m @Tydrohq TVL (-20% in 7d!)\n▫️ 5K New Addresses (+97% WoW)\n▫️ 8.6M Total Addresses (+183% in 7d!)\n▫️ $289m Stablecoin MCAP (+$155.8m WoW)\n▫️ $17.13m Ink Bridge Netflow\n\n👇 More insights in Parts 2",
    "likeCount": 9,
    "viewCount": 504
+  },
+  {
+   "id": "2054080994664488998",
+   "createdAt": "2026-05-12T06:07:26.000Z",
+   "author": {
+    "id": "1057119284835414016",
+    "username": "Nanativeman",
+    "avatar": "https://pbs.twimg.com/profile_images/1906016031535239168/JftXRYXp_normal.jpg"
+   },
+   "fullText": "inkはtydroがaaveの貰い事故でkraken本体のポイントの方が多いからなんかnafo,tydroとも効率悪い印象なんだよねー\nわざわざinkポイントってしないなら後でポイントの平均化があると思うだけども…\nink自体地味なのとファーマーしかいないからblast路線が現実化してきたかな",
+   "likeCount": 2,
+   "viewCount": 314
   },
   {
    "id": "2054083554129395958",
@@ -270821,6 +271541,18 @@
    "viewCount": 804
   },
   {
+   "id": "2054144965911937443",
+   "createdAt": "2026-05-12T10:21:38.000Z",
+   "author": {
+    "id": "1548769544935653376",
+    "username": "amit0xic",
+    "avatar": "https://pbs.twimg.com/profile_images/1739256766074908672/RsbzxQ3__normal.jpg"
+   },
+   "fullText": "who said there's no airdrops to farm in 2026?\n\nKatana\nRe\nAvantis\nNeutrl\nStrata\nUpshift\nonrefinance\nConcrete (through Theo)\nDecibel\nGrvt\nCap\nTydro (for ink)\nOstium\nAborean Finance (for abstract)\nreflect\nVentuals\nTurtle\nSuperform\nAvon\nGlider\nsolstice\nLoopscale\nVeda\nChaos Labs\nKona",
+   "likeCount": 130,
+   "viewCount": 5037
+  },
+  {
    "id": "2054147853434622042",
    "createdAt": "2026-05-12T10:33:07.000Z",
    "author": {
@@ -270879,6 +271611,18 @@
    "fullText": "Airdrop tier list from a Chinese website, did they underestimate $INK? https://t.co/JgeXosb7t4",
    "likeCount": 13,
    "viewCount": 1170
+  },
+  {
+   "id": "2054183861395833015",
+   "createdAt": "2026-05-12T12:56:12.000Z",
+   "author": {
+    "id": "1407410508467212288",
+    "username": "SecretoDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1612792831663276032/4wAW_-Ot_normal.jpg"
+   },
+   "fullText": "Otro protocolo que se suma al movimiento de abandonar LayerZero\n\nEl equipo acaba de confirmar que están migrando su oracle actual a Chainlink\n\nDesde el exploit de rsETH, Tydro tiene los mercados pausados (cómo medida de precaución) así que van a aprovechar a hacer las pruebas y https://t.co/iEmswByNhg",
+   "likeCount": 16,
+   "viewCount": 1880
   },
   {
    "id": "2054184039716643178",
@@ -270963,6 +271707,18 @@
    "fullText": "Hello @nadoHQ pls add copper",
    "likeCount": 3,
    "viewCount": 85
+  },
+  {
+   "id": "2054214500308406639",
+   "createdAt": "2026-05-12T14:57:56.000Z",
+   "author": {
+    "id": "1871330092778991616",
+    "username": "JoaoCastanhede",
+    "avatar": "https://pbs.twimg.com/profile_images/2068697354169962496/jriYooQd_normal.jpg"
+   },
+   "fullText": "@redstone_defi  was notified by @tydrohq  of an attack. Of course, the request for help was promptly answered and the problem resolved. Redstone cares about its people, be aware of that. https://t.co/lICkUXdESX",
+   "likeCount": 8,
+   "viewCount": 49
   },
   {
    "id": "2054220367590502706",
@@ -271133,6 +271889,18 @@
    "viewCount": 125
   },
   {
+   "id": "2054345360076685631",
+   "createdAt": "2026-05-12T23:37:56.000Z",
+   "author": {
+    "id": "88710232",
+    "username": "GalvaniJunior",
+    "avatar": "https://pbs.twimg.com/profile_images/2032591866806591488/QfYsNgyC_normal.jpg"
+   },
+   "fullText": "\"We operated at the highest security standards and at the pace Tydro required. In less than 48 hours, all needed push feeds were live on Ink.\" @redstone_defi \nhttps://t.co/KfmepKA0GE",
+   "likeCount": 2,
+   "viewCount": 26
+  },
+  {
    "id": "2054347656336457800",
    "createdAt": "2026-05-12T23:47:03.000Z",
    "author": {
@@ -271229,6 +271997,18 @@
    "viewCount": 21081
   },
   {
+   "id": "2054447140135464997",
+   "createdAt": "2026-05-13T06:22:22.000Z",
+   "author": {
+    "id": "1425053071260925952",
+    "username": "0xPotato_13",
+    "avatar": "https://pbs.twimg.com/profile_images/2027069900926418944/-wgDLjN7_normal.jpg"
+   },
+   "fullText": "This is how web3 companies should work! \n\nRedStone team noticed urgent need for Oracle support on @tydrohq after attacks on their app. \nAll the markets were paused on Tydro and as we know time is crucial, Tydro started looking for oracle provider. \n\nIn less than 48hours https://t.co/oBV10LDQbO",
+   "likeCount": 46,
+   "viewCount": 1177
+  },
+  {
    "id": "2054453285671576047",
    "createdAt": "2026-05-13T06:46:47.000Z",
    "author": {
@@ -271313,6 +272093,18 @@
    "viewCount": 357
   },
   {
+   "id": "2054497574069977414",
+   "createdAt": "2026-05-13T09:42:47.000Z",
+   "author": {
+    "id": "3181428585",
+    "username": "vinicius_cairo",
+    "avatar": "https://pbs.twimg.com/profile_images/2067721727392591873/tgAF5thP_normal.jpg"
+   },
+   "fullText": "Enquanto dormíamos, a equipe da RedStone trabalhou para resolver o problema com o Tydro, permitindo que os cofres voltassem a operar com segurança (sem afetar nenhum usuário) em 48 horas https://t.co/bht2bLSrnV",
+   "likeCount": 9,
+   "viewCount": 101
+  },
+  {
    "id": "2054501910963515811",
    "createdAt": "2026-05-13T10:00:01.000Z",
    "author": {
@@ -271395,6 +272187,18 @@
    "fullText": "🚨 CLASSIFIED UPDATE 🚨\n\nAuthorities across Ink Chain still unable to explain:\n\n• disappearing liquidity  \n• unusual green candles  \n• increased UFO sightings  \n• a growing syndicate of purple criminals  \n\nCRIMELON remains at large. 👽\n\nAnd somehow…\n\nstill early. 🛸💰 https://t.co/49EqCshGnp",
    "likeCount": 17,
    "viewCount": 323
+  },
+  {
+   "id": "2054551395588845735",
+   "createdAt": "2026-05-13T13:16:39.000Z",
+   "author": {
+    "id": "1369916133365542914",
+    "username": "FIREDxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1900080647789830145/4T30zGBZ_normal.jpg"
+   },
+   "fullText": "Ink is an Ethereum layer 2 blockchain, unleashed by top cex Kraken, designed to be the house of DeFi for the Superchain.\n\nsyrupUSDT is live on Ink network &amp; users can access liquidity on Ink native apps, such as lending/borrowing protocol Tydro\n\nlets drink Maple $SYRUP with Ink",
+   "likeCount": 19,
+   "viewCount": 1303
   },
   {
    "id": "2054557184495649064",
@@ -271565,6 +272369,30 @@
    "viewCount": 2662
   },
   {
+   "id": "2054657207971590620",
+   "createdAt": "2026-05-13T20:17:06.000Z",
+   "author": {
+    "id": "2032178428087017472",
+    "username": "Thornadoxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2070892758210957313/Bo1XKU0M_normal.jpg"
+   },
+   "fullText": "Soon on THORNado: your stables stop sleeping\n\nTydro Earn integration is coming to the terminal\n\nSupply USDT, USDC, ETH or BTC, earn base APY plus Ink emissions on top. No lockup, withdraw any time, fully non-custodial.\n\nYour trading capital between positions doesn't have to sit https://t.co/bHQOeRwBEw",
+   "likeCount": 16,
+   "viewCount": 120
+  },
+  {
+   "id": "2054658283516895436",
+   "createdAt": "2026-05-13T20:21:23.000Z",
+   "author": {
+    "id": "1659108817341231104",
+    "username": "Didier3748",
+    "avatar": "https://pbs.twimg.com/profile_images/1882558985418481664/hirWGr9Z_normal.jpg"
+   },
+   "fullText": "RedStone shows up when it counts.\n\nTydro needed an urgent oracle?\nCustom, secure push feeds deployed on Ink in under 48h.\nFast, reliable, and built for teams that don’t have time for delays.\n\nThat’s why builders trust @redstone_defi when it matters. https://t.co/9iGXCNTbS4",
+   "likeCount": 11,
+   "viewCount": 127
+  },
+  {
    "id": "2054662879136059506",
    "createdAt": "2026-05-13T20:39:38.000Z",
    "author": {
@@ -271697,6 +272525,18 @@
    "viewCount": 84
   },
   {
+   "id": "2054753161500672263",
+   "createdAt": "2026-05-14T02:38:23.000Z",
+   "author": {
+    "id": "2250598513",
+    "username": "0xAllen",
+    "avatar": "https://pbs.twimg.com/profile_images/1932237760435478528/7Qtx48xK_normal.jpg"
+   },
+   "fullText": "确实无利可图的项目大家被教育的程度是不够的\n\n海妖、INK 很多人都不知道\n\n一、关于 INK\n\nINK 是海妖自己的2层网络，海妖就是欧美仅此Coinbase的要上市的CEX，INK 是啥级别应该不难理解\n\n二、关于积分\n\nINK 的空投未来会根据积分给，比如去年我们搞的 Nado，比如我发过的 AAVE 搞的 Tydro 等等都和",
+   "likeCount": 15,
+   "viewCount": 5026
+  },
+  {
    "id": "2054755257578606805",
    "createdAt": "2026-05-14T02:46:43.000Z",
    "author": {
@@ -271719,6 +272559,18 @@
    "fullText": "Proyek paling sering di bicarakan yang sedang bersiap untuk TGE\n\nInk | @inkonchain\nLayer 2 milik Kraken berbasis OP Stack, bertujuan membawa 10 juta+ user Kraken ke DeFi.\nTGE $INK: diperkirakan Juli – September 2026\nPowered by: Kraken\n\nTea | @teaprotocol\nProtokol decentralized https://t.co/nrvvi3p2Qn",
    "likeCount": 49,
    "viewCount": 6150
+  },
+  {
+   "id": "2054775633365049478",
+   "createdAt": "2026-05-14T04:07:41.000Z",
+   "author": {
+    "id": "176796090",
+    "username": "bsilagani",
+    "avatar": "https://pbs.twimg.com/profile_images/2060739524431642624/Jw_jn1Ji_normal.jpg"
+   },
+   "fullText": "When security becomes non-negotiable, protocols choose @chainlink .\n\n@tydrohq just made a based move, fully LINK-pilled! 👏🏻",
+   "likeCount": 31,
+   "viewCount": 621
   },
   {
    "id": "2054782197492834533",
@@ -271779,6 +272631,18 @@
    "fullText": "gmINK\n\nwhat are you building?  \n\nI Think Big Coming, $INK Soon.. https://t.co/jrs3lBff9s",
    "likeCount": 2,
    "viewCount": 28
+  },
+  {
+   "id": "2054803900608201173",
+   "createdAt": "2026-05-14T06:00:00.000Z",
+   "author": {
+    "id": "1383839576951644164",
+    "username": "mat_cz1",
+    "avatar": "https://pbs.twimg.com/profile_images/2011814166319996928/MoEtC6aG_normal.jpg"
+   },
+   "fullText": "A week ago @tydrohq  faced a serious security situation. Markets were paused, uncertainty was high and the priority became protecting users and restoring reliable infrastructure as fast as possible.\n\nWhat stood out to me wasn’t the panic. It was how infrastructure teams responded",
+   "likeCount": 17,
+   "viewCount": 149
   },
   {
    "id": "2054812370812416391",
@@ -272345,6 +273209,18 @@
    "viewCount": 90
   },
   {
+   "id": "2055023595097555078",
+   "createdAt": "2026-05-14T20:33:00.000Z",
+   "author": {
+    "id": "3428358964",
+    "username": "cryptodotnews",
+    "avatar": "https://pbs.twimg.com/profile_images/1985343981329264640/cpIchOhY_normal.jpg"
+   },
+   "fullText": "JUST IN: Tydro, the largest lending protocol on Ink, has migrated to Chainlink as its primary oracle infrastructure after rigorous security review. Chainlink now secures all current $400m+ and future lending markets https://t.co/4BqiYs7PI6",
+   "likeCount": 126,
+   "viewCount": 2665
+  },
+  {
    "id": "2055027940652449860",
    "createdAt": "2026-05-14T20:50:16.000Z",
    "author": {
@@ -272441,6 +273317,18 @@
    "viewCount": 43
   },
   {
+   "id": "2055088112913752388",
+   "createdAt": "2026-05-15T00:49:22.000Z",
+   "author": {
+    "id": "1426697517668847618",
+    "username": "y_cryptoanalyst",
+    "avatar": "https://pbs.twimg.com/profile_images/1940912893202944000/CGNonSFc_normal.jpg"
+   },
+   "fullText": "第一轮军备竞赛后，LayerZero 似乎已经彻底败下阵来。\n\nChainlink 官推近几个小时疯狂输出，高调宣布包括 @tydrohq, @LidoFinance 和 @krakenfx 在内的知名协议和CEX 成为Chainlink CCIP 的合作伙伴。\n\n其中的Kraken 此前是LayerZero 的客户，Chainlink 不知道通过什么手段把它挖过来了。\n\n@chainlink https://t.co/tOLgO7NoGO",
+   "likeCount": 30,
+   "viewCount": 22689
+  },
+  {
    "id": "2055098177368269281",
    "createdAt": "2026-05-15T01:29:22.000Z",
    "author": {
@@ -272498,7 +273386,7 @@
    },
    "fullText": "Bài học nhớ đời cho mấy case đã nghèo còn hay thích em yêu khoa học như mình. Thanks mấy Anh Đại đã donate cứu @KelpDAO cũng như gián tiếp cứu Biz luôn!\n\nGần tròn 1 tháng bị lock tiền do farm airdrop $INK trên @tydrohq liên đới vụ HACK Kelp DAO và cuối cùng cũng https://t.co/RQgo8YFP5x",
    "likeCount": 25,
-   "viewCount": 5097
+   "viewCount": 5098
   },
   {
    "id": "2055181494885417208",
@@ -272535,6 +273423,18 @@
    "fullText": "$INK TGE LAUNCHING TODAY???\n\nLAST CHANCE TO LOAD UP ON @REKTINK NFTS!\n\nhttps://t.co/zVipNnfoHR",
    "likeCount": 97,
    "viewCount": 7414
+  },
+  {
+   "id": "2055204060156809266",
+   "createdAt": "2026-05-15T08:30:06.000Z",
+   "author": {
+    "id": "394319961",
+    "username": "Menneuw",
+    "avatar": "https://pbs.twimg.com/profile_images/981648553520058374/RrYZ-Pl8_normal.jpg"
+   },
+   "fullText": "Decent @chainlink week \n\nDTCC @The_DTCC\nFidelity International\nKraken @krakenfx\nSolv Protocol @SolvProtocol\nTemple @temple_ny\nTydro @tydrohq\nMYRIAD @MyriadMarkets\nState Street @StateStreetIM\n@galaxyhq",
+   "likeCount": 12,
+   "viewCount": 354
   },
   {
    "id": "2055231740231172433",
@@ -273365,6 +274265,30 @@
    "viewCount": 812
   },
   {
+   "id": "2055593405556638121",
+   "createdAt": "2026-05-16T10:17:13.000Z",
+   "author": {
+    "id": "1562704926979289089",
+    "username": "MeshClans",
+    "avatar": "https://pbs.twimg.com/profile_images/1948766287812804608/Kf2RDMk4_normal.jpg"
+   },
+   "fullText": "So redstone is now live on tydro , bringing a robust, multi-layered oracle solution designed to strengthen the protocol’s data infrastructure. \n\nThe integration focuses on redundancy for core markets, institutional-grade risk frameworks, expanded coverage for long-tail and https://t.co/Ii1Z3ko3bx",
+   "likeCount": 78,
+   "viewCount": 5780
+  },
+  {
+   "id": "2055604325028680163",
+   "createdAt": "2026-05-16T11:00:37.000Z",
+   "author": {
+    "id": "1407410508467212288",
+    "username": "SecretoDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1612792831663276032/4wAW_-Ot_normal.jpg"
+   },
+   "fullText": "Tydro anuncia la reanudación de la actividad ✅\n\nJusto después de anunciar la migración a Chainlink, comentan cómo se va a reanudar el protocolo:\n\n· 9 de Mayo actualización al nuevo oráculo\n· 10 de Mayo se retira la pausa de los mercados (se reactivan https://t.co/rpP8gv5igz",
+   "likeCount": 12,
+   "viewCount": 1571
+  },
+  {
    "id": "2055613073268801860",
    "createdAt": "2026-05-16T11:35:22.000Z",
    "author": {
@@ -273423,6 +274347,18 @@
    "fullText": "ARB spreading at 690% APR average\n\nLong @nadoHQ, short @extendedapp \n\n25 hours and counting\nMin 175% → Max 719% APR\n\n$98 profit on 10K position so far\n\nSome pairs just don't want to converge https://t.co/leRnossl92",
    "likeCount": 4,
    "viewCount": 90
+  },
+  {
+   "id": "2055638004895740094",
+   "createdAt": "2026-05-16T13:14:26.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "🚨 @redstone_defi is coming to @tydrohq -bringing price verification, long-tail market support, MEV recapture, and institutional risk data onchain. https://t.co/j2PGo7IVL8",
+   "likeCount": 24,
+   "viewCount": 768
   },
   {
    "id": "2055639558809899071",
@@ -273797,6 +274733,18 @@
    "viewCount": 1888
   },
   {
+   "id": "2055909950342177127",
+   "createdAt": "2026-05-17T07:15:03.000Z",
+   "author": {
+    "id": "1383839576951644164",
+    "username": "mat_cz1",
+    "avatar": "https://pbs.twimg.com/profile_images/2011814166319996928/MoEtC6aG_normal.jpg"
+   },
+   "fullText": "What started as an emergency integration became a long-term infrastructure partnership.\n\n@redstone_defi delivered production-ready feeds on Ink in under 48 hours during a critical moment for Tydro and now powers key parts of the ecosystem officially.\n\nThis is where reliable",
+   "likeCount": 13,
+   "viewCount": 175
+  },
+  {
    "id": "2055912915807449318",
    "createdAt": "2026-05-17T07:26:50.000Z",
    "author": {
@@ -274097,6 +275045,18 @@
    "viewCount": 579
   },
   {
+   "id": "2056059193216430536",
+   "createdAt": "2026-05-17T17:08:06.000Z",
+   "author": {
+    "id": "1509581395634569219",
+    "username": "0xJosepMore",
+    "avatar": "https://pbs.twimg.com/profile_images/1904964835512586241/Q8swcZvS_normal.jpg"
+   },
+   "fullText": "This week Chainlink has been the chosen infrastructure for:\n\n✅DTCC — Largest securities settlement system in the U.S.\n✅Fidelity International — $1T+  total client assets\n✅Tydro — Largest lending protocol on Ink\n✅Kraken — 8+ million global traders\n✅Lido — Largest liquid https://t.co/KuoiRdRRGn",
+   "likeCount": 156,
+   "viewCount": 21233
+  },
+  {
    "id": "2056063417799106796",
    "createdAt": "2026-05-17T17:24:53.000Z",
    "author": {
@@ -274133,6 +275093,18 @@
    "viewCount": 227
   },
   {
+   "id": "2056071381373399160",
+   "createdAt": "2026-05-17T17:56:31.000Z",
+   "author": {
+    "id": "88710232",
+    "username": "GalvaniJunior",
+    "avatar": "https://pbs.twimg.com/profile_images/2032591866806591488/QfYsNgyC_normal.jpg"
+   },
+   "fullText": "1/ Acho que muita gente ainda subestima o que significa a @redstone_defi ter sido escolhida como provedora oficial de oráculos da Ink, a L2 construída pela @krakenfx. Isso vai muito além de “mais uma integração”.\n\nTudo começou depois que a @tydrohq, principal protocolo DeFi da https://t.co/yhefE208Y4",
+   "likeCount": 7,
+   "viewCount": 77
+  },
+  {
    "id": "2056074815224631399",
    "createdAt": "2026-05-17T18:10:10.000Z",
    "author": {
@@ -274167,6 +275139,18 @@
    "fullText": "Cex= @krakenfx \nDex= @nadoHQ",
    "likeCount": 9,
    "viewCount": 437
+  },
+  {
+   "id": "2056081886431109212",
+   "createdAt": "2026-05-17T18:38:16.000Z",
+   "author": {
+    "id": "15510786",
+    "username": "ChrisBarrett",
+    "avatar": "https://pbs.twimg.com/profile_images/2106431495648768000/4VKGik4L_normal.jpg"
+   },
+   "fullText": "This week, Chainlink was selected across capital markets, DeFi, staking, Bitcoin, trading, and media infrastructure.\n\nDTCC, Fidelity International, Tydro, Kraken, Lido, Lombard, Temple, and Myriad.\n\nThe standard keeps expanding.",
+   "likeCount": 167,
+   "viewCount": 4538
   },
   {
    "id": "2056087157295706308",
@@ -274263,6 +275247,18 @@
    "fullText": "After showing how an oracle deals with adverse attacks in @tydrohq, @redstone_defi is now the oficial oracle for @inkonchain , not just feed provider, but the protection, with @CredoraNetwork , and much more!\n@redstone_ptbr https://t.co/vldbARqAaS",
    "likeCount": 13,
    "viewCount": 221
+  },
+  {
+   "id": "2056125660335071372",
+   "createdAt": "2026-05-17T21:32:13.000Z",
+   "author": {
+    "id": "1871330092778991616",
+    "username": "JoaoCastanhede",
+    "avatar": "https://pbs.twimg.com/profile_images/2068697354169962496/jriYooQd_normal.jpg"
+   },
+   "fullText": "A parceria que já deu muito certo. \n@redstone_defi and @tydrohq https://t.co/w5FeP1htVK",
+   "likeCount": 18,
+   "viewCount": 166
   },
   {
    "id": "2056126057430806747",
@@ -274407,6 +275403,18 @@
    "fullText": "今年kraken系列，有两个项目确定性我觉得还是蛮高的\n\n一个是Xstocks，可以定投美股顺便拿积分，年初跟着我做的应该都吃到美股的涨幅了\n\n一个是Nado，是Ink链上的PerpDEX，已注册Kraken Pro的用户在 NADO交易也能同步获得Ink积分，双平台对冲刷分是常用方式\n\n而有点需要注意的是在Kraken Pro上交易 https://t.co/HES8konVts",
    "likeCount": 2,
    "viewCount": 827
+  },
+  {
+   "id": "2056258826165465330",
+   "createdAt": "2026-05-18T06:21:22.000Z",
+   "author": {
+    "id": "1417134220758056961",
+    "username": "ChainlinkCN",
+    "avatar": "https://pbs.twimg.com/profile_images/1797871088619388928/RPzyaYDV_normal.jpg"
+   },
+   "fullText": "近期多个项目在8条不同的链上完成了涉及5项Chainlink服务的10个集成。\n\n新集成的项目包括：@The_DTCC, @coinbase, Fidelity International, @krakenfx, @MyriadMarkets, @temple_ny, @tempo 和 @tydrohq. https://t.co/mQBKPeFJMq",
+   "likeCount": 3,
+   "viewCount": 119
   },
   {
    "id": "2056263372937494590",
@@ -274769,6 +275777,18 @@
    "viewCount": 7480
   },
   {
+   "id": "2056406378911244413",
+   "createdAt": "2026-05-18T16:07:41.000Z",
+   "author": {
+    "id": "1466252299068608517",
+    "username": "Ozan_RedLike",
+    "avatar": "https://pbs.twimg.com/profile_images/2085082411457773568/Uilhvg5Q_normal.jpg"
+   },
+   "fullText": "DeFi Infrastructure Under Pressure: The Story Behind RedStone &amp; Ink.\n\nTydro on Ink paused markets after Chaos Labs detected sophisticated oracle attack patterns.\nNo bad prices, no liquidations, no user impact &amp; markets were paused early as a precaution.\n\nA real stress test !?🧵 https://t.co/4RAt6ltKut",
+   "likeCount": 10,
+   "viewCount": 203
+  },
+  {
    "id": "2056407969340801108",
    "createdAt": "2026-05-18T16:14:00.000Z",
    "author": {
@@ -274805,6 +275825,18 @@
    "viewCount": 3705
   },
   {
+   "id": "2056412100797616219",
+   "createdAt": "2026-05-18T16:30:25.000Z",
+   "author": {
+    "id": "1389610320117776384",
+    "username": "spikelov",
+    "avatar": "https://pbs.twimg.com/profile_images/1891131199931686912/f_ty1M1j_normal.jpg"
+   },
+   "fullText": "gmINK 👀\n\nInkWorks Cohort 01 is now open.\n\n6 weeks of direct work with the Ink and Kraken teams:\nGTM, fundraising, integrations, distribution.\nBuilding on Tydro, Nado, xStocks,\nor creating something entirely new on Ink?\n\nThis is your shot.\nApplications are reviewed on a rolling https://t.co/GtHRgdFEvq",
+   "likeCount": 7,
+   "viewCount": 146
+  },
+  {
    "id": "2056413598574899428",
    "createdAt": "2026-05-18T16:36:22.000Z",
    "author": {
@@ -274839,6 +275871,18 @@
    "fullText": "Week 6 $ink points farm\n\n+12 102 pts.\n\nAin't much this week. Stucked with my btc long. No idea should I accept lose or continue wait 🥹 https://t.co/YWX2Fn4ZxF",
    "likeCount": 4,
    "viewCount": 579
+  },
+  {
+   "id": "2056419742018048299",
+   "createdAt": "2026-05-18T17:00:47.000Z",
+   "author": {
+    "id": "1386593257111556101",
+    "username": "PHybix",
+    "avatar": "https://pbs.twimg.com/profile_images/2067307314659336193/U_jsEbpa_normal.jpg"
+   },
+   "fullText": "@tydrohq situation was actually one of those moments where you can see what infra is really worth.\n\nWhen things were fine, everything worked in the background like usual. But once the attack happened and markets got paused, suddenly it was all about who can actually respond fast https://t.co/f6AkUPhX0y",
+   "likeCount": 7,
+   "viewCount": 49
   },
   {
    "id": "2056419761852932263",
@@ -276737,6 +277781,18 @@
    "viewCount": 3989
   },
   {
+   "id": "2057256624788504877",
+   "createdAt": "2026-05-21T00:26:15.000Z",
+   "author": {
+    "id": "997209879449358337",
+    "username": "javosalomon",
+    "avatar": "https://pbs.twimg.com/profile_images/2060725057467355138/mCQxCn44_normal.jpg"
+   },
+   "fullText": "En las últimas 2 semanas, 7 protocolos migraron más de $4.000M a Chainlink CCIP.\n\n→ KelpDAO: $1.500M+ en rsETH\n→ Lombard: $1.000M+ en LBTC y BTC.b\n→ Solv Protocol: $700M+ en BTC tokenizado\n→ Re: $475M+ en reUSD\n→ Tydro: $400M+\n→ Kraken: $330M+ en kBTC\n→ Tenbin: RWAs (tGLD,",
+   "likeCount": 35,
+   "viewCount": 1017
+  },
+  {
    "id": "2057267191410536636",
    "createdAt": "2026-05-21T01:08:15.000Z",
    "author": {
@@ -277445,6 +278501,18 @@
    "viewCount": 120
   },
   {
+   "id": "2057631978523115617",
+   "createdAt": "2026-05-22T01:17:47.000Z",
+   "author": {
+    "id": "1315553528509726720",
+    "username": "todayindefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1874803346961563648/tTsv1sb-_normal.jpg"
+   },
+   "fullText": "This week's airdrop updates:\n\nAirdrop Claims🪂\n- Solstice delays SLX TGE\n- https://t.co/rJrE2OKv0f Season 1 officially concludes\n- Zest launches live ZEST token claims\n\nNew Airdrops🆕\n- Oku launches XP rewards program\n- Tydro resumes weekly Ink Points distribution\n\nCurated https://t.co/XQrVq03jyn",
+   "likeCount": 6,
+   "viewCount": 698
+  },
+  {
    "id": "2057633794459660554",
    "createdAt": "2026-05-22T01:25:00.000Z",
    "author": {
@@ -277899,6 +278967,18 @@
    "fullText": "Empieza la temporada 2 de @nadoHQ.\n\nTengo bastantes ganas de ver los próximos cambios:\n\n- Activos @xStocksFi como colateral.\n- Mercados tokenizados 24/7.\n- Entradas y salidas directamente desde el banco.\n- Nuevas competiciones en cash.\n\nConsiguiendo puntos en Nado nos exponemos https://t.co/OPxj2GEwly",
    "likeCount": 22,
    "viewCount": 6273
+  },
+  {
+   "id": "2057815712735899921",
+   "createdAt": "2026-05-22T13:27:52.000Z",
+   "author": {
+    "id": "1379437123640647681",
+    "username": "criptomaniac_",
+    "avatar": "https://pbs.twimg.com/profile_images/2008585478421819393/su_ZLQ7O_normal.jpg"
+   },
+   "fullText": "My expectations based on what i’m currently farming:\n\ngrvt: ~$1200\nExtended: ~$500\nPacifica: ~$3000\nReya: ~$200\nInk (nado/tydro/kraken): ~$1800\nTread: ~$1200\nVariational: ~$2500\nHibachi: ~$1500\n01 / N1: ~$800\nStandX: ~$900\nPolymarket: ~$4500\nBase: ~$1200\nResidual projects: ~1000",
+   "likeCount": 34,
+   "viewCount": 4204
   },
   {
    "id": "2057822849855787285",
@@ -278463,6 +279543,18 @@
    "fullText": "Its enough to retire ? @nadoHQ https://t.co/jzC7wvme3N",
    "likeCount": 3,
    "viewCount": 17
+  },
+  {
+   "id": "2058117643756806205",
+   "createdAt": "2026-05-23T09:27:38.000Z",
+   "author": {
+    "id": "1829054188950577152",
+    "username": "jakobXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2043745051700862976/9Zg5Ezpc_normal.jpg"
+   },
+   "fullText": "Tydro TVL got smoked after the ETH LST exploit + oracle migration mess, but tbh if Ink launches at $1B FDV, USDT0 currently yields you ~13% APY with incentives… lending might be the quiet trade here. https://t.co/OxHkbHM4xQ",
+   "likeCount": 4,
+   "viewCount": 260
   },
   {
    "id": "2058122406942667232",
