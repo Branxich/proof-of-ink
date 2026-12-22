@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T16:03:03.047Z",
+ "updatedAt": "2026-12-22T16:08:10.266Z",
  "partial": [
-  "2026-06-28"
+  "2026-07-21"
  ],
  "data": [
   {
@@ -296537,6 +296537,30 @@
    "viewCount": 334
   },
   {
+   "id": "2071895597829730338",
+   "createdAt": "2026-06-30T09:56:19.000Z",
+   "author": {
+    "id": "2321268134",
+    "username": "SchepelViktorya",
+    "avatar": "https://pbs.twimg.com/profile_images/2067183221826056192/BlVAieMu_normal.jpg"
+   },
+   "fullText": "What are Ink Points on Merkl (mainly through Tydro) for? \n\nThe main way to earn them now is to supply (deposit) or borrow assets on Tydro.\n\n The points are accrued proportionally to your activity (TVL × time). \nMerkl counts them offchain and allows you to claim them. \n\nExamples",
+   "likeCount": 0,
+   "viewCount": 60
+  },
+  {
+   "id": "2071899790925771150",
+   "createdAt": "2026-06-30T10:12:58.000Z",
+   "author": {
+    "id": "2321268134",
+    "username": "SchepelViktorya",
+    "avatar": "https://pbs.twimg.com/profile_images/2067183221826056192/BlVAieMu_normal.jpg"
+   },
+   "fullText": "Which points will be more expensive?\n@inkonchain \n@krakenfx \n@tydrohq",
+   "likeCount": 0,
+   "viewCount": 163
+  },
+  {
    "id": "2071919229436145793",
    "createdAt": "2026-06-30T11:30:13.000Z",
    "author": {
@@ -298817,6 +298841,18 @@
    "viewCount": 87
   },
   {
+   "id": "2074610513858969937",
+   "createdAt": "2026-07-07T21:44:25.000Z",
+   "author": {
+    "id": "1017356438",
+    "username": "icefrog_sol",
+    "avatar": "https://pbs.twimg.com/profile_images/2028712707055345664/ufgH6YSd_normal.jpg"
+   },
+   "fullText": "Good morning GMT 7. Spotted a persistent basis between xStocks onchain and Kraken spot, ran a cash and carry: borrow via @tydrohq, sell onchain, buy offchain, settle via Kraken rails. Basis compressed overnight. Who's arbing @xStocksFi this morning? https://t.co/O1kXcsbLSN",
+   "likeCount": 7,
+   "viewCount": 173
+  },
+  {
    "id": "2074645987792982466",
    "createdAt": "2026-07-08T00:05:23.000Z",
    "author": {
@@ -298875,6 +298911,18 @@
    "fullText": "🚨 Potential $INK airdrop incoming from Kraken’s Ink ecosystem\n\nI’ve stacked a good amount of $INK Points on Kraken Pro by simply trading &amp; staying active.\n\nEarly users who sign up and trade are positioning themselves early.\n\nUse my code to get started 👇\n\n[Code: dyts39jy] https://t.co/D4prWGl0Lg",
    "likeCount": 13,
    "viewCount": 570
+  },
+  {
+   "id": "2074808911073607756",
+   "createdAt": "2026-07-08T10:52:47.000Z",
+   "author": {
+    "id": "1577146870601695232",
+    "username": "OnTheBitcoin",
+    "avatar": "https://pbs.twimg.com/profile_images/2120452924312858625/PBv8S18n_normal.jpg"
+   },
+   "fullText": "📈 Trade like a pro on Ink Onchain — powered by Kraken.\nNeed speed and deep liquidity for spot &amp; perpetuals? Nado delivers CEX-like execution with onchain self-custody and ultra-low fees.\nCombine it with Tydro yields and Velodrome farming and you’ve got a complete DeFi stack in",
+   "likeCount": 5,
+   "viewCount": 99
   },
   {
    "id": "2074809781424893964",
@@ -299583,6 +299631,18 @@
    "fullText": "Day 33 of posting these projects until their token/airdrop finally arrives. 👀\n\n🟦 @base — $BASE\n🔮 @Polymarket — $POLY\n⛵ @opensea — $SEA\n🟣 @inkonchain — $INK\n\nI've been following all four ecosystems for a long time, and the community is still waiting.\n\nThe big question is not https://t.co/qPwLllYN7B",
    "likeCount": 4,
    "viewCount": 175
+  },
+  {
+   "id": "2075281909047836842",
+   "createdAt": "2026-07-09T18:12:18.000Z",
+   "author": {
+    "id": "2005427453293125632",
+    "username": "InkGirlsNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2115772375824240640/TvjvJLMO_normal.jpg"
+   },
+   "fullText": "gmINK\n\nAre you still farming @tydrohq points? https://t.co/dDeNaWbFII",
+   "likeCount": 10,
+   "viewCount": 260
   },
   {
    "id": "2075308301731127434",
@@ -301718,7 +301778,7 @@
    },
    "fullText": "With @xStocksFi, @nadoHQ, @tydrohq, and @beholder, @inkonchain has a 1M step head start https://t.co/e19CVjSwXs",
    "likeCount": 94,
-   "viewCount": 2664
+   "viewCount": 2665
   },
   {
    "id": "2077466630083277076",
