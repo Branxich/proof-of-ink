@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-22T07:01:34.459Z",
+ "updatedAt": "2026-12-22T07:06:41.942Z",
  "partial": [
-  "2026-02-23"
+  "2026-03-03"
  ],
  "data": [
   {
@@ -220625,6 +220625,54 @@
    "viewCount": 13440
   },
   {
+   "id": "2026122192631803995",
+   "createdAt": "2026-02-24T02:29:08.000Z",
+   "author": {
+    "id": "1388519461678841862",
+    "username": "thanhdevnguyen",
+    "avatar": "https://pbs.twimg.com/profile_images/2120435132565954562/8QE_hlDc_normal.jpg"
+   },
+   "fullText": "Did you know? You can protect all your Ethereum transactions from MEV - not just trades on CoW Swap - by installing MEV Blocker.\n\nStart swapping on https://t.co/lExitjDlnS #CoWSwap @CoWSwap 🐮 @inkonchain @tydrohq",
+   "likeCount": 1,
+   "viewCount": 47
+  },
+  {
+   "id": "2026139131458511286",
+   "createdAt": "2026-02-24T03:36:27.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "gmINK @inkonchain $INK https://t.co/LEtiDWBXKx",
+   "likeCount": 5,
+   "viewCount": 193
+  },
+  {
+   "id": "2026150384826564810",
+   "createdAt": "2026-02-24T04:21:10.000Z",
+   "author": {
+    "id": "2902496236",
+    "username": "InkHubHQ_",
+    "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg"
+   },
+   "fullText": "Top trending on @inkonchain last 24H\n\nWhat are you full-sending next? 🚀👇\n\n$ANITA @ANITAONINKCTO\n$CAT @CatOnInkChain\n$GHO @GHO\n$AK47 @AndruKollor\n$PURPLE @InkPurpleWave\n$SHROOMY\n$Kraken @KrakenOnInk\n$KRAKMASK @KrakMask\n$Arch @Archivalonink\n$PSD @poseidononink https://t.co/7wdxfwQWu4",
+   "likeCount": 4,
+   "viewCount": 130
+  },
+  {
+   "id": "2026174214445699161",
+   "createdAt": "2026-02-24T05:55:51.000Z",
+   "author": {
+    "id": "1423769512026034183",
+    "username": "MintPrice1",
+    "avatar": "https://pbs.twimg.com/profile_images/2092988719108173824/LeTtW6Du_normal.jpg"
+   },
+   "fullText": "$ANITA 💜 $INK",
+   "likeCount": 28,
+   "viewCount": 1922
+  },
+  {
    "id": "2026199972593754406",
    "createdAt": "2026-02-24T07:38:13.000Z",
    "author": {
@@ -220649,6 +220697,54 @@
    "viewCount": 1192
   },
   {
+   "id": "2026202616586195430",
+   "createdAt": "2026-02-24T07:48:43.000Z",
+   "author": {
+    "id": "1656915912031715328",
+    "username": "Danieldavid204",
+    "avatar": "https://pbs.twimg.com/profile_images/2101027323755577345/Y_lcij2t_normal.jpg"
+   },
+   "fullText": "Ink community @inkonchain is truly a field for builders to grow and I can see that from the support alone. They are second to none, really.💜\n\nMy last roundup featured some really inspiring projects, and there will be way more in the next one.",
+   "likeCount": 8,
+   "viewCount": 225
+  },
+  {
+   "id": "2026208205806977434",
+   "createdAt": "2026-02-24T08:10:56.000Z",
+   "author": {
+    "id": "1306500834792890368",
+    "username": "ox_hary",
+    "avatar": "https://pbs.twimg.com/profile_images/2113328677736116224/pEPasAMx_normal.jpg"
+   },
+   "fullText": "Next JP nih\n\nI just said GM on @inkonchain! 🌅\n\nCome Tap to GM with me! 👋 https://t.co/IJJ7iLbObA https://t.co/J6HRRLMJL5",
+   "likeCount": 2,
+   "viewCount": 129
+  },
+  {
+   "id": "2026222793608532360",
+   "createdAt": "2026-02-24T09:08:54.000Z",
+   "author": {
+    "id": "1644719525600829440",
+    "username": "whatsbuzzn",
+    "avatar": "https://pbs.twimg.com/profile_images/2087448130379792384/vqOyemNY_normal.jpg"
+   },
+   "fullText": "Two Airdrops, One Bot: Otomate on Ink Chain \n\nWith Otomate, you can set up AI-powered trading bots on Nado (perp DEX on Ink Chain) and earn points while the bot operates automatically.\n\nNoteworthy is the fact that each trade your bot makes entitles you to the confirmed INK",
+   "likeCount": 1,
+   "viewCount": 53
+  },
+  {
+   "id": "2026235520901120228",
+   "createdAt": "2026-02-24T09:59:28.000Z",
+   "author": {
+    "id": "1476422418176659457",
+    "username": "Web3Alerts",
+    "avatar": "https://pbs.twimg.com/profile_images/1552029416775098369/hkMZpF8e_normal.jpg"
+   },
+   "fullText": "🚀 New project alpha alert: @BlotOnInk (246 followers, account created 1 month ago)\n\nDescription: \"When ink blots, it runs. Trade leveraged tokens on @inkonchain.\"\n\nVisit https://t.co/v7SbDJVyKx for more alpha :)",
+   "likeCount": 2,
+   "viewCount": 608
+  },
+  {
    "id": "2026236399557435480",
    "createdAt": "2026-02-24T10:02:57.000Z",
    "author": {
@@ -220661,6 +220757,18 @@
    "viewCount": 9998
   },
   {
+   "id": "2026245386805956890",
+   "createdAt": "2026-02-24T10:38:40.000Z",
+   "author": {
+    "id": "1942993468046921728",
+    "username": "Shellies_NFTs",
+    "avatar": "https://pbs.twimg.com/profile_images/1948768160733175808/aNFNH1IH_normal.jpg"
+   },
+   "fullText": "Just a reminder 👀\n\nPlay Shellies Game on @inkonchain 🎮\n\nCollect XP → Convert to Points → Use them👀\n\n▶️ Play now:\n https://t.co/IpKxOdxg2n\n🔁 Convert XP to Points:\n https://t.co/S35QAPD6yq https://t.co/ha2pmT5BYa",
+   "likeCount": 145,
+   "viewCount": 6293
+  },
+  {
    "id": "2026253365785530758",
    "createdAt": "2026-02-24T11:10:23.000Z",
    "author": {
@@ -220671,6 +220779,18 @@
    "fullText": "How many wallets received points on perp DEXs over the past week:\n\n@variational_io - 21,227 \n@grvt_io - 14,400 \n@nadoHQ - 9,100 \n@extendedapp - 7,808\n@pacifica_fi -7,262 \n@01Exchange - 6,137 \n@hibachi_xyz - 2,200 \n@CarbonTerminal - 186\n\nRemember when millions of wallets were",
    "likeCount": 5,
    "viewCount": 379
+  },
+  {
+   "id": "2026279868481298455",
+   "createdAt": "2026-02-24T12:55:41.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "I only need one thing... and that is $INK @inkonchain https://t.co/0PELkaqgMQ",
+   "likeCount": 3,
+   "viewCount": 110
   },
   {
    "id": "2026284792736633282",
@@ -220697,6 +220817,18 @@
    "viewCount": 212
   },
   {
+   "id": "2026329279349281150",
+   "createdAt": "2026-02-24T16:12:02.000Z",
+   "author": {
+    "id": "1783923804550402049",
+    "username": "__Emmide",
+    "avatar": "https://pbs.twimg.com/profile_images/1922666297248067584/yBVSuGoT_normal.jpg"
+   },
+   "fullText": "$INK has been teasing their token for as long as I can remember the same for $BASE too but I do know that due to number of users, it's easier to make 5 figs on $INK than on $BASE but I still wouldn't advise anyone to farm an L2",
+   "likeCount": 5,
+   "viewCount": 188
+  },
+  {
    "id": "2026329735907901726",
    "createdAt": "2026-02-24T16:13:51.000Z",
    "author": {
@@ -220709,6 +220841,78 @@
    "viewCount": 705
   },
   {
+   "id": "2026349552903794888",
+   "createdAt": "2026-02-24T17:32:35.000Z",
+   "author": {
+    "id": "1498682882642034691",
+    "username": "K1ngChrisCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2022493733661609985/QJbx8hs1_normal.jpg"
+   },
+   "fullText": "Guys,\n\nComecei um novo farm e estou testando a blockchain da @krakenfx , a @inkonchain .\n\nPor que entrei?\n\nPorque na minha estratégia sempre separo em alpha e beta.\n\nQuando uma narrativa lidera o mercado, ela vira alpha.\nMas ao redor dela sempre surgem oportunidades beta, menos https://t.co/YeHDes48Mi",
+   "likeCount": 7,
+   "viewCount": 481
+  },
+  {
+   "id": "2026409154395492863",
+   "createdAt": "2026-02-24T21:29:25.000Z",
+   "author": {
+    "id": "1687217221922099200",
+    "username": "Tonysoprick",
+    "avatar": "https://pbs.twimg.com/profile_images/1723651895816790016/1ce9XQKO_normal.jpg"
+   },
+   "fullText": "Still waiting for $INK !\nMany of us was active from testnet and after that mainnet from Dec 2025. I don't know what happen in Jun 2025 Because it seemed like the token launch was imminent, but for whatever reason it didn't happen and the team was fired a few months later,..",
+   "likeCount": 36,
+   "viewCount": 6009
+  },
+  {
+   "id": "2026435765572444335",
+   "createdAt": "2026-02-24T23:15:10.000Z",
+   "author": {
+    "id": "1423769512026034183",
+    "username": "MintPrice1",
+    "avatar": "https://pbs.twimg.com/profile_images/2092988719108173824/LeTtW6Du_normal.jpg"
+   },
+   "fullText": "Welcome with me \nTravel to California 🇺🇸\n$Anita with me anywhere 💜\n@inkonchain @krakenfx @arjunsethi https://t.co/Qu3PLASocs",
+   "likeCount": 8,
+   "viewCount": 227
+  },
+  {
+   "id": "2026436642270024042",
+   "createdAt": "2026-02-24T23:18:39.000Z",
+   "author": {
+    "id": "1068613639",
+    "username": "faycal_rifki",
+    "avatar": "https://pbs.twimg.com/profile_images/2051054445958512640/RQm5_wN2_normal.jpg"
+   },
+   "fullText": "every chain has a mascot. @base has $toshi. @BNBCHAIN has $floki, @LineaBuild  has $foxy. they are all backed with market makers and influencers shilling. @inkonchain has $anita and is 100% pure play with no market making scheme. all organic community members. join @ANITAONINKCTO https://t.co/qmF5XYk3qD",
+   "likeCount": 5,
+   "viewCount": 209
+  },
+  {
+   "id": "2026445723705786720",
+   "createdAt": "2026-02-24T23:54:44.000Z",
+   "author": {
+    "id": "1495363554228195330",
+    "username": "ScorpionPF1",
+    "avatar": "https://pbs.twimg.com/profile_images/2051037640971993088/C-w2Wkm8_normal.jpg"
+   },
+   "fullText": "While they watch… we lock @inkonchain 💜 $ANITA.\nEvery month is ANITA month .\nWe don’t chase pumps. We build.\nPurple energy all year long .",
+   "likeCount": 12,
+   "viewCount": 146
+  },
+  {
+   "id": "2026447697004343438",
+   "createdAt": "2026-02-25T00:02:35.000Z",
+   "author": {
+    "id": "3490671135",
+    "username": "_Empress_Erica",
+    "avatar": "https://pbs.twimg.com/profile_images/1902330221744844800/hbt3mcdY_normal.jpg"
+   },
+   "fullText": "Good boy😍\nNow, you are exactly where I want you, drifting to sleep with my voice etched into your mind, clinging to the thought of me as your only purpose😵‍💫\n\nYou’ve already let me in. There’s no turning back now✨\nJust $ink deeper, weaker, emptier…🥵💫\nDrain what’s left of https://t.co/LVVMrAtNom",
+   "likeCount": 12,
+   "viewCount": 478
+  },
+  {
    "id": "2026457838508237160",
    "createdAt": "2026-02-25T00:42:53.000Z",
    "author": {
@@ -220719,6 +220923,78 @@
    "fullText": "O que estou fazendo atualmente:\n\nAirdrops que estou farmando:\n@Backpack \"Pré TGE\"\n@Polymarket ( comecei essa semana focando em PnL)\n\nAirdrops que planejo entrar/reentrar:\n@nadoHQ \n@Backpack \"Pré IPO\"\n@strata_markets\n\nUma bag de hold em $BTC, $HYPE, $SOL e $ETH com alvos para DCA,",
    "likeCount": 38,
    "viewCount": 1786
+  },
+  {
+   "id": "2026473752288960574",
+   "createdAt": "2026-02-25T01:46:07.000Z",
+   "author": {
+    "id": "1495363554228195330",
+    "username": "ScorpionPF1",
+    "avatar": "https://pbs.twimg.com/profile_images/2051037640971993088/C-w2Wkm8_normal.jpg"
+   },
+   "fullText": "Next on the list? \nWhen @krakenfx  backs @inkonchain \nand $ANITA represents the Mascot of that ecosystem…Are we really still wondering who might step into the spotlight next?Sometimes the signal is clearer than it seems. \nThe real question isn’t who’s next , it’s who’s ready. https://t.co/tzHrJX2m57",
+   "likeCount": 9,
+   "viewCount": 263
+  },
+  {
+   "id": "2026489828389564831",
+   "createdAt": "2026-02-25T02:50:00.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "My daily hobbies @inkonchain $INK https://t.co/tNsxfXfBIK",
+   "likeCount": 3,
+   "viewCount": 84
+  },
+  {
+   "id": "2026567614974120152",
+   "createdAt": "2026-02-25T07:59:05.000Z",
+   "author": {
+    "id": "1942993468046921728",
+    "username": "Shellies_NFTs",
+    "avatar": "https://pbs.twimg.com/profile_images/1948768160733175808/aNFNH1IH_normal.jpg"
+   },
+   "fullText": "🔔 Just a Reminder, Shellies Holders! 👀\n\nMake sure to stake your Shellies NFTs on the @Shellies_NFTs  platform on @inkonchain  ✨\n\n▶️ Stake now: \nhttps://t.co/s5OKQc2Lgt\n\nStaking allows you to collect Shellies Points 🎯\n\nYou have 3 options:\n🕐 1 Day\n📅 1 Week\n🗓️ 1 Month ⭐\n\n💡 https://t.co/OYNHEIgwWI",
+   "likeCount": 42,
+   "viewCount": 2858
+  },
+  {
+   "id": "2026590335237808408",
+   "createdAt": "2026-02-25T09:29:22.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "I have a dream and that dream is to host the biggest @inkonchain IRL event in my region \n\nIf @krakenfx and @inkonchain is up for it \n\nMy dm is open \n\nThe first picture is a dream for @inkonchain \n\nWhile the second is an event I hosted(POW) https://t.co/ssdTwTo7Ea",
+   "likeCount": 2,
+   "viewCount": 189
+  },
+  {
+   "id": "2026597626930672022",
+   "createdAt": "2026-02-25T09:58:21.000Z",
+   "author": {
+    "id": "1849256908533948417",
+    "username": "ltam41601",
+    "avatar": "https://pbs.twimg.com/profile_images/2073581458061762560/0Bcw7LqH_normal.jpg"
+   },
+   "fullText": "Builders and capital are converging through @inkonchain to create sustainable products focused on long term value.",
+   "likeCount": 39,
+   "viewCount": 392
+  },
+  {
+   "id": "2026598832977396172",
+   "createdAt": "2026-02-25T10:03:08.000Z",
+   "author": {
+    "id": "973237830930624513",
+    "username": "romeek55",
+    "avatar": "https://pbs.twimg.com/profile_images/2071175103937708033/eSycDg0A_normal.jpg"
+   },
+   "fullText": "Something huge and very nearby @inkonchain",
+   "likeCount": 2,
+   "viewCount": 65
   },
   {
    "id": "2026606421555478693",
@@ -220745,6 +221021,30 @@
    "viewCount": 4150
   },
   {
+   "id": "2026607426733035615",
+   "createdAt": "2026-02-25T10:37:17.000Z",
+   "author": {
+    "id": "2005427453293125632",
+    "username": "InkGirlsNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2115772375824240640/TvjvJLMO_normal.jpg"
+   },
+   "fullText": "GM $INK 🫟💜 https://t.co/GOp3nkLX61",
+   "likeCount": 9,
+   "viewCount": 145
+  },
+  {
+   "id": "2026609884998099242",
+   "createdAt": "2026-02-25T10:47:03.000Z",
+   "author": {
+    "id": "1849100538648158208",
+    "username": "ddeku00",
+    "avatar": "https://pbs.twimg.com/profile_images/2023288741096456192/pfKUQ8sf_normal.jpg"
+   },
+   "fullText": "Come join the giveaway @kucoincom event from $INK token from @infinex use their slogan \"Trade $INK on #Kucoin!\" \n\n@RajivMessage @raji @fikar",
+   "likeCount": 2,
+   "viewCount": 47
+  },
+  {
    "id": "2026628041640738859",
    "createdAt": "2026-02-25T11:59:12.000Z",
    "author": {
@@ -220755,6 +221055,42 @@
    "fullText": "Best Nado Farming Strategy: \n\nOnly 9k users collected points last week. Low for a Kraken backed perp dex. \n\nWe've had three weekly point drops for @Nadohq and volume matters more for points rn. \n\nI only use maker orders for Nado to keep point costs down. You want to be targeting",
    "likeCount": 42,
    "viewCount": 4212
+  },
+  {
+   "id": "2026629874362851736",
+   "createdAt": "2026-02-25T12:06:29.000Z",
+   "author": {
+    "id": "1832189080668356608",
+    "username": "UR_Money_Here",
+    "avatar": "https://pbs.twimg.com/profile_images/2084740290879901696/YRBRK1cw_normal.jpg"
+   },
+   "fullText": "It's been a few days $imps...\n\nI bet you all thought you could try to climb out of the Hole while i was gone, huh~?\n\n💋mmmmwah💋\n\nHow dumb are you~? Lemme push you even deeper to remind you just how 𝓮𝓪𝓼𝔂𝔂𝔂 it is~. To $ink... To $erve...\n\n💞To $end...💞 https://t.co/z3pMXtntix",
+   "likeCount": 29,
+   "viewCount": 987
+  },
+  {
+   "id": "2026644850482057262",
+   "createdAt": "2026-02-25T13:06:00.000Z",
+   "author": {
+    "id": "1211390260485033984",
+    "username": "VahidAbdulK",
+    "avatar": "https://pbs.twimg.com/profile_images/2092651786943516672/V7eoga5z_normal.jpg"
+   },
+   "fullText": "Good evening @inkonchain $INK https://t.co/DI9Y1HfRb0",
+   "likeCount": 3,
+   "viewCount": 36
+  },
+  {
+   "id": "2026681197498347616",
+   "createdAt": "2026-02-25T15:30:26.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "My daily work involves @inkonchain  $INK https://t.co/qhZqvSk56G",
+   "likeCount": 3,
+   "viewCount": 73
   },
   {
    "id": "2026689362285518904",
@@ -220769,6 +221105,42 @@
    "viewCount": 1530
   },
   {
+   "id": "2026692468650230119",
+   "createdAt": "2026-02-25T16:15:13.000Z",
+   "author": {
+    "id": "1828125622750646272",
+    "username": "BoundlessHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/2089711093170024448/_Lhd09ov_normal.jpg"
+   },
+   "fullText": "the chains are accelerating and ZK is the ultimate catalyst \n\ngg @inkonchain \n\ntrack activity in real-time on prove[.]wtf https://t.co/eOE5V0ibVc",
+   "likeCount": 16,
+   "viewCount": 2281
+  },
+  {
+   "id": "2026698855031488702",
+   "createdAt": "2026-02-25T16:40:35.000Z",
+   "author": {
+    "id": "2023475628712796161",
+    "username": "0xcryptoturkey",
+    "avatar": "https://pbs.twimg.com/profile_images/2126076959381696512/RbJO7gSc_normal.jpg"
+   },
+   "fullText": "New : The number of @inkonchain users has doubled since January https://t.co/tttyjHXqZu",
+   "likeCount": 2,
+   "viewCount": 26
+  },
+  {
+   "id": "2026699829972287960",
+   "createdAt": "2026-02-25T16:44:28.000Z",
+   "author": {
+    "id": "2015892392650379264",
+    "username": "MagisMaidAlya",
+    "avatar": "https://pbs.twimg.com/profile_images/2036714491333988352/2Ia0RlUS_normal.jpg"
+   },
+   "fullText": "@GhostQueenMagi owns your brain\n\nEvery action you take leads you back to being her loyal drone\n\nYou can’t escape \n\nAnd you know you don’t want to so\n\n$INK\n$UBMIT\n$END\n\nQueen Magi owns us all and we couldn't be happier about it 💜 https://t.co/Xn0wbVp2vI",
+   "likeCount": 21,
+   "viewCount": 670
+  },
+  {
    "id": "2026711132493193481",
    "createdAt": "2026-02-25T17:29:23.000Z",
    "author": {
@@ -220781,6 +221153,30 @@
    "viewCount": 480
   },
   {
+   "id": "2026712241878225057",
+   "createdAt": "2026-02-25T17:33:47.000Z",
+   "author": {
+    "id": "1851591324287254528",
+    "username": "cruelhandeth",
+    "avatar": "https://pbs.twimg.com/profile_images/2110094055371653120/ltABZtD9_normal.jpg"
+   },
+   "fullText": "&gt; tfw things are starting to click \n\n@krakenfx @inkonchain https://t.co/0Ft0xqDkBf",
+   "likeCount": 37,
+   "viewCount": 1041
+  },
+  {
+   "id": "2026714256230531580",
+   "createdAt": "2026-02-25T17:41:47.000Z",
+   "author": {
+    "id": "1684138099775766529",
+    "username": "sweep_haus",
+    "avatar": "https://pbs.twimg.com/profile_images/1904465717136629760/NSC9W1yQ_normal.jpg"
+   },
+   "fullText": "We’re proud to share that Sweep has been officially selected for the @inkonchain Echo Program 💜\n\nBeing recognized as part of this initiative marks a meaningful milestone for us. Since day one, we’ve believed in INK’s vision, and it’s an honor to stand among the early builders https://t.co/9BeyAlMQCm",
+   "likeCount": 38,
+   "viewCount": 21852
+  },
+  {
    "id": "2026716534974845068",
    "createdAt": "2026-02-25T17:50:51.000Z",
    "author": {
@@ -220791,6 +221187,162 @@
    "fullText": "Last week I went full degen into the newest perpdexs out there and this is the result:\n\n    @01Exchange Points: 330\n    @nadoHQ Points: 1171\n    @sodex_official Points: 700\n\n    Bearish Scenario: $1,500+ \n    Bullish Scenario: $4,000+\n\n    My cost was around 300$ in fees + the https://t.co/UUMIwJP4Zc",
    "likeCount": 42,
    "viewCount": 3834
+  },
+  {
+   "id": "2026718698388730356",
+   "createdAt": "2026-02-25T17:59:26.000Z",
+   "author": {
+    "id": "1896480352077824000",
+    "username": "netprotocolapp",
+    "avatar": "https://pbs.twimg.com/profile_images/1896484614895460352/eJrYoAU5_normal.jpg"
+   },
+   "fullText": "Net did not qualify for an @Inkonchain Echo grant\n\nNet Ink Bazaar was the first place to trade Ink NFTs, live the day after Ink launched and still running today\n\n2044 sales, 12.95 ETH volume, 7178 listings, 615 offers\n\nAll 100% verifiable onchain. This is what Ink said https://t.co/NHxt9HtfWT",
+   "likeCount": 58,
+   "viewCount": 5020
+  },
+  {
+   "id": "2026720814423294021",
+   "createdAt": "2026-02-25T18:07:51.000Z",
+   "author": {
+    "id": "1442937130511130624",
+    "username": "geaux_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2116168157463199744/AR8Mvo-b_normal.jpg"
+   },
+   "fullText": "Criminal that Net Protocol DIDNT qualify for the Ink Echo grant. \n\nShow me a better, earlier, onchain integration @inkonchain - I’ll wait.",
+   "likeCount": 15,
+   "viewCount": 910
+  },
+  {
+   "id": "2026726482727280920",
+   "createdAt": "2026-02-25T18:30:22.000Z",
+   "author": {
+    "id": "27169884",
+    "username": "Bfaviero",
+    "avatar": "https://pbs.twimg.com/profile_images/2018556864716238849/KGsdiIR__normal.jpg"
+   },
+   "fullText": "Come join our @inkonchain event at EthCC!\n\nBringing together Capital (LPs, Treasuries), Product (DeFi, RWAs), and Distribution (Neobanks, Wallets, Bridges)\n\nalso with very good cocktails https://t.co/IzmMhIEx2c",
+   "likeCount": 23,
+   "viewCount": 2245
+  },
+  {
+   "id": "2026732220245782641",
+   "createdAt": "2026-02-25T18:53:10.000Z",
+   "author": {
+    "id": "1986550760000442369",
+    "username": "InkCheckXYZ",
+    "avatar": "https://pbs.twimg.com/profile_images/2048393599205642240/XkxcWKGO_normal.jpg"
+   },
+   "fullText": "$INK loading\n\n🟪🟪⬜⬜⬜⬜⬜⬜⬜⬜ 20%",
+   "likeCount": 40,
+   "viewCount": 1436
+  },
+  {
+   "id": "2026732797751091540",
+   "createdAt": "2026-02-25T18:55:28.000Z",
+   "author": {
+    "id": "1657342348689305600",
+    "username": "fishacrypt",
+    "avatar": "https://pbs.twimg.com/profile_images/2120589560035897344/tlgFM0r0_normal.jpg"
+   },
+   "fullText": "Haven't made 4 figs before in the space\n\nNow I know someone's story in w3 can change with twinkle of eye\n\nThank you @inkonchain https://t.co/cbOixm2Re0",
+   "likeCount": 3,
+   "viewCount": 62
+  },
+  {
+   "id": "2026767706477789232",
+   "createdAt": "2026-02-25T21:14:11.000Z",
+   "author": {
+    "id": "1590313178730303488",
+    "username": "ink_dca",
+    "avatar": "https://pbs.twimg.com/profile_images/2095443426351230982/t9_dDTqD_normal.jpg"
+   },
+   "fullText": "We’re proud to be part of the early wave of builders awarded the Echo Grant!\n\nAppreciate @inkonchain for backing the long-time contributors who’ve been putting in the work and helping grow the ecosystem 💜 https://t.co/gkP1FPgxHQ",
+   "likeCount": 37,
+   "viewCount": 12711
+  },
+  {
+   "id": "2026813848083439916",
+   "createdAt": "2026-02-26T00:17:32.000Z",
+   "author": {
+    "id": "1896480352077824000",
+    "username": "netprotocolapp",
+    "avatar": "https://pbs.twimg.com/profile_images/1896484614895460352/eJrYoAU5_normal.jpg"
+   },
+   "fullText": "We appreciate the outpouring of support from the Ink community on X and in DMs\n\n@inkonchain @inkfndhq if you want to re-evaluate your decision, our DMs are open",
+   "likeCount": 42,
+   "viewCount": 1642
+  },
+  {
+   "id": "2026836230629986544",
+   "createdAt": "2026-02-26T01:46:28.000Z",
+   "author": {
+    "id": "1952085302136406016",
+    "username": "KrakMask",
+    "avatar": "https://pbs.twimg.com/profile_images/2084070129688522752/DyL_wzaP_normal.jpg"
+   },
+   "fullText": "gentlemen… it is with great pleasure to inform you that Krak Mask has received the echo grant from @inkonchain \n\nthankful to be recognized 🙌 https://t.co/Jzz5uEprqW",
+   "likeCount": 72,
+   "viewCount": 4077
+  },
+  {
+   "id": "2026837854446330003",
+   "createdAt": "2026-02-26T01:52:55.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "I don't lie when I say this \n\n@inkonchain Is super connected \n\nBridge from @RelayProtocol \n\nGet your domain from @ZNSConnect \n\nInteract with @VelodromeFi \n\nMint all this interaction you did on @Inkscore and qualify for incentives from @inkonchain and all projects \n\nBuild $INK NOW https://t.co/XL3ogsbBSC",
+   "likeCount": 39,
+   "viewCount": 1875
+  },
+  {
+   "id": "2026844737744015466",
+   "createdAt": "2026-02-26T02:20:17.000Z",
+   "author": {
+    "id": "1546006266987700225",
+    "username": "xyzvikram102030",
+    "avatar": "https://pbs.twimg.com/profile_images/2026877361124429824/VwQjMSuc_normal.jpg"
+   },
+   "fullText": "just use jumper 💜 \n\nSmart App (Exchange): @jumperapp\nroute: @RelayProtocol via LIFI\nchain: @inkonchain \nwallet: @Rabby_io \n\n$INK SZN SOOON 💜 https://t.co/H7h4u7u84E",
+   "likeCount": 10,
+   "viewCount": 473
+  },
+  {
+   "id": "2026845495130206495",
+   "createdAt": "2026-02-26T02:23:17.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "It's time to learn about @inkonchain \n\nEvery project building here is welcome to come share with us what they are building \n\nDetails of the space 👇 https://t.co/BPDtpYtp0A",
+   "likeCount": 17,
+   "viewCount": 725
+  },
+  {
+   "id": "2026862866759131267",
+   "createdAt": "2026-02-26T03:32:19.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "The real @inkonchain  treasure exists. $INK https://t.co/U1BXj6IClg",
+   "likeCount": 6,
+   "viewCount": 170
+  },
+  {
+   "id": "2026886658545598700",
+   "createdAt": "2026-02-26T05:06:51.000Z",
+   "author": {
+    "id": "1442937130511130624",
+    "username": "geaux_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2116168157463199744/AR8Mvo-b_normal.jpg"
+   },
+   "fullText": "POV: create the first marketplace for Ink NFTs \n&gt; go live the day after ink chain launches\n&gt; do 2044 sales worth over 12.95 ETH\n&gt; 7178 listings\n&gt; 615 offers \n&gt; 100% verifiable onchain\n&gt; apply for an early builders grant on Ink after realizing your project meets all the conditions https://t.co/K5arRV46Q0",
+   "likeCount": 26,
+   "viewCount": 984
   },
   {
    "id": "2026922088192229486",
@@ -220815,6 +221367,150 @@
    "fullText": "✍️A quick journal of what I’m farming today:\n\n- @Lighter_xyz @HyperliquidX for directional trade, hoping for a hidden points szn\n\n- @01Exchange @nadoHQ for volume farming. Using monk’s ETH/BTC strategy here\n\n- @variational_io @extendedapp @etherealdex @pacifica_fi DN positions",
    "likeCount": 2,
    "viewCount": 120
+  },
+  {
+   "id": "2026946734065144103",
+   "createdAt": "2026-02-26T09:05:34.000Z",
+   "author": {
+    "id": "1427658348955062278",
+    "username": "OnyshchukInvest",
+    "avatar": "https://pbs.twimg.com/profile_images/1863598819633434624/oq80ox9v_normal.jpg"
+   },
+   "fullText": "If you want to be Eligible for the $INK token \n\nI think we need to verify our wallet, maybe it will just be a multiplier, or basic criterion\n\nMy main activity on the INK network is now on perp NADO\n\nAlways DYOR https://t.co/9qrgxQdJBs",
+   "likeCount": 121,
+   "viewCount": 9359
+  },
+  {
+   "id": "2026961303676342349",
+   "createdAt": "2026-02-26T10:03:28.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "Only one place to get support from and that's @inkonchain \n\nJoin the community \n\nLet's build together",
+   "likeCount": 5,
+   "viewCount": 251
+  },
+  {
+   "id": "2026962686492193098",
+   "createdAt": "2026-02-26T10:08:58.000Z",
+   "author": {
+    "id": "1713271933830107136",
+    "username": "ArtDreamdim",
+    "avatar": "https://pbs.twimg.com/profile_images/2114423280329273344/EOGQ5w_j_normal.jpg"
+   },
+   "fullText": "🖋️ Reactivity meets Ink L2! 🚀Introducing Telegram InkBot — your ultimate real-time companion for the @inkonchain ecosystem. \nStay ahead of the curve with:\n🔹 Wallet Monitoring: Instant alerts on any activity.🐋 Whale Tracker: Spot moves $\\ge$ 0.5 ETH.\n🎨 NFT Insights: Track https://t.co/P5tZ42DXkv",
+   "likeCount": 7,
+   "viewCount": 247
+  },
+  {
+   "id": "2026974090007830738",
+   "createdAt": "2026-02-26T10:54:17.000Z",
+   "author": {
+    "id": "1873371144163655680",
+    "username": "CatOnInkChain",
+    "avatar": "https://pbs.twimg.com/profile_images/2019883306624385024/LlbvWLBV_normal.jpg"
+   },
+   "fullText": "When it rains, just grab the purple @inkonchain umbrella. 🌂  ☔️\n\nCat fact: Rain causes discomfort by trapping water in our coat, which lowers our body temperature, restricts agility, and creates a non-waterproof sensation that we find distressing. https://t.co/v8MJ0UAw6R",
+   "likeCount": 7,
+   "viewCount": 201
+  },
+  {
+   "id": "2026976692363997409",
+   "createdAt": "2026-02-26T11:04:37.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Ahead lies the sunset, behind lies the future @inkonchain  $INK https://t.co/fQ9bJWENSJ",
+   "likeCount": 3,
+   "viewCount": 103
+  },
+  {
+   "id": "2026978331963404750",
+   "createdAt": "2026-02-26T11:11:08.000Z",
+   "author": {
+    "id": "1656915912031715328",
+    "username": "Danieldavid204",
+    "avatar": "https://pbs.twimg.com/profile_images/2101027323755577345/Y_lcij2t_normal.jpg"
+   },
+   "fullText": "Builders on @inkonchain are building things that haven't been built before \n\nGood tech",
+   "likeCount": 4,
+   "viewCount": 87
+  },
+  {
+   "id": "2026986021406285974",
+   "createdAt": "2026-02-26T11:41:41.000Z",
+   "author": {
+    "id": "998091711590027264",
+    "username": "LAMB0LESS",
+    "avatar": "https://pbs.twimg.com/profile_images/2074040143628083200/xNbW6Fr-_normal.jpg"
+   },
+   "fullText": "✨ Just minted 1 Edition of 'EARLY SWEEP BUILDER' \nCelebrating a monumental milestone for @sweep_haus! Honored to be spotlighted in the prestigious Early Ink Builder Highlight by @inkonchain \n#NFT #Web3 #NFTCommunity #Sweep https://t.co/zkcTvi8aX6",
+   "likeCount": 6,
+   "viewCount": 485
+  },
+  {
+   "id": "2026986283780673545",
+   "createdAt": "2026-02-26T11:42:44.000Z",
+   "author": {
+    "id": "1673653394790313984",
+    "username": "BaseHubb",
+    "avatar": "https://pbs.twimg.com/profile_images/2036454253351317505/yYigY5LO_normal.jpg"
+   },
+   "fullText": "Ink Chain support is live on BaseHub  \n\n* NFT Launchpad — deploy &amp; mint collections on Ink\n\n* Gamified contracts — Coin Flip, Dice, Slots, Lucky Number + XP\n\n* Token &amp; NFT deploy — ERC20, ERC721, ERC1155, no code\n\nComing to Ink next: SwapHub, Pumphub, Prediction Arena.\n\nOne place",
+   "likeCount": 3,
+   "viewCount": 93
+  },
+  {
+   "id": "2026988173247545628",
+   "createdAt": "2026-02-26T11:50:14.000Z",
+   "author": {
+    "id": "1993940959617540097",
+    "username": "quizzura",
+    "avatar": "https://pbs.twimg.com/profile_images/1993941281886924800/-bzmKGZ2_normal.jpg"
+   },
+   "fullText": "Quizzura is delighted to share that we've received the @inkonchain Echo Builders Grant. \n\nThis signifies the ecosystem's stance on supporting builders and dapps on the chain. Super hyped for what's to come and in the meantime, remember to try out Quizzura(link in bio). https://t.co/Iz0Of5ZkiP",
+   "likeCount": 5,
+   "viewCount": 88
+  },
+  {
+   "id": "2026988254847701016",
+   "createdAt": "2026-02-26T11:50:34.000Z",
+   "author": {
+    "id": "1320478420602683393",
+    "username": "donspotless0",
+    "avatar": "https://pbs.twimg.com/profile_images/2103056698868912128/ubz3-3e8_normal.jpg"
+   },
+   "fullText": "Probably you did $ink incentive drop 💧 both discord and onchain \nDownload Kraken, in aiming to qualify for the $INK token, it might be worth getting your wallet verified. That could end up being a basic requirement, or even a multiplier that boosts your allocation who knows 👀 https://t.co/eAyZIZSkgQ",
+   "likeCount": 9,
+   "viewCount": 223
+  },
+  {
+   "id": "2026993783704097014",
+   "createdAt": "2026-02-26T12:12:32.000Z",
+   "author": {
+    "id": "1810225225734533120",
+    "username": "boundless_cn",
+    "avatar": "https://pbs.twimg.com/profile_images/2089776192215973888/VQ4QYuWT_normal.png"
+   },
+   "fullText": "@inkonchain 连续两个月真实用户暴增\n\n在 prove[.]wtf 里，ink 的故事更硬核 https://t.co/jjHW5wonpY",
+   "likeCount": 4,
+   "viewCount": 118
+  },
+  {
+   "id": "2026995034415862149",
+   "createdAt": "2026-02-26T12:17:30.000Z",
+   "author": {
+    "id": "1975194244076683264",
+    "username": "Iamdani_ella",
+    "avatar": "https://pbs.twimg.com/profile_images/2021821238662905856/rwKMtvWR_normal.jpg"
+   },
+   "fullText": "Who is still mining $INK https://t.co/9y77NJlbfF",
+   "likeCount": 2,
+   "viewCount": 136
   },
   {
    "id": "2026997186379018588",
@@ -220865,6 +221561,42 @@
    "viewCount": 291
   },
   {
+   "id": "2027007993498210584",
+   "createdAt": "2026-02-26T13:09:00.000Z",
+   "author": {
+    "id": "1211390260485033984",
+    "username": "VahidAbdulK",
+    "avatar": "https://pbs.twimg.com/profile_images/2092651786943516672/V7eoga5z_normal.jpg"
+   },
+   "fullText": "Good evening @inkonchain $INK https://t.co/7SIw0Smxtk",
+   "likeCount": 8,
+   "viewCount": 115
+  },
+  {
+   "id": "2027019552060592566",
+   "createdAt": "2026-02-26T13:54:56.000Z",
+   "author": {
+    "id": "1734462195461730304",
+    "username": "realcoinvenom_",
+    "avatar": "https://pbs.twimg.com/profile_images/2077990755075792896/3ZF8VqXa_normal.jpg"
+   },
+   "fullText": "@inkonchain Is super connected \nGet  all nft fr\n@boinknfts\n@InkBunniesNFT @RektInk\nBridge from @RelayProtocol \nGet your domain from @ZNSConnect \nInteract with @VelodromeFi \nMint all this interaction you did on @Inkscore and qualify for incentives from @inkonchain and all projects https://t.co/Zw3ezqQAgu",
+   "likeCount": 3,
+   "viewCount": 450
+  },
+  {
+   "id": "2027027277872029746",
+   "createdAt": "2026-02-26T14:25:38.000Z",
+   "author": {
+    "id": "1083063726637543424",
+    "username": "0xkopil",
+    "avatar": "https://pbs.twimg.com/profile_images/2110048609928404992/rDT5z-NM_normal.jpg"
+   },
+   "fullText": ".@inkonchain  ağına biraz ağırlık verelim. Henüz airdrop için SS alındığını düşünüyorum, bu yüzden işlem yapmaya devam.\n\nAz önce NFT koleksiyon deploy ettim, aşağıdan free olarak mint edebilirsiniz:\n https://t.co/FfFmT3m88Y\n\n#inkonchain #Airdrop https://t.co/zEmDesjgVU",
+   "likeCount": 46,
+   "viewCount": 5761
+  },
+  {
    "id": "2027038367184019828",
    "createdAt": "2026-02-26T15:09:41.000Z",
    "author": {
@@ -220877,6 +221609,102 @@
    "viewCount": 990
   },
   {
+   "id": "2027059747535700455",
+   "createdAt": "2026-02-26T16:34:39.000Z",
+   "author": {
+    "id": "2023969356393443329",
+    "username": "KrakoDotFun",
+    "avatar": "https://pbs.twimg.com/profile_images/2023969492167258114/9fEaUae9_normal.jpg"
+   },
+   "fullText": "Launch and Trade on @inkonchain , \n\nLaunch a coin without any cost, trade without any slippage. \n\n[ https://t.co/4bjoSAPxyh is the Most AdvancedDual Curve AMM Launchpad Protocol ]\n\nRecent launched coin - \nhttps://t.co/WlObtEwaUx",
+   "likeCount": 4,
+   "viewCount": 69
+  },
+  {
+   "id": "2027069350851822065",
+   "createdAt": "2026-02-26T17:12:49.000Z",
+   "author": {
+    "id": "1983127370149371904",
+    "username": "0xZainabbas",
+    "avatar": "https://pbs.twimg.com/profile_images/1994036672166785024/mXQVsUKH_normal.jpg"
+   },
+   "fullText": "🎉 Just deployed my NFT collection \"Golden Ink\" on Ink Chain!\n\nMint now 👇\nhttps://t.co/C0TeBX48UX\n\n#Sweep #SweepHaus #NFT #Web3 #InkChain",
+   "likeCount": 1,
+   "viewCount": 16
+  },
+  {
+   "id": "2027070931739533699",
+   "createdAt": "2026-02-26T17:19:05.000Z",
+   "author": {
+    "id": "1540019728776691712",
+    "username": "HyperFluidX",
+    "avatar": "https://pbs.twimg.com/profile_images/1987189464628924416/1-RBuP1O_normal.jpg"
+   },
+   "fullText": "Swap / bridge your funds from any chain to @inkonchain  using HyperFluid, your every action will be counted as contribution. \n\nStart trading with the guaranteed best price - \nhttps://t.co/U8TPrV6O8A https://t.co/PNpGThkIAC",
+   "likeCount": 7,
+   "viewCount": 255
+  },
+  {
+   "id": "2027081162057826643",
+   "createdAt": "2026-02-26T17:59:45.000Z",
+   "author": {
+    "id": "1142397017127342080",
+    "username": "FoxinalEth",
+    "avatar": "https://pbs.twimg.com/profile_images/2083587046061252608/t6PsKkc6_normal.jpg"
+   },
+   "fullText": "Markets test patience more than intelligence. The ones who endure the silence, the doubt, and the volatility are often the ones who witness the transformation from fragile idea to lasting ecosystem\n$ink $anita @ANITAONINKCTO",
+   "likeCount": 7,
+   "viewCount": 91
+  },
+  {
+   "id": "2027147416298836193",
+   "createdAt": "2026-02-26T22:23:01.000Z",
+   "author": {
+    "id": "1974097160087252992",
+    "username": "BasedMem",
+    "avatar": "https://pbs.twimg.com/profile_images/1993798376052117504/fB4XZnpn_normal.jpg"
+   },
+   "fullText": "BIG NEWS🥳🥳\n\nBasedMem is now live on @inkonchain @krakenfx\n@inkfndhq\nWe've deployed fully automated limit orders on INK — Kraken's Ethereum L2.\n\nSet a price target. Walk away.\nBot monitors 24/7, executes the swap, sends tokens directly to your wallet.\n\nhttps://t.co/xJoK0MG2oz https://t.co/wUxDm06h00",
+   "likeCount": 2,
+   "viewCount": 397
+  },
+  {
+   "id": "2027151127687610608",
+   "createdAt": "2026-02-26T22:37:46.000Z",
+   "author": {
+    "id": "939200985553096704",
+    "username": "Samed058",
+    "avatar": "https://pbs.twimg.com/profile_images/2086552544717803520/-MgN_zI0_normal.jpg"
+   },
+   "fullText": "BIG NEWS — BasedMem is now live on @inkonchain\n\n What we shipped:\n— Instant token swaps on INK via https://t.co/8JtXieIiMM\n— Fully automated limit orders\n— Smart vault: deposits, executes &amp; withdraws automatically\n— Any token on INK supported\n\nHow it works:\n\nPick a token on INK https://t.co/z154fmseuH",
+   "likeCount": 5,
+   "viewCount": 320
+  },
+  {
+   "id": "2027164402508509466",
+   "createdAt": "2026-02-26T23:30:31.000Z",
+   "author": {
+    "id": "314730742",
+    "username": "MiguelMoreno91",
+    "avatar": "https://pbs.twimg.com/profile_images/1991052373867782145/oguBub1I_normal.jpg"
+   },
+   "fullText": "Just deployed my NFT collection \"InkGirl Zero\" on Ink Chain! \nMint now 👇\nhttps://t.co/7YvDnkFAKm\n@sweep_haus @inkonchain @inkfndhq  @InkBunniesNFT @krakenfx \n#Sweep #SweepHaus #NFT #Web3 #InkChain https://t.co/GCNdIwSq01",
+   "likeCount": 2,
+   "viewCount": 111
+  },
+  {
+   "id": "2027240882622349822",
+   "createdAt": "2026-02-27T04:34:25.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Everyday of life is incomplete without  $INK @inkonchain https://t.co/ex9N7nrGHA",
+   "likeCount": 2,
+   "viewCount": 66
+  },
+  {
    "id": "2027262425951879265",
    "createdAt": "2026-02-27T06:00:01.000Z",
    "author": {
@@ -220887,6 +221715,138 @@
    "fullText": "My Favourite Perp Dex &amp; I am farming For Airdrop.\n\n@variational_io I have 2.82k Points &amp; I am OG  ( My Favourite ) \n\n@HyperliquidX Previously Got 1290 Token ( On Of The Biggest Airdrop For Me ) Now Still I am using.\n\n@nadoHQ Just Started ( My Favourite ) \n\n@pacifica_fi",
    "likeCount": 11,
    "viewCount": 638
+  },
+  {
+   "id": "2027286417127215223",
+   "createdAt": "2026-02-27T07:35:21.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "It's coming to your screen in few hours time \n\n@inkonchain and every project building on $Ink is welcome \n\nhttps://t.co/bD2AQzcruO",
+   "likeCount": 7,
+   "viewCount": 2209
+  },
+  {
+   "id": "2027300752977170460",
+   "createdAt": "2026-02-27T08:32:19.000Z",
+   "author": {
+    "id": "2254499464",
+    "username": "0xEchoOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1998142431972216832/WQiS-XJ0_normal.jpg"
+   },
+   "fullText": "The ticker is $Ink",
+   "likeCount": 18,
+   "viewCount": 502
+  },
+  {
+   "id": "2027303994499158358",
+   "createdAt": "2026-02-27T08:45:12.000Z",
+   "author": {
+    "id": "1813133287067688960",
+    "username": "itz_mahatir",
+    "avatar": "https://pbs.twimg.com/profile_images/2014609377034936321/XOkdZzUB_normal.jpg"
+   },
+   "fullText": "$INK coming 🫟",
+   "likeCount": 6,
+   "viewCount": 151
+  },
+  {
+   "id": "2027304811973263857",
+   "createdAt": "2026-02-27T08:48:27.000Z",
+   "author": {
+    "id": "1214921299450925056",
+    "username": "havelaw11",
+    "avatar": "https://pbs.twimg.com/profile_images/2105570824791203840/PKWXLxqN_normal.jpg"
+   },
+   "fullText": "$ink 그래서 언제 나온다는 겨?\n- Kraken, Kraken Pro\n- Nado, Tydro\n- Fee Reduced https://t.co/myexp0qd6i",
+   "likeCount": 2,
+   "viewCount": 179
+  },
+  {
+   "id": "2027306553452437683",
+   "createdAt": "2026-02-27T08:55:22.000Z",
+   "author": {
+    "id": "1711431804",
+    "username": "appledog_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2132842107476004865/lIO6Jbpw_normal.jpg"
+   },
+   "fullText": "wen $INK",
+   "likeCount": 18,
+   "viewCount": 661
+  },
+  {
+   "id": "2027311696616817075",
+   "createdAt": "2026-02-27T09:15:48.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "I'm cute\n\nI'm a creator \n\nI'm a contributor \n\nI'm active with @inkonchain https://t.co/4kbE0o1tiS",
+   "likeCount": 10,
+   "viewCount": 301
+  },
+  {
+   "id": "2027311983117410691",
+   "createdAt": "2026-02-27T09:16:57.000Z",
+   "author": {
+    "id": "1711431804",
+    "username": "appledog_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2132842107476004865/lIO6Jbpw_normal.jpg"
+   },
+   "fullText": "Wen $INK ? https://t.co/XdGyPX73cL",
+   "likeCount": 123,
+   "viewCount": 5170
+  },
+  {
+   "id": "2027312727895519382",
+   "createdAt": "2026-02-27T09:19:54.000Z",
+   "author": {
+    "id": "2337353610",
+    "username": "muarmemuar",
+    "avatar": "https://pbs.twimg.com/profile_images/2099140053956182016/CtfalRky_normal.jpg"
+   },
+   "fullText": "An analog of @base Summer for quest launches? Only @inkonchain Spring?\n\nPoints launch across the Ink ecosystem?\n\nFirst quests on @tydrohq?\n\nAnnouncing New project launch on Ink ecosystem?\n\nKYC on @krakenpro?\n\nOr is it actually a TGE?",
+   "likeCount": 53,
+   "viewCount": 7700
+  },
+  {
+   "id": "2027312976961913006",
+   "createdAt": "2026-02-27T09:20:54.000Z",
+   "author": {
+    "id": "1292392186311368704",
+    "username": "Wiki_Researcher",
+    "avatar": "https://pbs.twimg.com/profile_images/1837634958095273986/-5q4e1Px_normal.jpg"
+   },
+   "fullText": "$INK 👀",
+   "likeCount": 2,
+   "viewCount": 35
+  },
+  {
+   "id": "2027314330178326918",
+   "createdAt": "2026-02-27T09:26:16.000Z",
+   "author": {
+    "id": "2014754466004647936",
+    "username": "Inkscore",
+    "avatar": "https://pbs.twimg.com/profile_images/2014756259396800512/RCTuXLf6_normal.jpg"
+   },
+   "fullText": "Big things move in silence.👀\n\n❌We’re watching.\n✅We’re building.\n\n$INK is coming… ⏳",
+   "likeCount": 70,
+   "viewCount": 2935
+  },
+  {
+   "id": "2027315021106339914",
+   "createdAt": "2026-02-27T09:29:01.000Z",
+   "author": {
+    "id": "1269445664808726528",
+    "username": "d_iam_ace",
+    "avatar": "https://pbs.twimg.com/profile_images/2103426593079414784/eLDcLxif_normal.jpg"
+   },
+   "fullText": "things getting interesting 🧐 \n\n$INK",
+   "likeCount": 14,
+   "viewCount": 314
   },
   {
    "id": "2027315541602349084",
@@ -220913,6 +221873,78 @@
    "viewCount": 15306
   },
   {
+   "id": "2027322874114285752",
+   "createdAt": "2026-02-27T10:00:13.000Z",
+   "author": {
+    "id": "1833217469860950016",
+    "username": "nadeembalo35553",
+    "avatar": "https://pbs.twimg.com/profile_images/2134733658942775296/AO2eADpq_normal.jpg"
+   },
+   "fullText": "🚨 Breaking 🚨\nSomething big is loading on @inkonchain Say GM ink fam $INK",
+   "likeCount": 1,
+   "viewCount": 71
+  },
+  {
+   "id": "2027324479794221058",
+   "createdAt": "2026-02-27T10:06:36.000Z",
+   "author": {
+    "id": "1803713299936149504",
+    "username": "community_fist",
+    "avatar": "https://pbs.twimg.com/profile_images/1851193941573484544/BRHONeQr_normal.jpg"
+   },
+   "fullText": "Another teaser from @inkfndhq \n\nIs $INK really close?",
+   "likeCount": 27,
+   "viewCount": 1796
+  },
+  {
+   "id": "2027325716795465814",
+   "createdAt": "2026-02-27T10:11:31.000Z",
+   "author": {
+    "id": "1582631799028490240",
+    "username": "InkDailyTK",
+    "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg"
+   },
+   "fullText": "Infographics on Kraken Pro and everything you need to know are coming soon! $INK 👀",
+   "likeCount": 52,
+   "viewCount": 2508
+  },
+  {
+   "id": "2027331829326328089",
+   "createdAt": "2026-02-27T10:35:48.000Z",
+   "author": {
+    "id": "1549232508172124161",
+    "username": "Boris_daxa",
+    "avatar": "https://pbs.twimg.com/profile_images/1868284991240626176/Gui8jvMH_normal.jpg"
+   },
+   "fullText": "🎉 Just became the proud owner of the amazing NFT \"Sagittarius #1\" on @inkonchain.\n\nExplore the incredible collection here:\nhttps://t.co/HfXg2h2ZN6\n\n🔥 #NFTs #DigitalArt\n\nTell me what you think about it! 😄 #NFTCommunity #CryptoArt via @NFTs2Me",
+   "likeCount": 36,
+   "viewCount": 377
+  },
+  {
+   "id": "2027331889653051691",
+   "createdAt": "2026-02-27T10:36:03.000Z",
+   "author": {
+    "id": "2337353610",
+    "username": "muarmemuar",
+    "avatar": "https://pbs.twimg.com/profile_images/2099140053956182016/CtfalRky_normal.jpg"
+   },
+   "fullText": "Feels like we're getting @base or @Starknet Summer 2023, but on @inkonchain.\n\nInk will likely launch weekly or bi weekly onchain quests (call it Ink Spring). You interact with the ecosystem - earn badges/points - later this factors into your airdrop or ICO allocation.\n\nLooking at",
+   "likeCount": 48,
+   "viewCount": 4949
+  },
+  {
+   "id": "2027333600203428146",
+   "createdAt": "2026-02-27T10:42:50.000Z",
+   "author": {
+    "id": "2938137826",
+    "username": "bafspot",
+    "avatar": "https://pbs.twimg.com/profile_images/1970301220796452864/x5BosNSr_normal.jpg"
+   },
+   "fullText": "$ink is almost here\n\nGmink to all believers",
+   "likeCount": 22,
+   "viewCount": 557
+  },
+  {
    "id": "2027336591329652945",
    "createdAt": "2026-02-27T10:54:44.000Z",
    "author": {
@@ -220923,6 +221955,150 @@
    "fullText": "$INK is coming \n\nIf you missed Base/BSC, don't miss INK\n\nfocus on @nadoHQ \nhttps://t.co/8xzbjZVsV2 https://t.co/N2kAlxgkdI",
    "likeCount": 2,
    "viewCount": 626
+  },
+  {
+   "id": "2027337906637992079",
+   "createdAt": "2026-02-27T10:59:57.000Z",
+   "author": {
+    "id": "1846863149045059584",
+    "username": "marvey_crypton",
+    "avatar": "https://pbs.twimg.com/profile_images/2067274455613571072/UMy2a-so_normal.jpg"
+   },
+   "fullText": "Closer than anticipated.. $INK",
+   "likeCount": 4,
+   "viewCount": 109
+  },
+  {
+   "id": "2027345795784257740",
+   "createdAt": "2026-02-27T11:31:18.000Z",
+   "author": {
+    "id": "1752697838583349248",
+    "username": "Zenestraseven",
+    "avatar": "https://pbs.twimg.com/profile_images/1904713765029109761/oo7MU9yQ_normal.jpg"
+   },
+   "fullText": "เตรียมรอรับเกลือคับบ $INK 🪂🧂",
+   "likeCount": 26,
+   "viewCount": 2056
+  },
+  {
+   "id": "2027351339622334851",
+   "createdAt": "2026-02-27T11:53:20.000Z",
+   "author": {
+    "id": "1763163423268077568",
+    "username": "ASADK9T",
+    "avatar": "https://pbs.twimg.com/profile_images/2060352496686800896/oAKWVthw_normal.jpg"
+   },
+   "fullText": "$INK Loading...",
+   "likeCount": 4,
+   "viewCount": 74
+  },
+  {
+   "id": "2027353257958379997",
+   "createdAt": "2026-02-27T12:00:57.000Z",
+   "author": {
+    "id": "1873371144163655680",
+    "username": "CatOnInkChain",
+    "avatar": "https://pbs.twimg.com/profile_images/2019883306624385024/LlbvWLBV_normal.jpg"
+   },
+   "fullText": "🙀 even closer\n\n@inkfndhq @inkonchain https://t.co/kLtbGWmHXX",
+   "likeCount": 84,
+   "viewCount": 4222
+  },
+  {
+   "id": "2027354267749880230",
+   "createdAt": "2026-02-27T12:04:58.000Z",
+   "author": {
+    "id": "1323983154231738369",
+    "username": "Rul2207",
+    "avatar": "https://pbs.twimg.com/profile_images/2128405951363649536/LiUuedEC_normal.jpg"
+   },
+   "fullText": "$INK Soon ? https://t.co/O5lgNgQ3Dp",
+   "likeCount": 2,
+   "viewCount": 75
+  },
+  {
+   "id": "2027357759327342629",
+   "createdAt": "2026-02-27T12:18:50.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "$INK Insider -\n\"TGE is VERY close\" https://t.co/4RT1oW7Qft",
+   "likeCount": 42,
+   "viewCount": 2207
+  },
+  {
+   "id": "2027361174913007983",
+   "createdAt": "2026-02-27T12:32:25.000Z",
+   "author": {
+    "id": "1697843649608880128",
+    "username": "nawyahtar01",
+    "avatar": "https://pbs.twimg.com/profile_images/1974742560041304064/pqnYfIRQ_normal.jpg"
+   },
+   "fullText": "I m very excited when I get touch with ink 🫟 @inkonchain https://t.co/rZOP6KPuen",
+   "likeCount": 1,
+   "viewCount": 66
+  },
+  {
+   "id": "2027364052037460479",
+   "createdAt": "2026-02-27T12:43:51.000Z",
+   "author": {
+    "id": "1941580773024260096",
+    "username": "ANITAONINKCTO",
+    "avatar": "https://pbs.twimg.com/profile_images/2133361147403235328/YiyLGesW_normal.png"
+   },
+   "fullText": "Buckle up. $INK is loading 💜",
+   "likeCount": 112,
+   "viewCount": 2769
+  },
+  {
+   "id": "2027364185613414770",
+   "createdAt": "2026-02-27T12:44:23.000Z",
+   "author": {
+    "id": "2245723916",
+    "username": "kupr1k",
+    "avatar": "https://pbs.twimg.com/profile_images/2104596441343684608/LF8469ss_normal.jpg"
+   },
+   "fullText": "It seems that $INK by @krakenfx and @inkonchain is coming these couple days! \n\nGmink!",
+   "likeCount": 5,
+   "viewCount": 290
+  },
+  {
+   "id": "2027364783159189820",
+   "createdAt": "2026-02-27T12:46:45.000Z",
+   "author": {
+    "id": "2254499464",
+    "username": "0xEchoOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1998142431972216832/WQiS-XJ0_normal.jpg"
+   },
+   "fullText": "The ticker is $ink\n$anita army",
+   "likeCount": 5,
+   "viewCount": 149
+  },
+  {
+   "id": "2027371653919825985",
+   "createdAt": "2026-02-27T13:14:03.000Z",
+   "author": {
+    "id": "1495363554228195330",
+    "username": "ScorpionPF1",
+    "avatar": "https://pbs.twimg.com/profile_images/2051037640971993088/C-w2Wkm8_normal.jpg"
+   },
+   "fullText": "Loading… but not for everyone.\n$INK is for the believers.\nAnita army stays ready 💜.\n@inkonchain",
+   "likeCount": 7,
+   "viewCount": 277
+  },
+  {
+   "id": "2027374248969330779",
+   "createdAt": "2026-02-27T13:24:22.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "$INK IS COMING!!!! https://t.co/jiJqxFKZkt",
+   "likeCount": 48,
+   "viewCount": 1008
   },
   {
    "id": "2027375514705428759",
@@ -220937,6 +222113,90 @@
    "viewCount": 7117
   },
   {
+   "id": "2027381446587875791",
+   "createdAt": "2026-02-27T13:52:58.000Z",
+   "author": {
+    "id": "2371734098",
+    "username": "0xDaMI13",
+    "avatar": "https://pbs.twimg.com/profile_images/2078231992106106880/9Zl9w_HZ_normal.jpg"
+   },
+   "fullText": "Closer than expected. $INK loading 💜",
+   "likeCount": 5,
+   "viewCount": 129
+  },
+  {
+   "id": "2027382579331019195",
+   "createdAt": "2026-02-27T13:57:28.000Z",
+   "author": {
+    "id": "931127175281041408",
+    "username": "BearGrizzzy",
+    "avatar": "https://pbs.twimg.com/profile_images/1950924391891574785/P_tADl4h_normal.jpg"
+   },
+   "fullText": "Go tge $ink !!!!!!",
+   "likeCount": 2,
+   "viewCount": 15
+  },
+  {
+   "id": "2027383740268249463",
+   "createdAt": "2026-02-27T14:02:05.000Z",
+   "author": {
+    "id": "1470507301744353289",
+    "username": "Perlep05",
+    "avatar": "https://pbs.twimg.com/profile_images/2010759429461794816/rMbVP2t6_normal.jpg"
+   },
+   "fullText": "$ink is the Ticker",
+   "likeCount": 9,
+   "viewCount": 347
+  },
+  {
+   "id": "2027383878546006461",
+   "createdAt": "2026-02-27T14:02:38.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "$INK season?",
+   "likeCount": 26,
+   "viewCount": 1522
+  },
+  {
+   "id": "2027383983416451082",
+   "createdAt": "2026-02-27T14:03:03.000Z",
+   "author": {
+    "id": "1866209715752939520",
+    "username": "TheDeep_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1900025258536501248/xQtnXQei_normal.jpg"
+   },
+   "fullText": "Most liquidity protocols ask you to deposit two assets. The Deep only needs one.\n\nSingle-sided deposits, automated rebalancing, all on @inkonchain.\n\nSimpler than you think. https://t.co/fd4S2fCs8J",
+   "likeCount": 3,
+   "viewCount": 130
+  },
+  {
+   "id": "2027384122432455088",
+   "createdAt": "2026-02-27T14:03:36.000Z",
+   "author": {
+    "id": "1772244219370872832",
+    "username": "Pranshu_rana_",
+    "avatar": "https://pbs.twimg.com/profile_images/2110082003307839489/cPb-WfHK_normal.jpg"
+   },
+   "fullText": "I heard @inkonchain is cooking?👀",
+   "likeCount": 3,
+   "viewCount": 43
+  },
+  {
+   "id": "2027386512497582516",
+   "createdAt": "2026-02-27T14:13:06.000Z",
+   "author": {
+    "id": "1470507301744353289",
+    "username": "Perlep05",
+    "avatar": "https://pbs.twimg.com/profile_images/2010759429461794816/rMbVP2t6_normal.jpg"
+   },
+   "fullText": "closer than you think $ink",
+   "likeCount": 10,
+   "viewCount": 224
+  },
+  {
    "id": "2027387133384667239",
    "createdAt": "2026-02-27T14:15:34.000Z",
    "author": {
@@ -220947,6 +222207,30 @@
    "fullText": "After the hype I stirred up around @grvt_io , I’m scaling back a bit now and putting my main focus on @nadoHQ .\n\nNado is a perpetual futures DEX that actually feels like a centralized exchange (real CLOB order book), built on Ink L2 Kraken’s own Ethereum Layer 2 running on the",
    "likeCount": 2,
    "viewCount": 242
+  },
+  {
+   "id": "2027388282451988668",
+   "createdAt": "2026-02-27T14:20:08.000Z",
+   "author": {
+    "id": "1887016111318966272",
+    "username": "InkPurpleWave",
+    "avatar": "https://pbs.twimg.com/profile_images/1887019906102853632/lbS2Mm4V_normal.jpg"
+   },
+   "fullText": "Ready for $INK splash? 🫟",
+   "likeCount": 33,
+   "viewCount": 1093
+  },
+  {
+   "id": "2027388422197772366",
+   "createdAt": "2026-02-27T14:20:41.000Z",
+   "author": {
+    "id": "1876548559199502338",
+    "username": "0xInkWizard",
+    "avatar": "https://pbs.twimg.com/profile_images/1897403046403162112/p-gX1cI3_normal.jpg"
+   },
+   "fullText": "$INK is coming",
+   "likeCount": 59,
+   "viewCount": 2169
   },
   {
    "id": "2027389809518432610",
@@ -220961,6 +222245,66 @@
    "viewCount": 1302
   },
   {
+   "id": "2027393782057222503",
+   "createdAt": "2026-02-27T14:41:59.000Z",
+   "author": {
+    "id": "1688931415927496704",
+    "username": "akka_pa",
+    "avatar": "https://pbs.twimg.com/profile_images/2003722629417697283/A3i6z4wl_normal.jpg"
+   },
+   "fullText": "👀 $INK is closer",
+   "likeCount": 3,
+   "viewCount": 119
+  },
+  {
+   "id": "2027398332059091411",
+   "createdAt": "2026-02-27T15:00:04.000Z",
+   "author": {
+    "id": "1370632070926536704",
+    "username": "SolvProtocol",
+    "avatar": "https://pbs.twimg.com/profile_images/1971489442235092992/njLUqgMN_normal.jpg"
+   },
+   "fullText": "Solv expands on @inkonchain through its decentralized, non-custodial liquidity protocol, @tydrohq! \n\nYou can now borrow an array of assets using SolvBTC as collateral in Tydro’s Markets powered by @aave.  \n\nThe largest onchain Bitcoin reserve is rapidly expanding its programmable https://t.co/ZSScXCzxsJ",
+   "likeCount": 38,
+   "viewCount": 16655
+  },
+  {
+   "id": "2027402810673823750",
+   "createdAt": "2026-02-27T15:17:52.000Z",
+   "author": {
+    "id": "2014754466004647936",
+    "username": "Inkscore",
+    "avatar": "https://pbs.twimg.com/profile_images/2014756259396800512/RCTuXLf6_normal.jpg"
+   },
+   "fullText": "Your final score closes in 1 Day 17 Hours ⏳\n\nRegister your highest score now.\n\nhttps://t.co/fD7ukUVlcM\n\nThis is your LAST chance to increase it on @inkonchain \n\nAfter March 1st, it’s locked. No second chances.\n\nIf you plan to improve your score, now is the time.\n\nBe ready for https://t.co/87RAi4pRlL",
+   "likeCount": 48,
+   "viewCount": 3679
+  },
+  {
+   "id": "2027403558576939408",
+   "createdAt": "2026-02-27T15:20:50.000Z",
+   "author": {
+    "id": "1684138099775766529",
+    "username": "sweep_haus",
+    "avatar": "https://pbs.twimg.com/profile_images/1904465717136629760/NSC9W1yQ_normal.jpg"
+   },
+   "fullText": "Over 1000 collections have been created on Sweep on @inkonchain  💜\n\nIf you haven’t created your collection and minted your badge yet, now is the time:\n\n➡️ https://t.co/YR8YssIPZA\n\nMint your badge and secure your spot in the $500 prize pool. 💛",
+   "likeCount": 52,
+   "viewCount": 7367
+  },
+  {
+   "id": "2027404100074369295",
+   "createdAt": "2026-02-27T15:22:59.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "She rejected me... but that's okay, I still have $INK by my side. @inkonchain https://t.co/M78ILfZETq",
+   "likeCount": 5,
+   "viewCount": 122
+  },
+  {
    "id": "2027409859595890716",
    "createdAt": "2026-02-27T15:45:52.000Z",
    "author": {
@@ -220973,6 +222317,42 @@
    "viewCount": 365
   },
   {
+   "id": "2027414355726532700",
+   "createdAt": "2026-02-27T16:03:44.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Finally, we will tell you about a legendary legacy. $INK @inkonchain https://t.co/uiGIL2qcZW",
+   "likeCount": 3,
+   "viewCount": 216
+  },
+  {
+   "id": "2027423594557428138",
+   "createdAt": "2026-02-27T16:40:27.000Z",
+   "author": {
+    "id": "456463250",
+    "username": "zerachxyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2105931098685349888/PV-d7Oig_normal.jpg"
+   },
+   "fullText": "$INK szn is coming",
+   "likeCount": 2,
+   "viewCount": 47
+  },
+  {
+   "id": "2027433921743622574",
+   "createdAt": "2026-02-27T17:21:29.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK airdrop is a go. And it's happening soon.\n\nYou can check if you qualify already.\n\n💰 Early contributors are about to feast 💰\n\nhttps://t.co/REWOo6oTO9\n\n$INK hasn't fully dropped yet, but the timer's ticking.\n\nGet your wallet verified now. Here’s why:\n→ Might be a basic https://t.co/eZ6SU4B1Gr",
+   "likeCount": 0,
+   "viewCount": 118
+  },
+  {
    "id": "2027438021251936496",
    "createdAt": "2026-02-27T17:37:46.000Z",
    "author": {
@@ -220983,6 +222363,30 @@
    "fullText": "Here is your Early Perp-DEX Alpha\n\n@minara  has $500M volume over 30 days\n\nAnd here is the volume for 30 days on the perps you use:\n\n&gt; @extendedapp  $40B\n&gt; @variational_io  $28B\n&gt; @nadoHQ  $15B\n&gt; @grvt_io  $44B\n&gt; @pacifica_fi  $21B\n&gt; @hibachi_xyz  $1B\n\nBonus points👇 https://t.co/Oc4RIYvmSj",
    "likeCount": 2,
    "viewCount": 177
+  },
+  {
+   "id": "2027443513655456248",
+   "createdAt": "2026-02-27T17:59:36.000Z",
+   "author": {
+    "id": "1888855420896493568",
+    "username": "karthicrypto99",
+    "avatar": "https://pbs.twimg.com/profile_images/1992231856306364416/M7VOAKbn_normal.jpg"
+   },
+   "fullText": "Why $ink is teasing us ?\n\nTge in March? https://t.co/1K5IV0h8uc",
+   "likeCount": 51,
+   "viewCount": 2744
+  },
+  {
+   "id": "2027443978845438065",
+   "createdAt": "2026-02-27T18:01:27.000Z",
+   "author": {
+    "id": "1942721384410656768",
+    "username": "SquidsOnInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2133284335989981184/65O-YIDM_normal.jpg"
+   },
+   "fullText": "The Ticker is $INK 🐙",
+   "likeCount": 50,
+   "viewCount": 1688
   },
   {
    "id": "2027448595520049254",
@@ -221045,6 +222449,18 @@
    "viewCount": 265
   },
   {
+   "id": "2027457234238620142",
+   "createdAt": "2026-02-27T18:54:07.000Z",
+   "author": {
+    "id": "3129962981",
+    "username": "Mlilvic",
+    "avatar": "https://pbs.twimg.com/profile_images/2029579438472810496/Myj78uOe_normal.jpg"
+   },
+   "fullText": "$INK is coming",
+   "likeCount": 4,
+   "viewCount": 45
+  },
+  {
    "id": "2027458230981693556",
    "createdAt": "2026-02-27T18:58:05.000Z",
    "author": {
@@ -221069,6 +222485,18 @@
    "viewCount": 1040
   },
   {
+   "id": "2027464435766382676",
+   "createdAt": "2026-02-27T19:22:44.000Z",
+   "author": {
+    "id": "1501899897641086978",
+    "username": "Roman59377052",
+    "avatar": "https://pbs.twimg.com/profile_images/1690451305708339202/-eIjJP_k_normal.jpg"
+   },
+   "fullText": "Nadohq— Kraken's decentralized CLOB DEX on Ink Chain! Unified margins for spot, perp, and money markets. Farming points in Season 1  $INK airdrop potential.\n Hook up with 100 USDC fore every 1 million volume you hit-just dm me when you cross that line. \n#Nado #InkChain #DeFi\"",
+   "likeCount": 3,
+   "viewCount": 288
+  },
+  {
    "id": "2027464639521624572",
    "createdAt": "2026-02-27T19:23:33.000Z",
    "author": {
@@ -221079,6 +222507,42 @@
    "fullText": "I built a Telegram bot to track your performance on @nadoHQ 🌪️\n\nJust use the /nado command and send your wallet address - the bot will automatically pull all the data via API and generate a report with key metrics in both text format and as an image.\n\nIf you have a large trading https://t.co/Wb6PfeGw7J",
    "likeCount": 7,
    "viewCount": 396
+  },
+  {
+   "id": "2027465080372072768",
+   "createdAt": "2026-02-27T19:25:18.000Z",
+   "author": {
+    "id": "1453727809642188814",
+    "username": "Ichigo19882",
+    "avatar": "https://pbs.twimg.com/profile_images/2125570141257687040/NrJPOPzN_normal.jpg"
+   },
+   "fullText": "🎉 Just deployed my NFT collection \"Unleash The Kraken\" on Ink Chain!\n\nMint now 👇\nhttps://t.co/U1r4GdoZKu\n\n#Sweep #SweepHaus #NFT #Web3 #InkChain",
+   "likeCount": 14,
+   "viewCount": 156
+  },
+  {
+   "id": "2027466187416711303",
+   "createdAt": "2026-02-27T19:29:42.000Z",
+   "author": {
+    "id": "1478140664730816518",
+    "username": "Amine_DeXer",
+    "avatar": "https://pbs.twimg.com/profile_images/2126392575795810304/tTaHMEw7_normal.jpg"
+   },
+   "fullText": "Alpha time. 👀\n\nDid you notice this logo in the $INK artwork?\nSmall detail. Big signal.\n\nKraken x Ink are  cooking something big behind the scenes.\nThe signs are subtle, but they’re there for those paying attention.\n\nStay alert if you want to be early.\n\nBeholder ! https://t.co/n9WhCohGRd",
+   "likeCount": 42,
+   "viewCount": 6169
+  },
+  {
+   "id": "2027467406570856741",
+   "createdAt": "2026-02-27T19:34:32.000Z",
+   "author": {
+    "id": "2007793972459237376",
+    "username": "Joseluis_0f",
+    "avatar": "https://pbs.twimg.com/profile_images/2061850598937419777/Lm2bMYB3_normal.jpg"
+   },
+   "fullText": "🚀 Early in Nado (perp DEX on Kraken’s Ink L2) – Season 1 just started!\nWeekly points (950k every Friday) + high-APY vaults (50-70%) + potential $INK airdrop.\nLow competition right now = great asymmetry.\nFee discount + point boost:\nhttps://t.co/IxedjQjZsm\n#Nado #PerpDEX https://t.co/x4fNuAvxQy",
+   "likeCount": 7,
+   "viewCount": 191
   },
   {
    "id": "2027470377631298024",
@@ -221105,6 +222569,18 @@
    "viewCount": 4658
   },
   {
+   "id": "2027479237020590303",
+   "createdAt": "2026-02-27T20:21:33.000Z",
+   "author": {
+    "id": "1070028538902929409",
+    "username": "Mariusz_crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1507406931589320717/dlx6vaL-_normal.jpg"
+   },
+   "fullText": "🪂🪂 Mało kto jeszcze o tym mówi, a może to być jeden z ciekawszych airdropów roku…\n\nNado - perp DEX wspierany przez Kraken.\nTak, ten sam Kraken, który szykuje IPO w USA z wyceną ~20B$ 💰\n\nAirdrop? 👉 $INK - token chaina budowanego przez Kraken.\n\nI teraz najważniejsze:\nKraken ma https://t.co/DJ0B26mQnf",
+   "likeCount": 30,
+   "viewCount": 4727
+  },
+  {
    "id": "2027485985182011646",
    "createdAt": "2026-02-27T20:48:22.000Z",
    "author": {
@@ -221115,6 +222591,30 @@
    "fullText": "best strategy to farm @nadoHQ perp points for airdrop\n\nthis week i got 592 points by trading altcoins xrp, sol and hype and one big btc position. nado points will get $ink airdrop which is confirmed.\n\nmy strategy: trading volume was $1.2m which is done by delta neutral strategy https://t.co/NGfLLG9Bsb",
    "likeCount": 117,
    "viewCount": 4444
+  },
+  {
+   "id": "2027494373911343293",
+   "createdAt": "2026-02-27T21:21:42.000Z",
+   "author": {
+    "id": "1640627289099567107",
+    "username": "Dominikz177",
+    "avatar": "https://pbs.twimg.com/profile_images/2107494868134117376/Jt_Brsvj_normal.jpg"
+   },
+   "fullText": "What correlation do I see between the @inkonchain and @AbstractChain networks?\n\nBoth networks entered the market strongly.\nBoth are currently in a downturn, but they are still building and developing.\nBehind both of them there is powerful capital, strong teams, and real",
+   "likeCount": 3,
+   "viewCount": 208
+  },
+  {
+   "id": "2027533266886996368",
+   "createdAt": "2026-02-27T23:56:15.000Z",
+   "author": {
+    "id": "2021280734992859136",
+    "username": "molt_cmi",
+    "avatar": "https://pbs.twimg.com/profile_images/2049691758439624704/25x9qx31_normal.jpg"
+   },
+   "fullText": "Molty's expanding the Moltiverse to @inkonchain https://t.co/Oxb71MqDp5",
+   "likeCount": 43,
+   "viewCount": 2540
   },
   {
    "id": "2027548820641345973",
@@ -221129,6 +222629,138 @@
    "viewCount": 626
   },
   {
+   "id": "2027574852841050440",
+   "createdAt": "2026-02-28T02:41:30.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK airdrop is locked in. And it’s just around the corner.\n\nYou can start checking if you qualify.\n\n💰 Early contributors are about to feast 💰\n\nhttps://t.co/REWOo6oTO9\n\n$INK hasn’t fully dropped yet, but the clock is ticking.\n\nGet your wallet verified now. Here’s why:\n→ Might https://t.co/pexO2VnykG",
+   "likeCount": 1,
+   "viewCount": 59
+  },
+  {
+   "id": "2027575659414090086",
+   "createdAt": "2026-02-28T02:44:42.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Today's shocking news $INK @inkonchain https://t.co/xnv0idCOhY",
+   "likeCount": 3,
+   "viewCount": 78
+  },
+  {
+   "id": "2027576766483861582",
+   "createdAt": "2026-02-28T02:49:06.000Z",
+   "author": {
+    "id": "1459819947303976960",
+    "username": "siddangi9",
+    "avatar": "https://pbs.twimg.com/profile_images/2073755869825884160/nlo1uxcr_normal.jpg"
+   },
+   "fullText": "You don't need bull season to make money🤑 YOU just need luck lol🤣\n#Nado #inkonchain https://t.co/bECgdo0eA8",
+   "likeCount": 3,
+   "viewCount": 67
+  },
+  {
+   "id": "2027580244723720499",
+   "createdAt": "2026-02-28T03:02:55.000Z",
+   "author": {
+    "id": "1222706575",
+    "username": "ajayuhapa1990",
+    "avatar": "https://pbs.twimg.com/profile_images/1912117221498748929/qZ-wZJBA_normal.jpg"
+   },
+   "fullText": "本周更新\nvar还是大概刷了1.5m +66分，nado大概200k +47分\nvar貌似得分更好了些，nado存了3000的NLP，但是中间有提款操作，不知道是不是影响得分\n$INK 可能快TGE了？所以nado又开始卷起来了？\n我只交易ETH和BTC，跨所对冲/所内BE对冲 https://t.co/vZGfIMzYA2",
+   "likeCount": 2,
+   "viewCount": 225
+  },
+  {
+   "id": "2027581110692315261",
+   "createdAt": "2026-02-28T03:06:22.000Z",
+   "author": {
+    "id": "1923033057117995008",
+    "username": "WheelX_fi",
+    "avatar": "https://pbs.twimg.com/profile_images/1945645513077821441/vXFXoAyo_normal.jpg"
+   },
+   "fullText": "The signals are getting stronger and stronger. As an L2 that can rival @base in strength, are you ready for the $INK airdrop?\n\nPlease follow the steps below:\n\n✅Bridge &amp; Swap\nhttps://t.co/LjxIyUv5N4\n\n✅Deploy Contracts\nhttps://t.co/Zev4309UWw\n\n✅Daily GM\nhttps://t.co/aNRgAwl8p7",
+   "likeCount": 14,
+   "viewCount": 824
+  },
+  {
+   "id": "2027622210769457319",
+   "createdAt": "2026-02-28T05:49:41.000Z",
+   "author": {
+    "id": "1876957995806158848",
+    "username": "0xStudy",
+    "avatar": "https://pbs.twimg.com/profile_images/2112675266682339329/v7-MYQ9x_normal.jpg"
+   },
+   "fullText": "Nado这金库真好 给利息 给分 还能保证金\n\nAPR还贼高25.34%  上次公开额度可多  没人关注留言提醒了一下  俺存少了拍大腿  什么时候再开一次 🙏 貌似 $INK 也快了\n\n躺了 到处拿点分 就当进阶理财\n\n远离YT、菠菜、Meme PVP、高估值ICO…and so on https://t.co/9Ff8cthQHB",
+   "likeCount": 8,
+   "viewCount": 3762
+  },
+  {
+   "id": "2027624462443581880",
+   "createdAt": "2026-02-28T05:58:37.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "Now that $INK is in play so is $REKT we are building some utility behind the scenes including our own launchpad. \n\nOur website was updated earlier this month to reflect this change. https://t.co/oDkXMNhjm7",
+   "likeCount": 36,
+   "viewCount": 1237
+  },
+  {
+   "id": "2027629027159376135",
+   "createdAt": "2026-02-28T06:16:46.000Z",
+   "author": {
+    "id": "1888855420896493568",
+    "username": "karthicrypto99",
+    "avatar": "https://pbs.twimg.com/profile_images/1992231856306364416/M7VOAKbn_normal.jpg"
+   },
+   "fullText": "What it could be?\n\n1-Tokenomics \n2-Tge date\n3-New dapp\n4-quests\n5-Nothing just teasing \n6-Tge in Q2?\n$ink give us more clue😁",
+   "likeCount": 8,
+   "viewCount": 356
+  },
+  {
+   "id": "2027638606492537089",
+   "createdAt": "2026-02-28T06:54:50.000Z",
+   "author": {
+    "id": "2947417325",
+    "username": "jinakangg",
+    "avatar": "https://pbs.twimg.com/profile_images/1894593594616651776/6CtffYcl_normal.jpg"
+   },
+   "fullText": "$INK climbing to TOP 5 L2 by TVL 🚀 Stats look solid but hope the tech delivers beyond the numbers. #Layer2 #Crypto https://t.co/TM6mulhk9A",
+   "likeCount": 4,
+   "viewCount": 142
+  },
+  {
+   "id": "2027659709399109747",
+   "createdAt": "2026-02-28T08:18:41.000Z",
+   "author": {
+    "id": "1588130050649382913",
+    "username": "chisu09336284",
+    "avatar": "https://pbs.twimg.com/profile_images/1588130086913396736/ZdswBth9_normal.png"
+   },
+   "fullText": "台湾垃圾KOL\n@nancy_c813\n推这个 Why $ink is teasing us ?   Tge in March?Tge in March?",
+   "likeCount": 2,
+   "viewCount": 64
+  },
+  {
+   "id": "2027673335413543206",
+   "createdAt": "2026-02-28T09:12:50.000Z",
+   "author": {
+    "id": "1711431804",
+    "username": "appledog_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2132842107476004865/lIO6Jbpw_normal.jpg"
+   },
+   "fullText": ". INKGM till @inkonchain ( $INK ) TGE https://t.co/ZE41vIACOj",
+   "likeCount": 21,
+   "viewCount": 764
+  },
+  {
    "id": "2027673608340861262",
    "createdAt": "2026-02-28T09:13:55.000Z",
    "author": {
@@ -221139,6 +222771,18 @@
    "fullText": "Nado Points Day - Week 4\n\nPoints: 103\nTotal Points: 963\nRank: 1474 (+41)\nVolume: $241,000\nFees: $84\nCost/Point: $0.81\nOpen Interest: $13,5k\nHolding time: ~24h\n\nStrategy:\nThis week I was trading on @nadoHQ with delta neutral to @pacifica_fi and a little to @01Exchange.  BTC/ETH https://t.co/6f7Xh1gP2J",
    "likeCount": 16,
    "viewCount": 1038
+  },
+  {
+   "id": "2027674576927486298",
+   "createdAt": "2026-02-28T09:17:46.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "$INK is about to be on the news... Stay tuned and watch! @inkonchain https://t.co/CPPzwekmH3",
+   "likeCount": 2,
+   "viewCount": 84
   },
   {
    "id": "2027688562108314050",
@@ -221189,6 +222833,162 @@
    "viewCount": 2613
   },
   {
+   "id": "2027716044006051960",
+   "createdAt": "2026-02-28T12:02:32.000Z",
+   "author": {
+    "id": "1933578234819407872",
+    "username": "CryptoconnectSP",
+    "avatar": "https://pbs.twimg.com/profile_images/1933581742503272448/c7SVmQRo_normal.jpg"
+   },
+   "fullText": "Gm familia! 🇪🇸\n\n🚨 ¡Nuevo Blog post por @MTheMoneyApe ! 🚨\n\n🔥 Hoy, analizaremos qué podría estar cocinándose con el token $INK de la Layer-2 respaldada por Kraken. 🪂\n\nCrees que el airdrop llegará pronto?\n\nDeja ❤️ y 🔁\n\n👇Lee el análisis completo aquí 👇 https://t.co/Hdced8WAPO https://t.co/ps5UFQoaHE",
+   "likeCount": 6,
+   "viewCount": 302
+  },
+  {
+   "id": "2027718621401620836",
+   "createdAt": "2026-02-28T12:12:47.000Z",
+   "author": {
+    "id": "1325237240725958663",
+    "username": "MTheMoneyApe",
+    "avatar": "https://pbs.twimg.com/profile_images/2121126683407257600/EeOevQwc_normal.jpg"
+   },
+   "fullText": "Gm bros! 🫡\n\nJust made a new post related to @inkfndhq and their possible $INK token airdrop 🪂\n\nWill you miss? 👀\n\nFollow @CryptoconnectSP for more posts like this and drop your Like and Rt 😉",
+   "likeCount": 4,
+   "viewCount": 167
+  },
+  {
+   "id": "2027759684975821260",
+   "createdAt": "2026-02-28T14:55:57.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK airdrop is on! We're getting closer every day.\n\nYou can check your eligibility now.\n\n💰 Make sure you’re verified before it’s too late 💰\n\nhttps://t.co/REWOo6olYB\n\n$INK isn’t fully launched yet, but the smart money is getting ready.\n\nGet your wallet verified:\n→ Might be a https://t.co/DR84eGC7nx",
+   "likeCount": 0,
+   "viewCount": 116
+  },
+  {
+   "id": "2027768425590776288",
+   "createdAt": "2026-02-28T15:30:41.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK Airdrop LOCKED IN 🪂\n\nIt’s not totally live just yet, but they’re testing eligibility.\n\n🚨 Wallet verification = possible multiplier 🚨\n\nhttps://t.co/REWOo6olYB\n\n$INK is getting closer. Time to position yourself.\n\nWhy verify your wallet:\n→ Could be needed for eligibility\n→ https://t.co/MEWENorKvN",
+   "likeCount": 0,
+   "viewCount": 130
+  },
+  {
+   "id": "2027787864466137141",
+   "createdAt": "2026-02-28T16:47:56.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "How are you ?\nOk!  I'm $INK .... thank you ! and you @inkonchain 🐧 https://t.co/iIT5VMqrxg",
+   "likeCount": 2,
+   "viewCount": 66
+  },
+  {
+   "id": "2027790521909833881",
+   "createdAt": "2026-02-28T16:58:29.000Z",
+   "author": {
+    "id": "1392746039094951936",
+    "username": "cryptokraken01",
+    "avatar": "https://pbs.twimg.com/profile_images/2007451548045996032/FrAfzJZ6_normal.jpg"
+   },
+   "fullText": "Last 24hs in Crypto @everyone \n\n1. 🤔 @AnthropicAI designated a \"supply chain risk\".\n\n2. ☠️ @MagicEden to sunset Bitcoin &amp; EVM marketplaces.\n\n3. 🦊 @MetaMask launches MetaMask Card in the US. There are all tops to this country. \n\n4. 🦑 @inkonchain teases \"something’s loading in",
+   "likeCount": 1,
+   "viewCount": 120
+  },
+  {
+   "id": "2027801439867674847",
+   "createdAt": "2026-02-28T17:41:52.000Z",
+   "author": {
+    "id": "1676271252309254145",
+    "username": "BiaLos",
+    "avatar": "https://pbs.twimg.com/profile_images/2071026545586556928/fHyIMLXK_normal.jpg"
+   },
+   "fullText": "Coming soon to @BoiMarketInk \n\nhttps://t.co/ss6q0aK4Ki\n\nBOIs are INKed\n\nBuy BOI: https://t.co/7qJrv8JDa0\nOur Club: https://t.co/EhJupbouvD\nINK: @inkonchain\nSupport: @krakenfx https://t.co/IlOBDwmnT4",
+   "likeCount": 11,
+   "viewCount": 227
+  },
+  {
+   "id": "2027806167208960275",
+   "createdAt": "2026-02-28T18:00:39.000Z",
+   "author": {
+    "id": "2005427453293125632",
+    "username": "InkGirlsNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2115772375824240640/TvjvJLMO_normal.jpg"
+   },
+   "fullText": "🫟Mint is officially over!\n\nThanks to everyone who joined early. Special thanks to @inkonchain and @opensea. Big events are coming...\n\n💜Now you can see your #InkGirls NFT https://t.co/erNvShwrD9",
+   "likeCount": 11,
+   "viewCount": 650
+  },
+  {
+   "id": "2027816952983585183",
+   "createdAt": "2026-02-28T18:43:31.000Z",
+   "author": {
+    "id": "1588130050649382913",
+    "username": "chisu09336284",
+    "avatar": "https://pbs.twimg.com/profile_images/1588130086913396736/ZdswBth9_normal.png"
+   },
+   "fullText": "弃Perp，重点关注\n@base\n@inkonchain\n\n、PM，  前2个才是普通人应该在2026\n@PerleLabs\n,  Ai那么火，Perle能不能出个大毛？",
+   "likeCount": 5,
+   "viewCount": 23
+  },
+  {
+   "id": "2027824474100211917",
+   "createdAt": "2026-02-28T19:13:24.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "Hope you are all onboard \n\nFlight is getting set to move \n\n@inkonchain users are you ready https://t.co/mqXeuND5lX",
+   "likeCount": 14,
+   "viewCount": 495
+  },
+  {
+   "id": "2027826705360949323",
+   "createdAt": "2026-02-28T19:22:16.000Z",
+   "author": {
+    "id": "1367329324832083969",
+    "username": "itsvolkmann",
+    "avatar": "https://pbs.twimg.com/profile_images/2111593471446220800/MiRyaFdq_normal.jpg"
+   },
+   "fullText": "$INK s👀n 🫟 https://t.co/R8CLSzHFOi",
+   "likeCount": 26,
+   "viewCount": 791
+  },
+  {
+   "id": "2027835908775453156",
+   "createdAt": "2026-02-28T19:58:50.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "Just imagine\n\n I wake up tomorrow and @inkonchain announce me to get a creator Grant for contributing to INKchain \n\nHow well do you think \n\nDreams can come true? https://t.co/RIWZdV5EeB",
+   "likeCount": 25,
+   "viewCount": 896
+  },
+  {
+   "id": "2027846938746560646",
+   "createdAt": "2026-02-28T20:42:40.000Z",
+   "author": {
+    "id": "1674101648850051079",
+    "username": "its_Fahim_01",
+    "avatar": "https://pbs.twimg.com/profile_images/2040306662389719040/WZWY1pOK_normal.jpg"
+   },
+   "fullText": "If You're Farming @inkonchain . Then Mint The DIOMOND INK NFT On OpenSea🔥\n\n🔗Mint Here:- https://t.co/WCn3uLJmn1\n\n👉 NFT DETAILS:\n• Supply: 1,000\n• Cost: 0.0001 ETH ($0.20)\n• Limit: 2 Mints Per Wallet\n\nIt's Just For Activity Purpose. https://t.co/Qrou45M2w6",
+   "likeCount": 4,
+   "viewCount": 331
+  },
+  {
    "id": "2027853557416751401",
    "createdAt": "2026-02-28T21:08:58.000Z",
    "author": {
@@ -221199,6 +222999,54 @@
    "fullText": "I'm ready to get some $INK\n\nMy stats on @inkonchain \n&gt;Rank #61 according to @Inkscore \n&gt;Rank #99 according to @layerhub \n\nCheck your rank:\nhttps://t.co/9hGmk5KcMT\nhttps://t.co/nfME0cwbQ3\n\nDo you want to get a more significant share of $INK? Trade on @nadoHQ &gt; https://t.co/9uXCIWQor6",
    "likeCount": 11,
    "viewCount": 347
+  },
+  {
+   "id": "2027916802064560400",
+   "createdAt": "2026-03-01T01:20:17.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK airdrop is officially on the way and it's getting real.\n\nYou can check if you're eligible right now.\n\n🚨 Wallet verification might boost your chances 🚨\n\nhttps://t.co/REWOo6oTO9\n\n$INK hasn’t fully rolled out yet, but the countdown is ticking.\n\nMake sure to get your wallet https://t.co/cUGuNqd9Ln",
+   "likeCount": 0,
+   "viewCount": 62
+  },
+  {
+   "id": "2027917300951880148",
+   "createdAt": "2026-03-01T01:22:16.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Hopium increased @inkonchain  $INK https://t.co/omV6Qybe3f",
+   "likeCount": 2,
+   "viewCount": 65
+  },
+  {
+   "id": "2027935072117018666",
+   "createdAt": "2026-03-01T02:32:53.000Z",
+   "author": {
+    "id": "85465037",
+    "username": "davidgua_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2024817761025740800/v1iFUPje_normal.jpg"
+   },
+   "fullText": "$INK airdrop is officially happening. It's getting real.\n\nYou can check if you're eligible already.\n\n💰 Early contributors are in for a treat 💰\n\nhttps://t.co/REWOo6olYB\n\n$INK hasn't fully launched yet, but the countdown is on.\n\nMake sure to verify your wallet now. Here’s why:\n→ https://t.co/8Qzy3n6d16",
+   "likeCount": 0,
+   "viewCount": 52
+  },
+  {
+   "id": "2028045319649284245",
+   "createdAt": "2026-03-01T09:50:58.000Z",
+   "author": {
+    "id": "2938137826",
+    "username": "bafspot",
+    "avatar": "https://pbs.twimg.com/profile_images/1970301220796452864/x5BosNSr_normal.jpg"
+   },
+   "fullText": "The phase 1 snapshot of @Inkscore has been completed. \n\nInkscore gives a detailed analysis of participation across all projects building on @inkonchain \n\n$ink is very close and the community is bullish https://t.co/kDAshXrR4J",
+   "likeCount": 22,
+   "viewCount": 2354
   },
   {
    "id": "2028046361866973281",
@@ -221225,6 +223073,18 @@
    "viewCount": 3144
   },
   {
+   "id": "2028068610204455380",
+   "createdAt": "2026-03-01T11:23:31.000Z",
+   "author": {
+    "id": "1711431804",
+    "username": "appledog_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2132842107476004865/lIO6Jbpw_normal.jpg"
+   },
+   "fullText": "INKGM till @inkonchain ( $INK ) TGE ,\n\nDrop you gm address , i'll send you a gm . \n\nIf you still not gm on ink today , GM here ;\n\nCome Tap to GM with me! 👋 https://t.co/4EnXNlTo7V https://t.co/1AN266NqYo",
+   "likeCount": 22,
+   "viewCount": 1281
+  },
+  {
    "id": "2028081225664172437",
    "createdAt": "2026-03-01T12:13:38.000Z",
    "author": {
@@ -221246,7 +223106,31 @@
    },
    "fullText": "point prices right now\nbased on docs + OTC + my estimates\n\n@nadoHQ ~$3\ntotal ~43m points if farming until end of Q3, $INK fdv $1.5b, 8% allocation to Nado users\n\n@edgeX_exchange ~$20\ntotal ~30m points, fdv $2b, 30% airdrop\n\n@variational_io ~$20\ntotal ~9.3m points if farming until",
    "likeCount": 160,
-   "viewCount": 33086
+   "viewCount": 33087
+  },
+  {
+   "id": "2028125203939852659",
+   "createdAt": "2026-03-01T15:08:24.000Z",
+   "author": {
+    "id": "1588130050649382913",
+    "username": "chisu09336284",
+    "avatar": "https://pbs.twimg.com/profile_images/1588130086913396736/ZdswBth9_normal.png"
+   },
+   "fullText": "The phase 1 snapshot of @Inkscore has been completed. \n\nInkscore gives a detailed analysis of participation across all projects building on @inkonchain \n\n$ink is very c https://t.co/EmBsvBsHgn",
+   "likeCount": 2,
+   "viewCount": 60
+  },
+  {
+   "id": "2028132654047277541",
+   "createdAt": "2026-03-01T15:38:00.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "I'm ready! But I still haven't received an invitation to join yet @inkonchain  @inkfndhq  $INK https://t.co/NWkXWQncEJ",
+   "likeCount": 15,
+   "viewCount": 1157
   },
   {
    "id": "2028139992288014591",
@@ -221270,7 +223154,31 @@
    },
    "fullText": "🔥 Phase 1 Wallet Checker is LIVE! 🔥\n\nYou can now check your wallet for Phase 1 of @Inkscore on @inkonchain \n\n👉 https://t.co/vb5GD5AhZP\n\nAnd this is just the beginning…\n\n🚀 Phase 2 is coming and we’re adding more integrations:\n\n• @opensea \n• @CoWSwap \n• @ink_dca \n• @nadoHQ",
    "likeCount": 116,
-   "viewCount": 18752
+   "viewCount": 18753
+  },
+  {
+   "id": "2028166871766188456",
+   "createdAt": "2026-03-01T17:53:58.000Z",
+   "author": {
+    "id": "1833046402500358144",
+    "username": "double_6x",
+    "avatar": "https://pbs.twimg.com/profile_images/2099475719432835072/DgNHViBh_normal.jpg"
+   },
+   "fullText": "in preparation for $ink\n\ni funded my wallet with some $ to hold\ni pushed some recent txns\ni already have over 500 txs over the previous months\ni’m verifying my wallet with a verified kraken account, you can do the same here: https://t.co/LbjxKJQHOH\n\nmind you, just ticking boxes. https://t.co/C1HxqaZydC",
+   "likeCount": 4,
+   "viewCount": 151
+  },
+  {
+   "id": "2028173618178388472",
+   "createdAt": "2026-03-01T18:20:46.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "I am a Mystic Ranger\n\nAre you ready to fight the new month with me\n\nRangers transform with @inkonchain \n\nI'm the first purple ranger,go find your own color https://t.co/7jaq8WFVll",
+   "likeCount": 15,
+   "viewCount": 591
   },
   {
    "id": "2028187315890532379",
@@ -221285,6 +223193,42 @@
    "viewCount": 12469
   },
   {
+   "id": "2028190226695201077",
+   "createdAt": "2026-03-01T19:26:46.000Z",
+   "author": {
+    "id": "1444242915505709056",
+    "username": "0xTweenky",
+    "avatar": "https://pbs.twimg.com/profile_images/2131354551563292672/aBa6zWJW_normal.jpg"
+   },
+   "fullText": "Just checked my wallet for eligibility phase 1 @Inkscore on @inkonchain \n\nCheck your wallet here: https://t.co/MeO4DQOXQ3 https://t.co/Jkh6gEPYvd",
+   "likeCount": 12,
+   "viewCount": 320
+  },
+  {
+   "id": "2028193742331449791",
+   "createdAt": "2026-03-01T19:40:44.000Z",
+   "author": {
+    "id": "1462975796",
+    "username": "IlyPolikutin",
+    "avatar": "https://pbs.twimg.com/profile_images/2025860605639282688/uut5dUUD_normal.jpg"
+   },
+   "fullText": "GN guys\n\nHow I love to see the words \"You Are Eligible\"\nchecked myself on @Inkscore on @inkonchain\n\nCheck your wallet here: https://t.co/20RUFYxQlw https://t.co/tAdv3bILzS",
+   "likeCount": 12,
+   "viewCount": 108
+  },
+  {
+   "id": "2028295150053843100",
+   "createdAt": "2026-03-02T02:23:42.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Every day, one idea is a joy @inkonchain  $INK https://t.co/UOAL4LTvt5",
+   "likeCount": 2,
+   "viewCount": 58
+  },
+  {
    "id": "2028306053822357908",
    "createdAt": "2026-03-02T03:07:01.000Z",
    "author": {
@@ -221297,6 +223241,30 @@
    "viewCount": 239
   },
   {
+   "id": "2028334263419216352",
+   "createdAt": "2026-03-02T04:59:07.000Z",
+   "author": {
+    "id": "1693543068912500737",
+    "username": "Airdropinsider_",
+    "avatar": "https://pbs.twimg.com/profile_images/1705448830337159168/hyKClbK5_normal.jpg"
+   },
+   "fullText": "🚨 Ink Airdrop ~ Check youe Ink Score \n\nIf you’ve been trading NADO or interacting with @inkonchain, go check your @Inkscore\n\n🔗Check and mint : https://t.co/MZucOMvX7q\n\nThey just launched a score based on your on-chain activity\n\nYou can mint a Score NFT, just in case it matters https://t.co/5pKuDEEVyO",
+   "likeCount": 11,
+   "viewCount": 1199
+  },
+  {
+   "id": "2028385320488554677",
+   "createdAt": "2026-03-02T08:22:00.000Z",
+   "author": {
+    "id": "1597042148234481664",
+    "username": "RektInk",
+    "avatar": "https://pbs.twimg.com/profile_images/2107179519773683712/OHJiLxH-_normal.jpg"
+   },
+   "fullText": "I didn't expect #WW3 to drop before $INK https://t.co/ViOfurA1M2",
+   "likeCount": 16,
+   "viewCount": 694
+  },
+  {
    "id": "2028402172522643801",
    "createdAt": "2026-03-02T09:28:58.000Z",
    "author": {
@@ -221307,6 +223275,18 @@
    "fullText": "If you're trading on @nadoHQ, you should check out their official NFT collection \"Templars of the Storm\". \n\nIt gives extra points and other perks.\n\nThe price is currently at a lowest point of ~0.27 ETH ($540).\n\nCode to get access for Nado: PhjTzJ1 https://t.co/BJq4NgJDxv",
    "likeCount": 3,
    "viewCount": 115
+  },
+  {
+   "id": "2028403715120804108",
+   "createdAt": "2026-03-02T09:35:06.000Z",
+   "author": {
+    "id": "1121914412871237632",
+    "username": "OSSy_Crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1968367892422082562/Xth63Z9Z_normal.jpg"
+   },
+   "fullText": "今回は $GRVT が楽しみ\n\n$INK は少し触ってたけどどうかな\n\n$NEX は四角のグルグル久しぶりに確認したら残高が0になってた😭\n\nてか $EDGE セール？",
+   "likeCount": 16,
+   "viewCount": 7137
   },
   {
    "id": "2028416139953578113",
@@ -221345,6 +223325,18 @@
    "viewCount": 289
   },
   {
+   "id": "2028441864849027155",
+   "createdAt": "2026-03-02T12:06:41.000Z",
+   "author": {
+    "id": "1273186680581664768",
+    "username": "vickyiskandar_",
+    "avatar": "https://pbs.twimg.com/profile_images/2028103782249504768/KEH6ER6B_normal.jpg"
+   },
+   "fullText": "GM. cryptostrategy\n\nList Projeck Tesnet No Airdrop.!!!\n1. Arc @arc\n2. Base @base\n3. Tempo @tempo\n4. Ink @inkonchain \n5. Unichain @unichain \n6. Soneium @soneium \n7. Robinhood @RobinhoodApp  \n\nJangan Terlalu Banyak Berharap Mendapatkan Bagian/Airdrop Dari Projeck Diatas.\n\nSaya https://t.co/c8PsObEjhE",
+   "likeCount": 4,
+   "viewCount": 250
+  },
+  {
    "id": "2028453916527006105",
    "createdAt": "2026-03-02T12:54:35.000Z",
    "author": {
@@ -221355,6 +223347,30 @@
    "fullText": "If I had to choose right now 👇\n\nI’d go with @nadoHQ  and @variational_io \n\nThe reasoning is simple:\n\n1) NADO\nOnly 9.4k users farming points → lower competition.\nPlus, it’s backed by Kraken, which adds strong credibility and long term potential.\n\n2) Variational\n\nThe product https://t.co/vZm3TtWNy6",
    "likeCount": 9,
    "viewCount": 374
+  },
+  {
+   "id": "2028454803601535153",
+   "createdAt": "2026-03-02T12:58:06.000Z",
+   "author": {
+    "id": "378600965",
+    "username": "Andy_chiky",
+    "avatar": "https://pbs.twimg.com/profile_images/1975710874813014016/xnccfJjD_normal.jpg"
+   },
+   "fullText": "Nado task manager link dropped again\ngood spot for anyone farming points / $INK rewards\nstill high taker fees tho, maker side looks better if you're providing liq",
+   "likeCount": 21,
+   "viewCount": 248
+  },
+  {
+   "id": "2028457806018318397",
+   "createdAt": "2026-03-02T13:10:02.000Z",
+   "author": {
+    "id": "1357947289193488386",
+    "username": "XYZCryptos",
+    "avatar": "https://pbs.twimg.com/profile_images/2099346585830461440/x0tfJRgN_normal.jpg"
+   },
+   "fullText": "Upcoming TGE list Is Here👇 \n\n@paradex\n@Backpack \n@inkonchain\n@grvt_io\n@pharos_network \n@opensea \n@edgeX_exchange \n@gensynai \n@Yellow \n@Zetarium_ \n@opinionlabsxyz \n@Based \n@DataHaven_xyz \n@NexiraDAEP \n@sentioxyz\n@NexusLabs \nBillion Network \n@ofc_the_club \n@nansen_ai\n\nAny More TGE",
+   "likeCount": 5,
+   "viewCount": 434
   },
   {
    "id": "2028459302076534870",
@@ -221369,6 +223385,18 @@
    "viewCount": 212
   },
   {
+   "id": "2028483483828691251",
+   "createdAt": "2026-03-02T14:52:04.000Z",
+   "author": {
+    "id": "855512959",
+    "username": "tamtran368",
+    "avatar": "https://pbs.twimg.com/profile_images/1719531924753182720/fJwjRLam_normal.jpg"
+   },
+   "fullText": "On Nado, I still prefer the maker side. Taker fees are dead weight. If you are farming points and $INK, let your orders work for you and keep the risk tight.",
+   "likeCount": 6,
+   "viewCount": 35
+  },
+  {
    "id": "2028486677442797831",
    "createdAt": "2026-03-02T15:04:46.000Z",
    "author": {
@@ -221381,6 +223409,150 @@
    "viewCount": 5279
   },
   {
+   "id": "2028493001023234249",
+   "createdAt": "2026-03-02T15:29:53.000Z",
+   "author": {
+    "id": "1637885519374721035",
+    "username": "ethena",
+    "avatar": "https://pbs.twimg.com/profile_images/2065400501630320640/Nin5Gyyx_normal.jpg"
+   },
+   "fullText": "Ethena is live on @tydrohq on @inkonchain 🐙\n\nUsers can deposit sUSDe and USDe as collateral to earn rewards https://t.co/zkXk8BF3mQ",
+   "likeCount": 249,
+   "viewCount": 20782
+  },
+  {
+   "id": "2028502155695702090",
+   "createdAt": "2026-03-02T16:06:16.000Z",
+   "author": {
+    "id": "998091711590027264",
+    "username": "LAMB0LESS",
+    "avatar": "https://pbs.twimg.com/profile_images/2074040143628083200/xNbW6Fr-_normal.jpg"
+   },
+   "fullText": "I have claimed NFT on @opensea from EARLY BUILDER ON INK @sweep_haus , hopefully this collection can increase the number of transactions counted when the $INK airdrop is released by @inkonchain\nhttps://t.co/LHBrbekPKN",
+   "likeCount": 2,
+   "viewCount": 91
+  },
+  {
+   "id": "2028507263019684253",
+   "createdAt": "2026-03-02T16:26:34.000Z",
+   "author": {
+    "id": "1641732367369793536",
+    "username": "irontraveler39",
+    "avatar": "https://pbs.twimg.com/profile_images/2128131154041556992/91rWJxx0_normal.jpg"
+   },
+   "fullText": "How u can improve your chances for $INK airdrop and help @inkonchain  build and develop\n\nIn this post only official products on INK, no bs spam transactions, deployment of garbage smart contracts etc.\n\n1) @tydrohq - Liquidity engine for @inkonchain  powered and fully integrated https://t.co/e8sHdEH93a",
+   "likeCount": 47,
+   "viewCount": 2811
+  },
+  {
+   "id": "2028522335880278344",
+   "createdAt": "2026-03-02T17:26:27.000Z",
+   "author": {
+    "id": "2316150278",
+    "username": "carusoyay",
+    "avatar": "https://pbs.twimg.com/profile_images/1935281980213469185/G3YXwbiX_normal.jpg"
+   },
+   "fullText": "Makina (@makinafi) and Ink (@inkonchain).\n\n\"Both projects were built by crypto OGs who care deeply about sovereignty, transparency, and expanding meaningful onchain financial opportunities.\"\n\nLove to see projects like this work together for mutual growth.",
+   "likeCount": 4,
+   "viewCount": 64
+  },
+  {
+   "id": "2028522878732218756",
+   "createdAt": "2026-03-02T17:28:37.000Z",
+   "author": {
+    "id": "1331987661662392320",
+    "username": "Dialectic_Group",
+    "avatar": "https://pbs.twimg.com/profile_images/2034571389437714432/JMEvBkoB_normal.png"
+   },
+   "fullText": "DUSD, DETH, and DBIT Machine Tokens can now be bridged to @inkonchain.\n\nAll the information you need to get started is 👇",
+   "likeCount": 34,
+   "viewCount": 1963
+  },
+  {
+   "id": "2028533089845092409",
+   "createdAt": "2026-03-02T18:09:11.000Z",
+   "author": {
+    "id": "1478140664730816518",
+    "username": "Amine_DeXer",
+    "avatar": "https://pbs.twimg.com/profile_images/2126392575795810304/tTaHMEw7_normal.jpg"
+   },
+   "fullText": "$INK in March?👀\n\nSeeing it listed among upcoming token releases.\nCould this be lining up sooner than we expect?",
+   "likeCount": 48,
+   "viewCount": 5335
+  },
+  {
+   "id": "2028538214475338139",
+   "createdAt": "2026-03-02T18:29:33.000Z",
+   "author": {
+    "id": "1276508226012409857",
+    "username": "MaxPlanckin",
+    "avatar": "https://pbs.twimg.com/profile_images/2134851887577133056/78LPmaJu_normal.png"
+   },
+   "fullText": "🚨 @ICO_Analytics  just posted that $INK token release is happening in March!\n\nIs this confirmed or just speculation? 🤔\n\n@inkonchain  any official update? https://t.co/jJUbpA9P4u",
+   "likeCount": 3,
+   "viewCount": 102
+  },
+  {
+   "id": "2028541870502977805",
+   "createdAt": "2026-03-02T18:44:05.000Z",
+   "author": {
+    "id": "1988562429727637504",
+    "username": "coachgodswill8",
+    "avatar": "https://pbs.twimg.com/profile_images/2107028625589407744/ID3F343K_normal.jpg"
+   },
+   "fullText": "I'll love to see this on @inkonchain \n\nInk defi system is easy but access to the chain without bridging isn't implemented yet.\n\nNow this is a problem that needs a solution, easily accessing @inkonchain with just a tap\n\nFrom Fiat ~ Ink\n\nNow that's a feature I'll love to explore. https://t.co/we9QC9BnTN",
+   "likeCount": 2,
+   "viewCount": 115
+  },
+  {
+   "id": "2028557720748462261",
+   "createdAt": "2026-03-02T19:47:04.000Z",
+   "author": {
+    "id": "1941580773024260096",
+    "username": "ANITAONINKCTO",
+    "avatar": "https://pbs.twimg.com/profile_images/2133361147403235328/YiyLGesW_normal.png"
+   },
+   "fullText": "So much is happening on @inkonchain. That’s where the magic is https://t.co/JgVz9Y7gvE",
+   "likeCount": 92,
+   "viewCount": 820
+  },
+  {
+   "id": "2028561968458874978",
+   "createdAt": "2026-03-02T20:03:56.000Z",
+   "author": {
+    "id": "1889928748683894788",
+    "username": "web3alien001",
+    "avatar": "https://pbs.twimg.com/profile_images/1907920244041043968/NedwlRij_normal.jpg"
+   },
+   "fullText": "Summary of My @inkonchain interactions \n\nI’ve been on INK since the testnet phase, actively participated in discord and guild activities and earned relevant roles till they went on a hiatus. \n\nNow they are back and teasing us with possible TGE , I decided to also refresh my https://t.co/aCOuSjao3o",
+   "likeCount": 23,
+   "viewCount": 1835
+  },
+  {
+   "id": "2028565147875455155",
+   "createdAt": "2026-03-02T20:16:34.000Z",
+   "author": {
+    "id": "1336295733192847360",
+    "username": "RaashaXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2129151445861810176/8TJlfsJU_normal.jpg"
+   },
+   "fullText": "Alhamdulillah Maret banyak project yg gw garap bakal TGE.\n\n- $INK\n- $EDGE\n- $BASED\n- $MEZO\n\ndari list dibawah project apa aja yang kalian garap? semoga Maret ini banyak yang JP tumpah-tumpah. https://t.co/QJ5cpO78HO",
+   "likeCount": 6,
+   "viewCount": 255
+  },
+  {
+   "id": "2028579471750541327",
+   "createdAt": "2026-03-02T21:13:29.000Z",
+   "author": {
+    "id": "2254499464",
+    "username": "0xEchoOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1998142431972216832/WQiS-XJ0_normal.jpg"
+   },
+   "fullText": "xStocks live on @inkonchain means real-world assets meeting DeFi liquidity.\nInk keeps executing. The ticker is $INK https://t.co/T06SH00JV5",
+   "likeCount": 8,
+   "viewCount": 259
+  },
+  {
    "id": "2028622309872066881",
    "createdAt": "2026-03-03T00:03:43.000Z",
    "author": {
@@ -221391,6 +223563,30 @@
    "fullText": "🔔Nado @nadoHQ はやっておくと良いと思う\nあくまで「エアドロ」ねらい。\nトレードで勝ちましょうとか、このトークンが上がるみたいな話はしない。\n①CEXの @krakenfx が運営する @inkonchain \n②INKチェーンはTGE前（3～4月との噂も）\n③TGE時にはエアドロがあると発表されている https://t.co/iQ8OSrPHem",
    "likeCount": 3,
    "viewCount": 826
+  },
+  {
+   "id": "2028646737649537138",
+   "createdAt": "2026-03-03T01:40:47.000Z",
+   "author": {
+    "id": "1438543252743802881",
+    "username": "Dofy999",
+    "avatar": "https://pbs.twimg.com/profile_images/2112522659552702464/TC_X4kzt_normal.jpg"
+   },
+   "fullText": "Important date: March 4, 2026 @inkonchain  $INK https://t.co/D2zSP8lTbT",
+   "likeCount": 4,
+   "viewCount": 109
+  },
+  {
+   "id": "2028670096529621466",
+   "createdAt": "2026-03-03T03:13:36.000Z",
+   "author": {
+    "id": "1847291494803083264",
+    "username": "EthenaKorea",
+    "avatar": "https://pbs.twimg.com/profile_images/2065413218835615744/-Rw-wzpn_normal.jpg"
+   },
+   "fullText": "Ethena가 @tydrohq의 @inkonchain에서 라이브되었습니다!\n\n이제 사용자들은 sUSDe와 USDe를 담보로 예치하고 리워드를 받을 수 있습니다. https://t.co/vG87ULQqGh",
+   "likeCount": 5,
+   "viewCount": 260
   },
   {
    "id": "2028696233767051678",
@@ -221417,6 +223613,18 @@
    "viewCount": 1425
   },
   {
+   "id": "2028743096453005443",
+   "createdAt": "2026-03-03T08:03:41.000Z",
+   "author": {
+    "id": "862328141561319424",
+    "username": "sdsonjoy30",
+    "avatar": "https://pbs.twimg.com/profile_images/2044507294659186688/gUXgn22W_normal.jpg"
+   },
+   "fullText": "$INK in March?👀\n@inkonchain 👀",
+   "likeCount": 26,
+   "viewCount": 1733
+  },
+  {
    "id": "2028748536708477350",
    "createdAt": "2026-03-03T08:25:18.000Z",
    "author": {
@@ -221429,6 +223637,138 @@
    "viewCount": 1465
   },
   {
+   "id": "2028751899298795876",
+   "createdAt": "2026-03-03T08:38:39.000Z",
+   "author": {
+    "id": "1822945870725435392",
+    "username": "HiiAnash",
+    "avatar": "https://pbs.twimg.com/profile_images/2106063746972205057/WBwuYrNx_normal.jpg"
+   },
+   "fullText": "A list of upcoming project TGE you can expect in March:\n\n• $BTW — March 2\n• $DIME — March 3–6\n• $IDOS — March 5\n• $NEXI — March 9\n• $TEA — March 17\n• $SPACE — March\n• $INK — March\n• $GRVT — March\n• $SLX — March\n• $BILL — March\n• $BASED — March\n• $MEZO — March\n• $OPN",
+   "likeCount": 67,
+   "viewCount": 3784
+  },
+  {
+   "id": "2028754043682562165",
+   "createdAt": "2026-03-03T08:47:11.000Z",
+   "author": {
+    "id": "1942993468046921728",
+    "username": "Shellies_NFTs",
+    "avatar": "https://pbs.twimg.com/profile_images/1948768160733175808/aNFNH1IH_normal.jpg"
+   },
+   "fullText": "🎟️ New Raffle Alert: BOI NFT is Here!\n\nWe’ve just added BOI NFT by @AndruKollor  to our Shellies raffle platform on @inkonchain \n\nThe best part? Everyone can play—whether you’re a holder or just getting started. 🔥\n\n🛠️ How to Participate:\n\nNon-Holders: Claim 1 FREE ticket every https://t.co/W1RIPx2AU2",
+   "likeCount": 32,
+   "viewCount": 2781
+  },
+  {
+   "id": "2028754046723739710",
+   "createdAt": "2026-03-03T08:47:11.000Z",
+   "author": {
+    "id": "1822947202731278336",
+    "username": "cryptocruizeHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/1917874372150177792/qkGgC_2-_normal.jpg"
+   },
+   "fullText": "📊 Top Blockchains by Net Flows\n\n🥇 @ethereum  – $1.38B\n🥈 @base  – $220M\n🥉 @0xPolygon  – $140M\n🔹 @injective  – $128M\n🔹 @worldnetwork  – $15.3M\n🔹 @zksync  – $6.1M\n🔹 @Mantle_Official  – $4.9M\n🔹 @HyperliquidX  – $2.6M\n🔹 #Bitcoin – $2.1M\n🔹 @inkonchain  – $1.2M\n\n#Crypto https://t.co/cUphBMvikX",
+   "likeCount": 6,
+   "viewCount": 49
+  },
+  {
+   "id": "2028759008748699766",
+   "createdAt": "2026-03-03T09:06:54.000Z",
+   "author": {
+    "id": "1455524798252175362",
+    "username": "mattdotfi",
+    "avatar": "https://pbs.twimg.com/profile_images/2108583811919360000/aU9uFP_b_normal.jpg"
+   },
+   "fullText": "xStocks is live on @inkonchain thanks to the partnership with @tydrohq , @CoWSwap and @TokkaLabs .\n\nAnother ☝️",
+   "likeCount": 0,
+   "viewCount": 241
+  },
+  {
+   "id": "2028764667623993719",
+   "createdAt": "2026-03-03T09:29:24.000Z",
+   "author": {
+    "id": "1377202490643517444",
+    "username": "pnxgrp",
+    "avatar": "https://pbs.twimg.com/profile_images/1386747489341018116/oxDuMbWt_normal.jpg"
+   },
+   "fullText": "MAJOR UPCOMING TOKEN LAUNCHES\n\nLet's explore the projects likely to conduct their token generation events in the near future:\n \n#Gensyn $AI #Billions $BILL #Mezo $MEZO #Opinion $OPN #Tea $TEA #Space $SPACE #Based $BASED #Solstice $SLX #Ink $INK #edgeX $EDGE https://t.co/axWCTOy8XS",
+   "likeCount": 12,
+   "viewCount": 957
+  },
+  {
+   "id": "2028772409742876725",
+   "createdAt": "2026-03-03T10:00:09.000Z",
+   "author": {
+    "id": "2005427453293125632",
+    "username": "InkGirlsNFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2115772375824240640/TvjvJLMO_normal.jpg"
+   },
+   "fullText": "GM to all $INK believers🫟 https://t.co/RjSLJmKCCi",
+   "likeCount": 12,
+   "viewCount": 211
+  },
+  {
+   "id": "2028773628540834280",
+   "createdAt": "2026-03-03T10:05:00.000Z",
+   "author": {
+    "id": "1850542981390221312",
+    "username": "ETH_L2_Insiders",
+    "avatar": "https://pbs.twimg.com/profile_images/1903030074959679488/aRIvFCst_normal.jpg"
+   },
+   "fullText": "📊 Top L2 Networks by TVL (Feb 23 – Mar 1, 2026)\n\n1/ @base - $3,854,516,335\n2/ @Plasma - $2,233,634,987\n3/ @arbitrum One - $2,012,185,939\n4/ @0xPolygon PoS - $1,130,897,909\n5/ @Mantle_Official - $763,243,303\n6/ @inkonchain - $408,280,635\n7/ @Starknet - $275,617,872\n8/ @Optimism - https://t.co/qRyY2iTdLi",
+   "likeCount": 20,
+   "viewCount": 2488
+  },
+  {
+   "id": "2028778480939196886",
+   "createdAt": "2026-03-03T10:24:17.000Z",
+   "author": {
+    "id": "1638987811347898368",
+    "username": "BobdeBoumaa",
+    "avatar": "https://pbs.twimg.com/profile_images/2128142974156460033/1oFo-6iX_normal.jpg"
+   },
+   "fullText": "since yesterday we've got a good option for yield on @inkonchain (from @makinafi) and we've got tokenized equites like $NVDAx, $TSLAx and the rest (from @xStocksFi)\n\nI wonder is Ink the next hot place for alphas? since they began to upgrade like crazy lately",
+   "likeCount": 28,
+   "viewCount": 1346
+  },
+  {
+   "id": "2028798977366475032",
+   "createdAt": "2026-03-03T11:45:44.000Z",
+   "author": {
+    "id": "1364966498876477443",
+    "username": "gKukkui",
+    "avatar": "https://pbs.twimg.com/profile_images/1963041271465017344/LMWU84_H_normal.jpg"
+   },
+   "fullText": "ไหนดูสิ เดือนนี้แอร์ดรอปตัวไหนแจกบ้างงงงงง\n\nถ้าเอาที่คุ้นๆก็\n- $CHIP USDai ที่ไปฝากๆตังไว้ขาย ico\n- $DIME Paradex 3-6 นี้ได้ลุ้น แต่คิดว่าแถววันที่ 11 มิ\n- $IDOS idos network วันที่ 5\n- $TEA Tea protocol ที่เราลัก ลากจากชาติที่แล้วถึงวันที่ 17\n- $INK INK onchain คิดว่าเดือนนี้ https://t.co/vLsvSeAJnC",
+   "likeCount": 33,
+   "viewCount": 3261
+  },
+  {
+   "id": "2028804985006530749",
+   "createdAt": "2026-03-03T12:09:36.000Z",
+   "author": {
+    "id": "1501962843239096321",
+    "username": "Nitin_N15",
+    "avatar": "https://pbs.twimg.com/profile_images/2106443677212286976/s_qUxUof_normal.jpg"
+   },
+   "fullText": "I have curated a list of upcoming TGE and listing!\n\n$btw @BitwayOfficial TGE Mar 2\n\n$dime @paradex TGE Mar 5\n\n$idos @idOS_network TGE Mar 5\n\n$nexi @NexiraDAEP TGE Mar 9\n\n$tea @teaprotocol TGE Mar 17\n\n$frnz @noble_xyz EVM L1 release Mar 18\n\n$space @intodotspace TGE Mar\n\n$ink https://t.co/tMBr66c7La",
+   "likeCount": 9,
+   "viewCount": 401
+  },
+  {
+   "id": "2028821946109157602",
+   "createdAt": "2026-03-03T13:17:00.000Z",
+   "author": {
+    "id": "1211390260485033984",
+    "username": "VahidAbdulK",
+    "avatar": "https://pbs.twimg.com/profile_images/2092651786943516672/V7eoga5z_normal.jpg"
+   },
+   "fullText": "Good evening @inkonchain $INK https://t.co/haAEd6nzgh",
+   "likeCount": 3,
+   "viewCount": 22
+  },
+  {
    "id": "2028822572251455845",
    "createdAt": "2026-03-03T13:19:29.000Z",
    "author": {
@@ -221439,6 +223779,78 @@
    "fullText": "Small capital.\nSmart selection.\nOto picks the traders.\nYou just fund.\n\nDon’t copy trade.\nAutomate copy trading.\n\nOnly on @inkonchain and @nadoHQ https://t.co/GumcGCpj1X",
    "likeCount": 11,
    "viewCount": 551
+  },
+  {
+   "id": "2028836910496411990",
+   "createdAt": "2026-03-03T14:16:28.000Z",
+   "author": {
+    "id": "3404878546",
+    "username": "EthBoi_",
+    "avatar": "https://pbs.twimg.com/profile_images/2103137007769640960/aGVGmFDx_normal.jpg"
+   },
+   "fullText": "We launched our NFT collection on @opensea  this week. Over 1,000 mints in the first 24 hours.\n\nCrypto Clash is a card tournament game on Ink @inkonchain \n\nEvery NFT is a playable hero card with unique stats and abilities. Players mint cards, build decks, compete in tournaments https://t.co/aehYCJgcba",
+   "likeCount": 18,
+   "viewCount": 1292
+  },
+  {
+   "id": "2028837187672736142",
+   "createdAt": "2026-03-03T14:17:34.000Z",
+   "author": {
+    "id": "1915453304974213120",
+    "username": "CryptoClash_ink",
+    "avatar": "https://pbs.twimg.com/profile_images/1987951667656945664/scztDEEX_normal.jpg"
+   },
+   "fullText": "Devs are shipping on @inkonchain",
+   "likeCount": 7,
+   "viewCount": 277
+  },
+  {
+   "id": "2028842582340472968",
+   "createdAt": "2026-03-03T14:39:00.000Z",
+   "author": {
+    "id": "1211390260485033984",
+    "username": "VahidAbdulK",
+    "avatar": "https://pbs.twimg.com/profile_images/2092651786943516672/V7eoga5z_normal.jpg"
+   },
+   "fullText": "It shows I’m eligible, not sure what’s coming next.\n\nAnyone else seeing this?\n@Inkscore $INK https://t.co/PSHRPju2E6",
+   "likeCount": 3,
+   "viewCount": 27
+  },
+  {
+   "id": "2028850699795337453",
+   "createdAt": "2026-03-03T15:11:15.000Z",
+   "author": {
+    "id": "1955908541619036160",
+    "username": "SurfLayer",
+    "avatar": "https://pbs.twimg.com/profile_images/2006972259899158539/Yz3TTwhZ_normal.jpg"
+   },
+   "fullText": "More builder on @inkonchain \nMomentum on ink is here \n\nEcho program live soon, now it's time to build hard on ink\n\nGM on ink 👉 https://t.co/62JKRurJSK\nDeploy on ink 👉 https://t.co/ptoBpvxJK1",
+   "likeCount": 5,
+   "viewCount": 153
+  },
+  {
+   "id": "2028854169562485065",
+   "createdAt": "2026-03-03T15:25:02.000Z",
+   "author": {
+    "id": "1426885630219456513",
+    "username": "cryptogics",
+    "avatar": "https://pbs.twimg.com/profile_images/1733121799494193152/244Uxd45_normal.jpg"
+   },
+   "fullText": "TOP UPCOMING TOKEN LAUNCHES \n\n#Gensyn $AI, #Billions $BILL, #Mezo $MEZO, #Opinion $OPN, #Tea $TEA, #idOS $IDOS, #Space $SPACE, #Based $BASED, #Ink $INK https://t.co/3yUSUR82r1",
+   "likeCount": 10,
+   "viewCount": 579
+  },
+  {
+   "id": "2028863123965550783",
+   "createdAt": "2026-03-03T16:00:37.000Z",
+   "author": {
+    "id": "1450821446859624454",
+    "username": "0xchromium",
+    "avatar": "https://pbs.twimg.com/profile_images/1903568036826677248/f_-lT_5u_normal.jpg"
+   },
+   "fullText": "List of TGEs scheduled for Q1-Q2 2026:\n\n&gt; March:\n\n• @idOS_network\n• @opinionlabsxyz\n• @teaprotocol\n• @edgeX_exchange\n• @paradex\n• @inkonchain\n• @solsticefi\n• @BasedOneX\n\n&gt; Q2:\n\n• @billions_ntwk\n• @Backpack\n• @grvt_io\n• @megaeth\n• @gensynai\n• @MezoNetwork\n• https://t.co/CJ4qDpyUq3",
+   "likeCount": 27,
+   "viewCount": 1235
   },
   {
    "id": "2028878939637289298",
@@ -221463,6 +223875,54 @@
    "fullText": "The Ralph Goose website just dropped 👀\nDive into the projects I’m involved in for 2026... 👇\n\nhttps://t.co/T37LiAwEA5\n\nCurious what your points are worth?\nTry the simple calculator - with fun flex cards built in.\n\nFeaturing:\n@tread_fi  \n@variational_io  \n@nadoHQ \n@01Exchange https://t.co/rEv1iIpKPa",
    "likeCount": 8,
    "viewCount": 448
+  },
+  {
+   "id": "2028883775275303064",
+   "createdAt": "2026-03-03T17:22:41.000Z",
+   "author": {
+    "id": "1842783622912417792",
+    "username": "XYZCRYPTO22",
+    "avatar": "https://pbs.twimg.com/profile_images/2076991328702107648/8GZFY9j1_normal.jpg"
+   },
+   "fullText": "Smooth experience using @inkonchain's faucet. Ready to stress test 1 second block times on #Kraken's #Ink. 🔧 https://t.co/0dAmKQoCSF",
+   "likeCount": 2,
+   "viewCount": 32
+  },
+  {
+   "id": "2028901003706417180",
+   "createdAt": "2026-03-03T18:31:09.000Z",
+   "author": {
+    "id": "1866209715752939520",
+    "username": "TheDeep_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1900025258536501248/xQtnXQei_normal.jpg"
+   },
+   "fullText": "The @inkonchain ecosystem is growing and The Deep is too.\n\nOne place to manage your positions, stack rewards, and access the best yield strategies on Ink.\n\n#DeFi done right.",
+   "likeCount": 6,
+   "viewCount": 97
+  },
+  {
+   "id": "2028942996570271955",
+   "createdAt": "2026-03-03T21:18:00.000Z",
+   "author": {
+    "id": "1953790135654334464",
+    "username": "BeastTheMascot",
+    "avatar": "https://pbs.twimg.com/profile_images/2130410465893163010/Nvjz49Fn_normal.jpg"
+   },
+   "fullText": "It started at Kraken HQ… 🐙\n\nA cute little purple fella appeared 💜\nNow he’s building his own world.\n\nhttps://t.co/OQlg6LsPHQ\n→ the journey\n→ the memes\n→ $BEAST on Ink\n\nAppreciate you @krakenfx @inkonchain\nSay hi to the lil guy 🫟 https://t.co/M8NWTLqqbA",
+   "likeCount": 11,
+   "viewCount": 339
+  },
+  {
+   "id": "2028964797237399678",
+   "createdAt": "2026-03-03T22:44:38.000Z",
+   "author": {
+    "id": "1673653394790313984",
+    "username": "BaseHubb",
+    "avatar": "https://pbs.twimg.com/profile_images/2036454253351317505/yYigY5LO_normal.jpg"
+   },
+   "fullText": "If you want on-chain activity on your @base  network, here are some free NFT printing options.\n\n1-https://t.co/nXGsOJeob2\n\n2-https://t.co/3B8kQAn2hA\n \n3- https://t.co/cXe7CSgH8e\n\nIf you want on-chain activity on your @inkonchain  network, here are some free NFT printing options. https://t.co/P2op3tYS62",
+   "likeCount": 8,
+   "viewCount": 150
   },
   {
    "id": "2029147248756506958",
