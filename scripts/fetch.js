@@ -2,12 +2,29 @@
 const fs=require('node:fs'), {setTimeout:sleep}=require('node:timers/promises')
 const merge=require('./merge')
 const DAY=86400, path='data/leaderboard.json'
-const {handle,startDay,endDay}=require('../data/source.json')
+const config=require('../data/source.json')
+function selectSource(source){
+ if(source.handle!=='queue')return source
+ for(const item of source.projects){
+  const file='data/progress-'+item.handle+'.json'
+  if(!fs.existsSync(file))return item
+  const p=JSON.parse(fs.readFileSync(file))
+  if(!p.nextDay||p.nextDay<=item.endDay)return item
+  if(Object.keys(p.pending).length)throw Error('Review unresolved days for '+item.handle)
+ }
+ return source.projects.at(-1)
+}
+const {handle,startDay,endDay}=selectSource(config)
+if(require.main===module)console.log('Project',handle,startDay,endDay)
 if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
-const ink=handle==='inkonchain'
-const state=ink?'data/progress-ink.json':'data/progress.json'
-const terms=ink?'(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain" OR $INK) -filter:replies':'@'+handle+' -filter:replies'
-const mention=ink?/(?:^|[^\w@])(?:@?inkonchain|\$ink|ink\s+(?:l2|chain))\b/i:new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
+const extra={
+ krakenpro:['(@krakenpro OR "krakenpro" OR "kraken pro")',/(?:^|[^\w@])(?:@?krakenpro|kraken\s+pro)\b/i],
+ tydrohq:['(@tydrohq OR "tydro")',/(?:^|[^\w@])(?:@tydrohq|tydro)\b/i]
+}[handle]
+const ink=handle==='inkonchain'||!!extra
+const state=extra?'data/progress-'+handle+'.json':ink?'data/progress-ink.json':'data/progress.json'
+const terms=extra?extra[0]+' -filter:replies':ink?'(@inkonchain OR "ink l2" OR "ink chain" OR "inkonchain" OR $INK) -filter:replies':'@'+handle+' -filter:replies'
+const mention=extra?extra[1]:ink?/(?:^|[^\w@])(?:@?inkonchain|\$ink|ink\s+(?:l2|chain))\b/i:new RegExp('(?:^|[^a-z0-9_@])@'+handle+'(?![a-z0-9_])','i')
 const handles=['inkonchain','nadohq','tydrohq','krakenpro']
 const midnight=()=>Math.floor(Date.now()/86400000)*DAY
 const label=t=>new Date(t*1000).toISOString().slice(0,10)
@@ -108,7 +125,7 @@ async function main(request=search,checkpoint=null,clock=Date.now){
     interrupted=true
     break
    }
-   if(ink)console.log('Ink page',pages+1,'rows',page.data.length,'in UTC day',page.data.filter(p=>Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000).length,'has next',!!page.pagination.nextCursor)
+   if(ink)console.log(handle+' page',pages+1,'rows',page.data.length,'in UTC day',page.data.filter(p=>Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000).length,'has next',!!page.pagination.nextCursor)
    for(const raw of page.data){
     const p=clean(raw)
     if(p&&Date.parse(p.createdAt)>=t*1000&&Date.parse(p.createdAt)<(t+DAY)*1000)incoming.push(p)
@@ -144,7 +161,7 @@ function commitBatch(){
  const git=(...args)=>execFileSync('git',args,{encoding:'utf8'})
  git('add','--',path,state)
  if(!git('diff','--cached','--name-only').trim())return
- git('commit','-m','Save verified Ink posts and pagination progress')
+ git('commit','-m','Save verified project posts and pagination progress')
  for(let attempt=0;attempt<3;attempt++){
   try { git('push','origin','HEAD:main'); break }
   catch(err){
