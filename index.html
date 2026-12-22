@@ -263,6 +263,7 @@ function detail(i){
  box.classList.add('profile')
  show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
  box.scrollTop=0
+ $('bodytext').scrollTop=0
  const can=$('portrait'),btn=$('savecard'),scope=$('scope')
  can.setAttribute('aria-label','@'+name+' · '+fmt(total.views)+' impressions · '+fmt(total.likes)+' likes · '+total.count+' posts · First post '+dateLabel(total.first))
  for(let t of ['All',...displayOrder.filter(j=>parts[j].count>0).map(j=>projects[j])])scope.add(new Option(t,t))
@@ -470,4 +471,14 @@ aside [hidden]{display:none!important}aside{scroll-margin-top:86px}aside>section
 .expand{margin:16px auto;padding:12px 28px;background:#281745;border:1px solid #7441ca;color:#eee6ff;border-radius:30px;justify-content:center}
 .expand:hover{background:#7132f5}
 @media(max-width:600px){aside>section{top:68px;gap:6px;padding:10px}#q{min-width:0;flex:1 1 130px}#matches{gap:3px}}
+</style><style>
+#box.profile{overflow:visible;padding:0}
+#box.profile #bodytext{max-height:calc(92dvh - 4px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:16px;border-radius:inherit;box-sizing:border-box}
+#box.profile>button{float:none;display:grid;place-items:center;top:0;right:-52px;width:42px;height:42px;line-height:1;background:#231d32;border:1px solid #ffffff38;color:white;box-shadow:0 4px 18px #0005;z-index:5;font-size:25px}
+#box.profile>button:hover{background:#7132f5}
+@media(max-width:740px){
+#box.profile>button{right:6px;top:5px}
+#box.profile #bodytext{padding:0 10px 10px}
+#box.profile h2{position:sticky;top:0;z-index:4;background:#0d0b14;padding:0 48px 0 4px;line-height:52px;margin:0}
+}
 </style></html>
