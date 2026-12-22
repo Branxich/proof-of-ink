@@ -130,6 +130,10 @@ function order(k){dir=sort==k?-dir:-1;sort=k;render()}
 function show(s){$('bodytext').innerHTML=s;box.showModal()}
 function info(){show('<h2>Scoring</h2><p>1 point per post, 1 per like and 1 for every 50 total impressions. Ties favor more posts, then alphabetical order.</p><p>A post mentioning two projects appears in both rankings and counts once in All. Search and column sorting preserve score rank.</p>')}
 
+function excludedCreator(name,id){
+ return 'cpencoreteam deep_on_ink gelatonetwork tenet_network ethbeat_org vindicatedchidi inkcurrency'.split(' ').includes(String(name).toLowerCase()) ||
+ '1182591601593454592 1664019145715855362 1872241443139698688 1653572407364288513 843511366451380224 1413088055162978306 926361325'.split(' ').includes(String(id))
+}
 function normalize(pages){
  const map=new Map()
  for(const page of pages){
@@ -139,6 +143,7 @@ function normalize(pages){
  if(!p||p.isReply||p.isRetweet)continue
  const id=p.id,name=p.author?.username,text=p.fullText||p.text,date=Date.parse(p.createdAt)
  if(typeof id!=='string'||!/^\d+$/.test(id)||typeof name!=='string'||!/^\w{1,15}$/.test(name)||typeof text!=='string'||!Number.isFinite(date))continue
+ if(excludedCreator(name,p.author?.id))continue
  const topics=tags(text)
  if(!topics.length)continue
  const count=n=>Number.isSafeInteger(+n)&&+n>=0?+n:0
@@ -178,7 +183,7 @@ let columns=lines.shift()?.join(),withAvatar=columns==='id,handle,text,date,impr
 for(let [i,line] of lines.entries()){
 let [id,h,t,d,v,l,...extra]=line,name=h?.replace(/^@/,''),date=Date.parse(d)
 if(extra.length>Number(withAvatar)||!id||!name||!/^\w{1,15}$/.test(name)||!/^\d{4}-\d\d-\d\d$/.test(d)||!Number.isFinite(date)||new Date(date).toISOString().slice(0,10)!=d||date>Date.now()||![l,v].every(n=>/^\d{1,12}$/.test(n)))return $('err').textContent='Invalid row '+(i+2)+'. Check handle, date and counts.'
-let topics=tags(t);if(!seen.has(id)&&topics.length)out.push({id,text:t,avatar:extra[0],name,topics,date,likes:+l,views:+v});seen.add(id)}
+let topics=tags(t);if(!excludedCreator(name)&&!seen.has(id)&&topics.length)out.push({id,text:t,avatar:extra[0],name,topics,date,likes:+l,views:+v});seen.add(id)}
 if(!out.length)return $('err').textContent='No matching posts found.'
 appendPosts(out)}
 </script><script>const dateLabel=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
