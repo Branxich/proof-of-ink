@@ -109,7 +109,10 @@ async function cardAvatar(source,key){
  const fallback=avatarSources(key)[1]
  return fallback&&fallback!==source?loadPhoto(fallback):null
 }
-function inkScore({count,likes,views}){return count+likes+Math.floor(views/50)}
+function scorePercent(n){return 100+5*Math.max(0,Math.min(4,n)-1)}
+function inkScore({count,likes,views},n=1){
+ return Math.floor(((8*count+likes)*25+2*views)*scorePercent(n)/2500)
+}
 let hits=[],hit=0,firstRow=0,lastRow=0,searchDelay,lastQuery='',maxScore=1
 function render(){
 avatarURLs=new Map()
@@ -119,7 +122,7 @@ let map=new Map(),posts=data.filter(p=>(filter=='All'||p.topics.includes(filter)
 for(let p of posts){let k=p.name.toLowerCase(),a=map.get(k)||{name:p.name,likes:0,views:0,count:0,topics:{}}
 a.count++;a.likes+=p.likes;a.views+=p.views;for(let t of p.topics)a.topics[t]=(a.topics[t]||0)+1;map.set(k,a)}
 ranked=[...map.values()]
-ranked.forEach(a=>a.score=inkScore(a))
+ranked.forEach(a=>a.score=inkScore(a,filter==="All"?Object.keys(a.topics).length:1))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 maxScore=Math.max(1,ranked[0]?.score||0)
 ranked.sort((a,b)=>dir*(a[sort]-b[sort])||a.rank-b.rank)
@@ -181,7 +184,14 @@ function queueSearch(){
 function order(k){dir=sort==k?-dir:-1;sort=k;render()}
 function show(s){$('bodytext').innerHTML=s;box.showModal()}
 function info(){
- show('<h2>How are points calculated?</h2><p><b>+1 point</b> per post<br><b>+1 point</b> per like<br><b>+1 point</b> per 50 impressions across your posts</p><p>We add up impressions before rounding down to the nearest whole point.</p><p><b>Example</b><br>3 posts, 12 likes and 275 impressions earn you <b>20 points</b> (3 + 12 + 5).</p><p>A post mentioning multiple projects counts once in each project and once in All.</p><p>Higher post counts break ties, followed by alphabetical order.</p>')
+ show(`<h2>How are points calculated?</h2>
+ <p><b>8 points</b> per post<br><b>1 point</b> per like<br><b>80 points</b> per 1,000 impressions, counted proportionally.</p>
+ <h3>Ecosystem bonus</h3>
+ <p>The All leaderboard and creator cards reward coverage of distinct projects. Each additional project adds 5% to your base score.</p>
+ <p>1 project ×1.00 · 2 projects ×1.05<br>3 projects ×1.10 · 4 projects ×1.15</p>
+ <p><b>Example</b><br>3 posts, 16 likes and 1,000 impressions earn 24 + 16 + 80 = 120 points. Covering two projects brings that to <b>126 points</b>.</p>
+ <p>Each post counts once in All and once in each relevant project. Individual project rankings use base points only.</p>
+ <p>We round down once at the end. Ties go to more posts, then alphabetical order.</p>`)
 }
 
 function excludedCreator(name,id){
@@ -260,6 +270,8 @@ function detail(i){
  const name=ranked[i].name,key=name.toLowerCase(),fiction=data===demo
  const posts=data.filter(p=>p.name.toLowerCase()===key).sort((a,b)=>b.views-a.views||b.likes-a.likes||b.date-a.date)
  const total=summarize(posts),parts=projects.map(t=>summarize(posts.filter(p=>p.topics.includes(t))))
+ const covered=parts.filter(p=>p.count>0).length
+ const overallScore=inkScore(total,covered)
  box.classList.add('profile')
  show('<h2>Creator card</h2><canvas id="portrait" width="1200" height="1110" role="img"></canvas><div class="cardActions"><button id="savecard" disabled>↓ Download PNG</button><button id="shareX" disabled>Share on 𝕏 ↗</button></div><div id="shareHint" role="status"></div><div class="postline"><strong>Top 5 posts</strong><select id="scope" aria-label="Project for top posts"></select></div><p>By impressions</p><div id="best"></div>')
  box.scrollTop=0
@@ -285,7 +297,7 @@ function detail(i){
  const share=$('shareX'),hint=$('shareHint')
  const filename='Proof-of-Ink-'+name+'.png'
  let file
- const caption='Proof of Work? Nah.\nProof of Ink 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+'\n'+fmt(total.views)+(total.views===1?' impression':' impressions')+'\n'+fmt(total.likes)+(total.likes===1?' like':' likes')+'\n\nInk Score: '+fmt(inkScore(total))+'\n\nShow me your proof 👇\nhttps://branxi.app/proof-of-ink/'
+ const caption='Proof of Work? Nah.\nProof of Ink 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+'\n'+fmt(total.views)+(total.views===1?' impression':' impressions')+'\n'+fmt(total.likes)+(total.likes===1?' like':' likes')+'\n\nInk Score: '+fmt(overallScore)+'\n\nShow me your proof 👇\nhttps://branxi.app/proof-of-ink/'
  share.onclick=async()=>{
   const target='https://twitter.com/intent/tweet?text='+encodeURIComponent(caption)
   try{
@@ -309,7 +321,7 @@ function detail(i){
  if(current!==version||!can.isConnected)return
  if(picture)photo=picture
 
- drawCard(can,name,total,parts,logos,photo,fiction);btn.disabled=false
+ drawCard(can,name,total,parts,logos,photo,fiction,covered,overallScore);btn.disabled=false
  can.toBlob(blob=>{
   if(!blob||current!==version||!can.isConnected)return
   file=new File([blob],filename,{type:'image/png'})
@@ -321,7 +333,7 @@ function detail(i){
 
  paint(photo?null:fiction?'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(squid(name.charCodeAt(0)+name.length).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ').replaceAll('100%','160')):url)
 }
-function drawCard(canvas,name,total,parts,logos,photo,fiction){
+function drawCard(canvas,name,total,parts,logos,photo,fiction,covered,overallScore){
  canvas.height=709+87*parts.filter(a=>a.count>0).length
  let g=canvas.getContext('2d'),light='#bfb3d8',purple='#c4a8ff'
  function text(s,x,y,size=30,color='white',weight=600,align='left',limit=1100){
@@ -337,8 +349,8 @@ function drawCard(canvas,name,total,parts,logos,photo,fiction){
  if(photo)image(photo,55,148,148,74);else text(name.slice(0,2).toUpperCase(),129,242,55,'white',800,'center')
  text('@'+name,235,216,64,'white',800,'left',620)
  text('First post found · '+dateLabel(total.first),238,270,31,light)
- text('INK SCORE',1140,186,26,'#e9dfff',700,'right')
- text(fmt(inkScore(total)),1140,262,62,'white',800,'right',268)
+ text(covered>1?'INK SCORE  ×'+(scorePercent(covered)/100).toFixed(2):'INK SCORE',1140,186,26,'#e9dfff',700,'right')
+ text(fmt(overallScore),1140,262,62,'white',800,'right',268)
  ;['Impressions','Likes','Posts'].forEach((label,j)=>{
  let x=55+j*370;panel(x,348,350,156,26,'#ffffff10')
  text(label,x+26,401,31,light);text(fmt([total.views,total.likes,total.count][j]),x+26,469,49,'white',800,'left',296)})
