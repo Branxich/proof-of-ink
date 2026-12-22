@@ -1,8 +1,6 @@
 {
-  "pending": {
-    "2026-02-24": "DAADDAABCgABHB8vcf_XQI0KAAIcHjtmO1qwWwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdomjjfUAnEAoABh2iaON9P9jwCwAHAAAAPEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBTWNIanRtTzFxd1d4d2VoRUJ4MXNHb0hCOHZjZi9YUUkwPQAA"
-  },
+  "pending": {},
   "terms": "(@tydrohq OR \"tydro\") -filter:replies",
   "emptyPages": {},
-  "nextDay": "2026-02-24"
+  "nextDay": "2026-03-22"
 }
