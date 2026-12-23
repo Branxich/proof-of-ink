@@ -88,10 +88,10 @@ a.post:hover{background:#241c37}
 let zh=false
 try{zh=localStorage.getItem('poi-language')==='zh-CN'}catch{}
 const cnLabels=new Map(Object.entries({
- 'Leaderboard rules':'排行榜规则','How are points calculated?':'积分如何计算？','How are impressions counted?':'展示次数如何统计？','Points':'积分','Impressions':'展示次数','Made by':'制作人','Discover the voices shaping the Ink ecosystem on X.':'在 X 上发现推动 Ink 生态发展的创作者。','Proof of Ink is not affiliated with Ink.':'Proof of Ink 与 Ink 无官方关联。','Created for entertainment purposes only.':'本网站仅供娱乐。','All-time leaderboard':'总排行榜','⌕  Search @handle':'⌕  搜索 @用户名','Search creators':'搜索创作者','Previous match':'上一个结果','Next match':'下一个结果','Close':'关闭','Unofficial community leaderboard · Just for fun · No rewards':'非官方社区排行榜 · 仅供娱乐 · 无奖励',
+ 'Leaderboard rules':'排行榜规则','How are points calculated?':'积分如何计算？','How are impressions counted?':'展示量如何统计？','Points':'积分','Impressions':'展示量','Made by':'制作人','Discover the voices shaping the Ink ecosystem on X.':'在 X 上发现推动 Ink 生态发展的创作者。','Proof of Ink is not affiliated with Ink.':'Proof of Ink 与 Ink 无官方关联。','Created for entertainment purposes only.':'本网站仅供娱乐。','All-time leaderboard':'总排行榜','⌕  Search @handle':'⌕  搜索 @用户名','Search creators':'搜索创作者','Previous match':'上一个结果','Next match':'下一个结果','Close':'关闭','Unofficial community leaderboard · Just for fun · No rewards':'非官方社区排行榜 · 仅供娱乐 · 无奖励',
  'All':'全部','Creators':'创作者','Creator':'创作者','Score':'积分','Likes':'点赞数','Posts':'帖子数','Ink score':'Ink 积分','No creators found':'未找到创作者','No matches':'无匹配结果','Loading…':'加载中…','Sync unavailable':'暂时无法同步','Awaiting first sync':'等待首次同步',
- 'Creator card':'创作者名片','↓ Download PNG':'↓ 下载 PNG','Share on 𝕏 ↗':'分享到 𝕏 ↗','Top 5 posts':'热门帖子前 5 名','By impressions':'按展示次数排序','Projects':'项目','No posts for this project.':'该项目暂无帖子。','Open X ↗':'打开 X ↗','Card copied. Paste it into your post on X (Ctrl/⌘ + V).':'名片已复制，请在 X 帖子中粘贴（Ctrl/⌘ + V）。','Attach the downloaded PNG to your post.':'请将下载的 PNG 图片添加到帖子中。','Share on X copies the card for you to paste into your post.':'点击“分享到 X”可复制名片并粘贴到帖子中。',
- 'GLOBAL RANK':'全球排名','INK SCORE':'Ink 积分','By project':'分项目统计','Project':'项目','First post':'首帖日期','Play animation':'播放动画','Pause animation':'暂停动画'
+ 'Creator card':'创作者名片','↓ Download PNG':'↓ 下载 PNG','Share on 𝕏 ↗':'分享到 𝕏 ↗','Top 5 posts':'展示量最高的 5 篇帖子','By impressions':'按展示量从高到低排列','Projects':'项目','No posts for this project.':'该项目暂无帖子。','Open X ↗':'打开 X ↗','Card copied. Paste it into your post on X (Ctrl/⌘ + V).':'名片已复制，请在 X 帖子中粘贴（Ctrl/⌘ + V）。','Attach the downloaded PNG to your post.':'请将下载的 PNG 图片添加到帖子中。','Share on X copies the card for you to paste into your post.':'点击“分享到 X”可复制名片并粘贴到帖子中。',
+ 'GLOBAL RANK':'总榜排名','INK SCORE':'Ink 积分','By project':'分项目统计','Project':'项目','First post':'首帖日期','Play animation':'播放动画','Pause animation':'暂停动画'
 }))
 function tr(s){return zh&&typeof s==='string'?(cnLabels.get(s.trim())||s):s}
 const staticUI=[]
@@ -215,7 +215,7 @@ function drawRows(start,end,where){
  else rows.innerHTML=html||'<tr><td colspan=6>'+tr('No creators found')+'</td></tr>'
  for(const [id,n] of [['earlier',firstRow],['more',ranked.length-lastRow]]){
  const b=$(id);b.hidden=n<=0
- b.textContent=(zh?(id==='more'?'显示下 ':'显示上 '):(id==='more'?'Show next ':'Show previous '))+Math.min(100,Math.max(0,n))+(zh?' 位':'')+(id==='more'?' ↓':' ↑')
+ b.textContent=(zh?(id==='more'?'显示后 ':'显示前 '):(id==='more'?'Show next ':'Show previous '))+Math.min(100,Math.max(0,n))+(zh?' 位':'')+(id==='more'?' ↓':' ↑')
  }
 }
 function jumpMatch(){
@@ -256,7 +256,7 @@ function queueSearch(){
 function order(k){dir=sort==k?-dir:-1;sort=k;render()}
 function show(s){$('bodytext').innerHTML=s;localize($('bodytext'));box.showModal();box.scrollTop=0}
 function impressionInfo(){
- if(zh)return show(`<div class="impressionRules"><h2>展示次数如何统计？</h2><p>我们将符合条件的 X 帖子的浏览次数相加。同一人多次浏览可能产生多次展示。</p><h3>哪些帖子会计入？</h3><p>帖子必须包含我们追踪的项目账号或关键词。引用帖中，作者自己撰写的内容符合条件时也会计入。</p><p>不计入<b>回复、转发和推广帖</b>，也不计入项目官方账号及其他已排除账号的帖子。</p><h3>一篇帖子提到两个项目怎么算？</h3><p>例如，一篇同时提到 Ink 和 Nado 的帖子有 1,000 次展示。两个项目各计入 1,000 次，总榜也只计入 1,000 次。每个榜单按帖子 ID 去重。</p><p class="viewNote">展示次数以最近采集的数据为准，可能与 X 当前显示的数字不同。缺失的展示次数按零计算。</p></div>`)
+ if(zh)return show(`<div class="impressionRules"><h2>展示量如何统计？</h2><p>我们将符合条件的 X 帖子的浏览次数相加。同一人多次浏览可能产生多次展示。</p><h3>哪些帖子会计入？</h3><p>帖子必须包含我们追踪的项目账号或关键词。引用帖中，作者自己撰写的内容符合条件时也会计入。</p><p>不计入<b>回复、转发和推广帖</b>，也不计入项目官方账号及其他已排除账号的帖子。</p><h3>一篇帖子提到两个项目怎么算？</h3><p>例如，一篇同时提到 Ink 和 Nado 的帖子有 1,000 次展示。两个项目各计入 1,000 次，总榜也只计入 1,000 次。每个榜单按帖子 ID 去重。</p><p class="viewNote">展示量以最近采集的数据为准，可能与 X 当前显示的数字不同。未获取到展示量时按 0 计算。</p></div>`)
  show(`<div class="impressionRules"><h2>How are impressions counted?</h2>
  <p>We add up the views recorded for each eligible post on X. The same person can generate multiple views.</p>
  <h3>Which posts count?</h3>
@@ -370,7 +370,7 @@ function detail(i){
   const option=menu.children[choices.indexOf(t)]
   for(const b of menu.children)b.setAttribute('aria-checked',String(b===option))
   trigger.replaceChildren(...Array.from(option.childNodes,node=>node.cloneNode(true)))
-  trigger.setAttribute('aria-label',(zh?'热门帖子项目：':'Project for top posts: ')+tr(t))
+  trigger.setAttribute('aria-label',(zh?'按项目筛选帖子：':'Project for top posts: ')+tr(t))
  }
  function hideProjects(focus=false){
   menu.hidden=true
@@ -428,7 +428,7 @@ function detail(i){
  const share=$('shareX'),hint=$('shareHint')
  const filename='Proof-of-Ink-'+name+'.png'
  let file
- const caption=zh?'我的 Proof of Ink 🫟\n\n'+fmt(total.count)+' 篇帖子\n'+fmt(total.views)+' 次展示\n'+fmt(total.likes)+' 个赞\n\nInk 积分：'+fmt(overallScore)+'\n\n来晒晒你的成绩 👇\nhttps://proofofink.fun/':'Proof of Work? Nah.\nProof of Ink 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+'\n'+fmt(total.views)+(total.views===1?' impression':' impressions')+'\n'+fmt(total.likes)+(total.likes===1?' like':' likes')+'\n\nInk Score: '+fmt(overallScore)+'\n\nShow me your proof 👇\nhttps://proofofink.fun/'
+ const caption=zh?'Proof of Work？不，我晒的是 Proof of Ink 🫟\n\n'+fmt(total.count)+' 篇帖子\n'+fmt(total.views)+' 次展示\n'+fmt(total.likes)+' 个赞\n\nInk 积分：'+fmt(overallScore)+'\n\n你也来晒晒你的 Ink 积分吧 👇\nhttps://proofofink.fun/':'Proof of Work? Nah.\nProof of Ink 🫟\n\n'+fmt(total.count)+(total.count===1?' post':' posts')+'\n'+fmt(total.views)+(total.views===1?' impression':' impressions')+'\n'+fmt(total.likes)+(total.likes===1?' like':' likes')+'\n\nInk Score: '+fmt(overallScore)+'\n\nShow me your proof 👇\nhttps://proofofink.fun/'
  share.onclick=async()=>{
   const target='https://twitter.com/intent/tweet?text='+encodeURIComponent(caption)
   try{
@@ -945,7 +945,7 @@ header .rules{gap:3px}
 :lang(zh-CN) .stats div,:lang(zh-CN) th,:lang(zh-CN) .pod .lb{text-transform:none;letter-spacing:0}
 html[lang=zh-CN] .inkNotice b{white-space:nowrap}
 @media(max-width:700px){
-html[lang=zh-CN] #rows td:nth-child(4):after{content:"展示次数"}
+html[lang=zh-CN] #rows td:nth-child(4):after{content:"展示量"}
 html[lang=zh-CN] #rows td:nth-child(5):after{content:"点赞数"}
 html[lang=zh-CN] #rows td:nth-child(6):after{content:"帖子数"}
 html[lang=zh-CN] #rows td:nth-child(3):before{content:"积分 "}
