@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:47:00.518Z",
+ "updatedAt": "2026-12-23T01:47:19.148Z",
  "partial": [
   "2026-12-22"
  ],
@@ -486149,6 +486149,18 @@
    "viewCount": 104
   },
   {
+   "id": "2135390834006639011",
+   "createdAt": "2026-12-22T15:03:43.000Z",
+   "author": {
+    "id": "1313313824259227648",
+    "username": "50TFunds",
+    "avatar": "https://pbs.twimg.com/profile_images/1947279907693768704/zhgsUKjF_normal.jpg"
+   },
+   "fullText": "@krakenfx  launched USDC loans backed by bitcoin through Tydro, a lending market on Ink.\n\n@Figure  and Agora Data completed a ~$200MM securitization backed by auto loans originated on Agora Data’s platform and tokenized on Figure’s infrastructure.\n\n@coinbase began issuing tokens https://t.co/CzYplvee1X",
+   "likeCount": 0,
+   "viewCount": 143
+  },
+  {
    "id": "2135391298597302691",
    "createdAt": "2026-12-22T15:05:33.000Z",
    "author": {
@@ -486159,6 +486171,18 @@
    "fullText": "Look at ethereum:0x99991c6aabba5a096f24f250b73580f5179b9999 on @krakenpro ! 👀\n\nWe both get $300 if you sign up: https://t.co/3i0umrXO47\nOr use my invite code: bh93pzcf #kraken #lilcrypto https://t.co/srMHulZWKD",
    "likeCount": 2,
    "viewCount": 29
+  },
+  {
+   "id": "2135391885619257671",
+   "createdAt": "2026-12-22T15:07:53.000Z",
+   "author": {
+    "id": "1352567401",
+    "username": "shhhhhhlime",
+    "avatar": "https://pbs.twimg.com/profile_images/2130105909917483009/Gyp-lIcn_normal.jpg"
+   },
+   "fullText": "TVL on Ink didn’t dump to $147M because capital left\n\nDefiLlama just stopped counting the borrowed side of the USDe/USDT0 loops on Tydro\n\nNet deposits are what matter and those didn’t vanish overnight\n\n• Nado still doing ~$240M perps volume in 24h\n• Stablecoin float still",
+   "likeCount": 15,
+   "viewCount": 1808
   },
   {
    "id": "2135397989074223274",
@@ -486197,6 +486221,18 @@
    "viewCount": 253
   },
   {
+   "id": "2135400864701403338",
+   "createdAt": "2026-12-22T15:43:34.000Z",
+   "author": {
+    "id": "177374727",
+    "username": "danigorlo",
+    "avatar": "https://pbs.twimg.com/profile_images/2056772126468644864/_Md_2Vey_normal.jpg"
+   },
+   "fullText": "A lot of people saw Ink’s DeFi TVL drop from ~$700M to ~$147M on DefiLlama and assumed capital left the chain.\n\nIt didn’t.\n\nDefiLlama simply stopped counting the borrowed side of the big USDe/USDT0 loops on Tydro (to avoid artificial inflation from recursive leverage) and largely https://t.co/5yAMrFF2tO",
+   "likeCount": 0,
+   "viewCount": 33
+  },
+  {
    "id": "2135403538864062924",
    "createdAt": "2026-12-22T15:54:12.000Z",
    "author": {
@@ -486233,6 +486269,18 @@
    "viewCount": 474
   },
   {
+   "id": "2135419250764349773",
+   "createdAt": "2026-12-22T16:56:38.000Z",
+   "author": {
+    "id": "1830869164380299264",
+    "username": "EdgeCapitalMgmt",
+    "avatar": "https://pbs.twimg.com/profile_images/1831609114864033792/DX--aZTB_normal.jpg"
+   },
+   "fullText": "Exchanges are becoming the front door to DeFi credit.\n\nKraken launched bitcoin-backed USDC loans via Tydro on Ink at a 6.5% rate at launch. Coinbase has originated more than $3.4B in loans through Morpho since January 2025.\n\nOur view\n\nExchanges give DeFi lending protocols access https://t.co/pINraypjRU",
+   "likeCount": 1,
+   "viewCount": 120
+  },
+  {
    "id": "2135422979693555933",
    "createdAt": "2026-12-22T17:11:27.000Z",
    "author": {
@@ -486243,6 +486291,18 @@
    "fullText": "Kraken Wallet - Kraken Pro in a few taps. \nNo copying addresses, no picking networks.\n\nStables land on Pro, and the Ink Points grind starts. https://t.co/ffOjYa7lXJ",
    "likeCount": 6,
    "viewCount": 354
+  },
+  {
+   "id": "2135426521141768365",
+   "createdAt": "2026-12-22T17:25:31.000Z",
+   "author": {
+    "id": "1382917677157605383",
+    "username": "0xMambas",
+    "avatar": "https://pbs.twimg.com/profile_images/2055710320643993600/jQ86RUlA_normal.jpg"
+   },
+   "fullText": "Most chains ship a base layer and hope the ecosystem figures it out. $INK is going the other way the chain and the apps (Nado, Tydro, etc.) are being built as one system.",
+   "likeCount": 5,
+   "viewCount": 66
   },
   {
    "id": "2135426972314403317",
@@ -486351,6 +486411,18 @@
    "fullText": "🎄 A free game by @nadoHQ with $10,000 + 5 NFTs up for grabs\n\nFound a fun Christmas mini-game called 1000Xmas. Start with $1,000 in play money and try to grow it over 25 rounds. With 1000x leverage, things move fast 😅\n\n🏆 Your best balance goes on the leaderboard. The top 10 https://t.co/5ngchhDLJY",
    "likeCount": 0,
    "viewCount": 11
+  },
+  {
+   "id": "2135465962270757101",
+   "createdAt": "2026-12-22T20:02:15.000Z",
+   "author": {
+    "id": "1648403828503457796",
+    "username": "xDStani",
+    "avatar": "https://pbs.twimg.com/profile_images/2099587902757847041/ynjPe5pU_normal.jpg"
+   },
+   "fullText": "July was Ink's slowest month of 2026: $70M in DEX volume.\n\nDecember is at $401M with nine days left, already the best month of the year. Borrowing on Tydro went from $48M in early September to $525M today.\n\nI spent the weekend putting the whole year on one site, for Ink and five",
+   "likeCount": 0,
+   "viewCount": 16
   },
   {
    "id": "2135467262853492886",
