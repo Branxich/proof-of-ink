@@ -90,7 +90,7 @@ try{zh=localStorage.getItem('poi-language')==='zh-CN'}catch{}
 const cnLabels=new Map(Object.entries({
  'Leaderboard rules':'排行榜规则','How are points calculated?':'积分如何计算？','How are impressions counted?':'展示量如何统计？','Points':'积分','Impressions':'展示量','Made by':'制作人','Discover the voices shaping the Ink ecosystem on X.':'在 X 上发现推动 Ink 生态发展的创作者。','Proof of Ink is not affiliated with Ink.':'Proof of Ink 与 Ink 无官方关联。','Created for entertainment purposes only.':'本网站仅供娱乐。','All-time leaderboard':'总排行榜','⌕  Search @handle':'⌕  搜索 @用户名','Search creators':'搜索创作者','Previous match':'上一个结果','Next match':'下一个结果','Close':'关闭','Unofficial community leaderboard · Just for fun · No rewards':'非官方社区排行榜 · 仅供娱乐 · 无奖励',
  'All':'全部','Creators':'创作者','Creator':'创作者','Score':'积分','Likes':'点赞数','Posts':'帖子数','Ink score':'Ink 积分','No creators found':'未找到创作者','No matches':'无匹配结果','Loading…':'加载中…','Sync unavailable':'暂时无法同步','Awaiting first sync':'等待首次同步',
- 'Creator card':'创作者名片','↓ Download PNG':'↓ 下载 PNG','Share on 𝕏 ↗':'分享到 𝕏 ↗','Top 5 posts':'展示量最高的 5 篇帖子','By impressions':'按展示量从高到低排列','Projects':'项目','No posts for this project.':'该项目暂无帖子。','Open X ↗':'打开 X ↗','Card copied. Paste it into your post on X (Ctrl/⌘ + V).':'名片已复制，请在 X 帖子中粘贴（Ctrl/⌘ + V）。','Attach the downloaded PNG to your post.':'请将下载的 PNG 图片添加到帖子中。','Share on X copies the card for you to paste into your post.':'点击“分享到 X”可复制名片并粘贴到帖子中。',
+ 'Creator card':'创作者名片','↓ Download PNG':'↓ 下载 PNG','Share on 𝕏 ↗':'分享到 𝕏 ↗','Top 5 posts':'展示量最高的 5 篇帖子','By impressions':'按展示量从高到低排列','Projects':'项目','No posts for this project.':'该项目暂无帖子。','Open X ↗':'打开 X ↗','Card copied. Paste it into your post on X (Ctrl/⌘ + V).':'名片已复制，请在 X 帖子中粘贴（Ctrl/⌘ + V）。','Attach the downloaded PNG to your post.':'请将下载的 PNG 图片添加到帖子中。',
  'GLOBAL RANK':'总榜排名','INK SCORE':'Ink 积分','By project':'分项目统计','Project':'项目','First post':'首帖日期','Play animation':'播放动画','Pause animation':'暂停动画'
 }))
 function tr(s){return zh&&typeof s==='string'?(cnLabels.get(s.trim())||s):s}
@@ -457,7 +457,6 @@ function detail(i){
   if(!blob||current!==version||!can.isConnected)return
   file=new File([blob],filename,{type:'image/png'})
   share.disabled=false
-  hint.textContent=tr('Share on X copies the card for you to paste into your post.')
 
  },'image/png')
  }
