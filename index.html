@@ -188,14 +188,16 @@ ranked.forEach(a=>a.score=inkScore(a,overall?Object.keys(a.topics).length:1))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 return ranked
 }
+const hiddenFromAll=new Set('solflare solana kamino bybit_official iopaywallet ethereum blumcrypto alchemypay bnbchain raydium capitalmarkets wublockchain coinmarketcap onchain_wallet xtexchange vooi_io houdiniswap deksxyz phantom bubblemaps gate theblockco trondao kucoincom jupiterexchange mantle_official coindesk trustwallet coingecko pancakefi particlentwrk ston_fi'.split(' '))
+const visibleOverall=p=>!hiddenFromAll.has(p.name.toLowerCase())
 let globalRanks=new Map()
 function render(){
 avatarURLs=new Map()
 for(const p of data)if(typeof p.avatar==='string'&&/^https:\/\/pbs\.twimg\.com\/profile_images\/[\w./%-]+(?:\?[\w%&=.:-]+)?$/i.test(p.avatar))avatarURLs.set(p.name.toLowerCase(),p.avatar)
 
-const posts=data.filter(p=>filter==='All'||p.topics.includes(filter))
+const posts=data.filter(p=>filter==='All'?visibleOverall(p):p.topics.includes(filter))
 ranked=scoreRanking(posts,filter==='All')
-if(filter==='All'||!globalRanks.size)globalRanks=new Map((filter==='All'?ranked:scoreRanking(data,true)).map(a=>[a.name.toLowerCase(),a.rank]))
+if(filter==='All'||!globalRanks.size)globalRanks=new Map((filter==='All'?ranked:scoreRanking(data.filter(visibleOverall),true)).map(a=>[a.name.toLowerCase(),a.rank]))
 maxScore=Math.max(1,ranked[0]?.score||0)
 ranked.sort((a,b)=>dir*(a[sort]-b[sort])||a.rank-b.rank)
 $('mode').textContent=data===live?translateMode(liveLabel):data===demo?'● Demo data':data===sample?'TweetAPI · Sample':'Local import'
@@ -475,6 +477,7 @@ function drawCard(canvas,name,total,parts,logos,photo,fiction,overallScore){
  for(let i=0;i<42;i++){g.beginPath();g.ellipse(1100,40,120+i*10,50+i*6,-.75,0,Math.PI*2);g.stroke()}
  image(logos[3],55,45,58,29);text('Proof of Ink',130,87,41,'white',800)
  const place=globalRanks.get(name.toLowerCase())
+ if(place!=null){
  const tint=place===1?'#ffd140':place===2?'#e2eafa':place===3?'#f1aa76':place<=100?'#ffe5a3':'#c3a1ff'
  const label='#'+fmt(place)
  g.font='850 40px Satoshi,Arial'
@@ -489,6 +492,7 @@ function drawCard(canvas,name,total,parts,logos,photo,fiction,overallScore){
  text('GLOBAL RANK',x+80,83,24,'#dbcbff',750)
  text(label,x+269,87,40,tint,850)
  text('/ '+fmt(globalRanks.size),1117,84,26,'#e6dcff',550,'right')
+ }
  if(fiction)text('DEMO',455,81,25,'white',700)
  panel(55,148,148,148,74,'#7132f5')
  if(photo)image(photo,55,148,148,74);else text(name.slice(0,2).toUpperCase(),129,242,55,'white',800,'center')
