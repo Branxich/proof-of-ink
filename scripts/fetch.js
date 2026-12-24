@@ -20,6 +20,7 @@ if(require.main===module)console.log('Project',handle,startDay,endDay)
 if(!/^\w{1,15}$/.test(handle))throw Error('Invalid handle')
 const extra={
  krakenpro:['(@krakenpro OR "krakenpro" OR "kraken pro")',/(?:^|[^\w@])(?:@?krakenpro|kraken\s+pro)\b/i],
+ xstocksfi:['(@xStocksFi OR "xstocks")',/(?:^|[^\w@])(?:@xstocksfi|xstocks)\b/i],
  tydrohq:['(@tydrohq OR "tydro")',/(?:^|[^\w@])(?:@tydrohq|tydro)\b/i]
 }[handle]
 const ink=handle==='inkonchain'||!!extra
