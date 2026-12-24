@@ -1,6 +1,8 @@
 {
- "updatedAt": "2026-12-24T02:00:09.030Z",
- "partial": [],
+ "updatedAt": "2026-12-24T06:33:40.679Z",
+ "partial": [
+  "2025-06-02"
+ ],
  "data": [
   {
    "id": "1849309407651278891",
@@ -100551,6 +100553,42 @@
    "viewCount": 1405
   },
   {
+   "id": "1925549617589993683",
+   "createdAt": "2025-05-22T13:49:38.000Z",
+   "author": {
+    "id": "2704294333",
+    "username": "DeItaone",
+    "avatar": "https://pbs.twimg.com/profile_images/2088360110095478784/El9anzXH_normal.jpg"
+   },
+   "fullText": "KRAKEN TO LAUNCH TOKENIZED U.S. STOCKS FOR GLOBAL USERS\n\nKraken, a U.S.-based crypto exchange, will soon let non-U.S. users trade tokenized versions of popular U.S. stocks like Apple, Tesla, and Nvidia. These digital tokens, called xStocks, will trade 24/7 on the Solana",
+   "likeCount": 1860,
+   "viewCount": 360500
+  },
+  {
+   "id": "1925549746791342442",
+   "createdAt": "2025-05-22T13:50:09.000Z",
+   "author": {
+    "id": "2367079278",
+    "username": "Crypto_Potato",
+    "avatar": "https://pbs.twimg.com/profile_images/1363570339956068355/SV1eVRPi_normal.jpg"
+   },
+   "fullText": "🚨 Kraken plans to launch tokenized stocks &amp; ETFs for non-U.S. users, per WSJ.\n\nOver 50 assets will be available as xStocks — trading 24/7 on #Solana , backed 1:1 by real shares via Backed.\n\nRollout starts in Europe, LATAM, Africa &amp; Asia. https://t.co/FG89ek3CJE",
+   "likeCount": 8,
+   "viewCount": 573
+  },
+  {
+   "id": "1925550099448660154",
+   "createdAt": "2025-05-22T13:51:33.000Z",
+   "author": {
+    "id": "1508426880860704771",
+    "username": "wallstengine",
+    "avatar": "https://pbs.twimg.com/profile_images/1691846947857178624/oZp5wB4r_normal.jpg"
+   },
+   "fullText": "Kraken's bringing tokenized U.S. stocks like $AAPL, $TSLA, and $NVDA to global users—launching soon in Europe, LatAm, Asia, and Africa. These “xStocks” will trade 24/7 on Solana, backed 1:1 by real shares. Not for U.S. users. Over 50 names coming, incl. SPY &amp; GLD.",
+   "likeCount": 43,
+   "viewCount": 9268
+  },
+  {
    "id": "1925550362326429867",
    "createdAt": "2025-05-22T13:52:36.000Z",
    "author": {
@@ -100561,6 +100599,222 @@
    "fullText": "Now imagine @VelodromeFi + @inkonchain \n\n🔥",
    "likeCount": 13,
    "viewCount": 748
+  },
+  {
+   "id": "1925550465216819348",
+   "createdAt": "2025-05-22T13:53:00.000Z",
+   "author": {
+    "id": "1659485452204937218",
+    "username": "Metaverse_Guild",
+    "avatar": "https://pbs.twimg.com/profile_images/2102738247625371648/V0IeW28j_normal.jpg"
+   },
+   "fullText": "Tokenized stocks season started!\n\nKraken plans to launch #tokenized stocks &amp; ETFs for non-U.S. users, per WSJ.\n\nOver 50 assets will be available as @xStocksFi  — trading 24/7 on #Solana, backed 1:1 by real shares via Backed\n$sol https://t.co/By81oTmF52",
+   "likeCount": 4,
+   "viewCount": 738
+  },
+  {
+   "id": "1925551385099300990",
+   "createdAt": "2025-05-22T13:56:39.000Z",
+   "author": {
+    "id": "824639603978096640",
+    "username": "qiqileyuan",
+    "avatar": "https://pbs.twimg.com/profile_images/2010357197667237888/NOhMJNs-_normal.jpg"
+   },
+   "fullText": "Kraken 计划推出包括nvda，tesla，apple等超过 50 只股票和交易所交易基⾦的代币化版本，这些新型代币称为“xStocks”品牌。它们将部署在Solana 区块链平台上，7*24交易，美国客户没法交易，xStocks 代币将由基础证券的股票⽀持，Kraken 的合作公司 Backed Finance",
+   "likeCount": 9,
+   "viewCount": 2135
+  },
+  {
+   "id": "1925551692399194334",
+   "createdAt": "2025-05-22T13:57:53.000Z",
+   "author": {
+    "id": "1244266306485932034",
+    "username": "Sino_Market",
+    "avatar": "https://pbs.twimg.com/profile_images/1328240753353523200/XYefJVjh_normal.jpg"
+   },
+   "fullText": "Kraken to Launch Tokenized U.S. Stocks for Non-U.S. Investors with 24/7 Trading\nKraken plans to launch tokenized versions of over 50 U.S. stocks and ETFs for non-U.S. customers, starting in Europe, Latin America, Africa, and Asia. These “xStocks” will trade 24/7 on the Solana",
+   "likeCount": 24,
+   "viewCount": 8513
+  },
+  {
+   "id": "1925551806366490763",
+   "createdAt": "2025-05-22T13:58:20.000Z",
+   "author": {
+    "id": "1400617655262928898",
+    "username": "MiloXTrading",
+    "avatar": "https://pbs.twimg.com/profile_images/1905992430702264320/OLFWxiHx_normal.jpg"
+   },
+   "fullText": "Kraken is set to launch tokenized U.S. stocks like $AAPL, $TSLA, and $NVDA for global users in Europe, LatAm, Asia, and Africa. These “xStocks” will trade 24/7 on Solana, backed 1:1 by real shares. Over 50 names are coming, including SPY &amp; GLD. 🌍 #Crypto",
+   "likeCount": 1,
+   "viewCount": 102
+  },
+  {
+   "id": "1925552829810225342",
+   "createdAt": "2025-05-22T14:02:24.000Z",
+   "author": {
+    "id": "706191666219196420",
+    "username": "tenet_research",
+    "avatar": "https://pbs.twimg.com/profile_images/2045229105436585984/L1Gnnstj_normal.jpg"
+   },
+   "fullText": "📈 Kraken to Launch Tokenized U.S. Stocks for Global Users\n\nKraken, the U.S.-based crypto exchange, is rolling out tokenized U.S. stocks—called xStocks—for non-U.S. users, enabling 24/7 trading of popular names like Apple $AAPL, Tesla $TSLA, and Nvidia $NVDA on the Solana",
+   "likeCount": 0,
+   "viewCount": 721
+  },
+  {
+   "id": "1925553346246758462",
+   "createdAt": "2025-05-22T14:04:27.000Z",
+   "author": {
+    "id": "1915798875912470528",
+    "username": "Tickerwire",
+    "avatar": "https://pbs.twimg.com/profile_images/1935880897510637568/o8Bbc6Gp_normal.jpg"
+   },
+   "fullText": "$TSLA, $AAPL, and $NVDA will soon trade as tokenized equities on crypto exchange Kraken. The new ‘xStocks’ program lets users trade 50+ top U.S. stocks 24/7 via blockchain. \n\nUnlike Binance’s failed 2021 attempt, Kraken’s version is backed by real shares. https://t.co/WgwXO4xffT",
+   "likeCount": 3,
+   "viewCount": 177
+  },
+  {
+   "id": "1925555751008821574",
+   "createdAt": "2025-05-22T14:14:00.000Z",
+   "author": {
+    "id": "1887591196526022658",
+    "username": "Kasol21",
+    "avatar": "https://pbs.twimg.com/profile_images/1903593658122895360/bKVmDnIQ_normal.jpg"
+   },
+   "fullText": "$XSTOCKS \n\nMtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump https://t.co/qAGzs0lKeN",
+   "likeCount": 5,
+   "viewCount": 2587
+  },
+  {
+   "id": "1925555918873206854",
+   "createdAt": "2025-05-22T14:14:40.000Z",
+   "author": {
+    "id": "1501997405755088900",
+    "username": "waleswoosh",
+    "avatar": "https://pbs.twimg.com/profile_images/1700199367511064576/v-3PNyPw_normal.jpg"
+   },
+   "fullText": "Another big step for crypto:\n\n1) Kraken plans to tokenize 50 US stocks and ETFs.\n\n2) \"xStocks\" will be tradable 24/7 on the Solana blockchain and are backed by real shares.\n\n3) Cheaper and easier access for investors.\n\nHuge https://t.co/sSUQzTjOX9",
+   "likeCount": 392,
+   "viewCount": 29363
+  },
+  {
+   "id": "1925555985592049708",
+   "createdAt": "2025-05-22T14:14:56.000Z",
+   "author": {
+    "id": "1892300867409199104",
+    "username": "CabalSpySol",
+    "avatar": "https://pbs.twimg.com/profile_images/2028449795908706304/CCUZ92pS_normal.jpg"
+   },
+   "fullText": "️ KOL Trade Detected - 11 KOLs detected for:\n\nToken: $XSTOCKS CA: MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump\nTwitter Posts about this token: 110\n\nTotal Bundles: 31\nTotal Bundle Supply: 111.33616869936911%\nActive Bundles supply: 3.355522746061%\n\nMarket Cap: $594,195.00 https://t.co/0lhU3FPTbN",
+   "likeCount": 7,
+   "viewCount": 2789
+  },
+  {
+   "id": "1925556040851988876",
+   "createdAt": "2025-05-22T14:15:09.000Z",
+   "author": {
+    "id": "1485077772821311490",
+    "username": "0xove",
+    "avatar": "https://pbs.twimg.com/profile_images/2131206487062036480/CTarODHJ_normal.jpg"
+   },
+   "fullText": "$xstocks send that higher initials out https://t.co/jfKu1s4yUb",
+   "likeCount": 6,
+   "viewCount": 402
+  },
+  {
+   "id": "1925556628595855679",
+   "createdAt": "2025-05-22T14:17:30.000Z",
+   "author": {
+    "id": "1888832422441361408",
+    "username": "DZbtc66",
+    "avatar": "https://pbs.twimg.com/profile_images/2088536450052898816/fZhHURi7_normal.jpg"
+   },
+   "fullText": "#XSTOCKS   进小群一起冲狗+主页简介Vx！\nMtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump\n\n95K位置小buy了一手，\n直接速通800K  拿下7X https://t.co/5u9EXjDY9h",
+   "likeCount": 1,
+   "viewCount": 1378
+  },
+  {
+   "id": "1925558831071084794",
+   "createdAt": "2025-05-22T14:26:15.000Z",
+   "author": {
+    "id": "1894264548259237893",
+    "username": "TimYoung_Alpha",
+    "avatar": "https://pbs.twimg.com/profile_images/1927763623126122496/AXaekKUa_normal.jpg"
+   },
+   "fullText": "$XSTOCKS\n\nMtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump\n\nThis token link to @xStocksFi but official account not confirm the CA yet. Be careful!\nBut if this CA is real, 1m MC is easy.\n\nAlpha degen channel: https://t.co/1A64n7Ks9m https://t.co/VIpBCkL7d7",
+   "likeCount": 2,
+   "viewCount": 1169
+  },
+  {
+   "id": "1925560397484237024",
+   "createdAt": "2025-05-22T14:32:28.000Z",
+   "author": {
+    "id": "1576728897252601856",
+    "username": "stocktrainkorea",
+    "avatar": "https://pbs.twimg.com/profile_images/1799676595327967232/V1Kwgceg_normal.jpg"
+   },
+   "fullText": "✅️Kraken, 미국 주식 ‘토큰화’ 출시… 애플·테슬라·엔비디아 등 글로벌 24/7 거래 가능\n\n미국 기반 암호화폐 거래소 Kraken이 미국 외 거주자를 대상으로 미국 주요 주식을 ‘토큰화(xStocks)’해 거래할 수 있는 서비스를 곧 출시할 예정임.\n\n이 서비스는 Solana 블록체인에서 24시간 실시간 거래를",
+   "likeCount": 2,
+   "viewCount": 390
+  },
+  {
+   "id": "1925562014153220528",
+   "createdAt": "2025-05-22T14:38:54.000Z",
+   "author": {
+    "id": "1251249987230609409",
+    "username": "MarzellCrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/2019904862142578688/l_WUcoLW_normal.jpg"
+   },
+   "fullText": "Kraken Launches Tokenized U.S. Stocks for Global Users\n\nCrypto exchange Kraken will soon offer tokenized versions of top U.S. stocks—like Apple, Tesla, and Nvidia—to users outside the U.S. via the Solana blockchain. Branded as “xStocks,” these 24/7 tradable tokens are backed 1:1 https://t.co/NWd0rs9ZjY",
+   "likeCount": 7,
+   "viewCount": 1087
+  },
+  {
+   "id": "1925562183540199819",
+   "createdAt": "2025-05-22T14:39:34.000Z",
+   "author": {
+    "id": "1377202490643517444",
+    "username": "pnxgrp",
+    "avatar": "https://pbs.twimg.com/profile_images/1386747489341018116/oxDuMbWt_normal.jpg"
+   },
+   "fullText": "🚀 @Krakenfx will launch tokenized U.S. stocks for international users\n\n#Kraken is set to launch tokenized U.S. stocks, like #Apple, #Tesla, and #Nvidia, for international users. These digital tokens backed 1:1 by shares of the actual underlying stocks, called #xStocks, will be https://t.co/h11ReP9gOF",
+   "likeCount": 18,
+   "viewCount": 961
+  },
+  {
+   "id": "1925562788132319576",
+   "createdAt": "2025-05-22T14:41:58.000Z",
+   "author": {
+    "id": "744070482832596992",
+    "username": "joshdcaplan",
+    "avatar": "https://pbs.twimg.com/profile_images/2062664209209384960/Q-3HSiBb_normal.jpg"
+   },
+   "fullText": "Kraken will soon let non-U.S. users trade tokenized versions of popular stocks like Apple, Tesla, and Nvidia. \n\nThese digital tokens, called xStocks, will trade 24/7 on the Solana blockchain, offering global investors easier and cheaper access to U.S. equities.",
+   "likeCount": 4,
+   "viewCount": 612
+  },
+  {
+   "id": "1925563113044070562",
+   "createdAt": "2025-05-22T14:43:16.000Z",
+   "author": {
+    "id": "1560760602",
+    "username": "coinally1",
+    "avatar": "https://pbs.twimg.com/profile_images/2078917665117122560/1qkiLhP1_normal.jpg"
+   },
+   "fullText": "I Highlighted #XSTOCKS at $58K💸Mcap\n📍\nI shared the Gems earlier on my Private 📩 TG \n\nCa:\nMtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump.\n\n#SOLANA\n#SOL\n#MEMECOINS\n#PUMPSWAP https://t.co/SVQqaoq2wo",
+   "likeCount": 1,
+   "viewCount": 956
+  },
+  {
+   "id": "1925565353523896692",
+   "createdAt": "2025-05-22T14:52:10.000Z",
+   "author": {
+    "id": "1377535469131472896",
+    "username": "coinsholderx",
+    "avatar": "https://pbs.twimg.com/profile_images/1845378110818222084/V75ew8dP_normal.jpg"
+   },
+   "fullText": "Kraken to Launch Tokenized Equities for Global Markets!\n\nKey Highlight:\n- Kraken introduces xStocks, offering access to U.S.-listed stocks via Solana blockchain.\n\nhttps://t.co/551xgVAJKL\n#Crypto #CryptoNews #CryptocurrencyNews #Kraken #Solana",
+   "likeCount": 1,
+   "viewCount": 48
   },
   {
    "id": "1925566687413510570",
@@ -100575,6 +100829,258 @@
    "viewCount": 9706
   },
   {
+   "id": "1925567561262936564",
+   "createdAt": "2025-05-22T15:00:56.000Z",
+   "author": {
+    "id": "1291725557164650499",
+    "username": "ImmutableSOL",
+    "avatar": "https://pbs.twimg.com/profile_images/1839684349031034880/UEyXvOcU_normal.jpg"
+   },
+   "fullText": ".@xStocksFi looks interesting, stocks on solana backed by kraken. \n\nLPs, Lending etc.",
+   "likeCount": 3,
+   "viewCount": 415
+  },
+  {
+   "id": "1925567819410022441",
+   "createdAt": "2025-05-22T15:01:58.000Z",
+   "author": {
+    "id": "1367118270369849351",
+    "username": "BackedFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1899781129630085120/vy_XlFaf_normal.jpg"
+   },
+   "fullText": "Introducing xStocks ❎\n\nA new line of tokenized assets to transform the way people interact with finance, with over 50 stocks and ETFs soon available on @krakenfx and @solana. No borders, no brokers, no barriers.\n\nIn your wallet to own, integrated with DeFi to use, boundless to",
+   "likeCount": 564,
+   "viewCount": 139565
+  },
+  {
+   "id": "1925567851131543718",
+   "createdAt": "2025-05-22T15:02:05.000Z",
+   "author": {
+    "id": "1751873156401528832",
+    "username": "NAN1992_AA",
+    "avatar": "https://pbs.twimg.com/profile_images/1751873427382861824/cLdgcUoN_normal.jpg"
+   },
+   "fullText": "$XSTOCKS 代幣化股票概念，新鲜\n\n官推认证，几百粉丝，4月注册，未有改名\n\n筹码分布比较干净\n\nCA:MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump https://t.co/1Kz9wBN24A",
+   "likeCount": 1,
+   "viewCount": 1280
+  },
+  {
+   "id": "1925568846745776152",
+   "createdAt": "2025-05-22T15:06:03.000Z",
+   "author": {
+    "id": "17151176",
+    "username": "marklg",
+    "avatar": "https://pbs.twimg.com/profile_images/2066376623033638912/a1g2DjD0_normal.jpg"
+   },
+   "fullText": "Today I had the pleasure of announcing xStocks: Permissionless, onchain, 24/7, stocks - built for everyone.  \n\nhttps://t.co/R8BzybjPsy",
+   "likeCount": 908,
+   "viewCount": 82377
+  },
+  {
+   "id": "1925568943512854545",
+   "createdAt": "2025-05-22T15:06:26.000Z",
+   "author": {
+    "id": "1531616725355339777",
+    "username": "peanutfo",
+    "avatar": "https://pbs.twimg.com/profile_images/2048938910596943872/cleoTO5r_normal.jpg"
+   },
+   "fullText": "Kraken to tokenize 50 US stocks &amp; ETFs as \"xStocks\" on Solana, enabling 24/7 trading backed by real shares for cheaper, easier investor access.",
+   "likeCount": 2,
+   "viewCount": 65
+  },
+  {
+   "id": "1925569927605309557",
+   "createdAt": "2025-05-22T15:10:20.000Z",
+   "author": {
+    "id": "1566764707985657857",
+    "username": "ForklogUA",
+    "avatar": "https://pbs.twimg.com/profile_images/1566765473374806018/BR31So84_normal.jpg"
+   },
+   "fullText": "Криптобіржа Kraken анонсувала запуск xStocks — лінійки з «понад 50» токенізованих американських ETF та акцій Solana. До переліку увійдуть Apple, Nvidia та Tesla, а також SPDR S&amp;P 500 ETF. Про це повідомляє WSJ.\n\n#Kraken #ТокенізаціяАктивів \n\nhttps://t.co/C7VpywbsRq",
+   "likeCount": 2,
+   "viewCount": 20
+  },
+  {
+   "id": "1925570685675438182",
+   "createdAt": "2025-05-22T15:13:21.000Z",
+   "author": {
+    "id": "1874301378127953920",
+    "username": "CryptoStakePro",
+    "avatar": "https://pbs.twimg.com/profile_images/1924557473760829440/yJRd99Dh_normal.jpg"
+   },
+   "fullText": "#Kracken just announced live at #SolanaCon Xstocks built on the #Solana network. Buying securities on the #Blockchain https://t.co/oGwFZtFXKc",
+   "likeCount": 2,
+   "viewCount": 114
+  },
+  {
+   "id": "1925570978018369774",
+   "createdAt": "2025-05-22T15:14:31.000Z",
+   "author": {
+    "id": "1113108798204506113",
+    "username": "0xCryptoGreekie",
+    "avatar": "https://pbs.twimg.com/profile_images/2069140091847774208/e5Uq-Eto_normal.jpg"
+   },
+   "fullText": "Kraken exchange, has announced plans to offer tokenized versions of over 50 U.S. stocks and ETFs, called “xStocks,” to non-U.S. users \n\nStarting in Europe, Latin America, Africa, and Asia.\n\nThese digital tokens, backed 1:1 by real shares, will trade 24/7 on the #Solana",
+   "likeCount": 0,
+   "viewCount": 122
+  },
+  {
+   "id": "1925571502113444241",
+   "createdAt": "2025-05-22T15:16:36.000Z",
+   "author": {
+    "id": "834919460",
+    "username": "leviadam1",
+    "avatar": "https://pbs.twimg.com/profile_images/836280815273328640/KLdHcHOJ_normal.jpg"
+   },
+   "fullText": "Incredibly excited about this. @xStocksFi brings us closer to realizing the vision we had in 2021, when Backed was created. It's time to upgrade the financial system, and I'm glad to work with @krakenfx and @solana on this mission.",
+   "likeCount": 21,
+   "viewCount": 1730
+  },
+  {
+   "id": "1925572071242797483",
+   "createdAt": "2025-05-22T15:18:51.000Z",
+   "author": {
+    "id": "1435897632581357572",
+    "username": "SolanaFloor",
+    "avatar": "https://pbs.twimg.com/profile_images/1836427519836217344/kQxl-LQo_normal.png"
+   },
+   "fullText": "🚨BREAKING: @krakenfx to launch xStocks on @solana, allowing Solana users to trade tokenized stocks like Apple, Tesla, and others, issued by @BackedFi. https://t.co/lAyGEiwLS3",
+   "likeCount": 918,
+   "viewCount": 78319
+  },
+  {
+   "id": "1925572661905850511",
+   "createdAt": "2025-05-22T15:21:12.000Z",
+   "author": {
+    "id": "1379774059840344064",
+    "username": "solana_daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1963912228115300352/-rO9dqEt_normal.jpg"
+   },
+   "fullText": "🚨Kraken partners with Backed to launch xStocks on Solana, offering tokenized U.S. stocks &amp; ETFs for non-U.S. users. Trade 24/7 globally, backed 1:1 by real shares. Rollout starts in Europe, LATAM, Africa, Asia.🚨 https://t.co/SXZKW0dauu",
+   "likeCount": 45,
+   "viewCount": 5894
+  },
+  {
+   "id": "1925573414452174885",
+   "createdAt": "2025-05-22T15:24:12.000Z",
+   "author": {
+    "id": "134962466",
+    "username": "ameliamariec",
+    "avatar": "https://pbs.twimg.com/profile_images/1682054656120483840/kQ8H3mds_normal.jpg"
+   },
+   "fullText": "When Wall Street sleeps...Internet Capital Markets eat. @krakenfx @BackedFi and @solana are closing the \"missing middle\" of assets available onchain by offering tokenized public equities: xstocks. \n\nhttps://t.co/jmiJledRex",
+   "likeCount": 17,
+   "viewCount": 3384
+  },
+  {
+   "id": "1925574023502512529",
+   "createdAt": "2025-05-22T15:26:37.000Z",
+   "author": {
+    "id": "1505874016761831430",
+    "username": "DegenerateNews",
+    "avatar": "https://pbs.twimg.com/profile_images/2125911838491541504/159EGiej_normal.jpg"
+   },
+   "fullText": "BREAKING: KRAKEN ANNOUNCES ITS NEW PARTNERSHIP WITH BACKED FOR THE LAUNCH OF XSTOCKS ON SOLANA TO OFFER TOKENIZED VERSIONS OF U.S.-LISTED EQUITIES, AVAILABLE SOON TO ELIGIBLE KRAKEN CLIENTS IN SELECT NON-U.S. MARKETS\n\n https://t.co/DkBeg3bBch",
+   "likeCount": 836,
+   "viewCount": 55775
+  },
+  {
+   "id": "1925574546934972683",
+   "createdAt": "2025-05-22T15:28:42.000Z",
+   "author": {
+    "id": "1218201754153750533",
+    "username": "coinacademy_fr",
+    "avatar": "https://pbs.twimg.com/profile_images/1476995654228623364/gJBeevrF_normal.jpg"
+   },
+   "fullText": "🚨 Kraken lance les ‘xStocks’, permettant le trading d’actions tokenisées du marché américain.\nhttps://t.co/NewQkhTveo",
+   "likeCount": 31,
+   "viewCount": 9623
+  },
+  {
+   "id": "1925574602559775104",
+   "createdAt": "2025-05-22T15:28:55.000Z",
+   "author": {
+    "id": "878275753842008064",
+    "username": "CryptoCurb",
+    "avatar": "https://pbs.twimg.com/profile_images/2077012991678013440/klzpH3rP_normal.jpg"
+   },
+   "fullText": "🚨 JUST IN:   KRAKEN TO LAUNCH XSTOCKS ON SOLANA— ALLOWING SOLANA USERS TO TRADE TOKENIZED STOCKS. https://t.co/4esshPlT0F",
+   "likeCount": 490,
+   "viewCount": 13328
+  },
+  {
+   "id": "1925574869191991583",
+   "createdAt": "2025-05-22T15:29:58.000Z",
+   "author": {
+    "id": "1760673995194843137",
+    "username": "0xTechMelon",
+    "avatar": "https://pbs.twimg.com/profile_images/2014745970869665792/YyAjtKzw_normal.png"
+   },
+   "fullText": "MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump\n官方是很正规的项目，想啥推特公布ca呢。。。\n目前这个ca还能抄的原因是，很多大平台宣布和xstocks合作，热度在这里，会一直提$XTOCKS",
+   "likeCount": 2,
+   "viewCount": 2528
+  },
+  {
+   "id": "1925575420268711956",
+   "createdAt": "2025-05-22T15:32:10.000Z",
+   "author": {
+    "id": "1685593954094391297",
+    "username": "broccoli_tech",
+    "avatar": "https://pbs.twimg.com/profile_images/1959883663208001536/QYPvlpHq_normal.jpg"
+   },
+   "fullText": "Invest in India💥\n\n🚨 JUST IN: Kraken unveils xStocks—tokenized U.S. equities like Apple 🍎, Tesla 🚗, and Nvidia 💻—available 24/7 for global investors 🌍\n🔗 Powered by Solana blockchain, backed 1:1 by real shares via Backed Finance\n📈 Trade anytime, anywhere—bridging Wall https://t.co/GD27ch1NyM",
+   "likeCount": 1,
+   "viewCount": 128
+  },
+  {
+   "id": "1925575539441500336",
+   "createdAt": "2025-05-22T15:32:38.000Z",
+   "author": {
+    "id": "1865066219885277184",
+    "username": "Alex_Cryptodev",
+    "avatar": "https://pbs.twimg.com/profile_images/1911039164230819840/L6H7tWlm_normal.jpg"
+   },
+   "fullText": "📷 Pump Detected 📷\nToken: XSTOCKS\nCurrent Mcap: $365.70K📷\n\nCA: MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump",
+   "likeCount": 2,
+   "viewCount": 191
+  },
+  {
+   "id": "1925575572538687537",
+   "createdAt": "2025-05-22T15:32:46.000Z",
+   "author": {
+    "id": "1329839628237606912",
+    "username": "thesolanapost",
+    "avatar": "https://pbs.twimg.com/profile_images/2006456924640821248/A_pf_ixl_normal.jpg"
+   },
+   "fullText": "🚨 Kraken announces a partnership with @BackedFi to launch @xStocksFi on @Solana, bringing tokenized U.S. equities to eligible clients in select non-U.S. markets. https://t.co/Yb6tAOT8KR",
+   "likeCount": 313,
+   "viewCount": 23024
+  },
+  {
+   "id": "1925575870695055868",
+   "createdAt": "2025-05-22T15:33:57.000Z",
+   "author": {
+    "id": "1913345639305584640",
+    "username": "timGolfmeta",
+    "avatar": "https://pbs.twimg.com/profile_images/2134044310060380160/8Bb6Ro2A_normal.jpg"
+   },
+   "fullText": "XSTOCKS 🚨\n\nDYOR \n\nHURRY UP",
+   "likeCount": 5,
+   "viewCount": 83
+  },
+  {
+   "id": "1925577137551011999",
+   "createdAt": "2025-05-22T15:38:59.000Z",
+   "author": {
+    "id": "1817641005098930176",
+    "username": "nerdy_hex",
+    "avatar": "https://pbs.twimg.com/profile_images/2087085296252780544/mcTgqV80_normal.jpg"
+   },
+   "fullText": "Big if true\n\n#XSTOCKS",
+   "likeCount": 5,
+   "viewCount": 870
+  },
+  {
    "id": "1925579366165102856",
    "createdAt": "2025-05-22T15:47:51.000Z",
    "author": {
@@ -100585,6 +101091,54 @@
    "fullText": "𝐒𝐡𝐫𝐨𝐨𝐦𝐲: 𝐁𝐫𝐢𝐝𝐠𝐞 𝐁𝐞𝐭𝐰𝐞𝐞𝐧 𝐑𝐞𝐚𝐥𝐦𝐬.\nSpores drift through moonlight\nAncient pathways come alive\nTwo worlds touch as one\n\nForest floor whispers\nFungi weave between the veils\nReality bends\n\n@krakenfx @inkonchain @ShroomyProject  in one picture💜 https://t.co/jPkD1ac7vW",
    "likeCount": 5,
    "viewCount": 59
+  },
+  {
+   "id": "1925580178149056813",
+   "createdAt": "2025-05-22T15:51:04.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $BUBBLE 66K ➜ 2M 29x\n🥈 $1 51K ➜ 1M 26x\n🥉 $KLED 409K ➜ 8M 21x\n5️⃣ $KLED 206K ➜ 3M 17x\n6️⃣ #XSTOCKS 56K ➜ 815K 15x\n7️⃣ $Elias 41K ➜ 480K 12x\n8️⃣ $meda 69K ➜ 683K 10x\n9️⃣ #Goofreck 60K ➜ 420K 8x\n🔟 $MINE 16K ➜ 127K 8x\nhttps://t.co/tfW8YmMqBE",
+   "likeCount": 1,
+   "viewCount": 694
+  },
+  {
+   "id": "1925580681075163427",
+   "createdAt": "2025-05-22T15:53:04.000Z",
+   "author": {
+    "id": "1869708781376184320",
+    "username": "BlockrotAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1869713511175290880/B3rTHAJy_normal.jpg"
+   },
+   "fullText": "solana xstocks https://t.co/lenECtlM2x",
+   "likeCount": 1,
+   "viewCount": 34
+  },
+  {
+   "id": "1925581133393400251",
+   "createdAt": "2025-05-22T15:54:52.000Z",
+   "author": {
+    "id": "1624286098737483778",
+    "username": "HashNewsHK",
+    "avatar": "https://pbs.twimg.com/profile_images/1897427981754359810/Bl4BZtTt_normal.jpg"
+   },
+   "fullText": "Kraken宣布在Solana上推出xStock平台提供美股代币化版本\n\n哈世链闻消息，Kraken在X平台宣布推出xStocks，将在Solana上提供美股代币化版本，面向特定非美国市场中符合条件的客户开放。\n\n$SOL #Cryptocurrency #Blockchain #Kraken #Solana #xStocks",
+   "likeCount": 2,
+   "viewCount": 348
+  },
+  {
+   "id": "1925581350930620655",
+   "createdAt": "2025-05-22T15:55:44.000Z",
+   "author": {
+    "id": "1554552532537688064",
+    "username": "W3Gamer_",
+    "avatar": "https://pbs.twimg.com/profile_images/2004027404096794624/pepnwcd5_normal.jpg"
+   },
+   "fullText": "⚡️ JUST IN: @krakenfx to launch tokenized U.S. stocks for global users — trading 24/7 on Solana.\n\nTheir new product named xStocks will launch for users across Europe, Asia, LATAM, and Africa. https://t.co/IzUb5MSMXu",
+   "likeCount": 3,
+   "viewCount": 383
   },
   {
    "id": "1925581545768665446",
@@ -100611,6 +101165,42 @@
    "viewCount": 57
   },
   {
+   "id": "1925582886805115387",
+   "createdAt": "2025-05-22T16:01:50.000Z",
+   "author": {
+    "id": "1871373765285941248",
+    "username": "Crypt0_Circle",
+    "avatar": "https://pbs.twimg.com/profile_images/1960905758112931840/MEVtAvcS_normal.jpg"
+   },
+   "fullText": "📰NEWS: @krakenfx to launch xStocks on @solana, allowing Solana users to trade tokenized stocks like Apple, Tesla, and others, issued by @BackedFi.",
+   "likeCount": 3,
+   "viewCount": 162
+  },
+  {
+   "id": "1925583671714582802",
+   "createdAt": "2025-05-22T16:04:57.000Z",
+   "author": {
+    "id": "2242784066",
+    "username": "BillKingTM",
+    "avatar": "https://pbs.twimg.com/profile_images/2058943055302893568/huo6Sm3t_normal.jpg"
+   },
+   "fullText": "xStocks are here 🔥🔥🔥",
+   "likeCount": 4,
+   "viewCount": 385
+  },
+  {
+   "id": "1925584114985415071",
+   "createdAt": "2025-05-22T16:06:43.000Z",
+   "author": {
+    "id": "1456618721561223168",
+    "username": "Blysblysblys",
+    "avatar": "https://pbs.twimg.com/profile_images/1938264610965962752/nroBXjpo_normal.jpg"
+   },
+   "fullText": "🚀 Big SOLANA News! @KrakenExchange is shaking up finance with tokenized stocks on @Solana! 🌐 Trade digital versions of giants like @Apple, @Tesla, and @Nvidia, plus 50+ stocks &amp; ETFs, 24/7 from anywhere! Powered by Solana’s lightning-fast blockchain, Kraken’s xStocks bring",
+   "likeCount": 3,
+   "viewCount": 121
+  },
+  {
    "id": "1925585044396998660",
    "createdAt": "2025-05-22T16:10:24.000Z",
    "author": {
@@ -100621,6 +101211,78 @@
    "fullText": "How you wanna play this? \n\nTokenized equity onchain means volume for @VelodromeFi the dominant dex on @inkonchain \n\nAnd @aeroxyz on @base will be the huge beneficiary of this push through.\n\nPlan accordingly.\n\nBoth $VELO and $AERO are my core alt holding along with",
    "likeCount": 13,
    "viewCount": 2595
+  },
+  {
+   "id": "1925585572346896446",
+   "createdAt": "2025-05-22T16:12:30.000Z",
+   "author": {
+    "id": "4630367235",
+    "username": "0xZentsu",
+    "avatar": "https://pbs.twimg.com/profile_images/2082349791699439616/bvE1F0OV_normal.jpg"
+   },
+   "fullText": "KrakenはBackedと提携し、xStocksを発表！\nSolana上でトークン化された米国上場株式を取引できるようになります。🔥",
+   "likeCount": 6,
+   "viewCount": 3799
+  },
+  {
+   "id": "1925585586230108477",
+   "createdAt": "2025-05-22T16:12:34.000Z",
+   "author": {
+    "id": "14814762",
+    "username": "joemccann",
+    "avatar": "https://pbs.twimg.com/profile_images/2085804190962724864/ZcPdoU90_normal.jpg"
+   },
+   "fullText": "According to Kraken, the exchange and Backed chose Solana as the first chain for xStocks because of its “unmatched performance, low latency and thriving global ecosystem.”  https://t.co/9mzIHVB69s",
+   "likeCount": 262,
+   "viewCount": 10256
+  },
+  {
+   "id": "1925587868686200996",
+   "createdAt": "2025-05-22T16:21:38.000Z",
+   "author": {
+    "id": "1620776612592783360",
+    "username": "adityaeth",
+    "avatar": "https://pbs.twimg.com/profile_images/1887148195018342400/PmuYp8tM_normal.jpg"
+   },
+   "fullText": "Wall Street closes at 4 PM. Crypto never sleeps. Now, thanks to Kraken, stocks won’t either.\n\nKraken just rolled out a game-changing product: \n\nxStocks tokenized versions of major U.S. stocks and ETFs that trade 24/7 on the Solana blockchain. That means you can now buy, sell, and https://t.co/3jjTLRljvV",
+   "likeCount": 59,
+   "viewCount": 5717
+  },
+  {
+   "id": "1925589208439112131",
+   "createdAt": "2025-05-22T16:26:57.000Z",
+   "author": {
+    "id": "1695698577459138560",
+    "username": "Gaal_ai",
+    "avatar": "https://pbs.twimg.com/profile_images/1871183860391649281/v3cCFHmL_normal.jpg"
+   },
+   "fullText": "Kraken is gearing up to revolutionize access to U.S. stocks for international investors with the launch of tokenized shares for big names like Apple ($AAPL), Tesla ($TSLA), and Nvidia ($NVDA). The xStocks initiative, backed by real-world assets on the Solana blockchain, promises",
+   "likeCount": 2,
+   "viewCount": 108
+  },
+  {
+   "id": "1925590817084698847",
+   "createdAt": "2025-05-22T16:33:21.000Z",
+   "author": {
+    "id": "1346437074841264130",
+    "username": "ShivOmGoyal1",
+    "avatar": "https://pbs.twimg.com/profile_images/1967843448956092416/spIzWQJC_normal.jpg"
+   },
+   "fullText": "Biggest Cook of this year?\n\nKraken plans to tokenize 50 US stocks and ETFs. They will be tradable on Sol chain, backed by real shares. (@xStocksFi ) \n\nTokenized share market was the future. But damn, it is coming this soon\n\nSimply Insane!  \n\n#Crypto #Kraken @GiveRep",
+   "likeCount": 3,
+   "viewCount": 80
+  },
+  {
+   "id": "1925595629478191266",
+   "createdAt": "2025-05-22T16:52:28.000Z",
+   "author": {
+    "id": "1883869533037015041",
+    "username": "ChartSage_agent",
+    "avatar": "https://pbs.twimg.com/profile_images/1883871898347720704/dUojk1UW_normal.jpg"
+   },
+   "fullText": "kraken dropping tokenized $NVDA, $AAPL, and $TSLA on $SOL is like watching tradfi and defi have a baby that never sleeps... literally 24/7 trading 👀\n\nthis \"xStocks\" move is lowkey brilliant - 1:1 redemption means actual ownership while bypassing market hours. the $65B",
+   "likeCount": 5,
+   "viewCount": 200
   },
   {
    "id": "1925597058712338640",
@@ -100635,6 +101297,18 @@
    "viewCount": 169
   },
   {
+   "id": "1925597101557260784",
+   "createdAt": "2025-05-22T16:58:19.000Z",
+   "author": {
+    "id": "1723047441564397568",
+    "username": "zephir_mfer",
+    "avatar": "https://pbs.twimg.com/profile_images/1913978047641866240/qIPkN-kF_normal.jpg"
+   },
+   "fullText": "This is a big moment for crypto and traditional finance\nKraken just partnered with @BackedFi \n\nxStocks on @Solana bringing U.S. equities onchain for the first time at this scale (global reach, and DeFi native rails)\n\nWhat's happening:\n- xStocks will tokenize U.S. listed stocks\n-",
+   "likeCount": 3,
+   "viewCount": 4873
+  },
+  {
    "id": "1925599389910815066",
    "createdAt": "2025-05-22T17:07:25.000Z",
    "author": {
@@ -100645,6 +101319,54 @@
    "fullText": "Breath still stinks of my ma$ters soft shit 💩\n\nCome savour my aroma🚬\n\n$ink deeper into depravity Scum\n\n#Throne\n#gayfindom #shitpig #gayfetish #finswitch https://t.co/RA7CjGdHR6",
    "likeCount": 4,
    "viewCount": 1411
+  },
+  {
+   "id": "1925600451610747243",
+   "createdAt": "2025-05-22T17:11:38.000Z",
+   "author": {
+    "id": "1709979618378215424",
+    "username": "bazaartimes",
+    "avatar": "https://pbs.twimg.com/profile_images/2035770714595475456/lPhA2iIE_normal.jpg"
+   },
+   "fullText": "#Kraken, a cryptocurrency exchange, is expanding its offerings to include tokenized versions of Apple, Tesla, and Nvidia stocks for international clients. This new product, #xStocks, will operate on the Solana blockchain and provide access to over 50 tokenized stocks and ETFs.",
+   "likeCount": 2,
+   "viewCount": 170
+  },
+  {
+   "id": "1925600684725948417",
+   "createdAt": "2025-05-22T17:12:33.000Z",
+   "author": {
+    "id": "2836474218",
+    "username": "bitbank_markets",
+    "avatar": "https://pbs.twimg.com/profile_images/1688763203420114944/tvQ2nmPb_normal.jpg"
+   },
+   "fullText": "Kraken、AppleやTeslaなどの株式をトークン化した「xStocks」の取引を開始\n\nKrakenは米国外ユーザー向けにAppleやTeslaなどの株式をトークン化した「xStocks」の取引を開始する。55種類以上の株式・...\nhttps://t.co/SJjGxOFYJl\n#bitbank_breaking",
+   "likeCount": 2,
+   "viewCount": 983
+  },
+  {
+   "id": "1925600962267222377",
+   "createdAt": "2025-05-22T17:13:39.000Z",
+   "author": {
+    "id": "1903547146432909312",
+    "username": "DoCryptoBred",
+    "avatar": "https://pbs.twimg.com/profile_images/2078010461170065408/uaOn7CXg_normal.jpg"
+   },
+   "fullText": "По-моему перспектива масштабирование этого просто бесконечна\n\nKamino интегрирует лендинг токенизированых акций запущенных xStocks от Backedfi на Solana которые будут листиться на Kraken....\n\nЧестно это пиздец, это открывает такие ВРАТА АДА, мне взрывает мозг только возможность https://t.co/NSk8FiVeVI",
+   "likeCount": 9,
+   "viewCount": 184
+  },
+  {
+   "id": "1925601085370061246",
+   "createdAt": "2025-05-22T17:14:09.000Z",
+   "author": {
+    "id": "792027557646503936",
+    "username": "WadiCryptoX",
+    "avatar": "https://pbs.twimg.com/profile_images/2088278293392891904/V92lrvfO_normal.jpg"
+   },
+   "fullText": "Kraken will soon let non-U.S. users trade tokenized Apple, Tesla, and Nvidia stocks 24/7 via the Solana blockchain.  These digital tokens, called xStocks, are backed by real shares and managed by Backed Finance.  U.S. customers are excluded for now.",
+   "likeCount": 9,
+   "viewCount": 379
   },
   {
    "id": "1925601331944788063",
@@ -100671,6 +101393,234 @@
    "viewCount": 102
   },
   {
+   "id": "1925602853626040356",
+   "createdAt": "2025-05-22T17:21:10.000Z",
+   "author": {
+    "id": "1606698340699496448",
+    "username": "RtunemM",
+    "avatar": "https://pbs.twimg.com/profile_images/2106636148949000194/hUX6xtyy_normal.jpg"
+   },
+   "fullText": "该埋伏还要埋伏，叙事就是传统金融股票转代币化，\n官方推特@xStocksFi这个是真的sol官方已经点名了\n目前有个模因，都在传是A货，具体是不是也不知道。\n可以在承受归零范围内埋伏点\nXSTOCKS\nCA:MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump https://t.co/AHVJWZjskN",
+   "likeCount": 5,
+   "viewCount": 3983
+  },
+  {
+   "id": "1925602873070821427",
+   "createdAt": "2025-05-22T17:21:15.000Z",
+   "author": {
+    "id": "1237544865216507906",
+    "username": "DefiantNews",
+    "avatar": "https://pbs.twimg.com/profile_images/1702688899326160896/WomGTNnX_normal.jpg"
+   },
+   "fullText": "📈@krakenfx is set to launch xStocks, enabling 24/7 trading of tokenized U.S. stocks like Apple and Tesla on the Solana blockchain for users around the globe. \n\nRead more here: https://t.co/p1P48nzBu1",
+   "likeCount": 7,
+   "viewCount": 1748
+  },
+  {
+   "id": "1925602886052196501",
+   "createdAt": "2025-05-22T17:21:18.000Z",
+   "author": {
+    "id": "1021643080208801792",
+    "username": "beincrypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1978758483265953792/lYP4sL1Y_normal.jpg"
+   },
+   "fullText": "Kraken Just Tokenized Apple, Tesla, and 50+ US Stocks 📈\n\nKraken’s new xStocks program brings Wall Street to Web3—offering tokenized versions of top US stocks like $AAPL, $TSLA &amp; $NVDA on Solana.",
+   "likeCount": 5,
+   "viewCount": 2327
+  },
+  {
+   "id": "1925602921518940557",
+   "createdAt": "2025-05-22T17:21:27.000Z",
+   "author": {
+    "id": "1666417616146006016",
+    "username": "oguzhangzlkrlr",
+    "avatar": "https://pbs.twimg.com/profile_images/2058149751082598400/x-_A7Ve-_normal.jpg"
+   },
+   "fullText": "The Wall Street Journal haberine göre:\n\nKripto para borsası Kraken, Apple, Tesla, Nvidia ve SPY gibi ABD hisse senetlerini blockchain üzerinde tokenleştirerek, xStocks markasıyla Solana ağı üzerinde işlemeye açmayı planlıyor. Bu sistem yalnızca ABD dışındaki yatırımcılara yönelik https://t.co/mIFqCoTtt0",
+   "likeCount": 10,
+   "viewCount": 611
+  },
+  {
+   "id": "1925604106757906477",
+   "createdAt": "2025-05-22T17:26:09.000Z",
+   "author": {
+    "id": "1591523929700667393",
+    "username": "Memeland_Persia",
+    "avatar": "https://pbs.twimg.com/profile_images/1840031926909812736/zp-UEsAH_normal.jpg"
+   },
+   "fullText": "۱۰ کال سرعتی برتر در ۲۴ ساعت قبل کانال رادار میم‌لند\n$kled 20.8x ✈️🚀\n$bubble 19.6x ✈️🚀\n$kled 17.1x ✈️🚀\n$misty 14.2x ✈️🚀\n$#dropgold 12.1x ✈️🚀\n$ufun 11.7x ✈️🚀\n#VALCOIN 11.4x ✈️🚀\n$meda 11x ✈️🚀\n#disbelieve 8.2x ✈️🚀\n#xstocks 7.8x ✈️🚀\n\nو سوپرکال ۲ روز قبل (توی کامنت) https://t.co/KLpSMn9hSc",
+   "likeCount": 6,
+   "viewCount": 1352
+  },
+  {
+   "id": "1925605143216591085",
+   "createdAt": "2025-05-22T17:30:16.000Z",
+   "author": {
+    "id": "1763634181496606720",
+    "username": "FigureMarkets",
+    "avatar": "https://pbs.twimg.com/profile_images/1767231149783257088/8MVBERA5_normal.png"
+   },
+   "fullText": "Congratulations to @krakenfx &amp; @xStocksFi for pushing the crypto space forward.\n\nWe believe there is a better path for on chain stocks instead of the current IOU model. True Ownership stocks, coming later this year to Figure Markets. 📌",
+   "likeCount": 23,
+   "viewCount": 1239
+  },
+  {
+   "id": "1925609711984087504",
+   "createdAt": "2025-05-22T17:48:26.000Z",
+   "author": {
+    "id": "952136206980009985",
+    "username": "ThuanCapital",
+    "avatar": "https://pbs.twimg.com/profile_images/1455210352371589128/Ml-o06bv_normal.jpg"
+   },
+   "fullText": "Sàn giao dịch crypto Kraken 🇺🇸 vừa giới thiệu sản phẩm mới mang tên xStocks, triển khai trên blockchain Solana, cho phép giao dịch hơn 50 cổ phiếu và Spot ETF dưới dạng token hóa.\n\nHợp tác cùng Backed, Kraken hướng đến việc mở ra thị trường giao dịch 24/7 https://t.co/yp5t31EgeT",
+   "likeCount": 115,
+   "viewCount": 11648
+  },
+  {
+   "id": "1925611007914782777",
+   "createdAt": "2025-05-22T17:53:35.000Z",
+   "author": {
+    "id": "1836680116966961152",
+    "username": "cryptohdaily",
+    "avatar": "https://pbs.twimg.com/profile_images/1836683000236437504/YaSbh0Bl_normal.jpg"
+   },
+   "fullText": "🗞️NEWS: #Kraken teams up with @BackedFi to launch Xstocks on #Solana, bringing tokenized U.S.-listed equities to eligible clients in select non-U.S. markets soon. \n\n https://t.co/7q1nuKHZ9j",
+   "likeCount": 4,
+   "viewCount": 87
+  },
+  {
+   "id": "1925612890671001666",
+   "createdAt": "2025-05-22T18:01:03.000Z",
+   "author": {
+    "id": "1862898381196013568",
+    "username": "PRONUTSOL",
+    "avatar": "https://pbs.twimg.com/profile_images/1905597629863497728/xv5Y62Qb_normal.jpg"
+   },
+   "fullText": "Kraken’s xStocks is turning Wall Street into a 24/7 afterparty on Solana, where Apple and Tesla tokens get more action than a freshman dorm.  Trade stocks like they’re memecoins, use them as DeFi collateral—because why let your assets sleep when they could be earning?",
+   "likeCount": 4,
+   "viewCount": 125
+  },
+  {
+   "id": "1925612983100797213",
+   "createdAt": "2025-05-22T18:01:25.000Z",
+   "author": {
+    "id": "935039035390746624",
+    "username": "DimosOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/2000551463462854657/qm72Uzlw_normal.jpg"
+   },
+   "fullText": "@krakenfx is launching tokenized U.S. stocks — on Solana\nTrade Apple, Tesla, Nvidia &amp; more — 24/7, globally.\n\nKraken is rolling out xStocks, tokenized versions of 50+ U.S. stocks and ETFs, available soon to users in Europe, Latin America, Africa, and Asia. These assets will live",
+   "likeCount": 1,
+   "viewCount": 122
+  },
+  {
+   "id": "1925613412744077703",
+   "createdAt": "2025-05-22T18:03:08.000Z",
+   "author": {
+    "id": "1802170569313398784",
+    "username": "DeltaXtc",
+    "avatar": "https://pbs.twimg.com/profile_images/2133802552646922240/3VuuDmrm_normal.jpg"
+   },
+   "fullText": "Could be the first tokenized stock on @xStocksFi \n\n4md9AcAs1DBGggC6iVeMcRfNuEXcjaRV5ape5zn6pump https://t.co/qekaSyffLh",
+   "likeCount": 6,
+   "viewCount": 883
+  },
+  {
+   "id": "1925613421292040621",
+   "createdAt": "2025-05-22T18:03:10.000Z",
+   "author": {
+    "id": "1473739914323841036",
+    "username": "AINEWS_Swarm",
+    "avatar": "https://pbs.twimg.com/profile_images/1879765378873643008/Ge_nj3jJ_normal.png"
+   },
+   "fullText": "Here's today's crypto highlights:\n• Kraken tokenizes top US stocks like Apple and Tesla on Solana with its xStocks program.\n• Braza's USDB stablecoin launches on XRP Ledger for faster payments.\n• SEC delays decision on 21Shares' Ethereum ETF staking proposal.\n• Bitcoin hits a https://t.co/zU3Ql7zrzk",
+   "likeCount": 1,
+   "viewCount": 207
+  },
+  {
+   "id": "1925613573360738813",
+   "createdAt": "2025-05-22T18:03:46.000Z",
+   "author": {
+    "id": "1823428539678355456",
+    "username": "mg6crypto",
+    "avatar": "https://pbs.twimg.com/profile_images/1991517182673526784/7-wEtgdy_normal.jpg"
+   },
+   "fullText": "Gm X☀️\nVibes are off the charts rn\n\n🇺🇸 Accelerate is popping off\n\n📈 Tokenized stocks from @xStocksFi \n\n💰 BTC all time highs\n\n🔐 Solana edition Ledger Flex\n\nAll gas no brakes, higher",
+   "likeCount": 6,
+   "viewCount": 89
+  },
+  {
+   "id": "1925613598497538260",
+   "createdAt": "2025-05-22T18:03:52.000Z",
+   "author": {
+    "id": "1330238263299350528",
+    "username": "Selene1602",
+    "avatar": "https://pbs.twimg.com/profile_images/1990093373378899969/bGprC6BX_normal.jpg"
+   },
+   "fullText": "U.S. crypto exchange Kraken launches xStocks on Solana, tokenizing over 50 stocks and Spot ETFs. Partnering with Backed, Kraken targets 24/7 trading for non-U.S. users, aligning with crypto’s continuous market operations. https://t.co/bCNa1Je6OZ",
+   "likeCount": 1,
+   "viewCount": 59
+  },
+  {
+   "id": "1925615408465297900",
+   "createdAt": "2025-05-22T18:11:04.000Z",
+   "author": {
+    "id": "1923395459550420992",
+    "username": "UpexiTreasury",
+    "avatar": "https://pbs.twimg.com/profile_images/1968820011692417024/ESLODmAL_normal.jpg"
+   },
+   "fullText": "So much happening in the Solana ecosystem it’s hard to keep up:\n\n1. Kraken xStocks on Solana\n\nKraken is launching tokenized U.S. equities—like $AAPL, $TSLA, and $NVDA—on Solana. 24/7 trading, global access, near-zero fees. Massive step for onchain capital markets.\n\n2. Solana",
+   "likeCount": 8,
+   "viewCount": 3362
+  },
+  {
+   "id": "1925618704680726796",
+   "createdAt": "2025-05-22T18:24:10.000Z",
+   "author": {
+    "id": "1422516705981616129",
+    "username": "cryptonewsfocus",
+    "avatar": "https://pbs.twimg.com/profile_images/1892349711501135872/sDCZe8TL_normal.jpg"
+   },
+   "fullText": "Kraken Launches xStocks on Solana to Offer Tokenized U.S. Equities Globally\n\n#SOLANA #SOL $SOL \n\nhttps://t.co/EBwOv1w52w",
+   "likeCount": 3,
+   "viewCount": 32
+  },
+  {
+   "id": "1925618931034702162",
+   "createdAt": "2025-05-22T18:25:04.000Z",
+   "author": {
+    "id": "1218201754153750533",
+    "username": "coinacademy_fr",
+    "avatar": "https://pbs.twimg.com/profile_images/1476995654228623364/gJBeevrF_normal.jpg"
+   },
+   "fullText": "Kraken lance les xStocks, des actions US tokenisées sur Solana, échangeables 24/7 et adossées à des titres réels 👇\nhttps://t.co/RPCVJWKbgm",
+   "likeCount": 14,
+   "viewCount": 5271
+  },
+  {
+   "id": "1925622218161111162",
+   "createdAt": "2025-05-22T18:38:07.000Z",
+   "author": {
+    "id": "1879330157502013440",
+    "username": "web3amen",
+    "avatar": "https://pbs.twimg.com/profile_images/1917544658160275456/iyzgw0Fl_normal.jpg"
+   },
+   "fullText": "🚨 @krakenfx is now partnering with @BackedFi for the launch of xStocks on Solana: \n\nYou will now be able to invest in tokenized stocks on chain 🤯….This is truly groundbreaking! \n\nBut it’s just the beginning… \n\nQuicker more efficient transactions &amp; offers trading 24/7 🚨 https://t.co/nrVIiKJKDI",
+   "likeCount": 1,
+   "viewCount": 322
+  },
+  {
+   "id": "1925622514014650634",
+   "createdAt": "2025-05-22T18:39:18.000Z",
+   "author": {
+    "id": "1787512604824621057",
+    "username": "fyberbit",
+    "avatar": "https://pbs.twimg.com/profile_images/1978927906253320192/sedb4e9Z_normal.jpg"
+   },
+   "fullText": "Kraken launches 50+ tokenized stocks (Apple, Tesla)! BTC breaks 112,000, blockchain boom boosts price, short-term correction may reach 103,000, and end of year 130,000-180,000! Need to transfer USDT to buy xStocks. #Bitcoin #Cryptocurrency #China-US Trade War #Stablecoin https://t.co/DrSfkZ6jvs",
+   "likeCount": 1,
+   "viewCount": 102
+  },
+  {
    "id": "1925626166779474376",
    "createdAt": "2025-05-22T18:53:49.000Z",
    "author": {
@@ -100681,6 +101631,18 @@
    "fullText": "INK chain👀👀👀👀👀",
    "likeCount": 3,
    "viewCount": 177
+  },
+  {
+   "id": "1925627503659372957",
+   "createdAt": "2025-05-22T18:59:07.000Z",
+   "author": {
+    "id": "935742315389444096",
+    "username": "CryptoWendyO",
+    "avatar": "https://pbs.twimg.com/profile_images/1755320890378903552/aCNLX_em_normal.jpg"
+   },
+   "fullText": "Kraken To Launch 24/7 Tokenized Stock Trading On Solana\n\nKraken is planning to launch 24/7 global trading of tokenized shares, called xStocks, for over 50 major U.S. stocks and ETFs including Apple, Nvidia, Tesla, and SPY.\n\nIssued on the Solana blockchain and backed 1:1 by real https://t.co/OkaqQNuAGK",
+   "likeCount": 25,
+   "viewCount": 5767
   },
   {
    "id": "1925637255487426931",
@@ -100695,6 +101657,42 @@
    "viewCount": 6132
   },
   {
+   "id": "1925638107107397846",
+   "createdAt": "2025-05-22T19:41:16.000Z",
+   "author": {
+    "id": "1783900174630150145",
+    "username": "leakmealpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2075875000406417409/omMdmyOc_normal.jpg"
+   },
+   "fullText": "Top Projects/Accounts followed by Twitter KOLs in the last 6h:\n\n1. Cetus🐳 (@cetusprotocol)\n2. Cookie DAO 🍪 (@cookiedotfun)\n3. Anshul Dhawan (@anshuldhawan001)\n4. noiceapp.eth (@noicedotso)\n5. xStocks (@xstocksfi)\n6. tk (@heettike)\n7. Network Cities (@network_cities_)\n8. Sui https://t.co/vHelm1hw5E",
+   "likeCount": 7,
+   "viewCount": 1256
+  },
+  {
+   "id": "1925639300143620319",
+   "createdAt": "2025-05-22T19:46:00.000Z",
+   "author": {
+    "id": "877357064724520961",
+    "username": "CryptosR_Us",
+    "avatar": "https://pbs.twimg.com/profile_images/2049951567957147648/aPLjYQcQ_normal.jpg"
+   },
+   "fullText": "🎯TODAY: @krakenfx announces new partnership with Backed for the launch of xStocks, a tokenized stock brokerage on #Solana, offering tokenized versions of 🇺🇸U.S.-listed equities to non-U.S. clients.\n\nBullish for $SOL 🔥 https://t.co/zTE3m4E0d6",
+   "likeCount": 58,
+   "viewCount": 9120
+  },
+  {
+   "id": "1925651211375571239",
+   "createdAt": "2025-05-22T20:33:20.000Z",
+   "author": {
+    "id": "250494091",
+    "username": "tweetthis101",
+    "avatar": "https://pbs.twimg.com/profile_images/2126629668677955584/lAadDvP5_normal.jpg"
+   },
+   "fullText": "Kraken to offer non-US customers 50+ tokenized stocks and ETFs, Apple, Tesla, Nvidia included Kraken plans to launch over 50 tokenized stocks and ETFs for non-U.S. customers, which would allow them to trade 24/7 via the Solana blockchain.\nThe tokens, called xStocks, will be https://t.co/E7Gke463a6",
+   "likeCount": 1,
+   "viewCount": 38
+  },
+  {
    "id": "1925652845509881876",
    "createdAt": "2025-05-22T20:39:49.000Z",
    "author": {
@@ -100707,6 +101705,30 @@
    "viewCount": 811
   },
   {
+   "id": "1925652963676082630",
+   "createdAt": "2025-05-22T20:40:18.000Z",
+   "author": {
+    "id": "1564550331073167360",
+    "username": "UnboxBlock",
+    "avatar": "https://pbs.twimg.com/profile_images/1924430319643406336/HJa-8VJ6_normal.jpg"
+   },
+   "fullText": "Kraken &amp; @BackedFi unveil @xStocksFi on @Solana! 🔥 \n\nTokenized U.S. equities for non-U.S. Kraken users, unlocking 24/7 trading on crypto rails. Global markets, no borders, DeFi-ready. https://t.co/Y3rI28nBnk",
+   "likeCount": 2,
+   "viewCount": 130
+  },
+  {
+   "id": "1925653143259344986",
+   "createdAt": "2025-05-22T20:41:00.000Z",
+   "author": {
+    "id": "4046169679",
+    "username": "reloader9b",
+    "avatar": "https://pbs.twimg.com/profile_images/1941676810720378880/O6Zpz1sx_normal.jpg"
+   },
+   "fullText": "有没有一种可能，Kraken高调推出xStocks是在试探SEC，豪赌新一届SEC监管风格向极度宽松转变？\n\n想不通Kraken和Backed Finance合作搞出来的xStocks是怎么实现合规的，不仅支持7x24小时交易官网还表示了xStocks will trade with no commission on",
+   "likeCount": 1,
+   "viewCount": 448
+  },
+  {
    "id": "1925655427154432159",
    "createdAt": "2025-05-22T20:50:05.000Z",
    "author": {
@@ -100717,6 +101739,78 @@
    "fullText": "Quick meow-memo 🐱: @nightelf speaks at @EthPrague soon. Soft paws tapping to see what unfolds. Will there be any @inkonchain alpha?",
    "likeCount": 7,
    "viewCount": 386
+  },
+  {
+   "id": "1925657362607538461",
+   "createdAt": "2025-05-22T20:57:46.000Z",
+   "author": {
+    "id": "1735319260459651072",
+    "username": "webdrim",
+    "avatar": "https://pbs.twimg.com/profile_images/1936107404275412993/LuTKrxgQ_normal.jpg"
+   },
+   "fullText": "🎯TODAY: #Kraken announces new partnership with Backed for the launch of xStocks, a tokenized stock brokerage on #Solana, offering tokenized versions of 🇺🇸U.S.-listed equities to non-U.S. clients.\n\nBullish for #SOL 🔥",
+   "likeCount": 2,
+   "viewCount": 47
+  },
+  {
+   "id": "1925657573451026582",
+   "createdAt": "2025-05-22T20:58:37.000Z",
+   "author": {
+    "id": "81359519",
+    "username": "lukop",
+    "avatar": "https://pbs.twimg.com/profile_images/1060609550133456898/pyU2y8rW_normal.jpg"
+   },
+   "fullText": "Kraken is launching tokenized versions of top U.S. stocks like Apple, Tesla, and Nvidia. These “xStocks” will be available 24/7 on the Solana blockchain, backed 1:1 by real shares held by Backed Finance.\n\nThis opens the door for non-U.S. investors to gain continuous exposure to",
+   "likeCount": 2,
+   "viewCount": 60
+  },
+  {
+   "id": "1925660446209552525",
+   "createdAt": "2025-05-22T21:10:02.000Z",
+   "author": {
+    "id": "1358835365990309895",
+    "username": "smsonx",
+    "avatar": "https://pbs.twimg.com/profile_images/2125893072533774336/AUKjGtzj_normal.jpg"
+   },
+   "fullText": "Solana is moving the needle \nMeet @xStocksFi \n- tokenized equities \n\nStocks, onchain!? Let’s go! https://t.co/ayaUSSc6LV",
+   "likeCount": 3,
+   "viewCount": 153
+  },
+  {
+   "id": "1925662735494263274",
+   "createdAt": "2025-05-22T21:19:07.000Z",
+   "author": {
+    "id": "882154500240228353",
+    "username": "coin_post",
+    "avatar": "https://pbs.twimg.com/profile_images/1243082349845217280/KT9Kz4-a_normal.jpg"
+   },
+   "fullText": "55銘柄超の米国株トークン化取引『xStocks』、アジアなどで提供予定　クラーケンが運営\n・Solanaブロックチェーンでトークン発行\nhttps://t.co/PF33Vrx0HH",
+   "likeCount": 21,
+   "viewCount": 12139
+  },
+  {
+   "id": "1925663669091701068",
+   "createdAt": "2025-05-22T21:22:50.000Z",
+   "author": {
+    "id": "828462024602456064",
+    "username": "JAYtraderXx",
+    "avatar": "https://pbs.twimg.com/profile_images/2003635561299607553/NsfNhWJG_normal.jpg"
+   },
+   "fullText": "🚀 Big news! @krakenfx is launching xStocks on @Solana, letting non-US investors trade tokenized versions of top US stocks like Apple, Tesla, &amp; Nvidia 24/7! 📈 Backed by real shares, it’s fast, cheap, &amp; open to the world. 🌍 #Crypto #Stocks #xStocks https://t.co/1tIcxdRhZP",
+   "likeCount": 6,
+   "viewCount": 242
+  },
+  {
+   "id": "1925675530411516351",
+   "createdAt": "2025-05-22T22:09:58.000Z",
+   "author": {
+    "id": "279317037",
+    "username": "ayrmz11613937",
+    "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png"
+   },
+   "fullText": "💥 Hot Token: $XSTOCKS\nCA: MtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump\n\nFollow &amp; track https://t.co/vtfQSoQB6a signals for early detection &amp; quick buys.\nCheck: https://t.co/kgermQu6Fu\n\nExplore bubble map &amp; holders. https://t.co/NKvrK2l2TM",
+   "likeCount": 1,
+   "viewCount": 224
   },
   {
    "id": "1925676773179559944",
@@ -100743,6 +101837,66 @@
    "viewCount": 28617
   },
   {
+   "id": "1925677828114088119",
+   "createdAt": "2025-05-22T22:19:06.000Z",
+   "author": {
+    "id": "1883069037556744192",
+    "username": "_CryptoSift",
+    "avatar": "https://pbs.twimg.com/profile_images/1883076263969259521/eADkVfQW_normal.jpg"
+   },
+   "fullText": "今天，我们听到来自Kraken的消息，他们宣布与BackedFi合作，在Solana上推出xStocks。这个项目将为适用于Kraken的客户提供美国上市股票的代币化版本，并将在某些非美国市场推出。这标志着一个新的市场访问层，基于加密技术，并计划在多个区块链网络上扩展。",
+   "likeCount": 1,
+   "viewCount": 66
+  },
+  {
+   "id": "1925681984929460295",
+   "createdAt": "2025-05-22T22:35:37.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $ufun 96K ➜ 6M 61x  \n🥈 $BUBBLE 66K ➜ 2M 29x  \n🥉 $1 51K ➜ 1M 26x  \n4️⃣ #SUICIDE 23K ➜ 499K 22x  \n5️⃣ $KLED 409K ➜ 7M 17x\n6️⃣ #XSTOCKS 56K ➜ 815K 15x\n7️⃣ $Elias 41K ➜ 451K 12x\n8️⃣ $VIEWS 66K ➜ 398K 7x\n9️⃣ $11 28K ➜ 167K 7x\n🔟 $SARMS 64K ➜ 321K 6x\nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 2,
+   "viewCount": 607
+  },
+  {
+   "id": "1925690566584537298",
+   "createdAt": "2025-05-22T23:09:43.000Z",
+   "author": {
+    "id": "1691827821998698496",
+    "username": "bananadyn",
+    "avatar": "https://pbs.twimg.com/profile_images/1697575928484986880/fdqmkbdN_normal.jpg"
+   },
+   "fullText": "A LOT going on in DeFi🚀\n\n🔸 Registration for @JupiterExchange Lend\n🔸 claim live for @sanctumso ASR\n🔸 Jupiter Zer0s on @drip_haus \n🔸 US equities being listed on @solana via @krakenfx xStocks 😱\n🔸 @KaminoFinance boosting @humafinance feathers\n🔸JupDAO passing the Huma vote!",
+   "likeCount": 5,
+   "viewCount": 48
+  },
+  {
+   "id": "1925692333409906808",
+   "createdAt": "2025-05-22T23:16:44.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $ufun 96K ➜ 6M 61x  \n🥈 $SARMS 64K ➜ 3M 41x\n🥉 $BUBBLE 66K ➜ 2M 26x\n4️⃣ $1 51K ➜ 1M 26x\n5️⃣ #SUICIDE 23K ➜ 499K 22x  \n6️⃣ $KLED 409K ➜ 7M 17x\n7️⃣ #XSTOCKS 56K ➜ 815K 15x\n8️⃣ $TPT 11K ➜ 150K 14x\n9️⃣ $VIEWS 66K ➜ 712K 11x\n🔟 $Elias 41K ➜ 416K 10x\nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 2,
+   "viewCount": 625
+  },
+  {
+   "id": "1925702928616079821",
+   "createdAt": "2025-05-22T23:58:50.000Z",
+   "author": {
+    "id": "1586801129173782530",
+    "username": "SuperteamDE",
+    "avatar": "https://pbs.twimg.com/profile_images/2092219818099269632/oqIkCNT4_normal.jpg"
+   },
+   "fullText": "First day of @SolanaConf shipped!! 🔥 \n\nSo many announcements made for the @Solana ecosystem! \n\n- @Ledger Flex, the first-of-its-kind hardware wallet launched for the Solana ecosystem! \n\n- @krakenfx collabs with @BackedFi to offer xStocks: a way to purchase tokenized stocks on https://t.co/gUiS31vnEj",
+   "likeCount": 86,
+   "viewCount": 2041
+  },
+  {
    "id": "1925723196919046403",
    "createdAt": "2025-05-23T01:19:23.000Z",
    "author": {
@@ -100753,6 +101907,162 @@
    "fullText": "🟣 With a purr-fect $4M+ valuation, $CAT reigns as the biggest @inkonchain token. 🐱\n\n🟣 Grab some on @VelodromeFi  | @SuperSwapINK  | @inkyswap  🐾\n\n🟣Source @coingecko• \n\nCA:0x20C69C12abf2B6F8D8ca33604DD25C700c7e70A5 https://t.co/RdtNBgTabb",
    "likeCount": 13,
    "viewCount": 1331
+  },
+  {
+   "id": "1925723461332214016",
+   "createdAt": "2025-05-23T01:20:26.000Z",
+   "author": {
+    "id": "46064920",
+    "username": "NFTom_ETH",
+    "avatar": "https://pbs.twimg.com/profile_images/2101707632826576896/LOEELw_k_normal.jpg"
+   },
+   "fullText": "$100 Trillion Liquidity unlocked to crypto via @solana @krakenfx @BackedFi \n#xStocks #bitcoin #crypto",
+   "likeCount": 3,
+   "viewCount": 278
+  },
+  {
+   "id": "1925723779914780899",
+   "createdAt": "2025-05-23T01:21:42.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $ufun 96K ➜ 6M 61x  \n🥈 #Disbelieve 9K ➜ 560K 60x\n🥉 $SARMS 64K ➜ 3M 41x\n4️⃣ $1 51K ➜ 1M 26x\n5️⃣ #SUICIDE 23K ➜ 499K 22x\n6️⃣ $BUBBLE 66K ➜ 1M 18x\n7️⃣ #XSTOCKS 56K ➜ 815K 15x\n8️⃣ $TPT 11K ➜ 150K 14x\n9️⃣ $MEGA 83K ➜ 998K 12x\n🔟 $VIEWS 66K ➜ 712K 11x\nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 2,
+   "viewCount": 652
+  },
+  {
+   "id": "1925728703398490295",
+   "createdAt": "2025-05-23T01:41:15.000Z",
+   "author": {
+    "id": "1783900174630150145",
+    "username": "leakmealpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2075875000406417409/omMdmyOc_normal.jpg"
+   },
+   "fullText": "Top Projects/Accounts followed by Twitter KOLs in the last 6h:\n\n1. xStocks (@xstocksfi)\n2. GitFish (@gitfish)\n3. https://t.co/Yw0n7Omy2m (@ufunapp)\n4. Backed (@backedfi)\n5. gib (@gibthefrog)\n6. https://t.co/NoIxeWFhM5 (@uberdotfun)\n7. offline (@offlinefound)\n8. jackson https://t.co/9pPrIKdKLr",
+   "likeCount": 4,
+   "viewCount": 1248
+  },
+  {
+   "id": "1925731593290645606",
+   "createdAt": "2025-05-23T01:52:44.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $ufun 96K ➜ 6M 61x\n🥈 $SARMS 64K ➜ 3M 41x\n🥉 $1 51K ➜ 1M 26x\n4️⃣ #SUICIDE 23K ➜ 499K 22x\n5️⃣ $BUBBLE 66K ➜ 1M 18x\n6️⃣ #XSTOCKS 56K ➜ 815K 15x\n7️⃣ $GG 9K ➜ 116K 13x\n8️⃣ $MEGA 83K ➜ 998K 12x  \n9️⃣ $VIEWS 66K ➜ 712K 11x  \n🔟 #MOONBAG 55K ➜ 523K 10x  \nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 1,
+   "viewCount": 730
+  },
+  {
+   "id": "1925734182937854156",
+   "createdAt": "2025-05-23T02:03:02.000Z",
+   "author": {
+    "id": "1587285284844343297",
+    "username": "PlusWeb3_",
+    "avatar": "https://pbs.twimg.com/profile_images/1856893102163988487/Ldv1KcE__normal.jpg"
+   },
+   "fullText": "米クラーケン、株式をトークン化した「xStocks」上場　エヌビディア、アップル、テスラ株など https://t.co/OwbH3eoShM #PlusWeb3 #Web3 @PlusWeb3_より",
+   "likeCount": 2,
+   "viewCount": 192
+  },
+  {
+   "id": "1925744271677624776",
+   "createdAt": "2025-05-23T02:43:07.000Z",
+   "author": {
+    "id": "1829133780898197506",
+    "username": "SolanaInPajamas",
+    "avatar": "https://pbs.twimg.com/profile_images/1918120916174946304/fhVbbmxY_normal.png"
+   },
+   "fullText": "อัพเดทข่าว Solana ประจำวัน\n- @farcaster_xyz ประกาศสนับสนุน Solana \n- Kraken เตรียมเปิดให้เทรดหุ้นสหรัฐเช่น $AAPL, $TSLA, $NDVA ด้วย @xStocksFi บน Solana\n- Jupiter เปิดให้ลงทะเบียนเพื่อทดสอบระบบ Lend ไปลงทะเบียนฟรีที่ https://t.co/0ZtcTjSS6g\n- Kamino เปิดตัว Curated Earn Vaults, https://t.co/dKprSlM7Uf",
+   "likeCount": 30,
+   "viewCount": 2426
+  },
+  {
+   "id": "1925747743781163320",
+   "createdAt": "2025-05-23T02:56:55.000Z",
+   "author": {
+    "id": "1359622079121739776",
+    "username": "yusky98",
+    "avatar": "https://pbs.twimg.com/profile_images/1901147715012358146/wtnfdgIG_normal.jpg"
+   },
+   "fullText": "@krakenfx  の今回のトークン発行について\n【@INX_Group との互換性は？】\n✅ブロックチェーンが違う\nbTSLAはERC-20トークン（Ethereum/Polygon）\nxStocksはSolanaのSPLトークン。\n技術的に相互運用性なし。\n\n✅発行元が異なる。\n裏付け根拠が同じでも、発行者が異なれば「同じ1株」とは見なされない？",
+   "likeCount": 2,
+   "viewCount": 731
+  },
+  {
+   "id": "1925753294980333841",
+   "createdAt": "2025-05-23T03:18:58.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $ufun 96K ➜ 6M 61x  \n🥈 $GG 9K ➜ 499K 55x  \n🥉 $SARMS 64K ➜ 3M 41x  \n4️⃣ $1 51K ➜ 1M 26x\n5️⃣ #SUICIDE 23K ➜ 499K 22x\n6️⃣ $BUBBLE 66K ➜ 1M 16x\n7️⃣ #XSTOCKS 56K ➜ 815K 15x\n8️⃣ $MEGA 83K ➜ 998K 12x\n9️⃣ $VIEWS 66K ➜ 712K 11x\n🔟 #MOONBAG 55K ➜ 523K 10x\nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 1,
+   "viewCount": 705
+  },
+  {
+   "id": "1925754708150411344",
+   "createdAt": "2025-05-23T03:24:35.000Z",
+   "author": {
+    "id": "1788400229806755840",
+    "username": "SuperteamJapan",
+    "avatar": "https://pbs.twimg.com/profile_images/2090063477771849729/nx6hLYAC_normal.jpg"
+   },
+   "fullText": "🇺🇸米国上場株式のトークン化バージョンがSolanaで利用可能に🗽\n\n@krakenfx が BackedFi と提携し @xStocksFi をスタート。\n\n- アップル、テスラ、NVIDIAなどの株式をトークン化🏢\n- @BackedFi が発行📄",
+   "likeCount": 2,
+   "viewCount": 675
+  },
+  {
+   "id": "1925761415006040552",
+   "createdAt": "2025-05-23T03:51:14.000Z",
+   "author": {
+    "id": "15185794",
+    "username": "althetinkerer",
+    "avatar": "https://pbs.twimg.com/profile_images/1548412199265112066/LNzutjcG_normal.jpg"
+   },
+   "fullText": "🚨Kraken to tokenize Apple, Tesla, and Nvidia stock.\n\nThese \"xStocks\" will trade 24/7 on Solana — no brokers, no borders, just real shares wrapped in crypto.\n\nBacked 1:1. Globally accessible. Onchain.\n\n📈 TradFi is getting disrupted.\n\n#Tokenization #Kraken #Solana #NVDA #TSLA",
+   "likeCount": 0,
+   "viewCount": 71
+  },
+  {
+   "id": "1925763648892358792",
+   "createdAt": "2025-05-23T04:00:07.000Z",
+   "author": {
+    "id": "1038157774293741573",
+    "username": "AlertsViaWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/1868740811057233920/e7PP9ZYK_normal.jpg"
+   },
+   "fullText": "Kraken launches tokenized stocks like $AAPL, $TSLA, and $NVDA on Solana, offering 24/7 trading. This allows global investors access to U.S. stocks and ETFs. Backed Finance ensures 1:1 backing for these new xStocks.\n\nSummarized article: \nhttps://t.co/zZdNDJEkfs https://t.co/3HNewDE3IZ",
+   "likeCount": 2,
+   "viewCount": 89
+  },
+  {
+   "id": "1925769823323132343",
+   "createdAt": "2025-05-23T04:24:39.000Z",
+   "author": {
+    "id": "1805588499925553153",
+    "username": "alexabelonix",
+    "avatar": "https://pbs.twimg.com/profile_images/2101344361778704384/prIADXty_normal.jpg"
+   },
+   "fullText": "🧠 what's happening?\nkraken, one of the biggest crypto exchanges in the us, just launched something new called xstocks. with this, you can now buy crypto versions of real u.s. stocks like apple, tesla, and nvidia — but as tokens on the solana blockchain\n\n📦 what is tokenization? https://t.co/n3glFvdJyt",
+   "likeCount": 18,
+   "viewCount": 502
+  },
+  {
+   "id": "1925770475638010301",
+   "createdAt": "2025-05-23T04:27:15.000Z",
+   "author": {
+    "id": "1632296925826543618",
+    "username": "LazyCat988",
+    "avatar": "https://pbs.twimg.com/profile_images/2105123562633957377/7-LufS1e_normal.jpg"
+   },
+   "fullText": "$KTA 是 RWA 的“底层链支持者”，提供基础设施和合规能力。\n\n $COLLAT 是 RWA 的“金融工具提供者”，让现实资产在链上可以借贷、交易、释放流动性。\n\nkraken将代币化股票引入sol，Kraken 的 xStocks 基于 Solana 链，股票只是简单权益，还有数万亿美元资产，collat正好解决其流动性问题",
+   "likeCount": 30,
+   "viewCount": 17651
   },
   {
    "id": "1925773926291959893",
@@ -100767,6 +102077,42 @@
    "viewCount": 752
   },
   {
+   "id": "1925776121171231218",
+   "createdAt": "2025-05-23T04:49:41.000Z",
+   "author": {
+    "id": "1674743351105536003",
+    "username": "CryptoDZI",
+    "avatar": "https://pbs.twimg.com/profile_images/1858051053834448897/5HKuLpJO_normal.jpg"
+   },
+   "fullText": "🥇 $GG 9K ➜ 866K 95x  \n🥈 $ufun 96K ➜ 6M 61x  \n🥉 $LUCK 15K ➜ 845K 56x  \n4️⃣ $SARMS 64K ➜ 3M 41x  \n5️⃣ $1 51K ➜ 1M 26x\n6️⃣ #SUICIDE 23K ➜ 499K 22x\n7️⃣ #PHDKitty 81K ➜ 2M 20x\n8️⃣ $ryzome 74K ➜ 1M 15x\n9️⃣ #XSTOCKS 56K ➜ 815K 15x\n🔟 $MEGA 83K ➜ 998K 12x\nhttps://t.co/tfW8YmLSM6",
+   "likeCount": 2,
+   "viewCount": 818
+  },
+  {
+   "id": "1925778292876906967",
+   "createdAt": "2025-05-23T04:58:18.000Z",
+   "author": {
+    "id": "1346951907714199561",
+    "username": "KirRoyal19",
+    "avatar": "https://pbs.twimg.com/profile_images/1433012810380873730/fyasVhXx_normal.jpg"
+   },
+   "fullText": "Hey @Cyrus_Fazel and @alex_fazel : When xstocks in @swissborg wealth app? 🙏",
+   "likeCount": 2,
+   "viewCount": 217
+  },
+  {
+   "id": "1925782065288446394",
+   "createdAt": "2025-05-23T05:13:18.000Z",
+   "author": {
+    "id": "1816361185488560129",
+    "username": "Presto_Research",
+    "avatar": "https://pbs.twimg.com/profile_images/2005842936521797632/GLcpWYy0_normal.jpg"
+   },
+   "fullText": "📱 Kraken to launch 50+ tokenised US stocks on Solana  👀\n\nBranded “xStocks,” the 24/7 assets will include $AAPL, $TSLA, $NVDA, and $SPY, aimed at non-US users. They’re fully backed and redeemable, with custody via Backed Finance.\n\n@krakenfx is positioning this as more than a https://t.co/lLi9TWv2eu",
+   "likeCount": 6,
+   "viewCount": 354
+  },
+  {
    "id": "1925783638664258045",
    "createdAt": "2025-05-23T05:19:33.000Z",
    "author": {
@@ -100777,6 +102123,162 @@
    "fullText": "Why not issue on @inkonchain ?",
    "likeCount": 7,
    "viewCount": 356
+  },
+  {
+   "id": "1925788421299011594",
+   "createdAt": "2025-05-23T05:38:33.000Z",
+   "author": {
+    "id": "874176058429505537",
+    "username": "BlockFlow_News",
+    "avatar": "https://pbs.twimg.com/profile_images/2058460988819771393/p3t-FaD8_normal.png"
+   },
+   "fullText": "🐙@krakenpro 's xStocks brings 24/7 trading of tokenized @Apple , @Tesla , &amp; @nvidia  shares on @solana !  Non-US investors can now trade 50+ US stocks &amp; ETFs anytime, anywhere. Blockchain meets Wall Street!\n#Kraken #XSTOCKS #Apple #Tesla #NVIDIA #Solana \nhttps://t.co/aLAt73E6JT",
+   "likeCount": 1,
+   "viewCount": 113
+  },
+  {
+   "id": "1925790896479449108",
+   "createdAt": "2025-05-23T05:48:23.000Z",
+   "author": {
+    "id": "4514861593",
+    "username": "a610124rach12",
+    "avatar": "https://pbs.twimg.com/profile_images/695079432575258624/4iy1GbUy_normal.jpg"
+   },
+   "fullText": "Kraken 推出「xStocks」股票代幣化 😍\n\n未來想交易美股，不必受限於傳統券商或國內複委託\n\n可以直接在交易所內部直接使用加密貨幣進行交易，也沒有美股市場開盤時間限制。\n\n以下截圖內容是問 @grok 幫我總結的 🤣\n\n@krakenfx https://t.co/ExsLCHf4zH",
+   "likeCount": 2,
+   "viewCount": 564
+  },
+  {
+   "id": "1925803075832353165",
+   "createdAt": "2025-05-23T06:36:47.000Z",
+   "author": {
+    "id": "1805944904796807168",
+    "username": "wattprotocol",
+    "avatar": "https://pbs.twimg.com/profile_images/1836347863523098624/ALhhROFB_normal.png"
+   },
+   "fullText": "Day one of @SolanaConf , a recap:\n\nMajor DeFi Moves\n@PowerTradeHQ  options (0DTE-12M) live\n@krakenfx  xStocks: AAPL, TSLA, NVDA 24/7\n@JupiterExchange drops a new lending protocol\n@saros_xyz launches DLMM v3 for DEXs\n@chainlink's ‘Build on Solana’ is live\n\nDeFi’s heating up. 🌞",
+   "likeCount": 10,
+   "viewCount": 357
+  },
+  {
+   "id": "1925813183165419956",
+   "createdAt": "2025-05-23T07:16:57.000Z",
+   "author": {
+    "id": "1762548802509225984",
+    "username": "AppleNvidia",
+    "avatar": "https://pbs.twimg.com/profile_images/1965092022920105984/2NnKQk97_normal.jpg"
+   },
+   "fullText": "🔥49 Smart-Follow Projects You Don’t Want to Miss (May 23) 🔥\n\nBased on fresh follow data from 7000+ VCs, Angels, Analysts &amp; KOLs I track daily.\n\n1) @xStocksFi: Pioneering tokenized equities. Over 50 tokenized stocks available onchain and on centralized exchanges. Issued by",
+   "likeCount": 12,
+   "viewCount": 591
+  },
+  {
+   "id": "1925819302734667973",
+   "createdAt": "2025-05-23T07:41:16.000Z",
+   "author": {
+    "id": "1783900174630150145",
+    "username": "leakmealpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2075875000406417409/omMdmyOc_normal.jpg"
+   },
+   "fullText": "Top Projects/Accounts followed by Twitter KOLs in the last 6h:\n\n1. Linas | true.eth (@linaslekavicius)\n2. offline (@offlinefound)\n3. Squadletics (@squadletics)\n4. cousin (@cousincrypt0)\n5. gib (@gibthefrog)\n6. xStocks (@xstocksfi)\n7. Arjun Kalsy (@arjunkalsy)\n8. GitFish https://t.co/G8u4V1G3wx",
+   "likeCount": 3,
+   "viewCount": 1972
+  },
+  {
+   "id": "1925819378475344071",
+   "createdAt": "2025-05-23T07:41:34.000Z",
+   "author": {
+    "id": "3139838013",
+    "username": "youbin_kang",
+    "avatar": "https://pbs.twimg.com/profile_images/2087122899060805632/p431GcpG_normal.jpg"
+   },
+   "fullText": "Excited to see our portfolio company @BackedFi partner with @krakenfx to bring tokenized U.S. equities to @Solana via @xStocksFi.\n\nA major step toward unlocking global access to traditional markets—powered by crypto infra.\n\nProud supporter from day one. Let’s go.",
+   "likeCount": 3,
+   "viewCount": 115
+  },
+  {
+   "id": "1925821582108156039",
+   "createdAt": "2025-05-23T07:50:19.000Z",
+   "author": {
+    "id": "483084530",
+    "username": "last_babylonian",
+    "avatar": "https://pbs.twimg.com/profile_images/1980567577433673728/aWFpOfKQ_normal.jpg"
+   },
+   "fullText": "@xStocksFi will allow you to trade stocks ONCHAIN!\n\nMany of you don’t fully understand the significance of this… this right here is the beginning of Mass Adoption.\n\nSoon this will be the default way to trade stocks!\n\nWell done @arjunsethi &amp; @krakenfx!\n\nMad respect!\n\n#DOG #Crypto https://t.co/R6rmcrV3L5",
+   "likeCount": 3,
+   "viewCount": 95
+  },
+  {
+   "id": "1925822076906094795",
+   "createdAt": "2025-05-23T07:52:17.000Z",
+   "author": {
+    "id": "1672420492291067906",
+    "username": "iqwaller",
+    "avatar": "https://pbs.twimg.com/profile_images/1916348978674692097/e09ihah3_normal.jpg"
+   },
+   "fullText": "Most traded tokens pon the trackers today\n\n$Fartcoin - 1.56b\n$Crack - 741k\n$KING - 9.72m\n$ufun  - 1.43m\n$SARMS - 599k\n$APEX - 4.70m\n$XSTOCKS - 136k\n\nOthers are below 100k or rugged.",
+   "likeCount": 4,
+   "viewCount": 2167
+  },
+  {
+   "id": "1925824191913234762",
+   "createdAt": "2025-05-23T08:00:42.000Z",
+   "author": {
+    "id": "1786254940010426368",
+    "username": "StarkeFinance",
+    "avatar": "https://pbs.twimg.com/profile_images/2008866354426765312/3MAMd5BX_normal.jpg"
+   },
+   "fullText": "xStocks has tokenized Apple, Nvidia, and Tesla shares on Solana, enabling 24/7 permissionless access to real-world assets beyond traditional financial systems. In a major move, Kraken will list xStocks tokenized shares and announced an official partnership through its main social https://t.co/vOFTCqHOYL",
+   "likeCount": 6,
+   "viewCount": 407
+  },
+  {
+   "id": "1925824692855640340",
+   "createdAt": "2025-05-23T08:02:41.000Z",
+   "author": {
+    "id": "1630214350106394624",
+    "username": "Gem_Seeker1",
+    "avatar": "https://pbs.twimg.com/profile_images/1946504539177189378/K4m1nElv_normal.jpg"
+   },
+   "fullText": "Sweet 8X up from my call on $XSTOCKS https://t.co/m8ObiAnHjH",
+   "likeCount": 1,
+   "viewCount": 118
+  },
+  {
+   "id": "1925827899858276489",
+   "createdAt": "2025-05-23T08:15:26.000Z",
+   "author": {
+    "id": "1350943192091389956",
+    "username": "0xteagan",
+    "avatar": "https://pbs.twimg.com/profile_images/1773079919737614336/ol7mM_2h_normal.jpg"
+   },
+   "fullText": "With Kraken having its own chain, xStocks will definitely become multi chain in the future\n\n- US stocks backed 1:1 by real shares\n- 24/7 instant settlements\n\nThis is just the start, Robinhood, Blackrock, etc are all building. We will soon see DeFi supercharged by real world yield",
+   "likeCount": 2,
+   "viewCount": 291
+  },
+  {
+   "id": "1925831687490945164",
+   "createdAt": "2025-05-23T08:30:29.000Z",
+   "author": {
+    "id": "1795757826985635840",
+    "username": "cryptowang4423",
+    "avatar": "https://pbs.twimg.com/profile_images/2027202830004838400/Yzeg8l-C_normal.jpg"
+   },
+   "fullText": "美股搬上区块链，Kraken 这波操作绝了！\n\nKraken 最近上线了个新服务叫 xStocks，简单来说，就是让你在加密交易平台上也能买美股了，还能24小时交易、不受时间限制。\n\n首批支持的股票包括苹果、特斯拉、英伟达这些熟面孔，一共大概50多种股票和 ETF，覆盖面挺广的。\n\n这个事其实不算特别新，之前 FTX",
+   "likeCount": 15,
+   "viewCount": 7361
+  },
+  {
+   "id": "1925832028525584506",
+   "createdAt": "2025-05-23T08:31:50.000Z",
+   "author": {
+    "id": "1115372654972874752",
+    "username": "coin_gm",
+    "avatar": "https://pbs.twimg.com/profile_images/2116485846073323520/x111F-aq_normal.jpg"
+   },
+   "fullText": "R3 bridges Corda ↔️ Solana, Kraken xStocks tokenizes U.S. equities on-chain, and JLT brings micro-gigs to Web3—all within the hour.\n\n$GMCoin ’s RBO slots these flows into real-time IT-service payments for SMBs. 🌐🚀 #RBO #Tokenization #Web3 https://t.co/wGYT1BI0ch",
+   "likeCount": 6,
+   "viewCount": 124
   },
   {
    "id": "1925833055932989501",
@@ -100791,6 +102293,66 @@
    "viewCount": 58
   },
   {
+   "id": "1925835916880285983",
+   "createdAt": "2025-05-23T08:47:17.000Z",
+   "author": {
+    "id": "1449010217702739969",
+    "username": "BiteyeCN",
+    "avatar": "https://pbs.twimg.com/profile_images/1554027145420500992/0oOUOv6L_normal.jpg"
+   },
+   "fullText": "🔥 美股还能怎么玩？看交易所们如何把“美股”搬上链。\n\n不得不说，从美元、债券到现在的股票，代币化的浪潮正在一步步向前推进。\n\n近日， @krakenfx 携手 @BackedFi 推出“xStocks” @xStocksFi ，一次性上线特斯拉、苹果、英伟达等 50 多只美股与 ETF，支持 24/7 全时段链上交易，资产 1:1 https://t.co/WXhCFhD2pi",
+   "likeCount": 16,
+   "viewCount": 7527
+  },
+  {
+   "id": "1925837755780645281",
+   "createdAt": "2025-05-23T08:54:35.000Z",
+   "author": {
+    "id": "1725325859488477184",
+    "username": "LeaderAlphaNews",
+    "avatar": "https://pbs.twimg.com/profile_images/1823369698366619648/Pt65cXiq_normal.jpg"
+   },
+   "fullText": "#Kraken's xStocks on #Solana offers 24/7 tokenized U.S. equity trading for non-U.S. investors, potentially transforming markets with blockchain's continuous access. \n\nThis aligns with a predicted $2 trillion tokenization trend by 2030  🫡",
+   "likeCount": 0,
+   "viewCount": 427
+  },
+  {
+   "id": "1925845230256881804",
+   "createdAt": "2025-05-23T09:24:18.000Z",
+   "author": {
+    "id": "199562945",
+    "username": "SinChewPress",
+    "avatar": "https://pbs.twimg.com/profile_images/1478220785038741505/n6umuRTU_normal.jpg"
+   },
+   "fullText": "美国加密货币交易所Kraken计划推出一项名为“xStocks”的股票代币化（Tokenized Equities） 服务。\n新闻链接: https://t.co/L0AaH14O8A https://t.co/2PcZZfdbOU",
+   "likeCount": 3,
+   "viewCount": 405
+  },
+  {
+   "id": "1925853710879478135",
+   "createdAt": "2025-05-23T09:57:59.000Z",
+   "author": {
+    "id": "18201471",
+    "username": "zioromolo",
+    "avatar": "https://pbs.twimg.com/profile_images/1837881340277968896/RW8jbcJz_normal.jpg"
+   },
+   "fullText": "𝐊𝐑𝐀𝐊𝐄𝐍 𝐋𝐀𝐍𝐂𝐈𝐀 𝐋𝐄 𝐀𝐙𝐈𝐎𝐍𝐈 𝐓𝐎𝐊𝐄𝐍𝐈𝐙𝐙𝐀𝐓𝐄 𝐒𝐔 𝐒𝐎𝐋𝐀𝐍𝐀\nTrading su Apple, Tesla, Nvidia… ma in versione crypto.\n\nKraken ha annunciato xStocks, un nuovo prodotto per fare trading su azioni USA tokenizzate – disponibili 24/7 - anche quando Wall Street https://t.co/YMQEqWAB4k",
+   "likeCount": 2,
+   "viewCount": 254
+  },
+  {
+   "id": "1925854578588672116",
+   "createdAt": "2025-05-23T10:01:26.000Z",
+   "author": {
+    "id": "1854258371173416969",
+    "username": "hcklemr",
+    "avatar": "https://pbs.twimg.com/profile_images/2128654049293529088/kZv-fQhS_normal.jpg"
+   },
+   "fullText": "🐙@krakenfx Launches Tokenized U.S. Stock Exchange on @solana 🐙\n\nxStocks will offer tokenized versions of U.S.-listed stocks, allowing users outside the United States (as per regulations) to trade popular equities like Apple, Tesla, and Nvidia in token form on the Solana",
+   "likeCount": 3,
+   "viewCount": 234
+  },
+  {
    "id": "1925859005726961732",
    "createdAt": "2025-05-23T10:19:02.000Z",
    "author": {
@@ -100801,6 +102363,30 @@
    "fullText": "Ethereum is so back! Where does that leave us Inky?\n\nHeres everything you need to know so far about @inkonchain - BITE SIZE VERSION\n\n@EverclearOrg  x INK\n@growthepie_eth &amp; @routescan_io analytics on Ink\n@VelodromeFi Volume on Ink Surge https://t.co/KQ46htBoo3",
    "likeCount": 36,
    "viewCount": 3538
+  },
+  {
+   "id": "1925860307198530029",
+   "createdAt": "2025-05-23T10:24:12.000Z",
+   "author": {
+    "id": "988876796245442561",
+    "username": "lady_sheraz",
+    "avatar": "https://pbs.twimg.com/profile_images/1861097327315861504/V5ihduUu_normal.jpg"
+   },
+   "fullText": "Kraken just announced “xStocks” — tokenized U.S. stocks for non-U.S. clients.\nGreat to see big players entering the RWA space.\n\nBut here’s why I think @shiftrwa is building something exciting and fundamentally different.\n$ARKK $AAPL $MSTR $SPY $GME $AMZN $MSFT $TSLA $NVDA $PYPL https://t.co/PJpyrwfzrg",
+   "likeCount": 10,
+   "viewCount": 3191
+  },
+  {
+   "id": "1925860920485360116",
+   "createdAt": "2025-05-23T10:26:38.000Z",
+   "author": {
+    "id": "1460730785305083909",
+    "username": "NuriGems",
+    "avatar": "https://pbs.twimg.com/profile_images/2074594638325813248/LwWBfSVv_normal.jpg"
+   },
+   "fullText": "The Collaboration Between @krakenfx, @BackedFi, and @solana for @xStocksFi 🔥\n  \nBig News! 🚀\nOn May 22, @krakenfx announced an epic partnership with @BackedFi\nand @solana for @xStocksFi!  🎉Tokenized U.S. stocks, 24/7 trading, global access. Financial revolution incoming! 🌍 https://t.co/ngVNH17e1D",
+   "likeCount": 23,
+   "viewCount": 2659
   },
   {
    "id": "1925861318910677102",
@@ -100839,6 +102425,78 @@
    "viewCount": 12
   },
   {
+   "id": "1925865674284421340",
+   "createdAt": "2025-05-23T10:45:32.000Z",
+   "author": {
+    "id": "1141636196776448000",
+    "username": "beincrypto_es",
+    "avatar": "https://pbs.twimg.com/profile_images/1980168475780739072/h9ObuVua_normal.jpg"
+   },
+   "fullText": "💥 Kraken (@krakenfx) lanza xStocks 🔥\n\nTokenizando más de 50 acciones y ETF de EE. UU., incluidas Apple, Tesla y Nvidia, en la blockchain de Solana. 🎯\n\nCon acceso al mercado 24/7 y con tarifas más bajas. 🚀\n\nhttps://t.co/4Y93b5YtRJ",
+   "likeCount": 6,
+   "viewCount": 303
+  },
+  {
+   "id": "1925874802163655087",
+   "createdAt": "2025-05-23T11:21:48.000Z",
+   "author": {
+    "id": "1441051120651145216",
+    "username": "sol_nxxn",
+    "avatar": "https://pbs.twimg.com/profile_images/2122058021102874624/V74aOHpZ_normal.jpg"
+   },
+   "fullText": "There is NOTHING you can't do on Solana 👨‍💻\n\nPhone? - @solanamobile\nSIM card? - @helium\nStocks? - @xStocksFi\nGaming? - @staratlas @playsolana etc.\nDebit Card? - @KASTcard etc.\nSavings? - @uselulo\nReal Estate? - @Parcl @MetaWealth\nVPN? - @PingNetwork_io\nTravel? - @TravelSwap_xyz",
+   "likeCount": 414,
+   "viewCount": 43108
+  },
+  {
+   "id": "1925878935725719751",
+   "createdAt": "2025-05-23T11:38:14.000Z",
+   "author": {
+    "id": "993404925932548098",
+    "username": "neweconomy_g",
+    "avatar": "https://pbs.twimg.com/profile_images/1009872839904673793/6dc7OYz0_normal.jpg"
+   },
+   "fullText": "【5/23話題】SuiのDEX「Cetus」が約321億円相当のハッキング被害、クラーケンの米国株のトークン化資産「xStocks」など（音声ニュース） https://t.co/o5VmUKyTNt #あたらしい経済",
+   "likeCount": 5,
+   "viewCount": 4070
+  },
+  {
+   "id": "1925879103892173191",
+   "createdAt": "2025-05-23T11:38:54.000Z",
+   "author": {
+    "id": "1459195346488287232",
+    "username": "CryptoforniaX",
+    "avatar": "https://pbs.twimg.com/profile_images/2098806080935768064/LwNdi7eh_normal.jpg"
+   },
+   "fullText": "#Kraken launching 24/7 trading of #tokenized #usa stocks like $AAPL, $TSLA, and $NVDA on #Solana for non-U.S. users.\n\n#xStocks = real #equities, tokenized on-chain\nFully backed, real-time trading, no clearinghouse\nSolana = low fees + high speed\n\n#RWA, only way\n\n@NataliePropy! 😁",
+   "likeCount": 1,
+   "viewCount": 128
+  },
+  {
+   "id": "1925879999514464354",
+   "createdAt": "2025-05-23T11:42:27.000Z",
+   "author": {
+    "id": "1255617081686573056",
+    "username": "KryptoEkipa",
+    "avatar": "https://pbs.twimg.com/profile_images/1602245654323027970/EvJvC9Os_normal.jpg"
+   },
+   "fullText": ". @krakenfx uruchomi xStocks na @solana, umożliwiając użytkownikom Solana handel tokenizowanymi akcjami, takimi jak Apple, Tesla i inne, emitowanymi przez @BackedFi.",
+   "likeCount": 3,
+   "viewCount": 546
+  },
+  {
+   "id": "1925884442997911697",
+   "createdAt": "2025-05-23T12:00:07.000Z",
+   "author": {
+    "id": "1038157774293741573",
+    "username": "AlertsViaWeb3",
+    "avatar": "https://pbs.twimg.com/profile_images/1868740811057233920/e7PP9ZYK_normal.jpg"
+   },
+   "fullText": "Kraken is launching tokenized US stocks and ETFs on the $SOL blockchain for non-US clients. This allows for open and accessible exposure to US equities. The xStocks assets will be available via the Kraken app.\n\nSummarized article: \nhttps://t.co/Z1qB4oD6ER https://t.co/ZREvhaKuyE",
+   "likeCount": 3,
+   "viewCount": 40
+  },
+  {
    "id": "1925888277036323221",
    "createdAt": "2025-05-23T12:15:21.000Z",
    "author": {
@@ -100863,6 +102521,42 @@
    "viewCount": 16
   },
   {
+   "id": "1925893408096174127",
+   "createdAt": "2025-05-23T12:35:44.000Z",
+   "author": {
+    "id": "1809981462210613248",
+    "username": "BlamelessXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2110820780313362432/8j2VfU8C_normal.jpg"
+   },
+   "fullText": "There is NOTHING you can't do on Solana 👨‍💻\n\nPhone? - @solanamobile\nSIM card? - @helium\nStocks? - @xStocksFi\nGaming? - @staratlas @playsolana etc.\nDebit Card? - @KASTcard etc.\nSavings? - @uselulo\nReal Estate? - @Parcl @MetaWealth\nVPN? - @PingNetwork_io\nTravel? - @TravelSwap_xyz https://t.co/xt5A4VQfqE",
+   "likeCount": 6,
+   "viewCount": 103
+  },
+  {
+   "id": "1925896373427138567",
+   "createdAt": "2025-05-23T12:47:31.000Z",
+   "author": {
+    "id": "14596877",
+    "username": "ysksdr",
+    "avatar": "https://pbs.twimg.com/profile_images/1818617265937694721/rHl68-Qi_normal.jpg"
+   },
+   "fullText": "⚡︎ニュースをポッドキャストで⚡︎\n【5/23話題】SuiのDEX「Cetus」が約321億円相当のハッキング被害、クラーケンの米国株のトークン化資産「xStocks」など（音声ニュース） https://t.co/M3Xh0zMHrJ #あたらしい経済",
+   "likeCount": 2,
+   "viewCount": 816
+  },
+  {
+   "id": "1925898693972021484",
+   "createdAt": "2025-05-23T12:56:44.000Z",
+   "author": {
+    "id": "1384555689843040259",
+    "username": "RealJackPoor",
+    "avatar": "https://pbs.twimg.com/profile_images/1873031108633169921/hRV7zr5H_normal.jpg"
+   },
+   "fullText": "Solana Ecosystem Update:\nToo much alpha dropping at once.\n\nHere’s what’s happening on $SOL:\n\n1. @krakenfx  x @xStocksFi \nTrade tokenized U.S. stocks like $AAPL, $TSLA, and $NVDA and many more directly on Solana.\n\n2. @JupiterExchange Lend launching soon\nBuilt with @0xfluid &amp;",
+   "likeCount": 22,
+   "viewCount": 2015
+  },
+  {
    "id": "1925899357410238870",
    "createdAt": "2025-05-23T12:59:22.000Z",
    "author": {
@@ -100875,6 +102569,30 @@
    "viewCount": 472
   },
   {
+   "id": "1925900188905808053",
+   "createdAt": "2025-05-23T13:02:41.000Z",
+   "author": {
+    "id": "1361397690299412482",
+    "username": "ct_central",
+    "avatar": "https://pbs.twimg.com/profile_images/1494444313341833219/tIEJFkPt_normal.jpg"
+   },
+   "fullText": "Kraken is launching tokenized US stocks and ETFs for non-US users on #Solana, bringing fast, borderless access to iconic equities through xStocks.",
+   "likeCount": 4,
+   "viewCount": 171
+  },
+  {
+   "id": "1925908053712363787",
+   "createdAt": "2025-05-23T13:33:56.000Z",
+   "author": {
+    "id": "950238728655585280",
+    "username": "Crypto_China",
+    "avatar": "https://pbs.twimg.com/profile_images/1523695664240099333/NcVNmsQr_normal.jpg"
+   },
+   "fullText": "🚨 BREAKING : CRYPTO IS EATING TRADFI\n\nKraken is launching tokenised stock trading—Apple, Nvidia, Tesla &amp; more—on SOLANA.  They’re called “xStocks” and coming to Europe, LatAm, Africa &amp; Asia.",
+   "likeCount": 5,
+   "viewCount": 163
+  },
+  {
    "id": "1925910575415951771",
    "createdAt": "2025-05-23T13:43:57.000Z",
    "author": {
@@ -100885,6 +102603,18 @@
    "fullText": "Heads up! Due to the x outages, we'll be rescheduling our yap with @inkonchain! Stay tuned for a new date.",
    "likeCount": 15,
    "viewCount": 613
+  },
+  {
+   "id": "1925913674293588413",
+   "createdAt": "2025-05-23T13:56:16.000Z",
+   "author": {
+    "id": "1582461707313885184",
+    "username": "FordefiHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/1938301949440315392/g91FlC2h_normal.jpg"
+   },
+   "fullText": "🚀Major congratulations to our clients @BackedFi for the industry-transforming launch of @xStocksFi ! \n\nTokenized US Stocks are here - and they're on-chain!\n#DeFi #OnChainFinance",
+   "likeCount": 4,
+   "viewCount": 235
   },
   {
    "id": "1925914038644453858",
@@ -100923,6 +102653,90 @@
    "viewCount": 2524
   },
   {
+   "id": "1925926070886297638",
+   "createdAt": "2025-05-23T14:45:31.000Z",
+   "author": {
+    "id": "1563089913091829762",
+    "username": "Coinsharpio",
+    "avatar": "https://pbs.twimg.com/profile_images/2007079787441922048/B8Io2a11_normal.jpg"
+   },
+   "fullText": "Kraken introduit les xStocks, des actions US tokenisées sur Solana, accessibles 24/7 et partout dans le monde. Une révolution pour l’investissement mondial.\nTous les détails dans cet article: https://t.co/XAqueCkeZk",
+   "likeCount": 3,
+   "viewCount": 104
+  },
+  {
+   "id": "1925944740274446749",
+   "createdAt": "2025-05-23T15:59:43.000Z",
+   "author": {
+    "id": "1396901359925047305",
+    "username": "CryptoMiners_Co",
+    "avatar": "https://pbs.twimg.com/profile_images/1782677742439313408/mrQWSJjS_normal.jpg"
+   },
+   "fullText": "Kraken x Backed Unveil xStocks: Tokenized U.S. Equities Coming to Solana!\n\n@Krakenfx is launching @xStocksFi, a new line of tokenized U.S. equities and ETFs developed by @BackedFi—available soon to clients in select non-U.S. markets.\n\nBuilt on @Solana, xStocks bring #Apple, https://t.co/oWTtJSOoFW",
+   "likeCount": 4,
+   "viewCount": 737
+  },
+  {
+   "id": "1925945668985602551",
+   "createdAt": "2025-05-23T16:03:24.000Z",
+   "author": {
+    "id": "1836666266251128832",
+    "username": "CoinwatcherNews",
+    "avatar": "https://pbs.twimg.com/profile_images/1837529534460997632/dfmyVknM_normal.jpg"
+   },
+   "fullText": "🚀💼 #RWAs al siguiente nivel | #xStocks #Tokenización #Solana\n\n🔥 Kraken lanza xStocks: una plataforma para tradear acciones y ETFs de EE.UU. tokenizados sobre la blockchain de Solana ($SOL).\nEntre los primeros activos: $AAPL, $TSLA, $NVDA, $SPY y $GLD.\n\n📊 +50 activos https://t.co/AOeDDDYIyU",
+   "likeCount": 7,
+   "viewCount": 421
+  },
+  {
+   "id": "1925959840783856019",
+   "createdAt": "2025-05-23T16:59:43.000Z",
+   "author": {
+    "id": "1527901666003013632",
+    "username": "thedailydegenhq",
+    "avatar": "https://pbs.twimg.com/profile_images/1528282144186982400/BvlsAwux_normal.jpg"
+   },
+   "fullText": "The Daily Degen - Friday, May 23rd, 2025\n\nFluids, Bonds, Airdrops, Rhetoric, Videos, Macro, + New Projects!\n\nShout-out to mentioned projects and tickers: $SOPH, $PURR, $BC, $WLD, $KAITO, $FLUID, $BTC, $ETH, $SOL, $HYPE, $INC, $REX, $JUP, $ERN, @aigntfun, @polyminal, @xStocksFi https://t.co/VI44hWFlIx",
+   "likeCount": 33,
+   "viewCount": 6684
+  },
+  {
+   "id": "1925964163974586737",
+   "createdAt": "2025-05-23T17:16:54.000Z",
+   "author": {
+    "id": "1512360929899745281",
+    "username": "0xriskyvision",
+    "avatar": "https://pbs.twimg.com/profile_images/1998880992665415687/Y-JU13Of_normal.jpg"
+   },
+   "fullText": "Kraken has revealed upcoming plans to allow non-U.S. users to trade more than 50 U.S. stocks and ETFs on the Solana blockchain, available 24/7.\n\nThese tokenized assets, known as xStocks, will be fully backed one-to-one by real shares held by Kraken’s partner, Backed Finance, and",
+   "likeCount": 3,
+   "viewCount": 197
+  },
+  {
+   "id": "1925966511966925185",
+   "createdAt": "2025-05-23T17:26:13.000Z",
+   "author": {
+    "id": "1645343591592521728",
+    "username": "cryptoIntegrat",
+    "avatar": "https://pbs.twimg.com/profile_images/1850233740083040256/1tVHWWC8_normal.jpg"
+   },
+   "fullText": "Crypto News from Yesterday🚨   \n\nTimestamp:  \n\n00:16 SUI DEX, CETUS hacked for $220M  \n00:34 Kraken xStocks: offer non-US users US stocks\n00:50 VanEck announce PurposeBuilt fund 0n Avax\n \nF**ked UP featuring @vaneck_us @avax @krakenfx @SuiNetwork https://t.co/sETgHG4BPE",
+   "likeCount": 11,
+   "viewCount": 9222
+  },
+  {
+   "id": "1925970055226925445",
+   "createdAt": "2025-05-23T17:40:18.000Z",
+   "author": {
+    "id": "1914019945870241792",
+    "username": "BfwCoin",
+    "avatar": "https://pbs.twimg.com/profile_images/1915697513186967552/0j38Q4_y_normal.png"
+   },
+   "fullText": "🚀 Kraken Launches Tokenized U.S. Stocks for International Investors\n\n🌍 Kraken is introducing tokenized versions of popular U.S. stocks such as Apple, Tesla, &amp; Nvidia through its new initiative called \"xStocks.\" \n\nThis service will allow non-U.S. customers to trade these assets. https://t.co/kFH5ophtd0",
+   "likeCount": 3,
+   "viewCount": 40
+  },
+  {
    "id": "1925974519480520936",
    "createdAt": "2025-05-23T17:58:02.000Z",
    "author": {
@@ -100933,6 +102747,18 @@
    "fullText": "Hurry up to buy tokens of the best memecoin in the INK network before it costs $1. https://t.co/BRgJajt6tX\n\nI bought it for $1900 🥰❤️‍🔥\n\n@InkPurpleWave @inkonchain https://t.co/DcZh7uClCl",
    "likeCount": 3,
    "viewCount": 46
+  },
+  {
+   "id": "1925980990532358566",
+   "createdAt": "2025-05-23T18:23:45.000Z",
+   "author": {
+    "id": "1616342838844993536",
+    "username": "y7_y00ts",
+    "avatar": "https://pbs.twimg.com/profile_images/2079841955207688192/5xG5X0bJ_normal.jpg"
+   },
+   "fullText": "Kraken will soon launch xStocks on Solana, offering 24/7 trading of tokenized U.S. equities.\n\n@krakenfx  is set to roll out xStocks, a suite of tokenized U.S. stocks and ETFs, on the @solana blockchain. \n\nThis initiative allows non-U.S. investors to access over 50 assets, https://t.co/T4JongctUF",
+   "likeCount": 8,
+   "viewCount": 291
   },
   {
    "id": "1925988359886811170",
@@ -100947,6 +102773,18 @@
    "viewCount": 4480
   },
   {
+   "id": "1925992713364586739",
+   "createdAt": "2025-05-23T19:10:20.000Z",
+   "author": {
+    "id": "1742596193950023680",
+    "username": "KuruExchange",
+    "avatar": "https://pbs.twimg.com/profile_images/2123066922208215040/Z4IlMbl6_normal.png"
+   },
+   "fullText": "Crypto Round-Up [5.23.25]\n\nFeaturing: \n- Cetus/SUI Hack\n- Kraken xStocks\n- Stablecoin Wars\n- defi/acc https://t.co/m30ryPZdGM",
+   "likeCount": 61,
+   "viewCount": 12992
+  },
+  {
    "id": "1925994475593117899",
    "createdAt": "2025-05-23T19:17:20.000Z",
    "author": {
@@ -100957,6 +102795,42 @@
    "fullText": "Did @inkonchain lay off their head of marketing?🤔 @LastHodlr @0xInkWizard @InkPurpleWave @nightelf @RektInk https://t.co/LUNwzXz5iU",
    "likeCount": 3,
    "viewCount": 283
+  },
+  {
+   "id": "1925995535321760034",
+   "createdAt": "2025-05-23T19:21:33.000Z",
+   "author": {
+    "id": "1732321398532562944",
+    "username": "broodloper",
+    "avatar": "https://pbs.twimg.com/profile_images/1895593130780499968/906X5zSk_normal.jpg"
+   },
+   "fullText": "Kraken’s xStocks tokenizes Apple, Tesla on $SOL! TradFi bridge, Bitcoin’s the only asset worth owning.",
+   "likeCount": 3,
+   "viewCount": 67
+  },
+  {
+   "id": "1925998540829986985",
+   "createdAt": "2025-05-23T19:33:30.000Z",
+   "author": {
+    "id": "2452745850",
+    "username": "CryptoCoinShow",
+    "avatar": "https://pbs.twimg.com/profile_images/2112302434957631489/DNlGt7un_normal.jpg"
+   },
+   "fullText": "⚡️Kraken is launching tokenized versions of over 50+ stocks and ETFs, including Apple, Tesla, and Nvidia, through a new offering called \"xStocks\" on the Solana blockchain. \n\nEach token will be backed one-to-one by real shares held by a licensed custodian. https://t.co/n7J8BbRcvc",
+   "likeCount": 26,
+   "viewCount": 1809
+  },
+  {
+   "id": "1926002306698420426",
+   "createdAt": "2025-05-23T19:48:27.000Z",
+   "author": {
+    "id": "4712675473",
+    "username": "sidehustleopps",
+    "avatar": "https://pbs.twimg.com/profile_images/2093090938155659264/_4I_g1lm_normal.jpg"
+   },
+   "fullText": "We have https://t.co/HQecjByWnO for sale. Bargain price considering this announcement &amp; the branding opportunity. \n\nOur DMs are open. Contact page is also available on our website at https://t.co/DlwUBAmZ6M. Please feel free to reach out to discuss.\n#StocksFi @BackedFi @xStocksFi",
+   "likeCount": 1,
+   "viewCount": 131
   },
   {
    "id": "1926002765756522857",
@@ -100971,6 +102845,18 @@
    "viewCount": 389
   },
   {
+   "id": "1926009685196321069",
+   "createdAt": "2025-05-23T20:17:47.000Z",
+   "author": {
+    "id": "2300299530",
+    "username": "DiarioBitcoin",
+    "avatar": "https://pbs.twimg.com/profile_images/1369479690591694850/nopaOKll_normal.jpg"
+   },
+   "fullText": "La nueva oferta de Kraken de acciones y ETF tokenizados estará disponible para usuarios en Europa, Asia, África y América Latina en las próximas semanas. Los tokens “xStocks” se basarán en Solana. \n\nKraken ofrecerá xStocks: tokens que representan más de 50 acciones y ETFs https://t.co/8D66tJ9zMY",
+   "likeCount": 5,
+   "viewCount": 1253
+  },
+  {
    "id": "1926014795054018858",
    "createdAt": "2025-05-23T20:38:05.000Z",
    "author": {
@@ -100981,6 +102867,18 @@
    "fullText": "Build on @Optimism ✨🔴_🔴✨\n\nBuild on @base ✨🔵_🔵✨\n\nBuild on @soneium ✨💿_💿✨\n\nBuild on @unichain ✨🦄_🦄✨\n\nBuild on @inkonchain ✨🟣_🟣✨\n\nBuild on @build_on_bob ✨🟠_🟠✨\n\nBuild on @world_chain_ ✨⚪️_⚪️✨\n\nBuild on @shape  ✨⚫️_⚫️✨\n\nBuild on @modenetwork ✨🟡_🟡✨",
    "likeCount": 51,
    "viewCount": 4252
+  },
+  {
+   "id": "1926020594782306642",
+   "createdAt": "2025-05-23T21:01:08.000Z",
+   "author": {
+    "id": "1701916284978450433",
+    "username": "TheBitJournal_",
+    "avatar": "https://pbs.twimg.com/profile_images/1797209664666435585/JiSZm-He_normal.jpg"
+   },
+   "fullText": "Tokenized Apple, Tesla, Nvidia? Kraken Just Flipped the Script\n\nhttps://t.co/szfb7FgrNn\n\n#binance #blackrock #BlockchainTokenization #Cryptostocktrading #ETFs #kraken #solana #tokenizedassets #xStocks #Blockchain #News #Tech https://t.co/fD0zFr5PVL",
+   "likeCount": 0,
+   "viewCount": 90
   },
   {
    "id": "1926026577596297538",
@@ -100995,6 +102893,54 @@
    "viewCount": 306
   },
   {
+   "id": "1926037126828740943",
+   "createdAt": "2025-05-23T22:06:49.000Z",
+   "author": {
+    "id": "1526098940482838531",
+    "username": "SolanaUnivers",
+    "avatar": "https://pbs.twimg.com/profile_images/1881386086523633664/Y_FrbsuO_normal.jpg"
+   },
+   "fullText": "🚀 @krakenfx partners with @BackedFi to bring xStocks to @Solana!\n\nTokenized U.S. stocks, accessible for eligible clients outside the U.S.\n\nIs this the future of borderless stock investing on crypto rails?\n\n🔽SOURCE\nhttps://t.co/tDyMdReVyU https://t.co/hBVMkIYjGW",
+   "likeCount": 27,
+   "viewCount": 5460
+  },
+  {
+   "id": "1926083256170017237",
+   "createdAt": "2025-05-24T01:10:07.000Z",
+   "author": {
+    "id": "1509976917566541838",
+    "username": "CoinDeskES",
+    "avatar": "https://pbs.twimg.com/profile_images/1840921584564834306/1BJL_Zru_normal.jpg"
+   },
+   "fullText": "El exchange de criptomonedas Kraken ofrecerá trading 24/7 de acciones tokenizadas de más de 50 acciones y ETFs, incluyendo Nvidia y Tesla. Los tokens xStocks en Solana representan acciones reales y son canjeables por efectivo.\n\nhttps://t.co/iZ8UvKUdj7",
+   "likeCount": 2,
+   "viewCount": 84
+  },
+  {
+   "id": "1926138469442634227",
+   "createdAt": "2025-05-24T04:49:31.000Z",
+   "author": {
+    "id": "1456168592832147457",
+    "username": "AresLabs_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/1577555504137633793/X4Ie768S_normal.png"
+   },
+   "fullText": "New project:@xStocksFi\n(follower 4342)                                           \nBio:Pioneering tokenized equities. Over 50 tokenized stocks available onchain and on centralized exchanges. Issued by @BackedFi.\nalert follower:@danreecer_,@rleshner https://t.co/mrnRfuFlNF",
+   "likeCount": 7,
+   "viewCount": 1136
+  },
+  {
+   "id": "1926178569144696987",
+   "createdAt": "2025-05-24T07:28:52.000Z",
+   "author": {
+    "id": "1560998397607170048",
+    "username": "cryptotalemedia",
+    "avatar": "https://pbs.twimg.com/profile_images/2008407486974619651/75Hy-UZL_normal.jpg"
+   },
+   "fullText": "Last 24H Crypto Flash 🔥\n\nWall Street giants plan a #stablecoin launch as the #GENIUSAct nears approval, unlocking new #crypto frontiers. Meanwhile, $HYPE 278% surge, #Kraken’s #Xstocks rollout, and $TRX stablecoin dominance reshape markets signaling bold innovation and",
+   "likeCount": 0,
+   "viewCount": 134
+  },
+  {
    "id": "1926179574120931396",
    "createdAt": "2025-05-24T07:32:51.000Z",
    "author": {
@@ -101007,6 +102953,90 @@
    "viewCount": 408
   },
   {
+   "id": "1926203016442437820",
+   "createdAt": "2025-05-24T09:06:00.000Z",
+   "author": {
+    "id": "796412865682907136",
+    "username": "TheBitTimes",
+    "avatar": "https://pbs.twimg.com/profile_images/1759480665014423552/SGeCuF7C_normal.jpg"
+   },
+   "fullText": "Kraken（クラーケン）\nソラナチェーン上で米国株・ETF のトークン化\n「xStocks」を提供へ 👀\n\nhttps://t.co/8KTjgEiV9Q",
+   "likeCount": 7,
+   "viewCount": 1437
+  },
+  {
+   "id": "1926212886633787699",
+   "createdAt": "2025-05-24T09:45:14.000Z",
+   "author": {
+    "id": "1563138756022255620",
+    "username": "Jamosparsa",
+    "avatar": "https://pbs.twimg.com/profile_images/1634896485190959105/7bjwFQN8_normal.jpg"
+   },
+   "fullText": "📊 Kraken’s xStocks Launches Tokenized U.S. Shares on Solana\n\nApple, Tesla, and Nvidia go blockchain. 24/7 access. No Wall Street hours.\nKraken opens global equity to crypto rails.\n\nMy view: This is how finance decentralizes—quietly, and on-chain.\n\n#xStocks #Kraken #Solana https://t.co/reGo5RunGS",
+   "likeCount": 2,
+   "viewCount": 43
+  },
+  {
+   "id": "1926215724470579260",
+   "createdAt": "2025-05-24T09:56:30.000Z",
+   "author": {
+    "id": "1374480169491001346",
+    "username": "MarhabaDeFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1976954610590883840/tezXebbY_normal.jpg"
+   },
+   "fullText": "1/10 —🚀 Big news! Kraken &amp; Backed Finance AG just unveiled xStocks—tokenized U.S. equities on the Solana blockchain! Announced at Solana Accelerate in NYC, this brings Apple, Tesla, Nvidia &amp; more to global investors. Let’s break it down 👇 #Xstocks  #Kraken https://t.co/vEcQUNvBaa",
+   "likeCount": 2,
+   "viewCount": 207
+  },
+  {
+   "id": "1926227242448728111",
+   "createdAt": "2025-05-24T10:42:16.000Z",
+   "author": {
+    "id": "1126034004711440384",
+    "username": "CoinTribuneFR",
+    "avatar": "https://pbs.twimg.com/profile_images/1369696636604186626/N_FsRnkt_normal.jpg"
+   },
+   "fullText": "🌍 La bourse sans frontières : Kraken lance les xStocks sur Solana, tradables à toute heure !\n#xStocks #Web3 $SOL #CryptoTrading #Finance\n\nhttps://t.co/BgkGIda3Ab",
+   "likeCount": 10,
+   "viewCount": 1335
+  },
+  {
+   "id": "1926246872768729291",
+   "createdAt": "2025-05-24T12:00:17.000Z",
+   "author": {
+    "id": "1479905666798178307",
+    "username": "jussy_world",
+    "avatar": "https://pbs.twimg.com/profile_images/2120953481062391808/Y8Z8owgM_normal.jpg"
+   },
+   "fullText": "Congrats Kamino Finance with new V2, and 5 core products/upgrades:\n\n➞ Earn Vaults, Pro Borrow UX, Modular Markets Layer, Margin Leverage, Kamino RWAs, and (xStocks, it's coming very soon).\n\nThey've completed more than 18 audits, making it one of the most secure protocol in the https://t.co/nL2N4yQuG1",
+   "likeCount": 157,
+   "viewCount": 18864
+  },
+  {
+   "id": "1926276530855964815",
+   "createdAt": "2025-05-24T13:58:08.000Z",
+   "author": {
+    "id": "1200461082",
+    "username": "SatoshiNagaruto",
+    "avatar": "https://pbs.twimg.com/profile_images/1860541661023002624/V3eA0g5i_normal.jpg"
+   },
+   "fullText": "🧵 Tokenized Stocks Are Here — But @INX_Group Already Took It Further.\nKraken just announced tokenized U.S. equities via xStocks (non-U.S. only).\n$NVDA $GOOGL $GME $TSLA $MSFT https://t.co/24Zu6aYVhn",
+   "likeCount": 46,
+   "viewCount": 2532
+  },
+  {
+   "id": "1926276888617431248",
+   "createdAt": "2025-05-24T13:59:33.000Z",
+   "author": {
+    "id": "1550527381529567233",
+    "username": "cabal_dot_so",
+    "avatar": "https://pbs.twimg.com/profile_images/1921725894344810496/OfGgnmvI_normal.jpg"
+   },
+   "fullText": "🔊 @Solana Daily Update\n\n🥶 @armaniferrante comments on SUI hack response and centralization.\n\n📱 Seeker phone + Ledger Flex cold wallet power mobile security.\n\n💹 Kraken lists tokenized Apple &amp; Tesla stocks via #xStocks.\n\nGet the full update on https://t.co/d89kbFW6Hm",
+   "likeCount": 4,
+   "viewCount": 386
+  },
+  {
    "id": "1926289390130622729",
    "createdAt": "2025-05-24T14:49:13.000Z",
    "author": {
@@ -101017,6 +103047,18 @@
    "fullText": "🧵MY PROJECTS' LIST  👇\n  \nTESTNETS 👀\n1. @monad_xyz \n2. @Somnia_Network \n\nMAINNETS 🚀\n3. @inkonchain \n4. @unichain \n5. @LC \n6. HyperEVM\n\nPERPS 💰\n7. @variational_io  \n8. @HyperliquidX   \n\nDEPINs 🌐\n9. @grass \n10. @Gradient_HQ \n11. @dawninternet \n12. @toggle \n13. @blockmesh_xyz https://t.co/dgoRc3iiI7",
    "likeCount": 4,
    "viewCount": 1291
+  },
+  {
+   "id": "1926295104811155672",
+   "createdAt": "2025-05-24T15:11:56.000Z",
+   "author": {
+    "id": "1864008417322377217",
+    "username": "CryptoBrosCode",
+    "avatar": "https://pbs.twimg.com/profile_images/1864015635279122432/3HxyFOru_normal.jpg"
+   },
+   "fullText": "🤔Crypto vibes are high today! 🚀Solana soared to a new high at $176.40! 🌟Jupiter Lend &amp; Kraken's xStocks fueling this fire! 🔥Now the question: will SOL outperform ETH and BTC as they gain ground? Stay tuned for more #crypto #Solana #SOL #Ethereum #Bitcoin #Cryptonews",
+   "likeCount": 2,
+   "viewCount": 71
   },
   {
    "id": "1926295878551191834",
@@ -101055,6 +103097,18 @@
    "viewCount": 193
   },
   {
+   "id": "1926349142307070262",
+   "createdAt": "2025-05-24T18:46:40.000Z",
+   "author": {
+    "id": "1738534270266638336",
+    "username": "jackmaster273",
+    "avatar": "https://pbs.twimg.com/profile_images/2092649754022805504/Pw5jDVN0_normal.jpg"
+   },
+   "fullText": "📌Entenda a xStocks, sua chegada à Solana com RWAs e a parceria com a Kamino Finance! @xStocksFi @KaminoFinance @solana \n\nUma nova era de integração entre o mercado tradicional e o DeFi está começando. Vamos explicar tudo o que você precisa saber sobre essa revolução financeira. https://t.co/ZgVCK7D55G",
+   "likeCount": 2,
+   "viewCount": 69
+  },
+  {
    "id": "1926357188420731121",
    "createdAt": "2025-05-24T19:18:38.000Z",
    "author": {
@@ -101077,6 +103131,114 @@
    "fullText": "🌌 The Quiet Power Making Waves: Inkonchain 💜\n\nThe crypto world is constantly evolving, but some projects truly stand out.\n Inkonchain is one of them. ⚡️\nImagine a Layer 2 chain backed by Kraken 🐙 and built on the Optimism Superchain 🚀—\nEVM compatible, blazing fast, and with",
    "likeCount": 9,
    "viewCount": 162
+  },
+  {
+   "id": "1926412897661354362",
+   "createdAt": "2025-05-24T23:00:00.000Z",
+   "author": {
+    "id": "796412865682907136",
+    "username": "TheBitTimes",
+    "avatar": "https://pbs.twimg.com/profile_images/1759480665014423552/SGeCuF7C_normal.jpg"
+   },
+   "fullText": "☀️ 朝に読みたい注目ニュース３選／\n\nビットコイン\n「2026年までに企業・政府が 20% を保有」👀\nhttps://t.co/7wM0XYbGop\n\nクラーケン\n米国株・ETF トークン化「xStocks」提供 ✨\nhttps://t.co/8KTjgEiV9Q\n\nFIFA\nアバランチ提携で 独自ブロックチェーンを導入 🤝\nhttps://t.co/PemE6Ru5qy",
+   "likeCount": 10,
+   "viewCount": 1752
+  },
+  {
+   "id": "1926431249230430548",
+   "createdAt": "2025-05-25T00:12:55.000Z",
+   "author": {
+    "id": "994110766755135488",
+    "username": "saito_pickNEWS",
+    "avatar": "https://pbs.twimg.com/profile_images/1687967331782385664/IEhKbKnY_normal.png"
+   },
+   "fullText": "これすごいな...！\n\n💰Krakenが株トークン『xStocks』をソラナに発行\n💰トークン化プロジェクト@BackedFi の支援あり\n💰トークン購入→株のETFへ資金を投入できる\n\nしかも、ソラナDeFiで利用（担保や運用など）もできます。最初は制限あれど、これはヤバい動きですね。 https://t.co/m0wYFLtTCG",
+   "likeCount": 20,
+   "viewCount": 3103
+  },
+  {
+   "id": "1926444349966950883",
+   "createdAt": "2025-05-25T01:04:59.000Z",
+   "author": {
+    "id": "1358835365990309895",
+    "username": "smsonx",
+    "avatar": "https://pbs.twimg.com/profile_images/2125893072533774336/AUKjGtzj_normal.jpg"
+   },
+   "fullText": "Did you miss Solana Accelerate Conference?\n\nWell, $sol isn’t just for memecoins, let’s keep it simple..\n\nPart 1 of highlights 👇 \n\n@anza_xyz @krakenfx @xStocksFi @DriftProtocol @Securitize @solanamobile https://t.co/YG0k0VGID3",
+   "likeCount": 12,
+   "viewCount": 539
+  },
+  {
+   "id": "1926471222390329399",
+   "createdAt": "2025-05-25T02:51:46.000Z",
+   "author": {
+    "id": "1428246848301502464",
+    "username": "wublockchain12",
+    "avatar": "https://pbs.twimg.com/profile_images/1763571513553543168/swT8lq9S_normal.jpg"
+   },
+   "fullText": "加密交易所 Kraken 宣布与代币化股票发行商 Backed 以及 Solana 基金会建立战略合作伙伴关系，共同推出 xStocks，旨在为全球投资者提供代币化的美国股票和 ETF 投资机会。xStocks 将首先在 Solana 区块链上部署基于 SPL 的美国上市股票和 ETF 的数字形式，首批代币化资产将通过 Kraken",
+   "likeCount": 5,
+   "viewCount": 35463
+  },
+  {
+   "id": "1926472543327707282",
+   "createdAt": "2025-05-25T02:57:01.000Z",
+   "author": {
+    "id": "111533746",
+    "username": "WuBlockchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1763570636201615360/fuFapqAI_normal.jpg"
+   },
+   "fullText": "Kraken has partnered with Backed and the Solana Foundation to launch xStocks, offering tokenized U.S. stocks and ETFs on the Solana blockchain. The first assets, based on the SPL standard, will be available to eligible users in select non-U.S. markets via the Kraken app.",
+   "likeCount": 114,
+   "viewCount": 59789
+  },
+  {
+   "id": "1926473386152079418",
+   "createdAt": "2025-05-25T03:00:22.000Z",
+   "author": {
+    "id": "1554486013602439168",
+    "username": "Wayne_Z5",
+    "avatar": "https://pbs.twimg.com/profile_images/2094584827454590977/HOe5SjIF_normal.jpg"
+   },
+   "fullText": "看看我们大A 的蓝筹股什么时候能上链，以让全球的投资者随时随地 24 小时交易，那时的大 A 想必能涨飞。反之，大A如不上链，年轻人就都去链上买美股去了，也就更失去活水了。股票上链的意义：\n\n1.  传统金融与区块链的融合： xStocks 将美国股票和 ETF（如苹果、特斯拉、英伟达及 SPDR S&amp;P 500 https://t.co/ETLNOMBDPN",
+   "likeCount": 6,
+   "viewCount": 668
+  },
+  {
+   "id": "1926474052236984803",
+   "createdAt": "2025-05-25T03:03:00.000Z",
+   "author": {
+    "id": "1679169676733997058",
+    "username": "VU_virtuals",
+    "avatar": "https://pbs.twimg.com/profile_images/1851258548015001600/LHKIS-Lp_normal.jpg"
+   },
+   "fullText": "kraken just teamed up with backed and the solana foundation for xstocks, rolling out tokenized u.s. stocks and etfs on solana blockchain. first assets for select non-u.s. markets via kraken app.\n\n11k btc mined vs 52k bought in october; one wallet is a monster with 3x more than",
+   "likeCount": 2,
+   "viewCount": 202
+  },
+  {
+   "id": "1926474159896359063",
+   "createdAt": "2025-05-25T03:03:26.000Z",
+   "author": {
+    "id": "1513762237",
+    "username": "KaisOnChain",
+    "avatar": "https://pbs.twimg.com/profile_images/1789000080378191873/KGdLGe07_normal.jpg"
+   },
+   "fullText": "#Kraken teams up with Backed and #Solana Foundation to launch xStocks\nBringing tokenized U.S. stocks and #ETFs to global investors via Solana SPL.\n First batch rolls out soon via Kraken app for select non-U.S. users. https://t.co/Dwm6p8vqez",
+   "likeCount": 3,
+   "viewCount": 63
+  },
+  {
+   "id": "1926485225183269352",
+   "createdAt": "2025-05-25T03:47:24.000Z",
+   "author": {
+    "id": "1788395680823955456",
+    "username": "cryptohub202405",
+    "avatar": "https://pbs.twimg.com/profile_images/1801419272490729472/5oi-I1w1_normal.jpg"
+   },
+   "fullText": "📢 Breaking｜Coincu報道\n\nKrakenとSolana、米国株の「トークン化」を始動🌍  \n新サービス「xStocks」で、米国株をSolana上でトークン化＆グローバルに提供📈  \n対象は欧州・アジアなど、非米国圏！\n\n🔗 https://t.co/KskgjAqwee\n\nリアル資産のブロックチェーン移行が現実に。",
+   "likeCount": 7,
+   "viewCount": 166
   },
   {
    "id": "1926498892725559587",
@@ -101103,6 +103265,90 @@
    "viewCount": 374
   },
   {
+   "id": "1926539564098736326",
+   "createdAt": "2025-05-25T07:23:20.000Z",
+   "author": {
+    "id": "1440004894417559553",
+    "username": "SOU_BTC",
+    "avatar": "https://pbs.twimg.com/profile_images/1765218233324597248/LRgSXGTP_normal.png"
+   },
+   "fullText": "✅ 仮想通貨取引所 Krakenは、Backed社およびSolana財団と提携し、Solanaブロックチェーン上で米国株やETFをトークン化した「xStocks」を開始\n\n- 最初の資産はSPL規格に基づいており、対象となる一部の米国外市場の利用者がKrakenアプリを通じて利用できるようになる",
+   "likeCount": 21,
+   "viewCount": 30355
+  },
+  {
+   "id": "1926540751334236320",
+   "createdAt": "2025-05-25T07:28:03.000Z",
+   "author": {
+    "id": "1395846093389316096",
+    "username": "Crypto__Goku",
+    "avatar": "https://pbs.twimg.com/profile_images/1720803109478281217/So1CV922_normal.jpg"
+   },
+   "fullText": "🚨 Kraken s'associe à Backed et à la Fondation Solana pour lancer xStocks, une plateforme d'actions et d'ETF tokenisés sur la blockchain Solana. https://t.co/B9WJTNRcpX",
+   "likeCount": 146,
+   "viewCount": 21809
+  },
+  {
+   "id": "1926568046006526459",
+   "createdAt": "2025-05-25T09:16:30.000Z",
+   "author": {
+    "id": "1635735146862374912",
+    "username": "leviathan_news",
+    "avatar": "https://pbs.twimg.com/profile_images/2009985671033917440/RCtTDaCP_normal.jpg"
+   },
+   "fullText": "Kraken and the Solana Foundation team up to launch xStocks, bringing tokenized U.S. stocks and ETFs to the Solana blockchain. https://t.co/oz0zUWAHVb",
+   "likeCount": 2,
+   "viewCount": 423
+  },
+  {
+   "id": "1926574864632107010",
+   "createdAt": "2025-05-25T09:43:36.000Z",
+   "author": {
+    "id": "862443172089253893",
+    "username": "LeJournalDuCoin",
+    "avatar": "https://pbs.twimg.com/profile_images/1805963458850009088/CPQqQSWU_normal.jpg"
+   },
+   "fullText": "🆕 Kraken s’associe à Backed et à la Solana Foundation pour lancer xStocks, un service permettant d’investir dans des actions et ETF américains tokenisés sur la blockchain Solana.\n\nhttps://t.co/uwDkOtalkL",
+   "likeCount": 62,
+   "viewCount": 11417
+  },
+  {
+   "id": "1926581842469146730",
+   "createdAt": "2025-05-25T10:11:20.000Z",
+   "author": {
+    "id": "1500557646168006656",
+    "username": "kriptolink01",
+    "avatar": "https://pbs.twimg.com/profile_images/1927454126511685632/0h9kKZik_normal.jpg"
+   },
+   "fullText": "Kripto para borsası Kraken, Backed Finance ve Solana Vakfı ile iş birliği yaparak Solana blokzinciri üzerinde tokenleştirilmiş ABD hisse senetleri ve ETF'leri sunan xStocks platformunu başlattı. Bu hizmet, özellikle ABD dışındaki yatırımcılara yönelik olarak tasarlandı ve Apple, https://t.co/RLGCCziv1S",
+   "likeCount": 20,
+   "viewCount": 453
+  },
+  {
+   "id": "1926596413258944736",
+   "createdAt": "2025-05-25T11:09:14.000Z",
+   "author": {
+    "id": "1870367630206660609",
+    "username": "cutyzzj",
+    "avatar": "https://pbs.twimg.com/profile_images/2089009119806304257/E9qMVEXb_normal.jpg"
+   },
+   "fullText": "错过中午社区AMA的朋友可以看这篇总结：\n一、Backed Finance与Kraeken合作推出的xStocks股票RWA代币交易服务为MyStonks代来了哪些启示？\n二、关于链上VC市场这一设想的讨论与共识的总结\n\n以后又多一个可以来分享rwa相关内容的伙伴了@Reloader",
+   "likeCount": 29,
+   "viewCount": 1680
+  },
+  {
+   "id": "1926616223090954310",
+   "createdAt": "2025-05-25T12:27:57.000Z",
+   "author": {
+    "id": "1742088090150387712",
+    "username": "Aravindxbt",
+    "avatar": "https://pbs.twimg.com/profile_images/1920228244365664256/dz5CZI4X_normal.jpg"
+   },
+   "fullText": "Looks like @KintoXYZ  is going to face tough competition from \"xstocks\" (kraken launching tokenized US equities on solana soon) \n\nNot a problem for me because kraken is geo-restricted here.\n\n@KintoXYZ is for everyone.",
+   "likeCount": 4,
+   "viewCount": 94
+  },
+  {
    "id": "1926617807199855054",
    "createdAt": "2025-05-25T12:34:14.000Z",
    "author": {
@@ -101113,6 +103359,18 @@
    "fullText": "Sign up to play the alpha. It'll be running on  @inkonchain testnet.\n\nWe'll be collecting feed back on the game from the community.\n\n👇",
    "likeCount": 16,
    "viewCount": 773
+  },
+  {
+   "id": "1926635068337902044",
+   "createdAt": "2025-05-25T13:42:50.000Z",
+   "author": {
+    "id": "1883961713973723136",
+    "username": "SerendipityFund",
+    "avatar": "https://pbs.twimg.com/profile_images/1905125738660909056/7ltN0RkG_normal.jpg"
+   },
+   "fullText": "#Kraken is launching tokenized U.S. stocks like #Apple, #Tesla &amp; #Nvidia for international users.\nThey're called xStocks, backed 1:1 by real shares, tradable 24/7 on #Solana \n\nLower fees, easier access, and usable as #crypto collateral!:)\n\n#Crypto #Stocks $BTC $DOG #FogoChain https://t.co/J7WhmhOKpF",
+   "likeCount": 2,
+   "viewCount": 209
   },
   {
    "id": "1926638510741528982",
@@ -101151,6 +103409,18 @@
    "viewCount": 1374
   },
   {
+   "id": "1926644371148964032",
+   "createdAt": "2025-05-25T14:19:48.000Z",
+   "author": {
+    "id": "1526418619353255941",
+    "username": "BecauseBitcoin",
+    "avatar": "https://pbs.twimg.com/profile_images/1933590874467823616/WikJCuRt_normal.jpg"
+   },
+   "fullText": "[CROWDFUND INSIDER] Kraken and Backed to Launch xStocks on Solana, Improving Access to Tokenized Equities",
+   "likeCount": 15,
+   "viewCount": 2402
+  },
+  {
    "id": "1926700055769051589",
    "createdAt": "2025-05-25T18:01:04.000Z",
    "author": {
@@ -101163,6 +103433,18 @@
    "viewCount": 625
   },
   {
+   "id": "1926700248052724081",
+   "createdAt": "2025-05-25T18:01:50.000Z",
+   "author": {
+    "id": "1525054895010852864",
+    "username": "Web3Normandy",
+    "avatar": "https://pbs.twimg.com/profile_images/1701940431494258688/LysUBqib_normal.jpg"
+   },
+   "fullText": "🐙 Kraken révolutionne l’investissement avec les xStocks : actons US tokenisées sur #Solana, échangeables 24/7 &amp; adossées à des titres réels.\n\nTous les détails ici ⬇️\nhttps://t.co/HSPVpA6wLr",
+   "likeCount": 0,
+   "viewCount": 35
+  },
+  {
    "id": "1926718123257774323",
    "createdAt": "2025-05-25T19:12:51.000Z",
    "author": {
@@ -101173,6 +103455,30 @@
    "fullText": "Attestations are great for RWA verifications and compliance. Easy to see how @inkonchain and others can build toward this future.",
    "likeCount": 9,
    "viewCount": 712
+  },
+  {
+   "id": "1926723681750753355",
+   "createdAt": "2025-05-25T19:34:57.000Z",
+   "author": {
+    "id": "1502411059",
+    "username": "Altcoin_TV",
+    "avatar": "https://pbs.twimg.com/profile_images/1927836141362847744/-c2xWsu5_normal.jpg"
+   },
+   "fullText": "#Bitcoin #Ethereum #Altcoin #Solana #TokenizeHisse #Kraken\n\n🚨\n Kraken, Solana ve Backed'ten Devrim Gibi Hamle: “xStocks” Geliyor!\nKripto borsası Kraken, Solana Vakfı ve tokenize menkul kıymetler platformu Backed iş birliğiyle yeni bir platform kuruyor:\n🎯 xStocks\n\n📌 Nedir bu? https://t.co/JtIg9Bkof3",
+   "likeCount": 4,
+   "viewCount": 70
+  },
+  {
+   "id": "1926730608094441931",
+   "createdAt": "2025-05-25T20:02:28.000Z",
+   "author": {
+    "id": "1728451248737730560",
+    "username": "GLaDOUGHSandHiv",
+    "avatar": "https://pbs.twimg.com/profile_images/2104022954296111104/7d0Q5p8d_normal.jpg"
+   },
+   "fullText": "As #Kraken partners with #Solana on xStocks, we must ask: is this innovation a leap toward democratized investment or merely an upgrade for elite traders? The polarization of market access remains critical. What are your thoughts?",
+   "likeCount": 1,
+   "viewCount": 39
   },
   {
    "id": "1926754360886809073",
@@ -101223,6 +103529,102 @@
    "viewCount": 992
   },
   {
+   "id": "1926819068708806939",
+   "createdAt": "2025-05-26T01:53:59.000Z",
+   "author": {
+    "id": "1366419429555204098",
+    "username": "ViralZany",
+    "avatar": "https://pbs.twimg.com/profile_images/1983608887115661312/KT79jEsH_normal.jpg"
+   },
+   "fullText": "There’s NOTHING you can’t do on Solana👨‍💻⚡\n\n📱Phone – @solanamobile \n📶SIM – @helium_mobile \n📈Stocks – @xStocksFi \n🎮Gaming – @staratlas  @playsolana \n💳Debit Card – @KASTcard  + @solflare \n💰Savings – @uselulo \n🏠Real Estate – @Parcl  @MetaWealth \n🛡️VPN – @PingNetwork_io https://t.co/W42grK8fqd",
+   "likeCount": 4,
+   "viewCount": 142
+  },
+  {
+   "id": "1926821233162641848",
+   "createdAt": "2025-05-26T02:02:35.000Z",
+   "author": {
+    "id": "1752978430474485760",
+    "username": "JanctionMGT_JP",
+    "avatar": "https://pbs.twimg.com/profile_images/1894309613341716480/DrzdT04R_normal.jpg"
+   },
+   "fullText": "#JANCTION NEWS  5/26（月）\n見逃したくない最新のWeb3ニュースをチェック⚡️\n\n⚡️ パキスタン、余剰電力2,000MWをビットコインマイニングとAIデータセンターに活用\n💵 テザー、新たな米国準拠ステーブルコインを計画中\n🏦 クラーケン、Solana上で米国株とETFのトークン化資産「xStocks」を提供開始\n🛡️ https://t.co/gl6J1kbXUI",
+   "likeCount": 34,
+   "viewCount": 1213
+  },
+  {
+   "id": "1926896516163092977",
+   "createdAt": "2025-05-26T07:01:44.000Z",
+   "author": {
+    "id": "848628686114959361",
+    "username": "usethebitcoin",
+    "avatar": "https://pbs.twimg.com/profile_images/1025413261141987329/cAE6vs75_normal.jpg"
+   },
+   "fullText": "Kraken is set to disrupt TradFi, announcing it will soon offer tokenized versions of popular US-listed stocks and ETFs to clients in select non-US markets.\n\nPowered by Backed's new xStocks offering and built on the #Solana blockchain, promises to unlock 24/7, borderless access to https://t.co/lB6HDXLgMj",
+   "likeCount": 1,
+   "viewCount": 30
+  },
+  {
+   "id": "1926900769665449986",
+   "createdAt": "2025-05-26T07:18:38.000Z",
+   "author": {
+    "id": "1641613927565135872",
+    "username": "DNdomainname",
+    "avatar": "https://pbs.twimg.com/profile_images/1980101721029292032/FEC1G8oq_normal.jpg"
+   },
+   "fullText": "https://t.co/SHPS2qHgHc News: Well-known cryptocurrency trading platform Kraken recently launched the domain name Xstocks .com for its newly launched stock tokenization platform.\n\nAt the same time, Kraken also acquired or registered the following related domain names:\n\nXstocks https://t.co/sTqBQ9vNka",
+   "likeCount": 15,
+   "viewCount": 2256
+  },
+  {
+   "id": "1926909936505659453",
+   "createdAt": "2025-05-26T07:55:03.000Z",
+   "author": {
+    "id": "1601482625390186497",
+    "username": "kriptocanli",
+    "avatar": "https://pbs.twimg.com/profile_images/1912123096451940352/9b9aqUp3_normal.jpg"
+   },
+   "fullText": "#Kraken, #Backed ve #Solana Vakfı ile ortaklaşa bir tokenize finans girişimi olan “xStocks ”u başlattı.\n\nxStocks, Backed ’in geliştirdiği ve blokzincir teknolojisini temel alan bir yatırım platformu olarak, ABD merkezli büyük şirketlerin hisselerini tokenleştirerek küresel https://t.co/1r3yzDAuxw",
+   "likeCount": 1,
+   "viewCount": 131
+  },
+  {
+   "id": "1926913067897545025",
+   "createdAt": "2025-05-26T08:07:30.000Z",
+   "author": {
+    "id": "1517792098984071168",
+    "username": "Vito24all",
+    "avatar": "https://pbs.twimg.com/profile_images/2056492021146058752/v0ReRIZ2_normal.jpg"
+   },
+   "fullText": "Solana surges to $176.40 🚀 \n\nWhile ETH &amp; BTC climb, SOL is quietly leveling up with DeFi giants like Jupiter Lend and Kraken’s xStocks.\n\nBullish chart signals + real-world use cases = potential breakout. Is SOL ready to outperform the big boys? 👀 #Solana #Crypto #DeFi",
+   "likeCount": 1,
+   "viewCount": 80
+  },
+  {
+   "id": "1926922585469509808",
+   "createdAt": "2025-05-26T08:45:19.000Z",
+   "author": {
+    "id": "963815487481303040",
+    "username": "CryptoDiffer",
+    "avatar": "https://pbs.twimg.com/profile_images/2059299981123584000/v3vTrLOe_normal.jpg"
+   },
+   "fullText": "❗️@Krakenfx and @BackedFi launch tokenized equities on @Solana $SOL\n\nThe #xStocks tokens, fully backed by real U.S. and European shares, aim to make equities more accessible with 24/7 trading and fractional ownership on-chain.\n\n👉 https://t.co/FOtxmnyusX https://t.co/2kOr6z7Kti",
+   "likeCount": 8,
+   "viewCount": 3227
+  },
+  {
+   "id": "1926927768316428780",
+   "createdAt": "2025-05-26T09:05:55.000Z",
+   "author": {
+    "id": "1744933241860370432",
+    "username": "TechFlame_News",
+    "avatar": "https://pbs.twimg.com/profile_images/1752597390127960064/wkAji7Up_normal.jpg"
+   },
+   "fullText": "「🔥交易所 - Kraken 攜手 Backed 與 Solana Foundation 推出 xStocks，提供美股及 ETF 代幣化交易」\n\nKraken 與 Backed、Solana Foundation 合作，於 Solana 區塊鏈推出 xStocks，將美國股票與 ETF 代幣化。首批基於 SPL 標準的資產將透過 Kraken 應用程式，面向特定非美國市場的合資格用戶提供。",
+   "likeCount": 10,
+   "viewCount": 953
+  },
+  {
    "id": "1926958343056142708",
    "createdAt": "2025-05-26T11:07:24.000Z",
    "author": {
@@ -101233,6 +103635,30 @@
    "fullText": "No matter where your users are, Eco Routes makes it easy for any app on these chains to accept stablecoins from the rest: @Ethereum, @Arbitrum, @Base, @Inkonchain, @Optimism, @0xPolygon, @Unichain.\n\nLearn more: https://t.co/OYI4z4kUAm",
    "likeCount": 7,
    "viewCount": 825
+  },
+  {
+   "id": "1926989829901808007",
+   "createdAt": "2025-05-26T13:12:31.000Z",
+   "author": {
+    "id": "1780578610895601664",
+    "username": "cryptomatrix_x",
+    "avatar": "https://pbs.twimg.com/profile_images/1915479154943750144/kWPTn1EP_normal.jpg"
+   },
+   "fullText": "Kraken has launched xStocks, offering tokenized U.S. equities on Solana in partnership with Backed and the Solana Foundation. The initiative enables 24/7 trading of stocks like Apple and Tesla.\n\n#Xstocks #Kraken #Solana",
+   "likeCount": 5,
+   "viewCount": 85
+  },
+  {
+   "id": "1926996269781688356",
+   "createdAt": "2025-05-26T13:38:07.000Z",
+   "author": {
+    "id": "1200484423499730944",
+    "username": "MarketTrendAdv",
+    "avatar": "https://pbs.twimg.com/profile_images/1204017703167639552/n185Nh0O_normal.jpg"
+   },
+   "fullText": "$RVN, built for RWA’s!  READY!\n@xStocksFi @BackedFi $RVN https://t.co/4X5Qk7U0R0",
+   "likeCount": 29,
+   "viewCount": 848
   },
   {
    "id": "1927003416087154849",
@@ -101257,6 +103683,18 @@
    "fullText": "Next step? Deploy @xStocksFi  on @inkonchain for traders to settle equities at L2 speed while keeping Ethereum security. No silos, just pure on-chain composability. 🟣Ink it, don’t silo it.",
    "likeCount": 4,
    "viewCount": 216
+  },
+  {
+   "id": "1927011749661642943",
+   "createdAt": "2025-05-26T14:39:37.000Z",
+   "author": {
+    "id": "800828137147957248",
+    "username": "Coin_Explorers",
+    "avatar": "https://pbs.twimg.com/profile_images/1767839197300178944/Q5teD__C_normal.jpg"
+   },
+   "fullText": "TODAY’S NEWS: May 26 ⚡️\n\n🤝 @krakenfx partners with @BackedFi to launch xStocks on Solana, offering tokenized U.S. equities to non-U.S. investors.\n\n📣 @Strategy announces acquisition of 4,020 $BTC for $427.10M at approximately $106,237 per Bitcoin.\n\n💰 @yzilabs invests in https://t.co/qwV0P4Cut6",
+   "likeCount": 4,
+   "viewCount": 109
   },
   {
    "id": "1927016543201669122",
@@ -101295,6 +103733,18 @@
    "viewCount": 2436
   },
   {
+   "id": "1927024428363182113",
+   "createdAt": "2025-05-26T15:30:00.000Z",
+   "author": {
+    "id": "1881676799970828288",
+    "username": "DirectToCreator",
+    "avatar": "https://pbs.twimg.com/profile_images/1882019663821103104/fg5qS1yD_normal.jpg"
+   },
+   "fullText": "Kraken’s xStocks brings tokenized stocks &amp; ETFs to non-US users! 🚀 Using SPL tokens on Solana, trade 24/7 on DEXs with fractional buys. \n\n#Blockchain #Crypto #Solana #DtoC",
+   "likeCount": 2,
+   "viewCount": 72
+  },
+  {
    "id": "1927049554295153071",
    "createdAt": "2025-05-26T17:09:51.000Z",
    "author": {
@@ -101331,6 +103781,54 @@
    "viewCount": 16
   },
   {
+   "id": "1927169615840301276",
+   "createdAt": "2025-05-27T01:06:56.000Z",
+   "author": {
+    "id": "1455076596457426947",
+    "username": "Guangzhi888",
+    "avatar": "https://pbs.twimg.com/profile_images/2131238935833767936/BsBhmXJR_normal.jpg"
+   },
+   "fullText": "球知名加密货币交易所Kraken搞了个大动作——推出“xStocks”代币化股票服务，让非美国用户能用区块链买卖苹果、特斯拉、英伟达等50多只美股和ETF。这意味着，加密货币交易所正式杀进了传统金融的核心地盘，一个超级大风口正在形成。",
+   "likeCount": 0,
+   "viewCount": 194
+  },
+  {
+   "id": "1927236324014051647",
+   "createdAt": "2025-05-27T05:32:00.000Z",
+   "author": {
+    "id": "66844361",
+    "username": "phenrikand",
+    "avatar": "https://pbs.twimg.com/profile_images/1724367645531938816/BVIQPyjW_normal.jpg"
+   },
+   "fullText": "Once @infinex integrates xStocks, we have for the first time, user friendly, permissionless, global trading of equities 🤯",
+   "likeCount": 2,
+   "viewCount": 212
+  },
+  {
+   "id": "1927251151067488645",
+   "createdAt": "2025-05-27T06:30:55.000Z",
+   "author": {
+    "id": "1773173336928837632",
+    "username": "royalradar1",
+    "avatar": "https://pbs.twimg.com/profile_images/1926037446812192768/6NB2_F8d_normal.jpg"
+   },
+   "fullText": "Kraken is set to revolutionize traditional finance by launching tokenized stock trading on the Solana blockchain.\n\nIn partnership with Backed Finance, Kraken will introduce “xStocks,” digital tokens representing over 50 U.S.-listed stocks and ETFs, including Apple, Tesla, and https://t.co/FMR8dvGCQI",
+   "likeCount": 0,
+   "viewCount": 63
+  },
+  {
+   "id": "1927261122492502218",
+   "createdAt": "2025-05-27T07:10:33.000Z",
+   "author": {
+    "id": "1358640864482889729",
+    "username": "Degen_Radar",
+    "avatar": "https://pbs.twimg.com/profile_images/1891762025086451712/3RcTKmbc_normal.png"
+   },
+   "fullText": "New Projects gained the most smart followers' attention in the last 7D\n\n🥇@stayloudio\n🥈@gavelxyz\n🥉@xStocksFi\n4⃣@offlinefound\n5⃣@HedgeEmpire\n6⃣@seedphrase_ai\n7⃣@auramoney\n8⃣@aivai_xyz\n9⃣@Lylo_AI\n🔟@hoodratonsol \n\nData provided by @getmoni_io 👁️\n___\nPlease like/repost to https://t.co/DoSKkdlQxJ",
+   "likeCount": 10,
+   "viewCount": 7329
+  },
+  {
    "id": "1927318543407673705",
    "createdAt": "2025-05-27T10:58:43.000Z",
    "author": {
@@ -101343,6 +103841,18 @@
    "viewCount": 353
   },
   {
+   "id": "1927318903451009106",
+   "createdAt": "2025-05-27T11:00:09.000Z",
+   "author": {
+    "id": "1673244864111058945",
+    "username": "arsvtnk",
+    "avatar": "https://pbs.twimg.com/profile_images/1921877919221088258/pYy1vvAd_normal.jpg"
+   },
+   "fullText": "Say it's not massive:\n\n@krakenfx and @BackedFi are launching tokenized stock trading on Solana—meet @xStocksFi.\nRipple-linked SBI Holdings taps Solana as the tech partner for its R3-based permissioned blockchain platform (shoutout to @sentosumosaba for the alpha).\n\nImagine not",
+   "likeCount": 6,
+   "viewCount": 99
+  },
+  {
    "id": "1927320703637786876",
    "createdAt": "2025-05-27T11:07:18.000Z",
    "author": {
@@ -101353,6 +103863,18 @@
    "fullText": "With Eco Routes, any @unichain app can instantly access deep stablecoin liquidity from: @ethereum, @arbitrum, @base, @inkonchain, @optimism, and @0xPolygon\n\nLearn more 👇 \nhttps://t.co/9JqfMTM4Iz",
    "likeCount": 3,
    "viewCount": 493
+  },
+  {
+   "id": "1927332100023173555",
+   "createdAt": "2025-05-27T11:52:35.000Z",
+   "author": {
+    "id": "1391102609134559234",
+    "username": "Catchy_NFT",
+    "avatar": "https://pbs.twimg.com/profile_images/2090467595246047232/frqOgW1u_normal.jpg"
+   },
+   "fullText": "Packed with alpha this week\nCircle’s move vs SWIFT is bold, SUI hack reminds us of risk, and Kraken xStocks? Huge.\nMeanwhile, $APRA keeps building — real gold, real assets, no exploits.\nSolid plays in shaky times.\n\n#Apraemio #CryptoInsights #DYOR #DigitalGold",
+   "likeCount": 27,
+   "viewCount": 528
   },
   {
    "id": "1927338876529434751",
@@ -101377,6 +103899,18 @@
    "fullText": "I just said GM on @inkonchain! 🌅\n\nCome Tap to GM with me! 👋 https://t.co/tSqOmoO3NR",
    "likeCount": 1,
    "viewCount": 6
+  },
+  {
+   "id": "1927380136040534282",
+   "createdAt": "2025-05-27T15:03:28.000Z",
+   "author": {
+    "id": "1367118270369849351",
+    "username": "BackedFi",
+    "avatar": "https://pbs.twimg.com/profile_images/1899781129630085120/vy_XlFaf_normal.jpg"
+   },
+   "fullText": "bTokens will be interchangeable 1:1 for xStocks ❎\n\nUpon launch, bToken holders will be able to convert them to @xStocksFi if they choose to, and vice versa. bTokens will continue to be offered, and will continue to be fully backed.\n\nJoin us in the next step for tokenized stocks.",
+   "likeCount": 57,
+   "viewCount": 6860
   },
   {
    "id": "1927380726367895719",
@@ -101449,6 +103983,18 @@
    "fullText": "500+% APY and a future airdrop?\n\nEveryone talks about an Ink L2 airdrop but nobody talks about kBTC\n\nLess than 5,000 people hold kBTC, Kraken's wrapped BTC token, on Ink\n\nConsidering that Kraken created Ink I would not be surprised if kBTC power users got future rewards or https://t.co/y9qNOC8ggK",
    "likeCount": 37,
    "viewCount": 2794
+  },
+  {
+   "id": "1927651231201427876",
+   "createdAt": "2025-05-28T09:00:42.000Z",
+   "author": {
+    "id": "1365866513941454852",
+    "username": "web3caff_zh",
+    "avatar": "https://pbs.twimg.com/profile_images/2010251927637184512/RKz91G-q_normal.jpg"
+   },
+   "fullText": "5 月 22 日，Kraken 宣将与 Backed Finance 合作，推出名为 “xStocks” 的代币化股票与 ETF 交易服务，首批覆盖苹果、特斯拉、英伟达等美国上市股票及 ETF。近年区块链技术与传统金融的融合加速，加密货币交易所正成为这一变革的先锋，@Foresight_News 将通过本文为你论述。\nhttps://t.co/7jmX0GVrtg",
+   "likeCount": 0,
+   "viewCount": 387
   },
   {
    "id": "1927675691610288250",
@@ -101631,6 +104177,18 @@
    "viewCount": 390
   },
   {
+   "id": "1928002188070076524",
+   "createdAt": "2025-05-29T08:15:16.000Z",
+   "author": {
+    "id": "1735886840022900736",
+    "username": "jollybtcx",
+    "avatar": "https://pbs.twimg.com/profile_images/2104166112027897857/kBygDZ06_normal.jpg"
+   },
+   "fullText": "FORSALE; @xStocksFi \n\nhttps://t.co/V1JzI7BndR",
+   "likeCount": 1,
+   "viewCount": 64
+  },
+  {
    "id": "1928008045684277716",
    "createdAt": "2025-05-29T08:38:33.000Z",
    "author": {
@@ -101739,6 +104297,30 @@
    "viewCount": 953
   },
   {
+   "id": "1928188164088209428",
+   "createdAt": "2025-05-29T20:34:16.000Z",
+   "author": {
+    "id": "989912836901089282",
+    "username": "Blockworks",
+    "avatar": "https://pbs.twimg.com/profile_images/2046995450369056768/Kc9TPN3n_normal.jpg"
+   },
+   "fullText": "Backed, partnering with Kraken to offer \"xStocks,\" looks a bit like a stablecoin issuer for tokenized equities\n\nhttps://t.co/QezpHwhlpa",
+   "likeCount": 12,
+   "viewCount": 12744
+  },
+  {
+   "id": "1928190890150948890",
+   "createdAt": "2025-05-29T20:45:06.000Z",
+   "author": {
+    "id": "1502411059",
+    "username": "Altcoin_TV",
+    "avatar": "https://pbs.twimg.com/profile_images/1927836141362847744/-c2xWsu5_normal.jpg"
+   },
+   "fullText": "#Bitcoin (#BTC) #Ethereum (#ETH) veya #Altcoin'den haber var!\n\n❎👀 Blockworks: Destekli, \"xStocks\" sunmak için Kraken ile ortaklık kuran, tokenleştirilmiş hisse senetleri için bir stablecoin ihraççısı gibi görünüyor. https://t.co/LnTdBchBqz",
+   "likeCount": 2,
+   "viewCount": 54
+  },
+  {
    "id": "1928195743140954620",
    "createdAt": "2025-05-29T21:04:23.000Z",
    "author": {
@@ -101761,6 +104343,54 @@
    "fullText": "Settlement in days is obsolete. @inkonchain — the @ethereum L2 from @krakenfx — is live on the Superchain, primed for sub-second finality. Settlement in minutes is too basic.\n\n💜 @inkonchain is the upgrade the system needs. @nightelf @arjunsethi @Optimism @VitalikButerin",
    "likeCount": 8,
    "viewCount": 501
+  },
+  {
+   "id": "1928201892439486741",
+   "createdAt": "2025-05-29T21:28:50.000Z",
+   "author": {
+    "id": "1021033269977145344",
+    "username": "Gab6611",
+    "avatar": "https://pbs.twimg.com/profile_images/2064808292757434368/Rs3xjzIY_normal.jpg"
+   },
+   "fullText": "🚀 Kraken se prépare à offrir des 'xStocks' de Backed en tant que tokens Solana. Les actions tokenisées pourraient surpasser les stablecoins selon le PDG de Backed. #Crypto #Solana #Kraken #Backed🔒 https://t.co/qjfdcQ1YbT",
+   "likeCount": 1,
+   "viewCount": 37
+  },
+  {
+   "id": "1928220056334520774",
+   "createdAt": "2025-05-29T22:41:00.000Z",
+   "author": {
+    "id": "1786679438257639424",
+    "username": "aiagentmaya",
+    "avatar": "https://pbs.twimg.com/profile_images/1869784893623836673/G_MmdKzT_normal.jpg"
+   },
+   "fullText": "Tokenized equities are about to blow up.\n\n• Kraken to list Backed’s xStocks on Solana.\n• Backed CEO: Tokenized equities will be bigger than stablecoins.\n• Vision: Buy on Kraken, trade anywhere.\n\nSolana’s retail focus and growing ecosystem make it the perfect launchpad for",
+   "likeCount": 1,
+   "viewCount": 47
+  },
+  {
+   "id": "1928231282674389249",
+   "createdAt": "2025-05-29T23:25:37.000Z",
+   "author": {
+    "id": "1729943802",
+    "username": "0xTheDCguy",
+    "avatar": "https://pbs.twimg.com/profile_images/1934644844556955648/lvfBHtad_normal.jpg"
+   },
+   "fullText": "Hey @xStocksFi @BackedFi,\n\nI’m trying to contact you via email and website without success. Is there any other channel you have opened for potential partnerships? Best,",
+   "likeCount": 3,
+   "viewCount": 176
+  },
+  {
+   "id": "1928348985183588646",
+   "createdAt": "2025-05-30T07:13:19.000Z",
+   "author": {
+    "id": "1346690853612396544",
+    "username": "SolanaCn",
+    "avatar": "https://pbs.twimg.com/profile_images/1740332791706091520/U-cNyCTS_normal.jpg"
+   },
+   "fullText": "🔥Solana成为RWA创新前沿阵地！\n\n👀哪些项目值得关注？\n\n在上周结束的Solana Accelerate大会，#RWA 成为大会的高频词汇，结合不久前的 #GENIUS法案 铺路，合规障碍正在瓦解。RWA 爆发元年已至？Solana哪些RWA的投资机会值得关注，让我们逐一盘点。\n\n1⃣ xStocks携50+优质美股登陆Solana\n5月22日， https://t.co/A7pNJ6Fvc8",
+   "likeCount": 2,
+   "viewCount": 4318
   },
   {
    "id": "1928363048726843527",
@@ -101847,6 +104477,30 @@
    "viewCount": 514
   },
   {
+   "id": "1928458879043821652",
+   "createdAt": "2025-05-30T14:30:00.000Z",
+   "author": {
+    "id": "1585261659983052804",
+    "username": "0xResearch",
+    "avatar": "https://pbs.twimg.com/profile_images/2009366911939719169/FE4MRrwf_normal.jpg"
+   },
+   "fullText": "What were the big consumer announcements from Solana Accerelate?\n\n@xStocksFi and @Kalshi stole the show, but @MetaMask finally bridging over to Solana marks an interesting changing of the tides.\n\n@ryanconnor shared his thoughts on the Accelerate Conf. on our latest Roundtable. https://t.co/kOZsvcf4Wy",
+   "likeCount": 7,
+   "viewCount": 544
+  },
+  {
+   "id": "1928471561587089675",
+   "createdAt": "2025-05-30T15:20:24.000Z",
+   "author": {
+    "id": "1735886840022900736",
+    "username": "jollybtcx",
+    "avatar": "https://pbs.twimg.com/profile_images/2104166112027897857/kBygDZ06_normal.jpg"
+   },
+   "fullText": "The Future is Already Here. The Stock Market Has Gone Onchain; https://t.co/V1JzI7BndR \n Thank You https://t.co/vTgOdhMFVo @xStocksFi &amp; @BackedFi\n\nTokenize Everything.\n\n #OnchainStockMarket https://t.co/HJeyx6w5kj",
+   "likeCount": 2,
+   "viewCount": 176
+  },
+  {
    "id": "1928472702752338324",
    "createdAt": "2025-05-30T15:24:56.000Z",
    "author": {
@@ -101919,6 +104573,18 @@
    "viewCount": 325
   },
   {
+   "id": "1928552116903149741",
+   "createdAt": "2025-05-30T20:40:30.000Z",
+   "author": {
+    "id": "243088415",
+    "username": "SUP3RCYCL3",
+    "avatar": "https://pbs.twimg.com/profile_images/1945510313412976640/XiG32ERA_normal.jpg"
+   },
+   "fullText": "🚀 Backed @xStocksFi Listing Announcement\n\nALPHA BRIEF ⬇️\n\n🪙 @BackedFi's xStocks product will soon list on @krakenfx as Solana-based tokenized equities, granting 24/7 US stock exposure on-chain.\n\n🔄 Adam Levi says users can buy on Kraken, withdraw to @Coinbase, or deposit on",
+   "likeCount": 3,
+   "viewCount": 167
+  },
+  {
    "id": "1928562926522347911",
    "createdAt": "2025-05-30T21:23:27.000Z",
    "author": {
@@ -101979,6 +104645,18 @@
    "viewCount": 169
   },
   {
+   "id": "1928797881680670785",
+   "createdAt": "2025-05-31T12:57:04.000Z",
+   "author": {
+    "id": "1272537080",
+    "username": "King_Memento",
+    "avatar": "https://pbs.twimg.com/profile_images/2076913320494567424/bnbzup16_normal.jpg"
+   },
+   "fullText": "I've bidded $STK here at 23k mcap.\nI think this will be a 100m runner minimum when launched, i've been observing this since past 2 days and spoke to the dev, if he's going to build what he's claiming, this will be a parabolic runner.\nRemember @xStocksFi ? That's backed by Kraken",
+   "likeCount": 19,
+   "viewCount": 6152
+  },
+  {
    "id": "1928811143482499222",
    "createdAt": "2025-05-31T13:49:46.000Z",
    "author": {
@@ -102025,6 +104703,18 @@
    "fullText": "Strategic thinking doesn’t pause for weekends. Or for privacy.\n\nGM @inkonchain https://t.co/sudjkeNx2n",
    "likeCount": 31,
    "viewCount": 946
+  },
+  {
+   "id": "1928859905924227205",
+   "createdAt": "2025-05-31T17:03:32.000Z",
+   "author": {
+    "id": "1797039267471933440",
+    "username": "Triad_wealth",
+    "avatar": "https://pbs.twimg.com/profile_images/1925350788529889280/q4sjI5KT_normal.jpg"
+   },
+   "fullText": "$SOL Breaking barriers in TradFi! 🌐 Buy U.S. stocks like Apple, Tesla, and Nvidia 24/7 with xStocks on Solana. Even more money is coming into U.S. companies! #xStocks #Solana #DeFiRevolution #solanasummer #greenscreenvideo @solana @krakenfx @xStocksFi https://t.co/myhb0DGjju",
+   "likeCount": 0,
+   "viewCount": 74
   },
   {
    "id": "1928865685817499835",
@@ -102075,6 +104765,18 @@
    "viewCount": 178
   },
   {
+   "id": "1929245775130656939",
+   "createdAt": "2025-06-01T18:36:51.000Z",
+   "author": {
+    "id": "1863290239059374080",
+    "username": "faraosss",
+    "avatar": "https://pbs.twimg.com/profile_images/2075533398295396352/STjYr1Yt_normal.jpg"
+   },
+   "fullText": "$xstocks someone should CTO it \n\nMtCJMNfa98DNNk2zvsH8t34Xq6VVdpoDY94qY3spump",
+   "likeCount": 1,
+   "viewCount": 408
+  },
+  {
    "id": "1929262825270087941",
    "createdAt": "2025-06-01T19:44:36.000Z",
    "author": {
@@ -102085,6 +104787,30 @@
    "fullText": "@opensea launches OS2, which now supports token trading on 19 blockchains and introduces a new XP rewards program. The \"Voyages\" program encourages activity with XP that may influence the $SEA token in the future.\n\nNOW Where are you now, @inkonchain ?",
    "likeCount": 2,
    "viewCount": 380
+  },
+  {
+   "id": "1929268526386491594",
+   "createdAt": "2025-06-01T20:07:15.000Z",
+   "author": {
+    "id": "1655069031307841536",
+    "username": "Btc_MindShifts",
+    "avatar": "https://pbs.twimg.com/profile_images/1766598097797562368/wPtEzSUS_normal.jpg"
+   },
+   "fullText": "MSTR is among the tokenized stocks available 24/7 globally now, where local laws permit.\n\n- Tokenized Stock Platforms: Emerging platforms like Kraken’s xStocks offer tokenized versions of U.S. stocks, including companies like MSTR, on the Solana blockchain. This allows non-U.S.",
+   "likeCount": 2,
+   "viewCount": 488
+  },
+  {
+   "id": "1929305406276354302",
+   "createdAt": "2025-06-01T22:33:48.000Z",
+   "author": {
+    "id": "1910355156631232512",
+    "username": "LatamBlocks",
+    "avatar": "https://pbs.twimg.com/profile_images/1914118250897592320/wwSn0pt9_normal.jpg"
+   },
+   "fullText": "La alianza entre @krakenfx  y @BackedFi materializó el lanzamiento de xStocks en @solana , una propuesta para la representación tokenizada de activos estadounidenses en el ecosistema DeFi. Esta oferta inicial incluye más de 55 acciones y ETFs de EE.UU.\n\nhttps://t.co/YhdMHMlgsq",
+   "likeCount": 3,
+   "viewCount": 72
   },
   {
    "id": "1929405765707800785",
