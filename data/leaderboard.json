@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:56:37.119Z",
+ "updatedAt": "2026-12-24T01:56:56.183Z",
  "partial": [
   "2026-12-23"
  ],
@@ -491681,6 +491681,18 @@
    "viewCount": 1384
   },
   {
+   "id": "2135559376488251570",
+   "createdAt": "2026-12-23T02:13:26.000Z",
+   "author": {
+    "id": "1321867300266541056",
+    "username": "enriquecripto",
+    "avatar": "https://pbs.twimg.com/profile_images/2105372985141960705/KUyrb4Z0_normal.jpg"
+   },
+   "fullText": "Tydro, the Aave-powered lending market on Ink, holds $99M in deposits today.\n\nIts peak was $506M on 14 Jan, so it sits about 80% below it. TVL is up ~20% in the last week.\n\nLending demand on newer L2s comes in waves. The question is what stays after incentives fade.\n\nSource:",
+   "likeCount": 0,
+   "viewCount": 24
+  },
+  {
    "id": "2135566799852761108",
    "createdAt": "2026-12-23T02:42:56.000Z",
    "author": {
@@ -491765,6 +491777,18 @@
    "viewCount": 133
   },
   {
+   "id": "2135648194877112428",
+   "createdAt": "2026-12-23T08:06:22.000Z",
+   "author": {
+    "id": "1670111361064648705",
+    "username": "DropZXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2071879922746830848/lJ7QZC_T_normal.jpg"
+   },
+   "fullText": "Did Ink just lose $550M?\n\nI don't think so.\n\n• DefiLlama changed its history too: Tydro on Dec 15 showed $659M, now it shows $82M\n• Active loans: still ~$526M\n• Stablecoins on Ink: ~$740M\n\nLooks like a recalculation, not an exit.\n\nCheck before you panic. https://t.co/BMbpPRRCb2",
+   "likeCount": 7,
+   "viewCount": 338
+  },
+  {
    "id": "2135648361999175919",
    "createdAt": "2026-12-23T08:07:02.000Z",
    "author": {
@@ -491775,6 +491799,18 @@
    "fullText": "gNado Day 02\n\nOne day closer\n\n@nadoHQ \n\nhttps://t.co/rj5XUpzKSI https://t.co/iekYlGkWjN",
    "likeCount": 4,
    "viewCount": 62
+  },
+  {
+   "id": "2135658732113858956",
+   "createdAt": "2026-12-23T08:48:15.000Z",
+   "author": {
+    "id": "1426697517668847618",
+    "username": "y_cryptoanalyst",
+    "avatar": "https://pbs.twimg.com/profile_images/1940912893202944000/CGNonSFc_normal.jpg"
+   },
+   "fullText": "Defillama 还是听劝的，调整了统计口径导致 @inkonchain 链上TVL “暴跌”。\n\n从3天前的超7亿美元的defi TVL 调整到目前的1.5亿美元。\n\n不出意外的话，应该是把Aave 的白标借贷协议Tydro 上USDe/USD0 循环贷部分人为膨胀的份额剔除了。\n\n杜绝弄虚作假，这才是Ink 链的真实实力。 https://t.co/M20mv0Put5",
+   "likeCount": 14,
+   "viewCount": 2466
   },
   {
    "id": "2135660765969551426",
@@ -491801,6 +491837,18 @@
    "viewCount": 30
   },
   {
+   "id": "2135667577552867738",
+   "createdAt": "2026-12-23T09:23:23.000Z",
+   "author": {
+    "id": "1767846605829349376",
+    "username": "0xCzyzu",
+    "avatar": "https://pbs.twimg.com/profile_images/1914997938603909120/t-_qrRWM_normal.jpg"
+   },
+   "fullText": "it's ink szn and somehow no one built a @tydrohq pts dashboard (so i had to)\n\n&gt;look up every earning wallet\n&gt;see both accrued and pending points\n&gt;it's updated daily\n\nbiggest takeaway: top 100 wallets hold over 77% of entire points supply\n\nthere's no easy farming, ily https://t.co/EShJfzqETq",
+   "likeCount": 68,
+   "viewCount": 1893
+  },
+  {
    "id": "2135676608031899833",
    "createdAt": "2026-12-23T09:59:16.000Z",
    "author": {
@@ -491811,6 +491859,30 @@
    "fullText": "🚀卧槽！TENEO全额分配！\n\n感谢@krakenfx @krakenpro @krakenlistings ，终于没有让我白等！😂\n\n198601.1枚$TENEO，全部到账。\n\n上次SQUID IDO吃了两倍，这次TENEO又成功拿到了全额分配。\n\n莫辜负，既然机会来了，那就好好把握。\n\n年底前最后一舞，希望能有个漂亮的收官。🔥 https://t.co/LzpyXcvWBJ",
    "likeCount": 2,
    "viewCount": 53
+  },
+  {
+   "id": "2135684798362640708",
+   "createdAt": "2026-12-23T10:31:49.000Z",
+   "author": {
+    "id": "1495378549661999107",
+    "username": "0xkingsmans",
+    "avatar": "https://pbs.twimg.com/profile_images/1999199284428963842/knvwGQUM_normal.jpg"
+   },
+   "fullText": "@tydrohq showing serious numbers on Ink @inkonchain\n\n$1.18B Total Market Size\n$652.32M Available Liquidity\n$528.67M Total Borrows\n\nBuild. Trade. Grow ON $INK https://t.co/vCzazLsLKw",
+   "likeCount": 17,
+   "viewCount": 297
+  },
+  {
+   "id": "2135694269893783634",
+   "createdAt": "2026-12-23T11:09:27.000Z",
+   "author": {
+    "id": "1670111361064648705",
+    "username": "DropZXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2071879922746830848/lJ7QZC_T_normal.jpg"
+   },
+   "fullText": "Update: I checked the wallet 👀\n\nOne of the two wallets DefiLlama stopped counting still has $545.6M supplied on Tydro:\n\n🟣 $544.2M USDT0\n🟣 $1.4M USDC\n\nSo this money hasn’t left. It just isn’t counted in TVL anymore.\n\nWallet in the reply 👇 https://t.co/OWrvthlcko",
+   "likeCount": 6,
+   "viewCount": 192
   },
   {
    "id": "2135697956246340038",
@@ -491993,6 +492065,18 @@
    "viewCount": 784
   },
   {
+   "id": "2135750331833168319",
+   "createdAt": "2026-12-23T14:52:14.000Z",
+   "author": {
+    "id": "1452384418090344449",
+    "username": "semwww10",
+    "avatar": "https://pbs.twimg.com/profile_images/2005651997328805888/6tOfO5bw_normal.jpg"
+   },
+   "fullText": "1 Ink Point = ?\n1 Nado Point = $1.00*\n1 Tydro Point = $4.55*\n1 xStocks Point = rounding error*\n\n*if INK hits $1B FDV and each gets 5%. \nNapkin math. https://t.co/eoCDbi59EL",
+   "likeCount": 4,
+   "viewCount": 562
+  },
+  {
    "id": "2135750668258308506",
    "createdAt": "2026-12-23T14:53:34.000Z",
    "author": {
@@ -492053,6 +492137,18 @@
    "viewCount": 52
   },
   {
+   "id": "2135790104832852339",
+   "createdAt": "2026-12-23T17:30:16.000Z",
+   "author": {
+    "id": "1493367851889184768",
+    "username": "WawKasem",
+    "avatar": "https://pbs.twimg.com/profile_images/1609330523976892423/hx_pM0re_normal.jpg"
+   },
+   "fullText": "the $563M USDe loop on Ink, Kraken's L2, is basically 1 lender and 10 borrowers\n\non @tydroHQ:\n- 1 wallet supplies 99.1% of the USDT0 ($545M)\n- 10 wallets borrow $515M of it against their USDe\n\nthe loop:\ndeposit USDe &gt; get 4.75% in rewards &gt; borrow USDT0 at ~4.1% &gt; buy more USDe &gt; https://t.co/pJbQaSrwja",
+   "likeCount": 6,
+   "viewCount": 278
+  },
+  {
    "id": "2135792339457393056",
    "createdAt": "2026-12-23T17:39:09.000Z",
    "author": {
@@ -492074,7 +492170,7 @@
    },
    "fullText": "CT has been talking about @inkonchain nonstop lately\n\nBut who is actually eligible for the $INK airdrop?\n\nBased on what we know so far:\n\n→ Nado Points holders\n→ Tydro Ink Points holders\n→ Kraken Pro Ink Points holders\n→ xStocks xPoints holders\n→ $VRTX holders included in the https://t.co/End4NOye6E",
    "likeCount": 48,
-   "viewCount": 1132
+   "viewCount": 1134
   },
   {
    "id": "2135798687481864329",
@@ -492185,6 +492281,18 @@
    "viewCount": 17
   },
   {
+   "id": "2135863800561631641",
+   "createdAt": "2026-12-23T22:23:07.000Z",
+   "author": {
+    "id": "1692897008334393344",
+    "username": "alphabyauyo",
+    "avatar": "https://pbs.twimg.com/profile_images/2011167539422748672/3SRD4NsS_normal.jpg"
+   },
+   "fullText": "Tydro is the liquidity layer under most of what happens on Ink, and understanding how it works makes the rest of the ecosystem clearer.\n\nIt’s a non custodial lending market built on Aave v3 code. You supply assets (ETH, kBTC, USDC, USDT0, USDG, USDe, etc.) and earn interest. Or https://t.co/RVmHXfSXPC",
+   "likeCount": 1,
+   "viewCount": 28
+  },
+  {
    "id": "2135872204357169455",
    "createdAt": "2026-12-23T22:56:30.000Z",
    "author": {
@@ -492207,6 +492315,18 @@
    "fullText": "🚨 $INK Tokenomics Are Out!\n\nKraken-backed Ink is targeting its token launch in Q1 2027.\n\n📌 Key numbers:\n→ 1B $INK total supply\n→ 500M (50%) for the ecosystem\n→ 30M (3%) for public sale\n\nThe ecosystem share covers xStocks, Nado, Tydro, Kraken Pro, Tether and the broader https://t.co/SVT7Pd5GAF",
    "likeCount": 11,
    "viewCount": 361
+  },
+  {
+   "id": "2135873908503167387",
+   "createdAt": "2026-12-23T23:03:17.000Z",
+   "author": {
+    "id": "1888066211038248963",
+    "username": "CGLFUN",
+    "avatar": "https://pbs.twimg.com/profile_images/2132668533394038784/3Orzy786_normal.jpg"
+   },
+   "fullText": "发现一个有意思的现象，在inkonchain基本都是自家的项目，什么nado，tydro，tsunami，calamari，核心都是自家的。\n而xlayer更多对接的是uniswap，aave，morpho这些成熟的大生态。\n是不打算做自家的还是已经在做了只是大家不知道呢好像是",
+   "likeCount": 0,
+   "viewCount": 8
   },
   {
    "id": "2135877368455540844",
