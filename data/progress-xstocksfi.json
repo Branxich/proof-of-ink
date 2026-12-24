@@ -1,8 +1,6 @@
 {
-  "nextDay": "2026-07-23",
-  "pending": {
-    "2026-07-23": "DAADDAABCgABHN8gQfRXEYUKAAIc3pciUVshqQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdpP-_1MAnEAoABh2k_7_Uv9jwCwAHAAAA8EVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFCUWMzeGhaTDFkUmlCemZJRUgwVnhHRkhON3FScFZhOGIwYzNxcXpmRmNnY1J6ZTFLcDBscENOSE43QWxBZFdZZEVjM3NKSXhsZkJvQnpldkp0aUc0R29ITjc3dnFTV2dPTWMzc2gzOVZiaDNCemVyTU5NbDdId0hONmc3akVha0lnYzN1eTA2ZGJRRGh6ZTZaZHAxeUc2SE42WElsRmJJYWtjM3BseXhoWXhteHplc2ZrVlc1RDFITjZmazlIYk1IWWMzcndtS1pkeEx4emUzbi9YVmhBZQAA"
-  },
+  "nextDay": "2026-07-30",
+  "pending": {},
   "terms": "(@xStocksFi OR \"xstocks\") -filter:replies",
   "emptyPages": {}
 }
