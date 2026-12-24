@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-24T10:05:34.626Z",
+ "updatedAt": "2026-12-24T10:10:41.165Z",
  "partial": [
-  "2026-01-15"
+  "2026-01-31"
  ],
  "data": [
   {
@@ -330929,6 +330929,18 @@
    "viewCount": 61
   },
   {
+   "id": "2012062170956071067",
+   "createdAt": "2026-01-16T07:19:38.000Z",
+   "author": {
+    "id": "904088795297050625",
+    "username": "yalcn_tuncayy",
+    "avatar": "https://pbs.twimg.com/profile_images/2069461349877379072/1ftdvOvo_normal.jpg"
+   },
+   "fullText": "Today I want to talk to you about why I care so much about @glider__.\n\nIt’s not about chasing every pump or turning crypto into a casino. It’s about helping people step back, think long term, and build portfolios that actually make sense across narratives, xStocks, and real https://t.co/J2d3R3qQWr",
+   "likeCount": 61,
+   "viewCount": 2519
+  },
+  {
    "id": "2012071924185157706",
    "createdAt": "2026-01-16T07:58:23.000Z",
    "author": {
@@ -330963,6 +330975,18 @@
    "fullText": "we just went live with @nadoHQ \n\narb funding rates or go bust!\n\n(more exchanges coming soon)",
    "likeCount": 6,
    "viewCount": 409
+  },
+  {
+   "id": "2012077982693601504",
+   "createdAt": "2026-01-16T08:22:28.000Z",
+   "author": {
+    "id": "1629656093189193730",
+    "username": "taecyeon23",
+    "avatar": "https://pbs.twimg.com/profile_images/1987365662994382848/9o9a-pwI_normal.jpg"
+   },
+   "fullText": "Now live on @StorkOracle 👀\nPrice feeds for tokenized equities are now available via @xStocksFi.\nThis means real time stock prices can now power onchain apps\nno delays, no guessing and no weak data.\n1/3🧵 https://t.co/wQQv8YVFsW",
+   "likeCount": 2,
+   "viewCount": 11
   },
   {
    "id": "2012081177947976188",
@@ -331073,6 +331097,54 @@
    "viewCount": 1475
   },
   {
+   "id": "2012151336364642563",
+   "createdAt": "2026-01-16T13:13:57.000Z",
+   "author": {
+    "id": "1622740642521554945",
+    "username": "realbignucleus",
+    "avatar": "https://pbs.twimg.com/profile_images/1665711486344347650/joaEkJnb_normal.jpg"
+   },
+   "fullText": "access puts assets onchain, liquidity keeps them alive and execution determines whether they scale\n\nby routing xStocks through the same infra that already handles billions on Solana, DFlow raises the standard for how equities should trade onchain\n\nfast, routed, optimized and",
+   "likeCount": 24,
+   "viewCount": 1508
+  },
+  {
+   "id": "2012151852394258644",
+   "createdAt": "2026-01-16T13:16:00.000Z",
+   "author": {
+    "id": "1820948693853589504",
+    "username": "DerivioIntern",
+    "avatar": "https://pbs.twimg.com/profile_images/1980265689509203968/2W4pkZPs_normal.jpg"
+   },
+   "fullText": "Fundamentals aren't dead. The access point just moved.\n\nNow, you trade them on-chain. Enter xStocks. ⛓️📈\n\nRWA tab under Markets on\n@derivio_xyz https://t.co/Xhlc7E0un1",
+   "likeCount": 6,
+   "viewCount": 70
+  },
+  {
+   "id": "2012153076032188858",
+   "createdAt": "2026-01-16T13:20:51.000Z",
+   "author": {
+    "id": "1558383497575890944",
+    "username": "castle_labs",
+    "avatar": "https://pbs.twimg.com/profile_images/2036112929171656705/hEkBVcXF_normal.jpg"
+   },
+   "fullText": "RWA on @Solana just hit $1b, making it the 3rd chain by RWA value.\n\nThe major contributor over the last year has been @xStocksFi, which has tokenised over $150m of stocks, including TSLA, GOOGL, CRCL, the S&amp;P 500, and others. https://t.co/W8Silbyr5j",
+   "likeCount": 16,
+   "viewCount": 1659
+  },
+  {
+   "id": "2012161235765149884",
+   "createdAt": "2026-01-16T13:53:17.000Z",
+   "author": {
+    "id": "1276761432722337794",
+    "username": "Icelili1",
+    "avatar": "https://pbs.twimg.com/profile_images/2114716978208276480/hooFtUmg_normal.jpg"
+   },
+   "fullText": "Omg this is exciting for tokenized stocks  \n\nYesterday DFlow joined the @xStocksFi Alliance so now trading tokenized equities is smoother, smarter, and more liquid.  \n\nTraders get better execution, devs &amp; apps connect easier, and institutions get pro grade tools.  \n\nNot just good https://t.co/voGTqTSiV9",
+   "likeCount": 46,
+   "viewCount": 3198
+  },
+  {
    "id": "2012162600541229561",
    "createdAt": "2026-01-16T13:58:42.000Z",
    "author": {
@@ -331083,6 +331155,18 @@
    "fullText": "Herkese merhaba 👋\n\nNado ( @nadoHQ ), Private Alpha sürecinin resmen tamamlandığını duyurdu 👀\n\nYapılan açıklamaya göre, Alpha kullanıcılarına özel olarak hazırlanan “The Choice” adlı deneyim önümüzdeki haftanın başında başlayacak.\n\nBu aşamayla birlikte;\n\nOpen Beta süreci, https://t.co/I2oHsEszOC",
    "likeCount": 2,
    "viewCount": 306
+  },
+  {
+   "id": "2012178496806678722",
+   "createdAt": "2026-01-16T15:01:52.000Z",
+   "author": {
+    "id": "1564187945984212993",
+    "username": "StrefaGlobal",
+    "avatar": "https://pbs.twimg.com/profile_images/1564583979075964934/FwN3uY-5_normal.png"
+   },
+   "fullText": "Kraken przyspiesza tokenizację akcji - i pogłębia partnerstwo z Alpaca przy xStocks (akcje tokenizowane, zabezpieczone 1:1). Od startu w czerwcu 2025 r. produkt przebił 10 mld USD wolumenu transakcji.\n\n==&gt; https://t.co/h35ZqYdF0b https://t.co/nhSjQA9WJb",
+   "likeCount": 3,
+   "viewCount": 1361
   },
   {
    "id": "2012179096848281920",
@@ -331335,6 +331419,18 @@
    "fullText": "@krakenfx  isn’t just launching an L2 , they’re building a full DeFi ecosystem.\nThis is still very early.\nThe ecosystem is growing, products are live, and momentum is building. \n@inkonchain",
    "likeCount": 6,
    "viewCount": 37
+  },
+  {
+   "id": "2012289656721658366",
+   "createdAt": "2026-01-16T22:23:35.000Z",
+   "author": {
+    "id": "1428353606680383500",
+    "username": "RealAssetsFund",
+    "avatar": "https://pbs.twimg.com/profile_images/2007904049039880192/r-COhViK_normal.jpg"
+   },
+   "fullText": "224 users in 8 hours. 0 marketing.\nThat's ~28 signups/hour. Or one every 2 minutes.\n\nReal Assets now LIVE on @world_chain_ @worldmoney.  \nStocks. Gold. Bonds. For the World.\n\nPowered by @xStocksFi @USDT0_to @LayerZero_Core &amp; @circle\n\nTry it →\nhttps://t.co/Dezsho345N https://t.co/N2L2u3GLCm",
+   "likeCount": 19,
+   "viewCount": 2945
   },
   {
    "id": "2012308580041453640",
@@ -331601,6 +331697,18 @@
    "viewCount": 141
   },
   {
+   "id": "2012585796411474182",
+   "createdAt": "2026-01-17T18:00:20.000Z",
+   "author": {
+    "id": "1261736634116161538",
+    "username": "solflare",
+    "avatar": "https://pbs.twimg.com/profile_images/2125956504524058624/iSa1i3w2_normal.jpg"
+   },
+   "fullText": "xStocks...StockX...you get the point:\n\nYou don't need a traditional brokerage account anymore to invest in, track, and trade publicly listed companies...just Solflare it! https://t.co/MDkTGb8WUE",
+   "likeCount": 144,
+   "viewCount": 9437
+  },
+  {
    "id": "2012589646488728018",
    "createdAt": "2026-01-17T18:15:38.000Z",
    "author": {
@@ -331611,6 +331719,18 @@
    "fullText": "Kraken team built a thriving Ink ecosystem with top tier products. Execution &gt; everything. $INK szn",
    "likeCount": 3,
    "viewCount": 66
+  },
+  {
+   "id": "2012635383184421229",
+   "createdAt": "2026-01-17T21:17:22.000Z",
+   "author": {
+    "id": "1839750449798279168",
+    "username": "dEURO_com",
+    "avatar": "https://pbs.twimg.com/profile_images/1853734264749146113/13JwOjwb_normal.jpg"
+   },
+   "fullText": "New dEURO voting is live! 🗳️\n\nHave you ever wanted to borrow $dEURO for @xStocksFi ?\nNow is your chance!\n\nThe first three $xStocks are up for community voting. 🗳️\n\nIf there are no community vetoes, $GOOGLx, $TSLAx, and $NVDAx will become available as collateral for lending within https://t.co/KfoC5WzLQ2",
+   "likeCount": 50,
+   "viewCount": 770
   },
   {
    "id": "2012636615542292543",
@@ -331709,6 +331829,30 @@
    "viewCount": 803
   },
   {
+   "id": "2012804507063734669",
+   "createdAt": "2026-01-18T08:29:25.000Z",
+   "author": {
+    "id": "1486645977272434689",
+    "username": "marcusm4ximus",
+    "avatar": "https://pbs.twimg.com/profile_images/2011508408676204545/6mwKZjvR_normal.jpg"
+   },
+   "fullText": "not enough bullish on @MeteoraAG \n- solana spot listings, prestocks, xstocks, all rwa token infra on meteora. + influencer tokens\n- non-periodic buybacks which i'm super bullish on compared to everyday buybacks\n- token is float +50%, no entity and investors behind. @0xSoju is https://t.co/rnrUwTgGni",
+   "likeCount": 24,
+   "viewCount": 2970
+  },
+  {
+   "id": "2012840619203338277",
+   "createdAt": "2026-01-18T10:52:55.000Z",
+   "author": {
+    "id": "1819243731309953025",
+    "username": "jibrilumar41065",
+    "avatar": "https://pbs.twimg.com/profile_images/1933773499769708544/sqPM25A9_normal.jpg"
+   },
+   "fullText": "xStocks are now live on https://t.co/sigMZTakUI\nTokenized representations of familiar market assets — including AAPLx, NVDAx, TSLAx, GOOGLx, and METAx — are now accessible directly within the TON ecosystem. https://t.co/TusX4iRkgS",
+   "likeCount": 1,
+   "viewCount": 15
+  },
+  {
    "id": "2012854585073787080",
    "createdAt": "2026-01-18T11:48:24.000Z",
    "author": {
@@ -331731,6 +331875,18 @@
    "fullText": "Opensea was promised to us 3,000 years ago, it is the spiritual homeland of our people. $INK https://t.co/6JCbHG8lIJ",
    "likeCount": 14,
    "viewCount": 409
+  },
+  {
+   "id": "2012877639229358267",
+   "createdAt": "2026-01-18T13:20:01.000Z",
+   "author": {
+    "id": "1584978083932606465",
+    "username": "markkweber2",
+    "avatar": "https://pbs.twimg.com/profile_images/1658915424959090688/00PNXYJM_normal.jpg"
+   },
+   "fullText": "🏆 MASSIVE MILESTONE FOR LBANK XSTOCKS!\n🚀 Spot trading volume has surpassed $3,000,000,000\n🔥 Capturing 30% CEX market share\nThis isn’t growth — this is dominance.\n📈 Trade U.S. stocks seamlessly on LBank and be part of the momentum.\n💛 The future of stock trading is here.",
+   "likeCount": 4,
+   "viewCount": 29
   },
   {
    "id": "2012885846714724464",
@@ -331829,6 +331985,18 @@
    "viewCount": 384
   },
   {
+   "id": "2012989746654409125",
+   "createdAt": "2026-01-18T20:45:29.000Z",
+   "author": {
+    "id": "1660457872604495872",
+    "username": "Joshuaozovehe10",
+    "avatar": "https://pbs.twimg.com/profile_images/1687551290539159552/pG0u0sQS_normal.jpg"
+   },
+   "fullText": "🏆 MASSIVE MILESTONE FOR LBANK XSTOCKS!\n🚀 Spot trading volume has surpassed $3,000,000,000\n🔥 Capturing 30% CEX market share\nThis isn’t growth — this is dominance.\n📈 Trade U.S. stocks seamlessly on LBank and be part of the momentum.\n💛 The future of stock trading is here. https://t.co/28NLaq7waR",
+   "likeCount": 1,
+   "viewCount": 22
+  },
+  {
    "id": "2013001479209267447",
    "createdAt": "2026-01-18T21:32:07.000Z",
    "author": {
@@ -331899,6 +332067,18 @@
    "fullText": "My 2026 Perp DEX Tier List \n\n→ S Rank \n@reya_xyz \n\n→ A Rank \n@HyperliquidX \n@Lighter_xyz \n\n→ B Rank\n@paradex \n@ostium \n@variational_io \n@pacifica_fi \n@extendedapp \n\n→ C Rank\n@nadoHQ \n@tradexyz \n@hibachi_xyz \n@JupiterExchange \n@dYdX \n@edgeX_exchange \n@tradeonCipher \n\n→ D https://t.co/H74l934rzu",
    "likeCount": 2,
    "viewCount": 215
+  },
+  {
+   "id": "2013126745961214065",
+   "createdAt": "2026-01-19T05:49:52.000Z",
+   "author": {
+    "id": "1604887917440434176",
+    "username": "jui3310",
+    "avatar": "https://pbs.twimg.com/profile_images/2011853031135199239/3HLM_Na3_normal.jpg"
+   },
+   "fullText": "Startale quietly stacking wins.\nUSDSC campaigns, Soneium scores, real volume on xStocks.\nInfra + incentives + app layer = how onchain actually scales.\n\nEarly builders eating good.",
+   "likeCount": 29,
+   "viewCount": 390
   },
   {
    "id": "2013132143271293242",
@@ -331973,6 +332153,18 @@
    "viewCount": 121
   },
   {
+   "id": "2013175939442639128",
+   "createdAt": "2026-01-19T09:05:21.000Z",
+   "author": {
+    "id": "1638951225541402649",
+    "username": "krypto_woelfe",
+    "avatar": "https://pbs.twimg.com/profile_images/2093407979185860608/LHLocJoH_normal.jpg"
+   },
+   "fullText": "Automatisierte xStocks Portfolios mit Tesla, NVIDIA &amp; Circle auf @glider__ machen tokenized Aktien zugänglich. Perfekte Brücke TradFi DeFi: 24/7-Trading, einfache UX RWAs könnten dadurch explodieren! 📈",
+   "likeCount": 3,
+   "viewCount": 100
+  },
+  {
    "id": "2013187754394255378",
    "createdAt": "2026-01-19T09:52:18.000Z",
    "author": {
@@ -332033,6 +332225,18 @@
    "viewCount": 17337
   },
   {
+   "id": "2013213414416429217",
+   "createdAt": "2026-01-19T11:34:16.000Z",
+   "author": {
+    "id": "1974051016480849920",
+    "username": "kamino_swap",
+    "avatar": "https://pbs.twimg.com/profile_images/1999402473132277761/gpxrnDjz_normal.jpg"
+   },
+   "fullText": "What's old is new &amp; with gold continuing to hit ATHs Kamino Swap remains the place to trade it with Zero fees and Zero bias\n\n$GOLD - Oro\n$XAUt0 - Tether Gold\n$GLDx - xStocks\n$VNXAU - VNX Platform\n$GLDr - Remora Markets\n\nWhether ETFs, custodied, or productive gold, it's on Kamino https://t.co/MEMTH46aEa",
+   "likeCount": 73,
+   "viewCount": 6619
+  },
+  {
    "id": "2013223672035660205",
    "createdAt": "2026-01-19T12:15:01.000Z",
    "author": {
@@ -332043,6 +332247,54 @@
    "fullText": "How many @tydrohq Ink points have you accumulated? https://t.co/HUPxJodrJ7",
    "likeCount": 9,
    "viewCount": 650
+  },
+  {
+   "id": "2013224683689201673",
+   "createdAt": "2026-01-19T12:19:03.000Z",
+   "author": {
+    "id": "1497498365030019074",
+    "username": "xBartega",
+    "avatar": "https://pbs.twimg.com/profile_images/2095662015788228608/Z0I3OQ78_normal.jpg"
+   },
+   "fullText": "Want to trade the tarrif news today but the US stock markets are closed?\n\nDon't let that stop you - Kamino's xStocks Market is open, with lending, borrowing and looping available 24/7\n\nPlus trading in @kamino_swap with out of hours RFQ liquidity and CEX price comparisons",
+   "likeCount": 15,
+   "viewCount": 570
+  },
+  {
+   "id": "2013227587661631793",
+   "createdAt": "2026-01-19T12:30:35.000Z",
+   "author": {
+    "id": "1102670252800909312",
+    "username": "Ckarku33",
+    "avatar": "https://pbs.twimg.com/profile_images/1700967588329590784/j0BhMAdV_normal.jpg"
+   },
+   "fullText": "A clear example of the difference between tokenized equities and TradFi.\n\nIn TradFi, markets are closed exactly when most people want to react. With xStocks, equities are available 24/7, no waiting, no missed moves.",
+   "likeCount": 20,
+   "viewCount": 1827
+  },
+  {
+   "id": "2013235142051987663",
+   "createdAt": "2026-01-19T13:00:36.000Z",
+   "author": {
+    "id": "1622717126384517133",
+    "username": "1manarmydoteth",
+    "avatar": "https://pbs.twimg.com/profile_images/1941169850144989184/OMLf_2ns_normal.jpg"
+   },
+   "fullText": "While traditional markets take breaks for holidays or political events, xStocks keeps running. Tokenized equities let you trade anytime, without waiting for opening hours. You're not tied to banks or brokers, and you don't depend on external factors\n\nIt's full access to the",
+   "likeCount": 27,
+   "viewCount": 1259
+  },
+  {
+   "id": "2013236248169857411",
+   "createdAt": "2026-01-19T13:05:00.000Z",
+   "author": {
+    "id": "1820948693853589504",
+    "username": "DerivioIntern",
+    "avatar": "https://pbs.twimg.com/profile_images/1980265689509203968/2W4pkZPs_normal.jpg"
+   },
+   "fullText": "Memecoins + RWAs + xStocks.\n\nOne Terminal. Zero Noise. 🖥️ Derivio is designed to reduce friction and maximize focus.\n\nFewer tabs. Sharper execution. Clearer decisions. 📉 https://t.co/ka7apXdYxr",
+   "likeCount": 6,
+   "viewCount": 103
   },
   {
    "id": "2013236569876881414",
@@ -332093,6 +332345,30 @@
    "viewCount": 1118
   },
   {
+   "id": "2013250310072926324",
+   "createdAt": "2026-01-19T14:00:52.000Z",
+   "author": {
+    "id": "1638987191958360066",
+    "username": "blackgardenian",
+    "avatar": "https://pbs.twimg.com/profile_images/2128871113270726656/_Ar4MRDH_normal.jpg"
+   },
+   "fullText": "trade wars pause markets but they can’t pause markets that live onchain\n\ntokenized equities trade 24/7, regardless of tariffs, borders, or anything else\n\nthe power of xStocks",
+   "likeCount": 19,
+   "viewCount": 1374
+  },
+  {
+   "id": "2013252589081542692",
+   "createdAt": "2026-01-19T14:09:56.000Z",
+   "author": {
+    "id": "1622510714496729088",
+    "username": "corellithedog",
+    "avatar": "https://pbs.twimg.com/profile_images/2027392058172796928/72bGyK6H_normal.jpg"
+   },
+   "fullText": "How I feel knowing that I can trade xStocks even today, when all U.S. Stock Markets are closed: https://t.co/kY38Zn9PCm",
+   "likeCount": 23,
+   "viewCount": 1335
+  },
+  {
    "id": "2013258295859900470",
    "createdAt": "2026-01-19T14:32:36.000Z",
    "author": {
@@ -332141,6 +332417,18 @@
    "viewCount": 4939
   },
   {
+   "id": "2013282759993602096",
+   "createdAt": "2026-01-19T16:09:49.000Z",
+   "author": {
+    "id": "1442176296356696064",
+    "username": "0xNairolf",
+    "avatar": "https://pbs.twimg.com/profile_images/1743957281719373824/KyBEWS05_normal.jpg"
+   },
+   "fullText": "hard to not imagine onchain stocks doing 100x across all metrics in the next 2 years\n\n- tradexyz adding more and more markets + getting volume\n- xstocks 10x aum in 7 months\n- nyse launching an onchain tokenized exchange\n\nexpansion",
+   "likeCount": 99,
+   "viewCount": 6063
+  },
+  {
    "id": "2013282790197101026",
    "createdAt": "2026-01-19T16:09:56.000Z",
    "author": {
@@ -332175,6 +332463,66 @@
    "fullText": "I've been doing Ink from the ground up since last year when @guildxyz was around. Ink will be released in 6-8 months, and users of @nadoHQ (a Perp DEX on @inkonchain from the team behind @krakenfx) will receive a significant share of the #Airdrop.\n\nNado's Private Alpha ended a https://t.co/kmsaQAI9Sb",
    "likeCount": 11,
    "viewCount": 632
+  },
+  {
+   "id": "2013313143728992700",
+   "createdAt": "2026-01-19T18:10:33.000Z",
+   "author": {
+    "id": "2312333412",
+    "username": "ethereum",
+    "avatar": "https://pbs.twimg.com/profile_images/1878738447067652096/tXQbWfpf_normal.jpg"
+   },
+   "fullText": "Ethereum is the #1 choice for global financial institutions.\n\nOver the last few months, adoption has accelerated. Here are 35 stories of how institutions are building on Ethereum.\n\n1/ @krakenfx launched xStocks on Ethereum, issuing tokenized versions of popular U.S. stocks and",
+   "likeCount": 5436,
+   "viewCount": 776831
+  },
+  {
+   "id": "2013350068183802003",
+   "createdAt": "2026-01-19T20:37:17.000Z",
+   "author": {
+    "id": "1886017177423425536",
+    "username": "CryptoYuna_",
+    "avatar": "https://pbs.twimg.com/profile_images/2045271986419671040/FBbshxq7_normal.jpg"
+   },
+   "fullText": "최근 몇 달간, 글로벌 금융기관·기업·정부가 이더리움을 선택한 사례 35가지 요약 정리 👇\n\n1. Kraken: 美 주식·ETF xStocks ERC-20 토큰화\n2. Ondo Finance: 100+ 美 주식·ETF 온체인화\n3. ChinaAMC HK: USD 머니마켓펀드 토큰화\n4. Fidelity: FDIT 토큰화 MMF 출시\n5. Google: AI 에이전트 결제(AP2)",
+   "likeCount": 34,
+   "viewCount": 2289
+  },
+  {
+   "id": "2013352816522469852",
+   "createdAt": "2026-01-19T20:48:12.000Z",
+   "author": {
+    "id": "1886017177423425536",
+    "username": "CryptoYuna_",
+    "avatar": "https://pbs.twimg.com/profile_images/2045271986419671040/FBbshxq7_normal.jpg"
+   },
+   "fullText": "최근 몇 달간, 글로벌 금융기관·기업·정부가 이더리움을 선택한 사례 35가지 요약 정리 👇\n\n1. Kraken: 美 주식·ETF xStocks ERC-20 토큰화\n2. Ondo Finance: 100+ 美 주식·ETF 온체인화\n3. ChinaAMC HK: USD 머니마켓펀드 토큰화\n4. Fidelity: FDIT 토큰화 MMF 출시\n5. Google: AI 에이전트 결제(AP2)",
+   "likeCount": 9,
+   "viewCount": 837
+  },
+  {
+   "id": "2013379944831762888",
+   "createdAt": "2026-01-19T22:36:00.000Z",
+   "author": {
+    "id": "1407410508467212288",
+    "username": "SecretoDefi",
+    "avatar": "https://pbs.twimg.com/profile_images/1612792831663276032/4wAW_-Ot_normal.jpg"
+   },
+   "fullText": "Uno de los mercados más disruptivos que veremos este año serán los xStocks\n\nYa sabes que la volatilidad en el mercado tradicional es mucho menor pero aún así las rentabilidades que se pueden sacar son muy buenas (sólo hay que ver el Oro y la Plata)\n\nSi no quieres estar pendiente https://t.co/c0Hlp1B9F2",
+   "likeCount": 34,
+   "viewCount": 8968
+  },
+  {
+   "id": "2013390005268623761",
+   "createdAt": "2026-01-19T23:15:58.000Z",
+   "author": {
+    "id": "801665657506963456",
+    "username": "bettechentt",
+    "avatar": "https://pbs.twimg.com/profile_images/1971447177827500032/7GDcGjh2_normal.jpg"
+   },
+   "fullText": "🚨NYSE launching on-chain tokenized stocks \n\nHow does it compared to DeFi coded tokenized stocks like @xStocksFi?\n\nBoth are:\n\n• 24/7 trading\n• Fractional shares\n• Stablecoin settlement\n• Tokenized US stocks\n\nThe difference?\n\nNYSE = permissioned, private chain, KYC, TradFi",
+   "likeCount": 8,
+   "viewCount": 608
   },
   {
    "id": "2013457041495646578",
@@ -332261,6 +332609,30 @@
    "viewCount": 510
   },
   {
+   "id": "2013547829512315214",
+   "createdAt": "2026-01-20T09:43:07.000Z",
+   "author": {
+    "id": "1638841801321611264",
+    "username": "lorykingston",
+    "avatar": "https://pbs.twimg.com/profile_images/2128159728568020992/_-odQI5k_normal.jpg"
+   },
+   "fullText": "Tokenized stocks have already been traded on-chain for months.\n\n@xStocksFi has been live 24/7, letting people trade stocks anytime, anywhere, with instant settlement and global access.\n\nA clear example of TradFi meeting DeFi, already live for months.",
+   "likeCount": 24,
+   "viewCount": 1235
+  },
+  {
+   "id": "2013559727029199343",
+   "createdAt": "2026-01-20T10:30:23.000Z",
+   "author": {
+    "id": "4261863792",
+    "username": "off_thetarget",
+    "avatar": "https://pbs.twimg.com/profile_images/2087149493695533056/b0iresJG_normal.jpg"
+   },
+   "fullText": "要明白这个世界99.9%的人都是弱智\n\n——\n\n币圈最原生的就是defi \n\n如果tradfi 不能通过defi的形式去做乐高\n\n底层用户是没有感知的\n\nxstocks的流动性和ondo/麦通的broker模式又如何？ \n\n要到人群中来，要盘学化，要结构化 \n\n“上面的人想的非常好，只是下面的人执行错了” 错的不是理解是认知",
+   "likeCount": 11,
+   "viewCount": 1348
+  },
+  {
    "id": "2013567179854086260",
    "createdAt": "2026-01-20T11:00:00.000Z",
    "author": {
@@ -332321,6 +332693,42 @@
    "viewCount": 644
   },
   {
+   "id": "2013582044236853429",
+   "createdAt": "2026-01-20T11:59:04.000Z",
+   "author": {
+    "id": "1622221454157774850",
+    "username": "theninjashax",
+    "avatar": "https://pbs.twimg.com/profile_images/1798347087509127168/u_uZ6ogq_normal.jpg"
+   },
+   "fullText": "firstly started on Solana, but xStocks vision was way more than that\n\nthey kept spreading, delivering and are now available as well on Ton and Ethereum\n\nofc they won't stop here until they become accessible everywhere\n\nBitcoin coming up next 👀",
+   "likeCount": 34,
+   "viewCount": 1131
+  },
+  {
+   "id": "2013592339592192342",
+   "createdAt": "2026-01-20T12:39:59.000Z",
+   "author": {
+    "id": "1467571344883728387",
+    "username": "johnN5c",
+    "avatar": "https://pbs.twimg.com/profile_images/2051636373380046857/nFEgH9XF_normal.jpg"
+   },
+   "fullText": "🥰 Tenemos NOVEDAD IMPORTANTE en el Indicador de Compra Cripto 🤠\n\nAcabo de agregar función de xStocks, esto quiere decir que ahora también podrás saber cuándo comprar acciones de nVidia, Google o Tesla. \n\n¿Cómo conseguir acceso?\n\nBastante sencillo, utiliza mis enlaces de https://t.co/MlW7hZJW5s",
+   "likeCount": 21,
+   "viewCount": 5986
+  },
+  {
+   "id": "2013593464160530606",
+   "createdAt": "2026-01-20T12:44:27.000Z",
+   "author": {
+    "id": "1638987228788424705",
+    "username": "povertyGCR",
+    "avatar": "https://pbs.twimg.com/profile_images/2128836257174151168/Dz7Yjcjh_normal.jpg"
+   },
+   "fullText": "Yeah I mostly agree tbh\n\nDeFi still feels like the core layer everything else ends up depending on\n\nRWAs are finally getting interesting too. Something like @xStocksFi feels more real than most of the RWA talk we’ve had so far, less narrative more actual use\n\nPrivacy is another",
+   "likeCount": 24,
+   "viewCount": 1254
+  },
+  {
    "id": "2013594357614682447",
    "createdAt": "2026-01-20T12:48:00.000Z",
    "author": {
@@ -332333,6 +332741,42 @@
    "viewCount": 539
   },
   {
+   "id": "2013608468800794714",
+   "createdAt": "2026-01-20T13:44:04.000Z",
+   "author": {
+    "id": "1455524798252175362",
+    "username": "mattdotfi",
+    "avatar": "https://pbs.twimg.com/profile_images/2108583811919360000/aU9uFP_b_normal.jpg"
+   },
+   "fullText": "Gud tokenised stocks are xStocks.\n\nYou can basically build an entire portfolio onchain these days.\n\nThe crazy thing is that 4 years ago no one believed in this",
+   "likeCount": 7,
+   "viewCount": 176
+  },
+  {
+   "id": "2013618372764741860",
+   "createdAt": "2026-01-20T14:23:25.000Z",
+   "author": {
+    "id": "1839750449798279168",
+    "username": "dEURO_com",
+    "avatar": "https://pbs.twimg.com/profile_images/1853734264749146113/13JwOjwb_normal.jpg"
+   },
+   "fullText": "xStocks are now live! 🎉\n\nCommunity voting has concluded, and $GOOGLx, $TSLAx, and $NVDAx are officially available as collateral within the $dEURO protocol.\n\nYou can now borrow $dEURO against these 3 @xStocksFi and put your capital to work across the ecosystem.\n\nThis is just the https://t.co/3w9tPXsi04",
+   "likeCount": 54,
+   "viewCount": 920
+  },
+  {
+   "id": "2013619183104188737",
+   "createdAt": "2026-01-20T14:26:39.000Z",
+   "author": {
+    "id": "1638988027035828225",
+    "username": "gaslightguruu",
+    "avatar": "https://pbs.twimg.com/profile_images/2019728405944479745/rFnYlLpN_normal.jpg"
+   },
+   "fullText": "SPYx coming in 3rd as the most popular stock with five-digit cumulative holders was a good surprise\n\nall in all, xStocks reached one more milestone\n\n100k unique holders coming up next, it's just a matter of time",
+   "likeCount": 21,
+   "viewCount": 1656
+  },
+  {
    "id": "2013627601445621912",
    "createdAt": "2026-01-20T15:00:06.000Z",
    "author": {
@@ -332343,6 +332787,42 @@
    "fullText": "🔥 Fresh Alpha &amp; Ecosystem Moves (Jan 2026) 👀\n\nWintermute drops deep OTC report, watch those capital shifts.\n\n$GWEI snapshot for Beans holders Jan 19. TGE/airdrop soon.\n\n$INK delays alpha, but active users get rewarded.\n\nCascade's last pre-alloc Jan 21,stack those points.",
    "likeCount": 4,
    "viewCount": 181
+  },
+  {
+   "id": "2013628764933046330",
+   "createdAt": "2026-01-20T15:04:43.000Z",
+   "author": {
+    "id": "1358112845574123521",
+    "username": "KryptoTatko",
+    "avatar": "https://pbs.twimg.com/profile_images/1959058332997574656/jx2Q3hgX_normal.jpg"
+   },
+   "fullText": "Seeker powered by Solana enables true onchain stock access.\nBuy Tesla, NVIDIA, S&amp;P500 and more as Solana xStocks fully decentralized. 🌐\nNo banks, no brokers full self custody @solanamobile \n\nThis is what the future of finance on #solana &amp; #seeker looks like. 🤝🔥 https://t.co/YyRbwftBM0",
+   "likeCount": 4,
+   "viewCount": 393
+  },
+  {
+   "id": "2013631479805276623",
+   "createdAt": "2026-01-20T15:15:30.000Z",
+   "author": {
+    "id": "2771348308",
+    "username": "krakensupport",
+    "avatar": "https://pbs.twimg.com/profile_images/1813698584531046400/0zCt0VY6_normal.jpg"
+   },
+   "fullText": "Markets are evolving — and equities are no exception.\n\nThe NYSE is exploring tokenization?\nWith xStocks, Kraken clients can already access tokenized U.S. equities.\n\nThe future of markets is becoming more on-chain. Check it:\n\nhttps://t.co/REHD9iCEQ5 https://t.co/k4JEzlaN5d",
+   "likeCount": 14,
+   "viewCount": 3566
+  },
+  {
+   "id": "2013645243657212383",
+   "createdAt": "2026-01-20T16:10:12.000Z",
+   "author": {
+    "id": "1455524798252175362",
+    "username": "mattdotfi",
+    "avatar": "https://pbs.twimg.com/profile_images/2108583811919360000/aU9uFP_b_normal.jpg"
+   },
+   "fullText": "Zero fees on xStocks as well👀 https://t.co/yLpenMczli",
+   "likeCount": 3,
+   "viewCount": 195
   },
   {
    "id": "2013646405026435132",
@@ -332379,6 +332859,30 @@
    "fullText": "ตอนนี้ https://t.co/3E6OZbs4rR อัพเดท data เพิ่มแล้วนะ\nใครที่ทำ Airdrop perp ละเปนสายกิน Funding\nตอนนี้มีเพิ่ม \n@grvt_io \n@nadoHQ \nเข้ามา เอามาทำคู่ @variational_io ต่อ\nฟามยั๊บๆ ตอนนี้คู่ $Resolv ส่วนต่าง 5-600 🤣",
    "likeCount": 17,
    "viewCount": 1244
+  },
+  {
+   "id": "2013666005206044901",
+   "createdAt": "2026-01-20T17:32:42.000Z",
+   "author": {
+    "id": "2012929695382142976",
+    "username": "ProofofTech_xyz",
+    "avatar": "https://pbs.twimg.com/profile_images/2012931512182689792/IWigs8he_normal.jpg"
+   },
+   "fullText": "1/ The tokenized RWAs narrative keeps growing, specifically on financial products like stocks - yet direct yields on them remain limited. \n\nEnter @piggybank_fi : pioneering yield vaults for xStocks on Solana, delivering up to ~20% APY on USDC and yield-enhanced exposure to https://t.co/BylaLAY7dc",
+   "likeCount": 27,
+   "viewCount": 1238
+  },
+  {
+   "id": "2013669240646390146",
+   "createdAt": "2026-01-20T17:45:33.000Z",
+   "author": {
+    "id": "1392730841583783943",
+    "username": "anthony_kim_k",
+    "avatar": "https://pbs.twimg.com/profile_images/2078717260924170240/LVyEAKL2_normal.jpg"
+   },
+   "fullText": "xStocks: 토큰화 주식 투자를 정의하다. \n\n2026.01.21 WED\n\n미국 투자 시장의 글로벌라이제이션을 불러올 xStocks\n전세계 투자 시장은 분명 더욱더 중앙화될 것이고, \"미국 투자 시장은 그 주인이 될 것\"입니다.\n\n1. #xStocks 는 무엇일까?\n\n| @xStocksFi 는 전통 금융의 경계를 허물고 미 증권 시장을 https://t.co/WBRkbKtlrj",
+   "likeCount": 3,
+   "viewCount": 568
   },
   {
    "id": "2013692023514243413",
@@ -333377,6 +333881,18 @@
    "viewCount": 2305
   },
   {
+   "id": "2013857245071831155",
+   "createdAt": "2026-01-21T06:12:37.000Z",
+   "author": {
+    "id": "1358702372193636352",
+    "username": "DeGateWallet",
+    "avatar": "https://pbs.twimg.com/profile_images/2107055840159322112/V5qm3KuT_normal.jpg"
+   },
+   "fullText": "fancy a 103% APY on Gold @xStocksFi ? 😎 https://t.co/KWTMYKvUFE",
+   "likeCount": 3,
+   "viewCount": 408
+  },
+  {
    "id": "2013858479480676422",
    "createdAt": "2026-01-21T06:17:31.000Z",
    "author": {
@@ -333689,6 +334205,18 @@
    "viewCount": 6034
   },
   {
+   "id": "2013903066316087438",
+   "createdAt": "2026-01-21T09:14:42.000Z",
+   "author": {
+    "id": "2006376978199490560",
+    "username": "tminus_dusk",
+    "avatar": "https://pbs.twimg.com/profile_images/2006377561698295808/yEXmmGEM_normal.jpg"
+   },
+   "fullText": "Platform meeting at @krakenfx a couple of weeks back. I hope that intern was re-hired 🫣 @xStocksFi  @DuskFoundation https://t.co/Muo1oU3KuV",
+   "likeCount": 39,
+   "viewCount": 687
+  },
+  {
    "id": "2013903295119802521",
    "createdAt": "2026-01-21T09:15:36.000Z",
    "author": {
@@ -333929,6 +334457,18 @@
    "viewCount": 191
   },
   {
+   "id": "2013945281205747968",
+   "createdAt": "2026-01-21T12:02:26.000Z",
+   "author": {
+    "id": "1622718941276635138",
+    "username": "Its_Josef9",
+    "avatar": "https://pbs.twimg.com/profile_images/2009631771965394944/UOyy24sI_normal.jpg"
+   },
+   "fullText": "Seeing BTC and many altcoins underperform last year, it’s clear that diversification is key, so I’m adding Nvidia stock to my portfolio, and to be precise I’ll be getting tokenized Nvidia @xStocksFi $NVDAx\n\nA great investment as AI demand continues to grow and Nvidia remains one https://t.co/lj1IUqMfqF",
+   "likeCount": 27,
+   "viewCount": 2262
+  },
+  {
    "id": "2013945582251921667",
    "createdAt": "2026-01-21T12:03:38.000Z",
    "author": {
@@ -333963,6 +334503,18 @@
    "fullText": "Nado(@nadoHQ)が一切手遅れじゃないと思う理由は、これまでのプライベートベータのリワードは $INK がエアドロ対象と言われていて、本命の $NADO は1/30開始のSeason1からスタートだから。\n\nつまり、NFTを選んだ人が $NADO",
    "likeCount": 24,
    "viewCount": 9509
+  },
+  {
+   "id": "2013952267796541778",
+   "createdAt": "2026-01-21T12:30:12.000Z",
+   "author": {
+    "id": "1818582479848325128",
+    "username": "KuCoin_Web3",
+    "avatar": "https://pbs.twimg.com/profile_images/2006278196107640832/sOiudJpg_normal.jpg"
+   },
+   "fullText": "TradFi 🤝 DeFi is no longer just a narrative.\n\nWith @xStocksFi integration, you can trade tokenized U.S. stocks like $Apple, $Tesla, and $Nvidia directly through the KuCoin Web3 Wallet.\n\nNo broker. No market hours. Full self-custody.\n\n🧵 Discover what xStocks is and how to trade https://t.co/CnseQh3e8j",
+   "likeCount": 42,
+   "viewCount": 7237
   },
   {
    "id": "2013955682823770198",
@@ -334037,6 +334589,18 @@
    "viewCount": 412
   },
   {
+   "id": "2013965282834817269",
+   "createdAt": "2026-01-21T13:21:55.000Z",
+   "author": {
+    "id": "2996956123",
+    "username": "xspray_x",
+    "avatar": "https://pbs.twimg.com/profile_images/2128842158941655040/gp7HR4tm_normal.jpg"
+   },
+   "fullText": "Imagine yourself on a nice Sunday morning.\n\nYou're on your phone and you're:\n\nbuying fractionalized tokenized assets, all backed 1:1 by the underlying security\n\nbuying with any amount you want\n\nusing them for liquidity\n\nand you can access it globally\n\nposibble on @xStocksFi https://t.co/5UmtGmrIcj",
+   "likeCount": 21,
+   "viewCount": 1157
+  },
+  {
    "id": "2013965613761224732",
    "createdAt": "2026-01-21T13:23:14.000Z",
    "author": {
@@ -334059,6 +334623,18 @@
    "fullText": "nado value per point calculations\n\nnado distributed 8M points total to private alpha participants\n\nrumors point to $INK TGE in Q3 2026\n\nbased on this, here are possible scenarios with assumptions on:\n➤ future weekly point emissions (500K-1M)\n➤ % of $INK supply allocated to nado https://t.co/M7k0A0m0ge",
    "likeCount": 152,
    "viewCount": 23852
+  },
+  {
+   "id": "2013966981951529351",
+   "createdAt": "2026-01-21T13:28:40.000Z",
+   "author": {
+    "id": "1891609506959749120",
+    "username": "NYOKO_SUZI",
+    "avatar": "https://pbs.twimg.com/profile_images/2047246756602077184/ytdQRIsv_normal.jpg"
+   },
+   "fullText": "It feels like Gold is hitting new ATH every day, and it's hard to not feel like you're missing out a bit.\n\nOwning a part of it used to feel annoying and slow. But that's fixed with tokenized equities on @xStocksFi \n\nOther than Gold you can find more than 60 tokenized stocks https://t.co/jOIzhvQXFE",
+   "likeCount": 10,
+   "viewCount": 1048
   },
   {
    "id": "2013968878637142048",
@@ -334167,6 +334743,18 @@
    "fullText": "✅GM PerpdexFam\n@nadoHQ\nPoints and the new system are live, early access points have been distributed.\n\n🔸I generated approximately 1.1M volume and earned 592 points!\n\nIf you haven't joined yet: https://t.co/Cchk9P6pLW\nCODE: mpANXyI\n\n🔸We're still at the very beginning. https://t.co/Y716OHba3T",
    "likeCount": 4,
    "viewCount": 707
+  },
+  {
+   "id": "2013986268095394288",
+   "createdAt": "2026-01-21T14:45:19.000Z",
+   "author": {
+    "id": "1885354954749104129",
+    "username": "IndexifyApp",
+    "avatar": "https://pbs.twimg.com/profile_images/1895088134469058560/qYwCOQLm_normal.png"
+   },
+   "fullText": "One of the Stack Wars contenders 👀\n\n@elonmusk Portfolio - bundled exposure to frontier tech via @PreStocks &amp; @xStocksFi  \n\nInnovation, tracked as a single Stack.\n\nCheck it out below 👇",
+   "likeCount": 5,
+   "viewCount": 242
   },
   {
    "id": "2013993892471849157",
@@ -334289,6 +334877,42 @@
    "viewCount": 519
   },
   {
+   "id": "2014028174284243158",
+   "createdAt": "2026-01-21T17:31:50.000Z",
+   "author": {
+    "id": "1820157462080589824",
+    "username": "0xSurg",
+    "avatar": "https://pbs.twimg.com/profile_images/1986785215948222464/KV4YffU5_normal.jpg"
+   },
+   "fullText": "Everyone’s fixing on 200+ tokenized U.S stocks &amp; ETFs  coming to Solana via Ondo\n\nAnd acting like institutions are flooding in.\n\nReality check:\n\nTokenized equities have already existed onchain (xStocks have been live, backed\n\n1:1 by real shares for months)and infrastructure https://t.co/JdWqX9SS4R",
+   "likeCount": 6,
+   "viewCount": 215
+  },
+  {
+   "id": "2014028274049945990",
+   "createdAt": "2026-01-21T17:32:14.000Z",
+   "author": {
+    "id": "1872267634000965632",
+    "username": "nbs_finance",
+    "avatar": "https://pbs.twimg.com/profile_images/1930598495959785473/83lHFooN_normal.jpg"
+   },
+   "fullText": "Every dollar in your @neobankless  savings is a brick in your freedom wall. \n\nBuild it, layer by layer.\n\nPowerd by @solana and @xStocksFi \n\n#dollar @USDC #usdc https://t.co/EUESBpurNc",
+   "likeCount": 6,
+   "viewCount": 167
+  },
+  {
+   "id": "2014028959185256713",
+   "createdAt": "2026-01-21T17:34:57.000Z",
+   "author": {
+    "id": "1994827359242129409",
+    "username": "clusterwire",
+    "avatar": "https://pbs.twimg.com/profile_images/1997918038742478848/EEH0JGh7_normal.jpg"
+   },
+   "fullText": "Ondo Global Markets has listed 200+ tokenized U.S. stocks and ETFs on Solana, expanding its tokenized securities offering and entering a market led by rival xStocks. Read more: https://t.co/bnRIgsIQLS #Solana",
+   "likeCount": 2,
+   "viewCount": 16
+  },
+  {
    "id": "2014030050971295882",
    "createdAt": "2026-01-21T17:39:17.000Z",
    "author": {
@@ -334323,6 +334947,18 @@
    "fullText": "ANITA ARMY @ANITAONINKCTO @degenMaxi0 @cryptowagm @useinky @inkonchain https://t.co/D8WoNWfpSH",
    "likeCount": 3,
    "viewCount": 157
+  },
+  {
+   "id": "2014034662880928145",
+   "createdAt": "2026-01-21T17:57:37.000Z",
+   "author": {
+    "id": "1872267634000965632",
+    "username": "nbs_finance",
+    "avatar": "https://pbs.twimg.com/profile_images/1930598495959785473/83lHFooN_normal.jpg"
+   },
+   "fullText": "yes!\n\nand you can buy  xStocks with @neobankless \n\nso easy",
+   "likeCount": 5,
+   "viewCount": 192
   },
   {
    "id": "2014052845591331226",
@@ -334601,6 +335237,18 @@
    "viewCount": 9570
   },
   {
+   "id": "2014223972104339820",
+   "createdAt": "2026-01-22T06:29:52.000Z",
+   "author": {
+    "id": "1396010946699698179",
+    "username": "0xzhaozhao",
+    "avatar": "https://pbs.twimg.com/profile_images/2118320054387576832/Xdjv09Q8_normal.jpg"
+   },
+   "fullText": "最近RWA｜链上美股交易市场的热度起来了，\nOndo、MSX、xStocks这些在主页都是常常被提及的项目。\n\n最近一阵子，\n就是全球股市集体high翻天，\n连大A都跟着起飞，\n就币圈还是让人一言难尽了｜横盘阴跌😭。\n\n最近看到了很多老师在提到去香港的几大必做的事：\n·买支持Esim的iphone\n·办港卡 https://t.co/8Z2XMpN3N0",
+   "likeCount": 26,
+   "viewCount": 12203
+  },
+  {
    "id": "2014225494535762102",
    "createdAt": "2026-01-22T06:35:55.000Z",
    "author": {
@@ -334625,6 +335273,18 @@
    "viewCount": 4291
   },
   {
+   "id": "2014263935436726358",
+   "createdAt": "2026-01-22T09:08:40.000Z",
+   "author": {
+    "id": "1505982271047753728",
+    "username": "daniarchibong_",
+    "avatar": "https://pbs.twimg.com/profile_images/2009522103888793600/-HgQySsl_normal.jpg"
+   },
+   "fullText": "After a long wait, we finally have @defiapp on @AppStore.\n\nUX looks smooth asf!\nDev team really outdid themselves on this one.\n\n- Perps\n- xStocks\n- Yield\n\nAll in your pocket. https://t.co/SlxC4dOX0p",
+   "likeCount": 61,
+   "viewCount": 983
+  },
+  {
    "id": "2014269474019631195",
    "createdAt": "2026-01-22T09:30:40.000Z",
    "author": {
@@ -334635,6 +335295,18 @@
    "fullText": "Key Updates This Week \n\n▪️@nadoHQ  – Private Alpha Users were given three options: trading fee rebates, points, or NFTs.\nNFTs have already been fully claimed. Trading fee rebates are marginal.\nPoints are likely to become progressively harder to earn, making early accumulation",
    "likeCount": 32,
    "viewCount": 859
+  },
+  {
+   "id": "2014279684603703659",
+   "createdAt": "2026-01-22T10:11:14.000Z",
+   "author": {
+    "id": "1777963003729547264",
+    "username": "5morewhooppers",
+    "avatar": "https://pbs.twimg.com/profile_images/1912049070408941568/036PRC85_normal.jpg"
+   },
+   "fullText": "Kind of a big deal.\n\nOndo tokenised stocks are the latest and yet currently the most liquid ones by a wide margin compared to @RemoraMarkets and @xStocksFi\n\nAlso, kind of think that it's a winner takes all market and that liquidity is a moat. \n\nLGW",
+   "likeCount": 2,
+   "viewCount": 320
   },
   {
    "id": "2014280462106042868",
@@ -334661,6 +335333,18 @@
    "viewCount": 1629
   },
   {
+   "id": "2014294356648161439",
+   "createdAt": "2026-01-22T11:09:33.000Z",
+   "author": {
+    "id": "1555807328041160705",
+    "username": "Abubakar3729",
+    "avatar": "https://pbs.twimg.com/profile_images/2040132269155946496/vocFjdUe_normal.jpg"
+   },
+   "fullText": "Discover @ston_fi  TON’s next-gen DEX with ultra-fast swaps, near-zero fees, and deep liquidity you control.\n\nNow with tokenized xStocks, DAO governance, and advanced margin trading via X-Fi. Join the future of DeFi: seamless, community-driven, and powerful 🔗 #TON #DeFi #StonFi https://t.co/NO9xE3MYhU",
+   "likeCount": 3,
+   "viewCount": 130
+  },
+  {
    "id": "2014316892471664768",
    "createdAt": "2026-01-22T12:39:06.000Z",
    "author": {
@@ -334671,6 +335355,18 @@
    "fullText": "why did I even stop interacting with @soneium &amp; @inkonchain btw?\n\noh yeaaaaah, the wallet I used in interacting got compromised.\n\nsoneium was honestly fun back then.\nnot sure how it goes rn.",
    "likeCount": 4,
    "viewCount": 75
+  },
+  {
+   "id": "2014317170193506320",
+   "createdAt": "2026-01-22T12:40:12.000Z",
+   "author": {
+    "id": "1428246848301502464",
+    "username": "wublockchain12",
+    "avatar": "https://pbs.twimg.com/profile_images/1763571513553543168/swT8lq9S_normal.jpg"
+   },
+   "fullText": "吴说获悉，据官方面板，xStocks 股票代币链上转账交易量已突破 30 亿美元，其中包含 DEX 交易量超过 5 亿美元。目前 xStocks 股票代币共有超过 5.7 万名持有者，CEX + DEX 合计累计交易量超过 170 亿美元。 https://t.co/XwOJzDrIqz",
+   "likeCount": 1,
+   "viewCount": 1835
   },
   {
    "id": "2014325078805336528",
@@ -334685,6 +335381,18 @@
    "viewCount": 13640
   },
   {
+   "id": "2014330673910214809",
+   "createdAt": "2026-01-22T13:33:51.000Z",
+   "author": {
+    "id": "1622871033236553728",
+    "username": "boredbonzo",
+    "avatar": "https://pbs.twimg.com/profile_images/1956433210864205824/Tem8jOCl_normal.jpg"
+   },
+   "fullText": "I was never into stocks. Not because they're bad assets but because the whole experience feels slow compared to how I manage my money\n\nSeeing them move on-chain with things like @xStocksFi made me realize stocks weren't boring, the experience was",
+   "likeCount": 9,
+   "viewCount": 1277
+  },
+  {
    "id": "2014333664834842817",
    "createdAt": "2026-01-22T13:45:44.000Z",
    "author": {
@@ -334697,6 +335405,18 @@
    "viewCount": 114
   },
   {
+   "id": "2014334836807516371",
+   "createdAt": "2026-01-22T13:50:24.000Z",
+   "author": {
+    "id": "111533746",
+    "username": "WuBlockchain",
+    "avatar": "https://pbs.twimg.com/profile_images/1763570636201615360/fuFapqAI_normal.jpg"
+   },
+   "fullText": "According to the official dashboard, the on-chain transfer volume of xStocks stock tokens has surpassed $3 billion, including over $500 million in DEX trading volume. Currently, xStocks stock tokens have more than 57,000 holders, with a total cumulative trading volume across CEXs",
+   "likeCount": 30,
+   "viewCount": 5111
+  },
+  {
    "id": "2014340021398966722",
    "createdAt": "2026-01-22T14:11:00.000Z",
    "author": {
@@ -334707,6 +335427,30 @@
    "fullText": "points finally out for @nadoHQ - what did you guys get?\n\nhttps://t.co/Fmeu8hVKm1 https://t.co/zH0uY2OTfn",
    "likeCount": 2,
    "viewCount": 247
+  },
+  {
+   "id": "2014350911653478552",
+   "createdAt": "2026-01-22T14:54:16.000Z",
+   "author": {
+    "id": "1638838593224593409",
+    "username": "princeofbera",
+    "avatar": "https://pbs.twimg.com/profile_images/2128142602390159360/8ds6UzTY_normal.jpg"
+   },
+   "fullText": "In 2026 nvidia is projected to have one of the highest revenue growth, up to 49%.\n\nSince tokenization is the future, I think it's good time to consider investing in it's stocks on @xStocksFi, the best thing about it being: \n- Fractionalization\n- Available 24/7\n- No commissions https://t.co/sgBn9E8PBj",
+   "likeCount": 24,
+   "viewCount": 1886
+  },
+  {
+   "id": "2014364318758740244",
+   "createdAt": "2026-01-22T15:47:33.000Z",
+   "author": {
+    "id": "264569035",
+    "username": "vikrantnyc",
+    "avatar": "https://pbs.twimg.com/profile_images/2031219174941536256/aPMVrtGi_normal.jpg"
+   },
+   "fullText": "Version 5.8.0 of @cakewallet is rolling out on iOS and Android:  \n\n🚀Added support for https://t.co/wuGgYijTXr\n🚀Birdpay now supports zcash (see my pinned tweet)\n🚀Arbitrum is now in Cake! \n🚀Jupiter Dex for Solana!  Trade your meme coins and stocks @xstocksfi ! \n\nWe ain't lazy!",
+   "likeCount": 185,
+   "viewCount": 7578
   },
   {
    "id": "2014365281297310090",
@@ -334745,6 +335489,18 @@
    "viewCount": 45
   },
   {
+   "id": "2014383239574479279",
+   "createdAt": "2026-01-22T17:02:44.000Z",
+   "author": {
+    "id": "1757527262444859392",
+    "username": "leo_marvel_",
+    "avatar": "https://pbs.twimg.com/profile_images/2134683697613795328/lcAQRPjy_normal.jpg"
+   },
+   "fullText": "Most people think @ston_fi is just a DEX.\n\nThen you discover xStocks \nTrade tokenized assets like AAPLx, TSLAx, NVDAx directly on TON.\n\nNo brokers\nNo KYC\nJust a wallet + STONfi\n\nThat’s DeFi quietly replacing TradFi.\n\nExplore : https://t.co/RHhLTzHroE\nhttps://t.co/ywHFS3XTPp https://t.co/N8vtV5bGFg",
+   "likeCount": 12,
+   "viewCount": 100
+  },
+  {
    "id": "2014386612634058798",
    "createdAt": "2026-01-22T17:16:08.000Z",
    "author": {
@@ -334769,6 +335525,30 @@
    "viewCount": 20105
   },
   {
+   "id": "2014397659789066386",
+   "createdAt": "2026-01-22T18:00:02.000Z",
+   "author": {
+    "id": "1846546864507584512",
+    "username": "tonwallet_tg",
+    "avatar": "https://pbs.twimg.com/profile_images/1937468461363412992/FSMv5pJd_normal.jpg"
+   },
+   "fullText": "Global investing → inside Telegram 🌍📈\n\nWith xStocks in TON Wallet, tokenized U.S. equities live right next to your chats.\nSelf-custody, 24/7, no intermediaries. ⚡\n\nNot available in the U.S., Europe, or Australia. https://t.co/1Y0VHE6OuD",
+   "likeCount": 13,
+   "viewCount": 474
+  },
+  {
+   "id": "2014404603748724822",
+   "createdAt": "2026-01-22T18:27:38.000Z",
+   "author": {
+    "id": "1793021844389576704",
+    "username": "aiusd_",
+    "avatar": "https://pbs.twimg.com/profile_images/1990847999115735041/OSkFu1rN_normal.jpg"
+   },
+   "fullText": "TradFi tickers. DeFi rails.\n\nxStocks printing in the last 24h.\n\nAIUSD market stays open. https://t.co/5vRKI5Q1zJ",
+   "likeCount": 7,
+   "viewCount": 130
+  },
+  {
    "id": "2014412773191778684",
    "createdAt": "2026-01-22T19:00:05.000Z",
    "author": {
@@ -334791,6 +335571,18 @@
    "fullText": "Valuations of $3-9 for @nadoHQ points, more than I expected\n\nI received 242 points and intend to be more active throughout the year\n\nThe good news? You no longer need a code to join, you can do it here: \n\nhttps://t.co/QULpN9YgnS\n\nNot my priority: but very early and with potential https://t.co/9wJ8FiXlBl",
    "likeCount": 33,
    "viewCount": 6184
+  },
+  {
+   "id": "2014428945316249965",
+   "createdAt": "2026-01-22T20:04:21.000Z",
+   "author": {
+    "id": "1555807328041160705",
+    "username": "Abubakar3729",
+    "avatar": "https://pbs.twimg.com/profile_images/2040132269155946496/vocFjdUe_normal.jpg"
+   },
+   "fullText": "DeFi on TON is moving fast, and @ston_fi is leading the charge.\n\nSmooth swaps, deep liquidity, DAO-driven upgrades, and real innovation like xStocks and advanced trading tools. This is how on-chain finance should feel. 🚀 #TON #DeFi https://t.co/MHeTkBSFjg",
+   "likeCount": 2,
+   "viewCount": 84
   },
   {
    "id": "2014433383909138883",
@@ -334889,6 +335681,30 @@
    "viewCount": 5033
   },
   {
+   "id": "2014559925075063241",
+   "createdAt": "2026-01-23T04:44:49.000Z",
+   "author": {
+    "id": "119142346",
+    "username": "Lou_Frang",
+    "avatar": "https://pbs.twimg.com/profile_images/1976819080133836800/bCNN5FSQ_normal.jpg"
+   },
+   "fullText": "Trade @xStocksFi 24/7",
+   "likeCount": 4,
+   "viewCount": 233
+  },
+  {
+   "id": "2014568532856676618",
+   "createdAt": "2026-01-23T05:19:01.000Z",
+   "author": {
+    "id": "1965260845207973888",
+    "username": "ramu0793",
+    "avatar": "https://pbs.twimg.com/profile_images/2045445864932700160/uoy0WZnr_normal.jpg"
+   },
+   "fullText": "前にxStocksのときTitanでアビトラして稼いでる人いたよね\n\n今回Ondoの株トークンでもやろうとしたらTitanにはまだルート出てなくて、Sol 未上陸かと思ってた\n\nJupiterなら見れるのか👀",
+   "likeCount": 3,
+   "viewCount": 656
+  },
+  {
    "id": "2014571571982012532",
    "createdAt": "2026-01-23T05:31:06.000Z",
    "author": {
@@ -334961,6 +335777,18 @@
    "viewCount": 689
   },
   {
+   "id": "2014639937552048350",
+   "createdAt": "2026-01-23T10:02:45.000Z",
+   "author": {
+    "id": "1443269382021472260",
+    "username": "mango_",
+    "avatar": "https://pbs.twimg.com/profile_images/2039462595497783296/B-foNxkO_normal.jpg"
+   },
+   "fullText": "Okay, what is the best place to buy tokenized stocks on @solana\n\nFace-to-Face $100 comparison:\n\n1 | @OndoFinance: 0.5420 NVDAon\n\n2 | @RemoraMarkets: 0.5412 NVDAr\n\n3 | @xStocksFi: 0.5427 NVDAx\n\n&gt; All trades were executed within 1 minute by @Titan_Exchange &amp; Ondo's Global Markets https://t.co/pJtjgTMHhv",
+   "likeCount": 114,
+   "viewCount": 10926
+  },
+  {
    "id": "2014641272695271809",
    "createdAt": "2026-01-23T10:08:04.000Z",
    "author": {
@@ -334971,6 +335799,18 @@
    "fullText": "🏘️ Builders need more tools. \n\nWith ZNS integrated into @Blockscout on @inkonchain  &amp; @unichain, name resolution and identity lookup are now first-class citizens.\n\nEverything is deployed and indexed — users can now search, resolve, and view their ZNS .defi and .ink names directly https://t.co/oaGUEwrgT9",
    "likeCount": 39,
    "viewCount": 3762
+  },
+  {
+   "id": "2014643471231926752",
+   "createdAt": "2026-01-23T10:16:48.000Z",
+   "author": {
+    "id": "1856523530",
+    "username": "CCNCitizens",
+    "avatar": "https://pbs.twimg.com/profile_images/2024499593128325122/jqRfQht0_normal.jpg"
+   },
+   "fullText": "Tokenized stocks are quietly exploding. 💥\n\nTesla, Nvidia &amp; Circle just helped xStocks smash $3B in on-chain volume—with $500M+ traded on DEXes alone.\n\n24/7 stock trading. Instant settlement. No legacy friction.\n\nThis isn’t a concept anymore—it’s happening.",
+   "likeCount": 2,
+   "viewCount": 296
   },
   {
    "id": "2014651404070027540",
@@ -334997,6 +335837,30 @@
    "viewCount": 687
   },
   {
+   "id": "2014672183696482764",
+   "createdAt": "2026-01-23T12:10:54.000Z",
+   "author": {
+    "id": "1622577203962601474",
+    "username": "PJordan_sol",
+    "avatar": "https://pbs.twimg.com/profile_images/2128846578240671744/EifEV9hk_normal.jpg"
+   },
+   "fullText": "Investing in gold has always been solid, many people I know got rich from it. But others got burned by impure gold, incorrect karats, and other headaches.\n\nThat’s where $GLDx comes in. It’s basically gold as a stock, tokenized by @xStocksFi, so you get all the upside of gold https://t.co/pxje6RNovP",
+   "likeCount": 25,
+   "viewCount": 2011
+  },
+  {
+   "id": "2014677058799149393",
+   "createdAt": "2026-01-23T12:30:16.000Z",
+   "author": {
+    "id": "1462997788552151049",
+    "username": "0xapacx",
+    "avatar": "https://pbs.twimg.com/profile_images/2135647842463354880/nKVpoN0c_normal.jpg"
+   },
+   "fullText": "Huge milestone by @xStocksFi!\n\nIt has made it easier for users to buy stocks of major companies on-chain.\n\nI am currently looking to buy more $AMZNx, $NVDAx, and $TSLAx at these prices.\n\nWebsite: https://t.co/PQdH0AdOvh https://t.co/1G3HShTInm",
+   "likeCount": 15,
+   "viewCount": 510
+  },
+  {
    "id": "2014681361685045695",
    "createdAt": "2026-01-23T12:47:22.000Z",
    "author": {
@@ -335009,6 +335873,18 @@
    "viewCount": 163
   },
   {
+   "id": "2014682888764035180",
+   "createdAt": "2026-01-23T12:53:26.000Z",
+   "author": {
+    "id": "1621879191284191233",
+    "username": "vaga_vagabundo",
+    "avatar": "https://pbs.twimg.com/profile_images/2105693820302036992/75xMatTQ_normal.jpg"
+   },
+   "fullText": "we used to laugh at the boomers\n\nturns out they were right \n\ni’m not missing it twice $GLDx on @xStocksFi 24/7",
+   "likeCount": 24,
+   "viewCount": 1079
+  },
+  {
    "id": "2014692853239161317",
    "createdAt": "2026-01-23T13:33:02.000Z",
    "author": {
@@ -335019,6 +335895,18 @@
    "fullText": "Nado — a quiet perp DEX backed by INK × Kraken 👀\n\n@nadoHQ is an early-stage perp DEX built by INK + Kraken teams. Still closed-access, invites only via their Twitter.\n\nKey points 👇\n• Private Alpha ended Jan 15 → points summary + Open Beta info promised soon\n• No public https://t.co/O2PbGTeI6K",
    "likeCount": 29,
    "viewCount": 2655
+  },
+  {
+   "id": "2014700231385108861",
+   "createdAt": "2026-01-23T14:02:21.000Z",
+   "author": {
+    "id": "1542042946161512448",
+    "username": "DWFLabs",
+    "avatar": "https://pbs.twimg.com/profile_images/1578704446577840129/AYRr3eB7_normal.jpg"
+   },
+   "fullText": "Save the date! We're discussing RWA trends in 2026 🔥\n\nSpeakers:\n👉 @ag_dwf, Managing Partner of DWF Labs\n👉 @ArtemTolkachev, Chief RWA Officer of @falconfinance\n👉 @0x4Graham, DeFi Product Lead of @centrifuge\n👉 @valgui, General Manager of @xStocksFi\n\nHost:\n👉 @Diksha_ds, VP of https://t.co/Ez6si8Ek0c",
+   "likeCount": 72,
+   "viewCount": 31230
   },
   {
    "id": "2014701850268676238",
@@ -335081,6 +335969,18 @@
    "viewCount": 383
   },
   {
+   "id": "2014724145209369021",
+   "createdAt": "2026-01-23T15:37:22.000Z",
+   "author": {
+    "id": "1650356482242908160",
+    "username": "rdmcryptoguy",
+    "avatar": "https://pbs.twimg.com/profile_images/1945290622836920320/sQL-ZJmu_normal.jpg"
+   },
+   "fullText": "Akan ada banyak aset yg ditokenisasi. Semua bersaing rebutan market share. Persaingan akan seru sampai versi official-nya hadir memakan segalanya.😂\n\nContoh:\n$AAPLx (tokenisasi $AAPL oleh @xStocksFi)\n$AAPLon (tokenisasi $AAAPL oleh @OndoFinance)\n\nSeru tuh persaingannya. Sampai",
+   "likeCount": 3,
+   "viewCount": 461
+  },
+  {
    "id": "2014725910222782689",
    "createdAt": "2026-01-23T15:44:23.000Z",
    "author": {
@@ -335093,6 +335993,18 @@
    "viewCount": 40
   },
   {
+   "id": "2014729336126112079",
+   "createdAt": "2026-01-23T15:58:00.000Z",
+   "author": {
+    "id": "1228549835839508481",
+    "username": "ronaparajit",
+    "avatar": "https://pbs.twimg.com/profile_images/2109822307413962752/RIR06vGD_normal.jpg"
+   },
+   "fullText": "@solflare ‘s UI for xStocks is so dmn clean and intuitive. Stock trading inside a crypto wallet should feel this simple.\n\nKudos to the team for the easy onboarding 👏🏻 https://t.co/MobrC3raug",
+   "likeCount": 5,
+   "viewCount": 59
+  },
+  {
    "id": "2014729846065373327",
    "createdAt": "2026-01-23T16:00:01.000Z",
    "author": {
@@ -335103,6 +336015,18 @@
    "fullText": "📊@inkonchain Weekly Onchain Highlights (12.01 - 19.01)                       \n\nCheck out the project statistics for the last week:                      \n\n• Transaction Count: 201,240,989 (+1%)           \n• Daily Active Wallets: 59,545 (+2%)           \n• New Wallets on Ink: https://t.co/7l2rSWZrnM",
    "likeCount": 2,
    "viewCount": 251
+  },
+  {
+   "id": "2014738062811549790",
+   "createdAt": "2026-01-23T16:32:40.000Z",
+   "author": {
+    "id": "1439608646",
+    "username": "Crypto_Dep",
+    "avatar": "https://pbs.twimg.com/profile_images/1929463495285714944/swKmfrNW_normal.jpg"
+   },
+   "fullText": "⚡️ Onchain Tokenized Stocks Overview\n\nTokenized stocks are picking up traction across CEXs and DEXs, with @OndoFinance, @xStocksFi, and @Securitize leading on-chain activity. https://t.co/IA7hfI9rVr",
+   "likeCount": 29,
+   "viewCount": 9024
   },
   {
    "id": "2014749612796489907",
@@ -335187,6 +336111,18 @@
    "fullText": "3 DAYS left to choose !\n\nIf you haven't joined @nadoHQ you can still do !\n\nLink: https://t.co/SK4ZoYO6nM\n\nDon't miss your chance to earn $INK",
    "likeCount": 15,
    "viewCount": 509
+  },
+  {
+   "id": "2014764600961507789",
+   "createdAt": "2026-01-23T18:18:08.000Z",
+   "author": {
+    "id": "1881823231",
+    "username": "Yueqi_Yang",
+    "avatar": "https://pbs.twimg.com/profile_images/2071792061192208384/kMJeNB9C_normal.jpg"
+   },
+   "fullText": "New: Binance and OKX are exploring introducing tokenized stocks. \n\nOther exchanges including Kraken and Bitget are already gaining traction with their stock token offerings.\n\nThe two biggest stock token providers are Ondo Finance and Kraken's xStocks \n\nI looked into the latest https://t.co/mwv3jZMfhN",
+   "likeCount": 11,
+   "viewCount": 1846
   },
   {
    "id": "2014779943662801391",
@@ -335285,6 +336221,18 @@
    "viewCount": 305
   },
   {
+   "id": "2014905874570162492",
+   "createdAt": "2026-01-24T03:39:30.000Z",
+   "author": {
+    "id": "1820948693853589504",
+    "username": "DerivioIntern",
+    "avatar": "https://pbs.twimg.com/profile_images/1980265689509203968/2W4pkZPs_normal.jpg"
+   },
+   "fullText": "Watching TSLA trade on-chain\nhits a little different 👀\n\nxStocks are real. https://t.co/3zD8E4lZ4H",
+   "likeCount": 7,
+   "viewCount": 147
+  },
+  {
    "id": "2014928505893749216",
    "createdAt": "2026-01-24T05:09:26.000Z",
    "author": {
@@ -335297,6 +336245,30 @@
    "viewCount": 82
   },
   {
+   "id": "2014944783425225198",
+   "createdAt": "2026-01-24T06:14:06.000Z",
+   "author": {
+    "id": "1921098781199650816",
+    "username": "ZUKOWEB3166",
+    "avatar": "https://pbs.twimg.com/profile_images/2028024054129590272/hd4mEJ1W_normal.jpg"
+   },
+   "fullText": "Trade Real Stocks on TON in 5 Minutes. No Broker. No Forms. Just Your Wallet. \n\nhttps://t.co/5Aln4HVDOG just made it possible to get exposure to traditional securities without ever leaving the blockchain.\n\nWelcome to xStocks: tokenized real-world assets that trade like any other https://t.co/Tt1zXSU4dp",
+   "likeCount": 19,
+   "viewCount": 273
+  },
+  {
+   "id": "2014959374167417316",
+   "createdAt": "2026-01-24T07:12:05.000Z",
+   "author": {
+    "id": "1881636088671879168",
+    "username": "0x_sulaiman",
+    "avatar": "https://pbs.twimg.com/profile_images/2131135379357028354/s6rfehZo_normal.jpg"
+   },
+   "fullText": "What are xStocks and why should you care?\n\nxStocks allow you to trade tokenized versions of popular stocks like AAPLx, NVDAx, and TSLAx, all without the need for brokers or KYC.\n\nThis means a more streamlined and hassle-free experience for anyone interested in trading these",
+   "likeCount": 10,
+   "viewCount": 443
+  },
+  {
    "id": "2014963412951011471",
    "createdAt": "2026-01-24T07:28:08.000Z",
    "author": {
@@ -335307,6 +336279,30 @@
    "fullText": "PERP DEX PRICE ESTIMATES 📈\n\nHOW MANY DOLLARS IS 1 POINT WORTH?\n\n@reya_xyz: 2-6$\n@grvt_io: 20-35$\n@variational_io: 20-50$\n@hibachi_xyz: 0.1-0.3$\n@nadoHQ: 2.5:5$\n@pacifica_fi: 0.25-0.75$\n@paradex: 0.15-0.35$\n@StandX_Official: ?\n@VestExchange: 0.1-0.2$\n@BasedOneX: (gold: 0.1-0.2$) https://t.co/ajnBwtkawp",
    "likeCount": 6,
    "viewCount": 560
+  },
+  {
+   "id": "2014968036491485525",
+   "createdAt": "2026-01-24T07:46:30.000Z",
+   "author": {
+    "id": "1881636088671879168",
+    "username": "0x_sulaiman",
+    "avatar": "https://pbs.twimg.com/profile_images/2131135379357028354/s6rfehZo_normal.jpg"
+   },
+   "fullText": "Traditional Stock Trading vs xStocks on https://t.co/guMEi4gnWG\n\nTraditional Stock Trading\n\nBrokers Needed: Trades go through brokers, adding fees and slowing execution.\n\nKYC Required: You must verify your identity before trading.\n\nLimited Hours: Markets close on weekends and",
+   "likeCount": 20,
+   "viewCount": 471
+  },
+  {
+   "id": "2014972227834241117",
+   "createdAt": "2026-01-24T08:03:10.000Z",
+   "author": {
+    "id": "1698378471641104385",
+    "username": "Hansongee_",
+    "avatar": "https://pbs.twimg.com/profile_images/1698378649437638656/oN9TmVa8_normal.jpg"
+   },
+   "fullText": "xStocks are like putting real-world stocks into Lego form.\n\nInstead of being locked inside old market hours and slow systems, they move onchain where they can be mixed, traded, and used anytime.\n\nNothing is being “replaced” overnight.\nThe walls are just getting lower.\n\nWhen real https://t.co/rTKTsDrJ7N",
+   "likeCount": 9,
+   "viewCount": 540
   },
   {
    "id": "2014982431573512224",
@@ -335369,6 +336365,30 @@
    "viewCount": 132
   },
   {
+   "id": "2014996223195787385",
+   "createdAt": "2026-01-24T09:38:31.000Z",
+   "author": {
+    "id": "1467571344883728387",
+    "username": "johnN5c",
+    "avatar": "https://pbs.twimg.com/profile_images/2051636373380046857/nFEgH9XF_normal.jpg"
+   },
+   "fullText": "Mañana veremos en estos activos de xStocks (acciones tokenizadas) en los que invertí hace un mes: ORO, Nvidia, Amazon... si ha merecido o no ha merecido la pena y también veréis cómo se ha de organizar un portafolio de DeFi, disciplina y control. https://t.co/ZzpDGKA4G8",
+   "likeCount": 21,
+   "viewCount": 1526
+  },
+  {
+   "id": "2015002353586340185",
+   "createdAt": "2026-01-24T10:02:52.000Z",
+   "author": {
+    "id": "482477197",
+    "username": "CryptoastMedia",
+    "avatar": "https://pbs.twimg.com/profile_images/1541477285550776320/I1iOtWox_normal.jpg"
+   },
+   "fullText": "📈 Les actions tokenisées xStocks franchissent un nouveau cap !\n\nAvec plus de 216 millions de dollars d’actifs et 59 000 utilisateurs, la plateforme confirme l’engouement pour les actions on-chain.\n\nRetour sur une adoption en pleine explosion👇\nhttps://t.co/soUP1GiXGd",
+   "likeCount": 23,
+   "viewCount": 3590
+  },
+  {
    "id": "2015005486915961233",
    "createdAt": "2026-01-24T10:15:19.000Z",
    "author": {
@@ -335417,6 +336437,18 @@
    "viewCount": 139
   },
   {
+   "id": "2015042762098278408",
+   "createdAt": "2026-01-24T12:43:26.000Z",
+   "author": {
+    "id": "6266682",
+    "username": "jserna",
+    "avatar": "https://pbs.twimg.com/profile_images/1505489532136960008/I1lpP87f_normal.jpg"
+   },
+   "fullText": "“Securitize plan to offer compliant onchain stocks in 2026, while xStocks (via Backed and Kraken) and Ondo offerings provide mirrored exposure”\n\nhttps://t.co/XilYVbau6X",
+   "likeCount": 3,
+   "viewCount": 127
+  },
+  {
    "id": "2015056572385566725",
    "createdAt": "2026-01-24T13:38:19.000Z",
    "author": {
@@ -335429,6 +336461,18 @@
    "viewCount": 17218
   },
   {
+   "id": "2015059763487474175",
+   "createdAt": "2026-01-24T13:51:00.000Z",
+   "author": {
+    "id": "3078211361",
+    "username": "TimHaldorsson",
+    "avatar": "https://pbs.twimg.com/profile_images/2025517047107510272/UlP5Jfrv_normal.jpg"
+   },
+   "fullText": "tokenised stocks, funds and bonds are merging with crypto\n\nnow Binance is doing another large bet on it, we have seen projects like @xStocksFi leading the onchain part but now the major exchanges are coming in as well.\n\nI think 2026 will be the year where tradfi and defi merges https://t.co/NXyEvyhd8l",
+   "likeCount": 28,
+   "viewCount": 915
+  },
+  {
    "id": "2015059986393809300",
    "createdAt": "2026-01-24T13:51:53.000Z",
    "author": {
@@ -335439,6 +336483,18 @@
    "fullText": "Found a real gem with serious $1000+ reward potential!\n\nNado (@nadoHQ) high-performance perp DEX with full CLOB (central limit order book), built on Ink chain by the Kraken team! \n\nWhat is Nado?   \n→ All-in-one on-chain exchange: perpetuals + spot + unified margin   \n→ CEX-like https://t.co/pEehi3ztMx",
    "likeCount": 6,
    "viewCount": 465
+  },
+  {
+   "id": "2015083034165342686",
+   "createdAt": "2026-01-24T15:23:28.000Z",
+   "author": {
+    "id": "1347911547243425800",
+    "username": "zainbacchus",
+    "avatar": "https://pbs.twimg.com/profile_images/1881070076926844928/LUnMJlMU_normal.jpg"
+   },
+   "fullText": "DeFi TVL for Ondo stock tokens lapped xStocks on EVM simply bc balanceOf does not rebase. \n\nBut no way to tell the shares per token from contract, unless they implement the scaled UI approach mentioned below.\n\nWho will be the first to balance DeFi needs with UI functionality?",
+   "likeCount": 13,
+   "viewCount": 1738
   },
   {
    "id": "2015083527784583650",
@@ -335513,6 +336569,18 @@
    "viewCount": 235
   },
   {
+   "id": "2015160245144965224",
+   "createdAt": "2026-01-24T20:30:16.000Z",
+   "author": {
+    "id": "1055245087",
+    "username": "mmdhrumil",
+    "avatar": "https://pbs.twimg.com/profile_images/1946120380034207744/WpJET3Wa_normal.jpg"
+   },
+   "fullText": "You can trade $TSLA on Solana today from three different issuers\n\n@RemoraMarkets @OndoFinance and @xStocksFi \n\nThe arbitrage opportunities in the near future are going to be immense\n\nInternet Capital Markets https://t.co/4NlvPZ2rZW",
+   "likeCount": 7,
+   "viewCount": 325
+  },
+  {
    "id": "2015180947814273065",
    "createdAt": "2026-01-24T21:52:32.000Z",
    "author": {
@@ -335523,6 +336591,18 @@
    "fullText": "Currently farming @nadoHQ and @tydrohq. Hoping @inkonchain airdrops a decent amount of supply. \n\nTydro should be getting 4% of supply, thinking Nado gets a lot more. \n\nWaiting for MegaETH launch to start farming on @worldmarkets_io and @avon_xyz. \n\nKeep an eye out on apps that",
    "likeCount": 6,
    "viewCount": 2045
+  },
+  {
+   "id": "2015263471932248471",
+   "createdAt": "2026-01-25T03:20:28.000Z",
+   "author": {
+    "id": "1819860213173977088",
+    "username": "maghrebieon",
+    "avatar": "https://pbs.twimg.com/profile_images/2111217477791227904/HNMJJxlk_normal.jpg"
+   },
+   "fullText": "$COIN, $ONDO, #xStocks, are bringing 24/7 stock market trading on-chain. Idle tokenized stocks aren’t exciting. What if there was a way that makes capital work for you like stable-coins do, but for stocks. $EDEL fixes this by turning collateral into productive assets.",
+   "likeCount": 4,
+   "viewCount": 700
   },
   {
    "id": "2015311169909936574",
@@ -335549,6 +336629,18 @@
    "viewCount": 288
   },
   {
+   "id": "2015325421269590020",
+   "createdAt": "2026-01-25T07:26:38.000Z",
+   "author": {
+    "id": "1881636088671879168",
+    "username": "0x_sulaiman",
+    "avatar": "https://pbs.twimg.com/profile_images/2131135379357028354/s6rfehZo_normal.jpg"
+   },
+   "fullText": "Join the Future of Trading with xStocks\n\nTrade top stocks like Apple, Tesla, and Google\nwithout brokers, without KYC, and without restrictions.\n\nxStocks on @ston_fi give you a better way to trade. \n\nNative on-chain swaps, real liquidity, and full self-custody\nno intermediaries,",
+   "likeCount": 18,
+   "viewCount": 787
+  },
+  {
    "id": "2015339182625784042",
    "createdAt": "2026-01-25T08:21:18.000Z",
    "author": {
@@ -335559,6 +336651,18 @@
    "fullText": "$DOG (INK) massive update and only 9k MC.\n\nProjects built on @inkonchain are sold out now. \n\nDespite low market caps, devs are still building. Once volume hits INK even just 1/1000 of @base  volume:\n\nHighest Multiplier / Heavy Hitters:\n\n$KRAKMASK (Absolute Gem #1) 61k MC -&gt; 50m",
    "likeCount": 2,
    "viewCount": 54
+  },
+  {
+   "id": "2015344182060064899",
+   "createdAt": "2026-01-25T08:41:10.000Z",
+   "author": {
+    "id": "1468584021663703052",
+    "username": "GabrielD_Ouro",
+    "avatar": "https://pbs.twimg.com/profile_images/2061937387530326016/VFd52Frp_normal.jpg"
+   },
+   "fullText": "Único valor que vejo hoje é poder escapar de uma tirania com o patrimônio no bolso.\n\nMas com as xStocks isso deve acabar, se já não acabou.\n\nSe eu puder comprar um SPY ou XOM da vida, enfiar na wallet e ir embora, dá no mesmo nesse quesito. Até prefiro. https://t.co/dEnQA5UQyD",
+   "likeCount": 7,
+   "viewCount": 991
   },
   {
    "id": "2015357023626609122",
@@ -335667,6 +336771,18 @@
    "fullText": "Building the first Onchain Prediction markets on @InkOnChain🐸🔮\n\nWe are officially opening doors for strategic partnerships and collabs for BOINK Genesis Collection!\n\nOne partnership at a time. 🖋️🔮\n​🤝 Collab Lead: @xmartsol\n📥 His DMs are active. https://t.co/ZHFf388zSM",
    "likeCount": 72,
    "viewCount": 4772
+  },
+  {
+   "id": "2015418509853860034",
+   "createdAt": "2026-01-25T13:36:32.000Z",
+   "author": {
+    "id": "1737944831073091585",
+    "username": "ABUALBANY0",
+    "avatar": "https://pbs.twimg.com/profile_images/2106157401984339968/pbTcONcY_normal.jpg"
+   },
+   "fullText": "Focus: xStocks and institutional-grade features\n​Headline:Why the in https://t.co/iaYJMkb7rp stands for Stocks in 2026\n​The gap between Wall Street and TON is officially closed.With the introduction of xStocks on https://t.co/iaYJMkb7rp,real-world assets (RWA are finally on-chain https://t.co/e1pLx4eGJw",
+   "likeCount": 34,
+   "viewCount": 140
   },
   {
    "id": "2015421125765845152",
@@ -335813,6 +336929,18 @@
    "viewCount": 3564
   },
   {
+   "id": "2015660960095363106",
+   "createdAt": "2026-01-26T05:39:56.000Z",
+   "author": {
+    "id": "994110766755135488",
+    "username": "saito_pickNEWS",
+    "avatar": "https://pbs.twimg.com/profile_images/1687967331782385664/IEhKbKnY_normal.png"
+   },
+   "fullText": "✅ソラナで買える株トークン3選\n\n・@xStocksFi →〇〇xトークン\n・@OndoFinance →〇〇onトークン\n・@RemoraMarkets →〇〇rトークン\n\nテスラ $TSLA 株を検索した場合、\n以下のような感じで並んでます。\n\n「株式投資」がグッと身近になりますね。 https://t.co/EJ81KYlgSp",
+   "likeCount": 1,
+   "viewCount": 897
+  },
+  {
    "id": "2015697969320972457",
    "createdAt": "2026-01-26T08:07:00.000Z",
    "author": {
@@ -335861,6 +336989,30 @@
    "viewCount": 4288
   },
   {
+   "id": "2015736241707245775",
+   "createdAt": "2026-01-26T10:39:05.000Z",
+   "author": {
+    "id": "1622719654585139216",
+    "username": "suijuicehead",
+    "avatar": "https://pbs.twimg.com/profile_images/2128833732698112000/CK4_yDj4_normal.jpg"
+   },
+   "fullText": "Gold market cap just hit a new ATH at $35.3T. \n\nIf ETH ever reached that size, you’re looking at roughly $290k per ETH.  \n\nThat’s 100× ETH and matching that feels impossible right now.  \n\nFor me it’s simple just stacking $GLDx on @xStocksFi https://t.co/Z24ZYL8jDH",
+   "likeCount": 29,
+   "viewCount": 1246
+  },
+  {
+   "id": "2015746187966530015",
+   "createdAt": "2026-01-26T11:18:36.000Z",
+   "author": {
+    "id": "1801286413515722752",
+    "username": "tonscancom",
+    "avatar": "https://pbs.twimg.com/profile_images/1806600274007498752/9ji5CLQC_normal.png"
+   },
+   "fullText": "We've added an index of all #xstocks to TonScan! https://t.co/5vnwYptSvo \n\nDidn't you always want to own a tiny bit of #nvidia on-chain?\n\n#toncoin #tonscan",
+   "likeCount": 2,
+   "viewCount": 81
+  },
+  {
    "id": "2015757729743221153",
    "createdAt": "2026-01-26T12:04:28.000Z",
    "author": {
@@ -335871,6 +337023,18 @@
    "fullText": "2 months. $10.3B in volume. 850 users.\n\nWhat we shipped:\n- First to integrate with @nadoHQ\n- First to integrate with @Polymarket  \n- First to integrate Arbitrage Funding bot\n@extendedapp &lt;=&gt; @variational_io \n- First to split builder points with community on @pacifica_fi\n- First https://t.co/qTMLU3zXwT",
    "likeCount": 60,
    "viewCount": 4349
+  },
+  {
+   "id": "2015760883289338174",
+   "createdAt": "2026-01-26T12:17:00.000Z",
+   "author": {
+    "id": "1820948693853589504",
+    "username": "DerivioIntern",
+    "avatar": "https://pbs.twimg.com/profile_images/1980265689509203968/2W4pkZPs_normal.jpg"
+   },
+   "fullText": "Quick explainer:\n\nxStocks = real-world stock exposure\non-chain, tradable 24/7,\nand self-custodied.\nStocks, upgraded for the internet. https://t.co/vSR61tUnFQ",
+   "likeCount": 7,
+   "viewCount": 133
   },
   {
    "id": "2015778224790483197",
@@ -335945,6 +337109,18 @@
    "viewCount": 2782
   },
   {
+   "id": "2015815004059242804",
+   "createdAt": "2026-01-26T15:52:03.000Z",
+   "author": {
+    "id": "1922329599540920326",
+    "username": "byreal_io",
+    "avatar": "https://pbs.twimg.com/profile_images/2108758041088937984/hndHngtt_normal.jpg"
+   },
+   "fullText": "Earnings SZN is coming. 📊\n\nCheck the Earnings Calendar below and set up your #xStocks LP strategies before earnings reports.\n\nAdditionally, we’re giving away $200 to 20 lucky farmers on #Byreal. 🎁\n\nHow to enter:\n• Copy any xStocks LP strategy (min. $10)\nEligibility period:\n• https://t.co/esSqDCoOXX",
+   "likeCount": 18,
+   "viewCount": 2135
+  },
+  {
    "id": "2015826965094346876",
    "createdAt": "2026-01-26T16:39:35.000Z",
    "author": {
@@ -335957,6 +337133,18 @@
    "viewCount": 12
   },
   {
+   "id": "2015828677666156943",
+   "createdAt": "2026-01-26T16:46:23.000Z",
+   "author": {
+    "id": "1479968389992955917",
+    "username": "Sora_i_guess",
+    "avatar": "https://pbs.twimg.com/profile_images/2082867169839239168/xnPlxqy0_normal.jpg"
+   },
+   "fullText": "Maximizing my onchain activity DAY3\n\nTaking the Monday easy so just did some native Staking and bought @xStocksFi  (not LockheedMartin unfortunately)\n\nBoth done in @solflare https://t.co/MnR0kEvuim",
+   "likeCount": 38,
+   "viewCount": 1307
+  },
+  {
    "id": "2015830163741704653",
    "createdAt": "2026-01-26T16:52:18.000Z",
    "author": {
@@ -335967,6 +337155,18 @@
    "fullText": "New DeFi mullet product by @krakenfx 📱\n\nPowered onchain by @veda_labs 👊\n\nOnly a matter of time before you can borrow against these yield-earning vaults on @inkonchain 🏦",
    "likeCount": 61,
    "viewCount": 7240
+  },
+  {
+   "id": "2015838656939098207",
+   "createdAt": "2026-01-26T17:26:02.000Z",
+   "author": {
+    "id": "951329744804392960",
+    "username": "solana",
+    "avatar": "https://pbs.twimg.com/profile_images/2122975201021267968/NEf1JcXR_normal.jpg"
+   },
+   "fullText": "New ATHs. Tokenized metals on Solana 👇\n\n@orogoldapp \nVaulted yield-bearing gold with over $2M in TVL\n\n@DeFiCarrot \nDefi meets gold with TURBOGOLD, up to 4x exposure on Oro’s GOLD\n\n@xStocksFi\nOnchain exposure to gold through $GLDx on Solana\n\n@RemoraMarkets \nPrecious metals – https://t.co/EUod7q1FMn",
+   "likeCount": 1201,
+   "viewCount": 101514
   },
   {
    "id": "2015854016094470148",
@@ -336005,6 +337205,30 @@
    "viewCount": 522
   },
   {
+   "id": "2015857759963734092",
+   "createdAt": "2026-01-26T18:41:57.000Z",
+   "author": {
+    "id": "1443269382021472260",
+    "username": "mango_",
+    "avatar": "https://pbs.twimg.com/profile_images/2039462595497783296/B-foNxkO_normal.jpg"
+   },
+   "fullText": "🔴 Crucial Update\n\nWhat's the best place to buy stocks on @solana? Here's a face-to-face comparison for a $100,000 size trade:\n\n1 | @xStocksFi: 533.97 NVDAx\n\n2 | @OndoFinance: 533.49 NDVAon\n\n3 | @RemoraMarkets: 531.35 NDVAr\n\nxStocks still leads the way, but for larger trades, https://t.co/0g4bgELSKw",
+   "likeCount": 42,
+   "viewCount": 3358
+  },
+  {
+   "id": "2015863738088489308",
+   "createdAt": "2026-01-26T19:05:42.000Z",
+   "author": {
+    "id": "1525616967045877762",
+    "username": "0xfishylosopher",
+    "avatar": "https://pbs.twimg.com/profile_images/1677115626836590592/YJOvkgss_normal.jpg"
+   },
+   "fullText": "What exactly are \"Internet Capital Markets\"? People often pack too many things (pumpfun, xStocks, stables, neobanks) into this vague concept.\n\nHere's my breakdown of what this category actually means, and ICM's value accrual patterns - from the trenches to Wall Street",
+   "likeCount": 43,
+   "viewCount": 5685
+  },
+  {
    "id": "2015875631586672689",
    "createdAt": "2026-01-26T19:52:58.000Z",
    "author": {
@@ -336015,6 +337239,18 @@
    "fullText": "Now you don’t need to leave kraken to get those sweet defi yields 🤌🏼\n\nJust a few clicks and you’re earning like a pro (without having to be an onchain expert)\n\nPowered by @inkonchain 🐙",
    "likeCount": 11,
    "viewCount": 504
+  },
+  {
+   "id": "2015879719166640246",
+   "createdAt": "2026-01-26T20:09:12.000Z",
+   "author": {
+    "id": "4718237894",
+    "username": "solananew",
+    "avatar": "https://pbs.twimg.com/profile_images/2008930825170030592/NutE27PI_normal.jpg"
+   },
+   "fullText": "🚨TOKENISED SOLANA GOLD🚨\n\n- @xStocksFi\n- @DeFiCarrot \n- @orogoldapp \n- @OndoFinance\n- @RemoraMarkets https://t.co/LtsxsiFof0",
+   "likeCount": 107,
+   "viewCount": 3420
   },
   {
    "id": "2015887876081283161",
@@ -336149,6 +337385,30 @@
    "viewCount": 100
   },
   {
+   "id": "2015991632269803626",
+   "createdAt": "2026-01-27T03:33:55.000Z",
+   "author": {
+    "id": "1041953252424601602",
+    "username": "XTexchange",
+    "avatar": "https://pbs.twimg.com/profile_images/2132386810412339200/JnlktI1L_normal.jpg"
+   },
+   "fullText": "🚀 New Listing 🚀 #XTlisting #TokenizedStocks #TradFi @ondofinance @xStocksFi\n\n📢 #XT has listed BTGOON/USDT in the Tokenized Stocks section.\n\nStart trading ⤵️\nhttps://t.co/DlrLGgeFWl https://t.co/wddvGAeUPY",
+   "likeCount": 7,
+   "viewCount": 44625
+  },
+  {
+   "id": "2016002338138329260",
+   "createdAt": "2026-01-27T04:16:27.000Z",
+   "author": {
+    "id": "1793683874687389696",
+    "username": "Y_Muhsuraj",
+    "avatar": "https://pbs.twimg.com/profile_images/2020749853622423552/fRFf8Sx1_normal.jpg"
+   },
+   "fullText": "https://t.co/hqGr7Q3nU4 isn’t just another DEX on TON anymore.\nDAO is live 🗳️\nxStocks are here 📊\nWallet onboarding is smoother than ever 🔵\nReal utility. Real progress.\nThis is what building DeFi the right way looks like.\n@ston_fi",
+   "likeCount": 5,
+   "viewCount": 25
+  },
+  {
    "id": "2016011861813297361",
    "createdAt": "2026-01-27T04:54:18.000Z",
    "author": {
@@ -336159,6 +337419,18 @@
    "fullText": "🔥🔥幾件事筆記一下~\n\n1. @opinionlabsxyz 開始可以綁錢包，之前有參與的不要忘記了!難道是 TGE 快來了!?\n\n2.@RallyOnChain 還沒領 RLP 趕快去領取。\n\n3. @nadoHQ 剩下最後 20 小時趕快去選擇積分或退款。\n\n4. @ferra_protocol 繼續保持每天交互及簽到。\n\n5.@TermMaxFi 每日簽到以及發發文。 https://t.co/nVh47WQXYi",
    "likeCount": 5,
    "viewCount": 102
+  },
+  {
+   "id": "2016020602751221835",
+   "createdAt": "2026-01-27T05:29:02.000Z",
+   "author": {
+    "id": "1531247502011285505",
+    "username": "WhaleViewChart",
+    "avatar": "https://pbs.twimg.com/profile_images/2114583048369115136/jBZdWqqq_normal.jpg"
+   },
+   "fullText": "🚨Solana Weekly Brief 🟣  📰 \n\n@orogoldapp Vaulted yield-bearing gold with over $2M in TVL\n\n@DeFiCarrot Defi meets gold with TURBOGOLD, up to 4x exposure on Oro’s GOLD\n\n@xStocksFi Onchain exposure to gold through $GLDx on Solana\n\n@RemoraMarkets Precious metals – tokenized, https://t.co/Bempry5JhR",
+   "likeCount": 3,
+   "viewCount": 540
   },
   {
    "id": "2016029300726644923",
@@ -336183,6 +337455,30 @@
    "fullText": "Focus this week - Big delta neutral positions on BTC with alts scalps\n\nPlatforms\n@opinionlabsxyz - Last weeks of points\n@variational_io \n@predictdotfun - Earlyish PM\n@01Exchange - New Perp DEX (use after 3rd Feb)\n@etherealdex \nUsing @tread_fi for vol on @extendedapp and @nadoHQ",
    "likeCount": 2,
    "viewCount": 239
+  },
+  {
+   "id": "2016046786360533056",
+   "createdAt": "2026-01-27T07:13:04.000Z",
+   "author": {
+    "id": "1732500057822253056",
+    "username": "sadeeq_abbakarr",
+    "avatar": "https://pbs.twimg.com/profile_images/2116235182487261185/Z6xjirvj_normal.jpg"
+   },
+   "fullText": "GM FAM ☕️🌞\n\nWhat are focused on today🌞\n\nhttps://t.co/CVmRoKydpr xStocks: Bringing Traditional Assets Onchain\n\nhttps://t.co/CVmRoKydpr isn’t just for token swaps anymore. With xStocks, users can trade tokenized versions of real stocks like AAPL, NVDA, and TSLA directly on TON. https://t.co/EcmUTTSlgd",
+   "likeCount": 40,
+   "viewCount": 491
+  },
+  {
+   "id": "2016052274477342825",
+   "createdAt": "2026-01-27T07:34:53.000Z",
+   "author": {
+    "id": "1974051016480849920",
+    "username": "kamino_swap",
+    "avatar": "https://pbs.twimg.com/profile_images/1999402473132277761/gpxrnDjz_normal.jpg"
+   },
+   "fullText": "Trade 60+ xStocks on Kamino Swap with:\n\n- RFQ liquidity\n- CEX price comparison\n- Market Open indicators\n\n@xStocksFi  brings stocks and ETFs fully on-chain, backed 1:1, tradeable 24/7, and ready to be deployed across Kamino ⤵️",
+   "likeCount": 21,
+   "viewCount": 753
   },
   {
    "id": "2016054593944228226",
@@ -336281,6 +337577,18 @@
    "viewCount": 35
   },
   {
+   "id": "2016113711161975172",
+   "createdAt": "2026-01-27T11:39:00.000Z",
+   "author": {
+    "id": "208924932",
+    "username": "LisaNEdwards",
+    "avatar": "https://pbs.twimg.com/profile_images/2119915138170126336/o-q4f5TP_normal.jpg"
+   },
+   "fullText": "This is awesome \nPhemex has listed spot GWEI and SLVON (Ondo-tokenized iShares Silver Trust ETF – on-chain silver exposure)!!!!\n\nWith silver surging these add great RWA/commodity options alongside xStocks, PAXG &amp; XAUT.\n\nPairs are live: \nGWEI/USDT &amp; SLVON/USDT\n👇👇👇",
+   "likeCount": 9,
+   "viewCount": 1364
+  },
+  {
    "id": "2016117048175161365",
    "createdAt": "2026-01-27T11:52:16.000Z",
    "author": {
@@ -336293,6 +337601,18 @@
    "viewCount": 302
   },
   {
+   "id": "2016120304192372859",
+   "createdAt": "2026-01-27T12:05:12.000Z",
+   "author": {
+    "id": "1621879191284191233",
+    "username": "vaga_vagabundo",
+    "avatar": "https://pbs.twimg.com/profile_images/2105693820302036992/75xMatTQ_normal.jpg"
+   },
+   "fullText": "Since tokenized stocks hit solana nothing feels the same i can buy TSLAx,SPYx,GLDx exposure as spl tokens keep them in my wallet and actually use them \n\nThat’s  @xStocksFi and it still feels kinda unreal",
+   "likeCount": 22,
+   "viewCount": 1280
+  },
+  {
    "id": "2016126382007284006",
    "createdAt": "2026-01-27T12:29:21.000Z",
    "author": {
@@ -336303,6 +337623,30 @@
    "fullText": "Rekt Ink #3339 Just sold for .0093 Eth on @inkonchain! Something big is brewing ! 🍺🌊🚢⚓️ https://t.co/dqYwZkZGL2",
    "likeCount": 7,
    "viewCount": 463
+  },
+  {
+   "id": "2016128604040773909",
+   "createdAt": "2026-01-27T12:38:11.000Z",
+   "author": {
+    "id": "1870170425340375041",
+    "username": "LiFeng61532",
+    "avatar": "https://pbs.twimg.com/profile_images/2003465144966508544/yzUeQyqW_normal.jpg"
+   },
+   "fullText": "还是按照之前的想法\nbyreal对标pancakeswap\nMantle对标BSC\nbybit对标Binance\nSOL对标BNB\n一切都是最好的安排\n我赌byreal今年有自己的TGE计划\n结合bybit最初的营销手段 新用户人均1W的空投\n如果真发币 一定会是大毛\n\n最近还有新的活动 1.28-2.6之间组XStocks股票化代币\n的池子 有机会获得200U奖励 https://t.co/Z1eP8HJry1",
+   "likeCount": 11,
+   "viewCount": 1731
+  },
+  {
+   "id": "2016128646256230813",
+   "createdAt": "2026-01-27T12:38:21.000Z",
+   "author": {
+    "id": "1622289135779061764",
+    "username": "elmaniac0x",
+    "avatar": "https://pbs.twimg.com/profile_images/2128834042938150913/8u4CegZ0_normal.jpg"
+   },
+   "fullText": "Eight of them are ready to invest for you at @xStocksFi \n\nglobally available 24/7 https://t.co/pSOOMK1fPR",
+   "likeCount": 10,
+   "viewCount": 1209
   },
   {
    "id": "2016129562619367569",
@@ -336341,6 +337685,30 @@
    "viewCount": 2487
   },
   {
+   "id": "2016143533422608811",
+   "createdAt": "2026-01-27T13:37:31.000Z",
+   "author": {
+    "id": "2269758835",
+    "username": "BingXOfficial",
+    "avatar": "https://pbs.twimg.com/profile_images/2128009447100608512/C_P7VdPm_normal.png"
+   },
+   "fullText": "From Wall Street tickers to on-chain moves, these #stocks are heating up this week. @OndoFinance @xStocksFi\n\n1️⃣ $METAX \n2️⃣ $METAON \n3️⃣ $MSFTON \n4️⃣ $CSCOON \n5️⃣ $AAPLX",
+   "likeCount": 33,
+   "viewCount": 11073
+  },
+  {
+   "id": "2016148093205348374",
+   "createdAt": "2026-01-27T13:55:38.000Z",
+   "author": {
+    "id": "1638839114215702528",
+    "username": "thoraGRCU",
+    "avatar": "https://pbs.twimg.com/profile_images/2128404725938663424/ucg201zT_normal.jpg"
+   },
+   "fullText": "crypto market is down and people started panicking, but I though it is the right time to take a look what's happening with stocks\nI wanted to invest some in $TSLA but found that tokenized stocks like $TSLAx works much better to me as they are on-chain with @xStocksFi https://t.co/O4oH3PJcm4",
+   "likeCount": 13,
+   "viewCount": 1043
+  },
+  {
    "id": "2016156993762042326",
    "createdAt": "2026-01-27T14:31:00.000Z",
    "author": {
@@ -336363,6 +337731,18 @@
    "fullText": "BOI Market GitBook is now live!\n\nWe’re opening the doors and going fully transparent with our plans.\n\nBuilt on @inkonchain, BOIMarket is your gateway to intuitive NFT minting and trading within our ecosystem - simple, fast, and without unnecessary barriers.\n\nWe’re excited to https://t.co/qJMbGGVhOO",
    "likeCount": 30,
    "viewCount": 2556
+  },
+  {
+   "id": "2016158917881954578",
+   "createdAt": "2026-01-27T14:38:39.000Z",
+   "author": {
+    "id": "1488481632952762371",
+    "username": "ScofieldOnchain",
+    "avatar": "https://pbs.twimg.com/profile_images/2117219786140602368/cRuqAimz_normal.jpg"
+   },
+   "fullText": "A LOT of aura around tokenized stocks right now.\n\n@OndoFinance @xStocksFi    @RemoraMarkets @BackedFi @DinariGlobal @RobinhoodApp\n\nAll proving onchain equities aren’t theoretical anymore and truly here. \n\nWe’ve still got major players like @Securitize &amp; @edeldotfinance still to",
+   "likeCount": 20,
+   "viewCount": 296
   },
   {
    "id": "2016163405162221862",
@@ -336425,6 +337805,18 @@
    "viewCount": 1156
   },
   {
+   "id": "2016195411049120167",
+   "createdAt": "2026-01-27T17:03:39.000Z",
+   "author": {
+    "id": "1775190283510018048",
+    "username": "HummingbirdFLY_",
+    "avatar": "https://pbs.twimg.com/profile_images/1866206718419668992/iFsMjnRK_normal.jpg"
+   },
+   "fullText": "What's $FLY these days:\n\n🏦 Treasury - compounding more of the fee revenue while crypto asset prices remain low and taking positions in @xStocksFi offerings.\n\n🪙 Funding - OTC deals with investors that are willing to take lock/vesting deals. These provide funding without needing https://t.co/aVGxM0pUpg",
+   "likeCount": 44,
+   "viewCount": 591
+  },
+  {
    "id": "2016195524467016121",
    "createdAt": "2026-01-27T17:04:06.000Z",
    "author": {
@@ -336435,6 +337827,18 @@
    "fullText": "As the long-awaited @opensea x @inkonchain integration approaches the @RektInk floor is surging and Bert Bot is here to witness the chaos in real time! https://t.co/6IzyYDFUKu https://t.co/I1CRU8VuRe",
    "likeCount": 4,
    "viewCount": 654
+  },
+  {
+   "id": "2016205066227597405",
+   "createdAt": "2026-01-27T17:42:01.000Z",
+   "author": {
+    "id": "1154203332178776064",
+    "username": "FocusedPilot",
+    "avatar": "https://pbs.twimg.com/profile_images/2132475751244931072/_WEbZrcc_normal.png"
+   },
+   "fullText": "\"Serious people can switch from one asset to another without any doubts or any need to change the regulatory framework or the trading platform\"\n\n- @ag_dwf speaking on RWA Trends for 2026 with @DWFLabs, @xStocksFi, @centrifuge, and @falconfinance. https://t.co/RC5IYDFeMI",
+   "likeCount": 4,
+   "viewCount": 277
   },
   {
    "id": "2016215276149240028",
@@ -336531,6 +337935,18 @@
    "fullText": "Check out my Choice! 🚀 @nadoHQ https://t.co/Upu9txNq0u",
    "likeCount": 0,
    "viewCount": 8
+  },
+  {
+   "id": "2016346508635918830",
+   "createdAt": "2026-01-28T03:04:04.000Z",
+   "author": {
+    "id": "1885354954749104129",
+    "username": "IndexifyApp",
+    "avatar": "https://pbs.twimg.com/profile_images/1895088134469058560/qYwCOQLm_normal.png"
+   },
+   "fullText": "NEW STACK ALERT 🔔\n\"Metals Index\" is live!\n \nCreated by Sebass, this index utilizes both @RemoraMarkets &amp; @xStocksFi to provide comprehensive onchain exposure to four key metals in one click: \nplatinum, silver, gold, and copper.   \n\nSimplified access. Diversified portfolio. One https://t.co/AoFj1kcCan",
+   "likeCount": 3,
+   "viewCount": 196
   },
   {
    "id": "2016350288236662968",
@@ -336689,6 +338105,42 @@
    "viewCount": 2398
   },
   {
+   "id": "2016434489342493001",
+   "createdAt": "2026-01-28T08:53:40.000Z",
+   "author": {
+    "id": "1936003236294766592",
+    "username": "TOPU_Inc",
+    "avatar": "https://pbs.twimg.com/profile_images/1936021329284939785/MyFYfYOn_normal.png"
+   },
+   "fullText": "Topu has been stacking gold but only tokenized gold on @solana.\n\nWhy buy real gold in 2026 when tokenized gold is just better?\n\n&gt; Physical gold has been the king for centuries, but tokenized versions like $GLDx (@xStocksFi) and ORO Gold (@orogoldapp) give you the same exposure https://t.co/Nvqq9cTl9t",
+   "likeCount": 17,
+   "viewCount": 1235
+  },
+  {
+   "id": "2016450876924117450",
+   "createdAt": "2026-01-28T09:58:47.000Z",
+   "author": {
+    "id": "1638840790733533185",
+    "username": "wuerfelpasch",
+    "avatar": "https://pbs.twimg.com/profile_images/2128147890530926592/aT0OpVcd_normal.png"
+   },
+   "fullText": "Gold hitting new ATH\n\nBoomers are smart mfs man!\n\nWhat you can do is go to @xStocksFi and buy fractionalized shares of gold with as much money as you want.\n\nIf gold continues to increase in value by friday, as it has for the last few weeks, you can buy it even on the weekends.",
+   "likeCount": 23,
+   "viewCount": 1226
+  },
+  {
+   "id": "2016469132233912410",
+   "createdAt": "2026-01-28T11:11:19.000Z",
+   "author": {
+    "id": "716494944693657601",
+    "username": "woodenflo",
+    "avatar": "https://pbs.twimg.com/profile_images/1798347186704379904/Ck4PHUac_normal.jpg"
+   },
+   "fullText": "Not sure why this is still a debate\n\nTokenized stocks are live\n\nOn @xStocksFi I just connect my wallet OKX, Bybit or Kraken and I’m in\n\nEasy https://t.co/UF99CU5KTf",
+   "likeCount": 22,
+   "viewCount": 1010
+  },
+  {
    "id": "2016483921077088670",
    "createdAt": "2026-01-28T12:10:05.000Z",
    "author": {
@@ -336713,6 +338165,42 @@
    "viewCount": 43179
   },
   {
+   "id": "2016486297108378047",
+   "createdAt": "2026-01-28T12:19:32.000Z",
+   "author": {
+    "id": "1638986903243374593",
+    "username": "wenchuanCO",
+    "avatar": "https://pbs.twimg.com/profile_images/1879467073820069888/YfEWng7O_normal.jpg"
+   },
+   "fullText": "as the time goes we will see more and more ATHs on tokenized stocks like $GLDx, $NVDAx, $TSLAx and many more \n\nmainstream adoption is happening and that's probably @xStocksFi effect",
+   "likeCount": 16,
+   "viewCount": 1112
+  },
+  {
+   "id": "2016503721656565996",
+   "createdAt": "2026-01-28T13:28:46.000Z",
+   "author": {
+    "id": "1622719654585139216",
+    "username": "suijuicehead",
+    "avatar": "https://pbs.twimg.com/profile_images/2128833732698112000/CK4_yDj4_normal.jpg"
+   },
+   "fullText": "My 2029 view:  \n\nTokenized markets are normal - @OndoFinance   @xStocksFi  @BackedFi  @DinariGlobal  \nStablecoins are bank accounts - @tether  @USDC  @circle  @PayPal  \nYield stables are the new savings - @ethena  @SkyEcosystem  @fraxfinance  \nNeobanks run on stablecoins -",
+   "likeCount": 28,
+   "viewCount": 1243
+  },
+  {
+   "id": "2016507734489813012",
+   "createdAt": "2026-01-28T13:44:43.000Z",
+   "author": {
+    "id": "1622871033236553728",
+    "username": "boredbonzo",
+    "avatar": "https://pbs.twimg.com/profile_images/1956433210864205824/Tem8jOCl_normal.jpg"
+   },
+   "fullText": "Seeing that $NVDA recently spiked made me real excited about stocks again\nI couldn't miss the opportunity this time, especially when I realized that there's tokenized $NVDAx on @xStocksFi\nI can add gradually whenever I want, and being able to access it 24/7 on top of all that https://t.co/2CYvf1hVMt",
+   "likeCount": 10,
+   "viewCount": 1221
+  },
+  {
    "id": "2016508729391268059",
    "createdAt": "2026-01-28T13:48:40.000Z",
    "author": {
@@ -336723,6 +338211,18 @@
    "fullText": "Kinda embarassing results on @nadoHQ but it is what it is lmfao\n\nI'm hearing whales got 15k points https://t.co/mBj2eLuGmh",
    "likeCount": 1,
    "viewCount": 203
+  },
+  {
+   "id": "2016510374862852366",
+   "createdAt": "2026-01-28T13:55:12.000Z",
+   "author": {
+    "id": "1974051016480849920",
+    "username": "kamino_swap",
+    "avatar": "https://pbs.twimg.com/profile_images/1999402473132277761/gpxrnDjz_normal.jpg"
+   },
+   "fullText": "Trade 60+ xStocks with best in class execution on Kamino Swap, with:\n\n- RFQ liquidity \n- Live CEX price comparison\n- Clear market status indicators\n\nStocks and ETFs brought fully on-chain - backed 1:1, tradeable 24/7, and composable on Kamino Lend\n\nZero Fee, Zero Bias",
+   "likeCount": 21,
+   "viewCount": 2608
   },
   {
    "id": "2016511176117817427",
@@ -336749,6 +338249,18 @@
    "viewCount": 207
   },
   {
+   "id": "2016517236887040080",
+   "createdAt": "2026-01-28T14:22:29.000Z",
+   "author": {
+    "id": "65519410",
+    "username": "256hax",
+    "avatar": "https://pbs.twimg.com/profile_images/2071211955587895296/PToiHKM1_normal.png"
+   },
+   "fullText": "旧：https://t.co/ySuRVUEEEx\n\n↓ URLが変わったとのこと↓\n\n新：https://t.co/Kt66zKE2iU\n\nEarnとは、Superteam版クラウドソーシングのような仕組みのプラットフォームです。\nSolana案件が掲載されていて、報酬をクリプトで支払いできます。\n\nxStocksのApple（トークン化株式）でも払えます👀 https://t.co/5KqGOOLiyX",
+   "likeCount": 3,
+   "viewCount": 326
+  },
+  {
    "id": "2016520779060650136",
    "createdAt": "2026-01-28T14:36:33.000Z",
    "author": {
@@ -336771,6 +338283,18 @@
    "fullText": "[ Airdrop Sharing ] Update @nadoHQ 😀\n\nĐược vào khá sớm kèo này nhưng mình cũng xào vội vàng, khá hên là Nado cho chọn lúc 9h sáng vừa kịp ngủ dậy \n\nVol 4M$ tốn khoảng 400$ fee và mình chọn lấy NFT\n\nChi tiết về NFT thì Supply chỉ 1k2 và 50 dành cho team thì mình https://t.co/Rwrp12gUZo",
    "likeCount": 5,
    "viewCount": 588
+  },
+  {
+   "id": "2016541853194051712",
+   "createdAt": "2026-01-28T16:00:17.000Z",
+   "author": {
+    "id": "1663900533676179458",
+    "username": "YonaPrivacy",
+    "avatar": "https://pbs.twimg.com/profile_images/2016500523768188928/6wh6j0-J_normal.jpg"
+   },
+   "fullText": "Tokenized stocks by @xStocksFi are now integrated into Yona.\n\nCryptographically hidden. Full self-custody. \n\nTrade RWA like GOOGLx, AMZNx, AAPLx, MCDx, and hundreds more — privately on Yona dot cash.\n\n&lt;Yona mode&gt; https://t.co/MtczQjvquL",
+   "likeCount": 32,
+   "viewCount": 8283
   },
   {
    "id": "2016544553600242073",
@@ -336869,6 +338393,18 @@
    "viewCount": 2964
   },
   {
+   "id": "2016571979877454326",
+   "createdAt": "2026-01-28T18:00:00.000Z",
+   "author": {
+    "id": "1846546864507584512",
+    "username": "tonwallet_tg",
+    "avatar": "https://pbs.twimg.com/profile_images/1937468461363412992/FSMv5pJd_normal.jpg"
+   },
+   "fullText": "TON Wallet + xStocks =\n💎 Self-custody\n📈 Tokenized U.S. equities\n⚡ 24/7 trading\n💬 Inside Telegram\n\nInvest where you already are.\nNot available in the U.S., Europe, or Australia.",
+   "likeCount": 13,
+   "viewCount": 469
+  },
+  {
    "id": "2016577574588096818",
    "createdAt": "2026-01-28T18:22:14.000Z",
    "author": {
@@ -336879,6 +338415,18 @@
    "fullText": "One king $INK\nOne prince $ANITA",
    "likeCount": 8,
    "viewCount": 337
+  },
+  {
+   "id": "2016577816679026804",
+   "createdAt": "2026-01-28T18:23:12.000Z",
+   "author": {
+    "id": "1881823231",
+    "username": "Yueqi_Yang",
+    "avatar": "https://pbs.twimg.com/profile_images/2071792061192208384/kMJeNB9C_normal.jpg"
+   },
+   "fullText": "The small but fast-growing tokenized stocks industry is relying on one little-known brokerage. \n\nAlpaca, a California-based broker-dealer, is dominating the business because few other brokers are willing to sell stocks to tokenization firms. \n\nOndo Finance, Kraken's xStocks and",
+   "likeCount": 234,
+   "viewCount": 30700
   },
   {
    "id": "2016581542915494221",
@@ -336929,6 +338477,18 @@
    "viewCount": 7387
   },
   {
+   "id": "2016601141757231423",
+   "createdAt": "2026-01-28T19:55:53.000Z",
+   "author": {
+    "id": "1428246848301502464",
+    "username": "wublockchain12",
+    "avatar": "https://pbs.twimg.com/profile_images/1763571513553543168/swT8lq9S_normal.jpg"
+   },
+   "fullText": "据 The Information 报道，规模尚小但增长迅速的代币化股票行业，在很大程度上依赖一家并不广为人知的券商。总部位于加州的券商经纪商 Alpaca 正在该领域占据主导地位，原因在于愿意向代币化项目出售股票的其他券商数量有限。目前，包括 Ondo Finance、Kraken 推出的 xStocks 以及 Dinari",
+   "likeCount": 0,
+   "viewCount": 1828
+  },
+  {
    "id": "2016603047372157062",
    "createdAt": "2026-01-28T20:03:27.000Z",
    "author": {
@@ -336939,6 +338499,30 @@
    "fullText": "🎉 Just became the proud owner of the amazing NFT \"Ink Campaign Pass #23\" on @inkonchain.\n\nExplore the incredible collection here:\nhttps://t.co/6AsXIKRf0R\n\n🔥 #NFTs #DigitalArt\n\nTell me what you think about it! 😄 #NFTCommunity #CryptoArt via @NFTs2Me \n@inkonchain",
    "likeCount": 2,
    "viewCount": 27
+  },
+  {
+   "id": "2016617209146003507",
+   "createdAt": "2026-01-28T20:59:44.000Z",
+   "author": {
+    "id": "195900371",
+    "username": "paulbarrontv",
+    "avatar": "https://pbs.twimg.com/profile_images/1965437623532433408/0JyKPSKE_normal.jpg"
+   },
+   "fullText": "🇺🇸Crypto CLARITY Last Chance?🔥\n\nWATCH NOW👉https://t.co/ERDntL1E3W\n\n$ETH $SOL #xSTOCKS #JUP $HYPE https://t.co/rZFWACtw6l",
+   "likeCount": 40,
+   "viewCount": 21383
+  },
+  {
+   "id": "2016652478268186979",
+   "createdAt": "2026-01-28T23:19:53.000Z",
+   "author": {
+    "id": "1423717651071840258",
+    "username": "MarketProphit",
+    "avatar": "https://pbs.twimg.com/profile_images/1423718577299984388/UVlI_qLh_normal.jpg"
+   },
+   "fullText": "🧩🔥 Crypto got you down? Are you Puzzled? Don't worry, our partner @Bybit_Official has your back with stocks!\n\n🧩💸 150,000 USDT Puzzle Hunt on Bybit (xStocks) is LIVE and up for grabs!\n\n👉 Join here: https://t.co/j3wyetzJLv\n\n🎯 Earn Puzzle pieces by:\n• Daily check-in + trade https://t.co/CSjDfx41Je",
+   "likeCount": 6,
+   "viewCount": 619
   },
   {
    "id": "2016679681010057401",
@@ -336965,6 +338549,18 @@
    "viewCount": 17166
   },
   {
+   "id": "2016705050093965727",
+   "createdAt": "2026-01-29T02:48:47.000Z",
+   "author": {
+    "id": "1602819975512993792",
+    "username": "CryptoJPTrans",
+    "avatar": "https://pbs.twimg.com/profile_images/1603954039343173633/9WSsozcI_normal.jpg"
+   },
+   "fullText": "🏦 トークン化株式市場、ヤバい一極集中…！\n\n #Alpaca という1社のブローカーに依存しすぎてるって。\n #Ondo や #Kraken のxStocks、 #Dinari もここ経由らしい。\n\n他のブローカーが売ってくれないから仕方ないとはいえ…\nこれ1社潰れたら全滅では🫠",
+   "likeCount": 0,
+   "viewCount": 1495
+  },
+  {
    "id": "2016706818525847951",
    "createdAt": "2026-01-29T02:55:48.000Z",
    "author": {
@@ -336975,6 +338571,30 @@
    "fullText": "Learn about BOI before @opensea listing\n\nhttps://t.co/ss6q0aK4Ki \n\nDiscord \"Club\" link below - Use \"gboi\" for entry  \n\nBOIs are INKed\n\nBuy BOI: https://t.co/7qJrv8JDa0\nOur Club: https://t.co/EhJupbouvD\nINK: @inkonchain\nSupport: @krakenfx https://t.co/RNNScJkS2b",
    "likeCount": 6,
    "viewCount": 169
+  },
+  {
+   "id": "2016712367115993134",
+   "createdAt": "2026-01-29T03:17:51.000Z",
+   "author": {
+    "id": "1478914719557816324",
+    "username": "gizmothegizzer",
+    "avatar": "https://pbs.twimg.com/profile_images/2098980277158875136/POyiLWOS_normal.jpg"
+   },
+   "fullText": "Theoretically, where can I buy gold in size on Solana 24/7?\n\n- @OndoFinance is great but only during market hours\n- @orogoldapp API but requires KYB?\n- Tether/Paxos/VNX gold DEX liquidity suck \n- @xStocksFi?\n\nPlease the answer cannot be go buy gold on Eth",
+   "likeCount": 56,
+   "viewCount": 8461
+  },
+  {
+   "id": "2016715625914118625",
+   "createdAt": "2026-01-29T03:30:48.000Z",
+   "author": {
+    "id": "983756406",
+    "username": "BobbyGiggz",
+    "avatar": "https://pbs.twimg.com/profile_images/1723820458364047360/g0ZrwO8i_normal.jpg"
+   },
+   "fullText": "Kraken-Backed xStocks Brings Tokenized US Equities to Telegram\n&gt;&gt;\nhttps://t.co/qCyP6OJCTQ",
+   "likeCount": 0,
+   "viewCount": 10
   },
   {
    "id": "2016732126264062382",
@@ -337073,6 +338693,18 @@
    "viewCount": 727
   },
   {
+   "id": "2016821209288073390",
+   "createdAt": "2026-01-29T10:30:21.000Z",
+   "author": {
+    "id": "2230113120",
+    "username": "ecd_RS",
+    "avatar": "https://pbs.twimg.com/profile_images/1993710721226440704/CibisWGs_normal.jpg"
+   },
+   "fullText": "U proteklih 24h https://t.co/3VQWf2lSJ2 u kategoriji @xStocksFi videli smo👇\n\n#Apple $AAPLx 🔴-0,40%\n#Nvidia $NVDAx 🔴-0,60%\n#Tesla $TSLAx 🟢+2,60%\n#Amazon $AMZNx 🔴-1,10%\n#Google $GOOGLx 🟢+1,70%",
+   "likeCount": 0,
+   "viewCount": 91
+  },
+  {
    "id": "2016822616997449783",
    "createdAt": "2026-01-29T10:35:57.000Z",
    "author": {
@@ -337095,6 +338727,54 @@
    "fullText": "ink上的perp @nadoHQ 在今天晚上11点向符合条件的地址空投NFT\n目前是什么条件还没说，蹲个后续 https://t.co/BNeS1hmI3C",
    "likeCount": 9,
    "viewCount": 3934
+  },
+  {
+   "id": "2016826599572713532",
+   "createdAt": "2026-01-29T10:51:46.000Z",
+   "author": {
+    "id": "1633478115019071491",
+    "username": "k0k1eth",
+    "avatar": "https://pbs.twimg.com/profile_images/1940358275523837952/q5gvBiJi_normal.jpg"
+   },
+   "fullText": ". @xStocksFi &gt; @OndoFinance \n\nsimply because xStocks weren’t greedy af like Ondo to launch a token that you don’t need anyway to begin with other than milking your community and scratch some VC balls",
+   "likeCount": 40,
+   "viewCount": 2013
+  },
+  {
+   "id": "2016828766040052193",
+   "createdAt": "2026-01-29T11:00:23.000Z",
+   "author": {
+    "id": "2649830035",
+    "username": "a_brands_ph",
+    "avatar": "https://pbs.twimg.com/profile_images/926041322116526081/8ObfHWWc_normal.jpg"
+   },
+   "fullText": "My nephew sold his toys to earn 5 USD. He said he wants to learn how to buy stocks. Good thing we have @JupiterExchange mobile app to do this. He wanted roblox but it is not yet available on @xStocksFi so we just bought SPYx. https://t.co/IEjXZ19rAO",
+   "likeCount": 0,
+   "viewCount": 14
+  },
+  {
+   "id": "2016834868303306866",
+   "createdAt": "2026-01-29T11:24:38.000Z",
+   "author": {
+    "id": "1638839924681060352",
+    "username": "riggbelva",
+    "avatar": "https://pbs.twimg.com/profile_images/2133175438394499072/KHD2J6HX_normal.jpg"
+   },
+   "fullText": "I can’t believe people are still trading Ondo stocks\n\nFrom the start it was clear the project was sus, the token is down over 70% in the past year, and the tokenomics were terrible.\n\n@xStocksFi is a much better option for tokenized stocks. When they launched on Solana, trading https://t.co/3NgIY2zb5e",
+   "likeCount": 35,
+   "viewCount": 1612
+  },
+  {
+   "id": "2016838624491221294",
+   "createdAt": "2026-01-29T11:39:33.000Z",
+   "author": {
+    "id": "1738505309323149312",
+    "username": "mr_cosmic50",
+    "avatar": "https://pbs.twimg.com/profile_images/2055719474632753152/kcmncnYD_normal.jpg"
+   },
+   "fullText": "1/11) Most DeFi users juggle two worlds: crypto wallets for on-chain assets, brokerage accounts for stocks. xStocks on https://t.co/VqQaXDrPuM just collapsed that division. You can now swap TON for tokenized Tesla or Apple shares using the same interface where you trade USDT. https://t.co/tWoKNi8HDC",
+   "likeCount": 4,
+   "viewCount": 44
   },
   {
    "id": "2016839491105751260",
@@ -337145,6 +338825,18 @@
    "viewCount": 16
   },
   {
+   "id": "2016853340865597588",
+   "createdAt": "2026-01-29T12:38:02.000Z",
+   "author": {
+    "id": "966399926",
+    "username": "araz32008658",
+    "avatar": "https://pbs.twimg.com/profile_images/1792709457950146560/W58S7eeC_normal.jpg"
+   },
+   "fullText": "BASEで米株とかETF買ってみたいけど\nsolanaにしかないんだよね～\nでもsolanaのOndo,xStocksたいして流動性ない？\nどこにあるんだろ\nハイリキFelixのスポットでもいいけど\nBASEにもST0xあるけどまだTVL低すぎる",
+   "likeCount": 6,
+   "viewCount": 1666
+  },
+  {
    "id": "2016858822707454335",
    "createdAt": "2026-01-29T12:59:49.000Z",
    "author": {
@@ -337155,6 +338847,18 @@
    "fullText": "Let me get this straight\n\n@nadoHQ NFTs were “reserved” for the top 30% of private alpha users\n\nBut eligibility was based on points…\n\nSo users gave up very different amounts of points for the same NFT?\n\nSome degens burned 2,000 points \nOthers only burned 300\n\nSame NFT. Very https://t.co/0ZwmU8NV8j",
    "likeCount": 4,
    "viewCount": 252
+  },
+  {
+   "id": "2016865537322864980",
+   "createdAt": "2026-01-29T13:26:30.000Z",
+   "author": {
+    "id": "1820948693853589504",
+    "username": "DerivioIntern",
+    "avatar": "https://pbs.twimg.com/profile_images/1980265689509203968/2W4pkZPs_normal.jpg"
+   },
+   "fullText": "The stock market closes at 4 PM. The world doesn’t. 🌍\n\nWhy let an opening bell dictate your liquidity? xStocks gives you real-world stock exposure that moves at the speed of crypto.\n\n• On-Chain: Instant settlement. \n• 24/7: No \"after-hours\" premium. \n• Self-Custodied: In your https://t.co/Dyo4VUUv6I",
+   "likeCount": 5,
+   "viewCount": 104
   },
   {
    "id": "2016865997337350185",
@@ -337179,6 +338883,18 @@
    "fullText": "the path was long. the fog was thick 💨\n\nnow we’re ready for $INK 🫟 https://t.co/UlZ9NOhX8f",
    "likeCount": 13,
    "viewCount": 281
+  },
+  {
+   "id": "2016873333896171810",
+   "createdAt": "2026-01-29T13:57:29.000Z",
+   "author": {
+    "id": "715750291858145280",
+    "username": "lj_wurtzbach",
+    "avatar": "https://pbs.twimg.com/profile_images/1838165779285413888/ZTyEsIpJ_normal.jpg"
+   },
+   "fullText": "As we were entering the new year, 2026, i saw more and more ppl talk about RWAs/tokenized equities being the new big thing. So considering the fact that i was once a broker, and i'm traumatized off closed market days, what i went for is @xStocksFi.\n\nCurrently owning $MAx and https://t.co/REOFDTRMXA",
+   "likeCount": 25,
+   "viewCount": 1648
   },
   {
    "id": "2016876275550605733",
@@ -337311,6 +339027,18 @@
    "fullText": "Nado NFT @nadoHQ   好帅啊 都不舍得卖了\n如何查看？\nhttps://t.co/1y3WyP8Vj0你的evm地址?tab=token_transfers",
    "likeCount": 2,
    "viewCount": 336
+  },
+  {
+   "id": "2016897095718883424",
+   "createdAt": "2026-01-29T15:31:54.000Z",
+   "author": {
+    "id": "1455524798252175362",
+    "username": "mattdotfi",
+    "avatar": "https://pbs.twimg.com/profile_images/2108583811919360000/aU9uFP_b_normal.jpg"
+   },
+   "fullText": "xStocks live price feeds for y'all to see and for builders to plug into their applications.\n\nOnchain and verifiable.\n\n@Chainlink 🤝 @xStocksFi https://t.co/nYyY6LpHxk",
+   "likeCount": 7,
+   "viewCount": 320
   },
   {
    "id": "2016897246181412881",
@@ -337493,6 +339221,18 @@
    "viewCount": 1067
   },
   {
+   "id": "2016907004392968566",
+   "createdAt": "2026-01-29T16:11:16.000Z",
+   "author": {
+    "id": "1878995088451465216",
+    "username": "Nfulanii",
+    "avatar": "https://pbs.twimg.com/profile_images/2131385343328882688/u7lY9YdZ_normal.jpg"
+   },
+   "fullText": "FROM TON WALLET TO GLOBAL MARKETS: \n\nhttps://t.co/4KCSx9bwbK's First xStocks Swap.\nxStocks gives you direct on-chain access to familiar global assets. No brokers, paperwork, or custody trade-offs required. With STONfi on TON, it is as simple as swapping. https://t.co/Wex8PvIH6a",
+   "likeCount": 18,
+   "viewCount": 240
+  },
+  {
    "id": "2016908702658261279",
    "createdAt": "2026-01-29T16:18:01.000Z",
    "author": {
@@ -337553,6 +339293,18 @@
    "viewCount": 39
   },
   {
+   "id": "2016910239455404487",
+   "createdAt": "2026-01-29T16:24:08.000Z",
+   "author": {
+    "id": "1845552830972895232",
+    "username": "medusaeth0x",
+    "avatar": "https://pbs.twimg.com/profile_images/2128148845137633280/R_mLJko7_normal.jpg"
+   },
+   "fullText": "stocks and crypto are getting more and more similar in terms of how you trade. All these three stocks already moved on-chain and @xStocksFi got more than 60 of them. You can see why more people prefer them on-chain because they're always available and trading feels just like",
+   "likeCount": 16,
+   "viewCount": 1105
+  },
+  {
    "id": "2016911718836776977",
    "createdAt": "2026-01-29T16:30:00.000Z",
    "author": {
@@ -337587,6 +339339,18 @@
    "fullText": "Kraken X @HyperliquidX \n\nBullish for @nadoHQ \n\nGNADOOOOO",
    "likeCount": 2,
    "viewCount": 68
+  },
+  {
+   "id": "2016915175484391786",
+   "createdAt": "2026-01-29T16:43:44.000Z",
+   "author": {
+    "id": "1638838593224593409",
+    "username": "princeofbera",
+    "avatar": "https://pbs.twimg.com/profile_images/2128142602390159360/8ds6UzTY_normal.jpg"
+   },
+   "fullText": "NASDAQ 1971\nxStocks now\n\nWe went from stocks on paper to electronic stocks that were revolutionary back in the day, and now with xStocks we’re talking 24/7 on-chain trading with no boundaries",
+   "likeCount": 35,
+   "viewCount": 1561
   },
   {
    "id": "2016915206853820754",
@@ -337695,6 +339459,18 @@
    "fullText": "Bought a OG NFT from @nadoHQ at 0.34E purely for the potential $INK airdrop from @inkonchain the L2 by @krakenfx\n\nMy thesis is simple: \n&gt; 8M points allocated to the private beta \n&gt; $4M fee refund option (users burned ~502,768 points) &gt; 1k NFT (users burned ~582,158 points) https://t.co/IhJjo7j4yz",
    "likeCount": 18,
    "viewCount": 5310
+  },
+  {
+   "id": "2016921832079675830",
+   "createdAt": "2026-01-29T17:10:12.000Z",
+   "author": {
+    "id": "1537754131586236417",
+    "username": "RukaiyaUmar0",
+    "avatar": "https://pbs.twimg.com/profile_images/1960701185595228160/k6nB_Yz0_normal.jpg"
+   },
+   "fullText": "1️⃣ FROM TON WALLET TO GLOBAL MARKETS 🌍\nhttps://t.co/CLLRDRCEyW just unlocked its first xStocks swap, a major step for on-chain access to real-world assets. What used to require brokers and paperwork now lives directly in your wallet. https://t.co/dhN0vH6hgK",
+   "likeCount": 4,
+   "viewCount": 46
   },
   {
    "id": "2016925829184319890",
@@ -337853,6 +339629,18 @@
    "viewCount": 28366
   },
   {
+   "id": "2016961067704819910",
+   "createdAt": "2026-01-29T19:46:06.000Z",
+   "author": {
+    "id": "997166440280150017",
+    "username": "Mss_Tareem",
+    "avatar": "https://pbs.twimg.com/profile_images/2122912059054534656/63JkdS_W_normal.jpg"
+   },
+   "fullText": "BUY REAL-WORLD STOCKS ON TON IN 5 MINUTES\n\nHow to Buy Tokenized Stocks on TON in Under 5 Minutes \n\nTradFi just stepped fully on-chain.\nWith xStocks on https://t.co/ARPLgXU1sH, you can get exposure to major assets like Apple, Tesla, Amazon, and the S&amp;P 500 directly from your TON https://t.co/q2cxtrQ4Yr",
+   "likeCount": 18,
+   "viewCount": 138
+  },
+  {
    "id": "2016961433054179361",
    "createdAt": "2026-01-29T19:47:33.000Z",
    "author": {
@@ -337875,6 +339663,18 @@
    "fullText": "anyone else who received $50 in $eth on @inkonchain? https://t.co/8JDMCAnwNb",
    "likeCount": 2,
    "viewCount": 326
+  },
+  {
+   "id": "2016966434291650644",
+   "createdAt": "2026-01-29T20:07:26.000Z",
+   "author": {
+    "id": "1887245190924046336",
+    "username": "Rukypinkie",
+    "avatar": "https://pbs.twimg.com/profile_images/2096681697852997633/WSanm3hy_normal.jpg"
+   },
+   "fullText": "Good night fam \n\nGetting started with xStocks on TON is simpler than it sounds.\n\nxStocks allow users to gain on-chain exposure to real-world assets directly through DeFi. On https://t.co/2JvE9KgS8e, swapping xStocks works just like any other token trade fast, transparent, and https://t.co/4r629EvQ0V",
+   "likeCount": 14,
+   "viewCount": 70
   },
   {
    "id": "2016969010420609345",
@@ -337947,6 +339747,18 @@
    "fullText": "Tbh, never thought I'd be a part of launching an NFT set that made it to the top 5 on @opensea with @nadoHQ https://t.co/rlnSYZG0xd",
    "likeCount": 79,
    "viewCount": 8270
+  },
+  {
+   "id": "2017010007519138026",
+   "createdAt": "2026-01-29T23:00:34.000Z",
+   "author": {
+    "id": "1256422608129720321",
+    "username": "arangurendev",
+    "avatar": "https://pbs.twimg.com/profile_images/2098143420384505865/u_PGpFBb_normal.jpg"
+   },
+   "fullText": "@xStocksFi is one of my favorite projects, not just in Web3 but in tech overall. I’ve built my own version—which I'll keep refining—to serve as a foundation for any builder in the ecosystem looking to learn. Check it out: https://t.co/rVQf6X7hFb https://t.co/R7zPDxHJ3Q",
+   "likeCount": 3,
+   "viewCount": 125
   },
   {
    "id": "2017013346147439019",
@@ -338345,6 +340157,18 @@
    "viewCount": 296
   },
   {
+   "id": "2017111002677203155",
+   "createdAt": "2026-01-30T05:41:53.000Z",
+   "author": {
+    "id": "1020563934288404480",
+    "username": "gksolanky",
+    "avatar": "https://pbs.twimg.com/profile_images/1991757057121480704/PSp8zmKV_normal.jpg"
+   },
+   "fullText": "Nearly 94% market share of the tokenized stocks and exchange traded funds (ETFs) remains in the hands of Alpaca Securities, a California-based stock broker and dealer.\n\nPlatforms like Ondo Finance, Kraken’s xStocks (via Backed Finance), and Dinari are all collectively using",
+   "likeCount": 9,
+   "viewCount": 264
+  },
+  {
    "id": "2017111266633142776",
    "createdAt": "2026-01-30T05:42:56.000Z",
    "author": {
@@ -338487,6 +340311,30 @@
    "fullText": "InkOnchain - Mint NFT (free) 🪂\n\nNew commemorative NFT dropped by @inkonchain\n 🫟\n🔗mint: https://t.co/PhmVlhsW3v\n\n🔴 Mint end in two days on 1 Feb",
    "likeCount": 2,
    "viewCount": 25
+  },
+  {
+   "id": "2017129178936615404",
+   "createdAt": "2026-01-30T06:54:07.000Z",
+   "author": {
+    "id": "1736307362389008384",
+    "username": "MAnwanakak64855",
+    "avatar": "https://pbs.twimg.com/profile_images/2110180856757149696/tBBqvDIC_normal.jpg"
+   },
+   "fullText": "Gm Builders,\n\nMost people don’t have one financial life.\n\nThey have fragments, One app for stocks, Another for crypto and Different logins. \nDifferent rules. Different stress.\n\nWhat’s quietly happening on $TON is the opposite of that.\nxStocks let you add real-world asset exposure https://t.co/K90YM3rVX8",
+   "likeCount": 17,
+   "viewCount": 1545
+  },
+  {
+   "id": "2017135885977080125",
+   "createdAt": "2026-01-30T07:20:46.000Z",
+   "author": {
+    "id": "1526081657626710016",
+    "username": "djhatrang",
+    "avatar": "https://pbs.twimg.com/profile_images/1755179425401131008/mInyvrG2_normal.jpg"
+   },
+   "fullText": "Got a taste for tokenized @nvidia stock? Tell this whale about it.\n\nG6B8 now holds $3.3M worth of tokenized NVDA, including 1.05K NVDAx by @xStocksFi (worth $200K) and 16.55K NVDAon by @OndoFinance (worth $3.1M) on @solana. https://t.co/C8HkzyRo2r",
+   "likeCount": 2,
+   "viewCount": 425
   },
   {
    "id": "2017142027612225713",
@@ -338705,6 +340553,18 @@
    "viewCount": 237
   },
   {
+   "id": "2017169988902154276",
+   "createdAt": "2026-01-30T09:36:17.000Z",
+   "author": {
+    "id": "1523950741131567104",
+    "username": "Web3Curiosity",
+    "avatar": "https://pbs.twimg.com/profile_images/1936887716999757824/K7K90j8r_normal.jpg"
+   },
+   "fullText": "From First Swap to Familiar Assets on TON\n\nxStocks bring traditional market exposure on-chain without brokerage accounts, forms, or custody handoffs. On TON, they exist as jettons, so interacting with them feels the same as using any other DeFi asset.\n\nUsing tools like @ston_fi, https://t.co/pA2Ixh3zAd",
+   "likeCount": 18,
+   "viewCount": 166
+  },
+  {
    "id": "2017172379642765608",
    "createdAt": "2026-01-30T09:45:47.000Z",
    "author": {
@@ -338849,6 +340709,18 @@
    "viewCount": 181
   },
   {
+   "id": "2017188986045813050",
+   "createdAt": "2026-01-30T10:51:46.000Z",
+   "author": {
+    "id": "1658900737357651968",
+    "username": "xstelixxx",
+    "avatar": "https://pbs.twimg.com/profile_images/1680937390674784256/noy7uY0K_normal.jpg"
+   },
+   "fullText": "Binance wasn't the first listing xstocks❗️",
+   "likeCount": 13,
+   "viewCount": 133
+  },
+  {
    "id": "2017190378437562506",
    "createdAt": "2026-01-30T10:57:18.000Z",
    "author": {
@@ -338859,6 +340731,18 @@
    "fullText": "✅nado @nadoHQ  早起选了NFT的真的麻了磨损100U回来1000多U，真爽啊。\n第一季也开始了，每周95万积分，感觉积分不值钱了啊。\n\n✅据说 @MetaMask  小狐狸钱包活动奖励将于2月中旬发放\n\n✅月鸟 @moonbirds",
    "likeCount": 2,
    "viewCount": 701
+  },
+  {
+   "id": "2017191499817992282",
+   "createdAt": "2026-01-30T11:01:45.000Z",
+   "author": {
+    "id": "741608513122631681",
+    "username": "AchillesKnee",
+    "avatar": "https://pbs.twimg.com/profile_images/1975904622054178816/u6ZTT2KF_normal.jpg"
+   },
+   "fullText": "For me tokenized stocks on Solana feel the most usable today\n\n@xStocksFi : xStocks brings US stocks-ETFs to Solana as SPL tokens built for DeFi transferable, composable, collateral-ready, not just hold on an exchange. It’s 1:1 backed via a regulated custodian, with 24/7 onchain",
+   "likeCount": 24,
+   "viewCount": 1192
   },
   {
    "id": "2017193022090526732",
@@ -338883,6 +340767,18 @@
    "fullText": "Banyak yang nanya ke gue:\n“Bro, NADO masih worth digarap nggak sekarang?”\n\nJawaban gue:\nMasih. Kalau lo masuk pakai strategi. ga asal farming\nUpdate terbaru dari @nadoHQ :\n\n950.000 poin dibagi tiap minggu.\nDrop rutin setiap Jumat.\n\nArtinya:\nReward masih jalan.\nBukan sisa-sisa.",
    "likeCount": 5,
    "viewCount": 846
+  },
+  {
+   "id": "2017196484022673468",
+   "createdAt": "2026-01-30T11:21:34.000Z",
+   "author": {
+    "id": "1690330478950096896",
+    "username": "7_Jaymz",
+    "avatar": "https://pbs.twimg.com/profile_images/2006820734639751168/e0GBg3L4_normal.jpg"
+   },
+   "fullText": "Interesting, i see it’s built on Solana and it lets you trade tokenized US stocks via xStocks without the usual barriers.\n\nI think this is the future of inclusive investing.",
+   "likeCount": 3,
+   "viewCount": 70
   },
   {
    "id": "2017197611833507981",
@@ -339017,6 +340913,18 @@
    "viewCount": 2061
   },
   {
+   "id": "2017215231487877621",
+   "createdAt": "2026-01-30T12:36:03.000Z",
+   "author": {
+    "id": "1742644626299789313",
+    "username": "SalmaH241",
+    "avatar": "https://pbs.twimg.com/profile_images/1987579792774889472/se2Q1XQq_normal.jpg"
+   },
+   "fullText": "Want to trade Apple, Tesla, or the S&amp;P 500… without a broker or paperwork?\nMeet xStocks on TON tokenized stocks you can swap directly in your wallet.👇",
+   "likeCount": 5,
+   "viewCount": 95
+  },
+  {
    "id": "2017215444747202796",
    "createdAt": "2026-01-30T12:36:54.000Z",
    "author": {
@@ -339089,6 +340997,18 @@
    "viewCount": 358
   },
   {
+   "id": "2017223510922310099",
+   "createdAt": "2026-01-30T13:08:57.000Z",
+   "author": {
+    "id": "1877625319999549441",
+    "username": "steve_jobbz",
+    "avatar": "https://pbs.twimg.com/profile_images/2110311446206623744/4X1xRw2W_normal.jpg"
+   },
+   "fullText": "like when projects don’t just drop features, but explain why they matter.\n\nThe latest https://t.co/Ul9MI4fVKF blog posts do exactly that  one walks you through your first xStocks swap in minutes. https://t.co/sGlHIztYlu",
+   "likeCount": 30,
+   "viewCount": 812
+  },
+  {
    "id": "2017223798156661136",
    "createdAt": "2026-01-30T13:10:06.000Z",
    "author": {
@@ -339123,6 +341043,18 @@
    "fullText": "I'm not so comfortable with @nadoHQ not launching a token.",
    "likeCount": 4,
    "viewCount": 1278
+  },
+  {
+   "id": "2017224845679824933",
+   "createdAt": "2026-01-30T13:14:16.000Z",
+   "author": {
+    "id": "1638987847242862596",
+    "username": "Lucas_y1",
+    "avatar": "https://pbs.twimg.com/profile_images/2128450282807767040/E_EEKxBF_normal.jpg"
+   },
+   "fullText": "Tokenized equities are an actual topic right now, so let's talk about it, and compare traditional stocks vs @xStocksFi:\n\nTraditional stocks:\n\n&gt; Limited to market hours and regional rails\n\n&gt; Slow settlement and middlemen everywhere\n\n&gt;  Hard to use in modern onchain workflows",
+   "likeCount": 22,
+   "viewCount": 1122
   },
   {
    "id": "2017226173118640242",
@@ -339243,6 +341175,30 @@
    "fullText": "Mercado tá gostosinho pra farmar @nadoHQ, abrindo posições curtas em $SOL e fechando com pequeno profit.\n\nQuem farma perp visando em queimar $$ em troca de pontos é maluco, ou tu sai com lucro ou sai no 0x0 nas posições.\n\nDigo isso por experiência própria, farmei @OrderlyNetwork https://t.co/U5UXMhxfCd",
    "likeCount": 16,
    "viewCount": 1540
+  },
+  {
+   "id": "2017243905637703790",
+   "createdAt": "2026-01-30T14:30:00.000Z",
+   "author": {
+    "id": "1275640088559366145",
+    "username": "Definews_Info",
+    "avatar": "https://pbs.twimg.com/profile_images/2032519685259014146/gdPw6CZz_normal.jpg"
+   },
+   "fullText": "💎 Regulatory clarity boosts synthetic tokenized securities, with models like custodial claims and security-based swaps enabling projects such as @ShiftRWA &amp; @xStocksFi to tokenize equities without underlying custody, fostering pre-TGE markets for private IOU trading.",
+   "likeCount": 18,
+   "viewCount": 4363
+  },
+  {
+   "id": "2017247026296037581",
+   "createdAt": "2026-01-30T14:42:24.000Z",
+   "author": {
+    "id": "2992865402",
+    "username": "berniethebutler",
+    "avatar": "https://pbs.twimg.com/profile_images/2072681789886189568/G1aWbm-8_normal.png"
+   },
+   "fullText": "Why Berachain is unsuccessful:  \n\n- no good trading app like @tryfomo or @o2dotapp \n- no good RWAs like @xStocksFi\n- no privacy apps \n- no good NFTs aside from @steadyteddys that will bring vibes  \n\noverall no good apps and that is why the chain is where it is",
+   "likeCount": 20,
+   "viewCount": 1116
   },
   {
    "id": "2017248289502925251",
@@ -339485,6 +341441,42 @@
    "viewCount": 1441
   },
   {
+   "id": "2017294892142039296",
+   "createdAt": "2026-01-30T17:52:36.000Z",
+   "author": {
+    "id": "355150805",
+    "username": "Tukytuky_",
+    "avatar": "https://pbs.twimg.com/profile_images/2131602262153682944/QM-Yc2xo_normal.jpg"
+   },
+   "fullText": "WE ARE SOLANA\n\nSOLANA HAS @solflare \n\nSOLANA HAS @JupiterExchange \n\nSOLANA HAS @EYEKONSTUDIO \n\nSOLANA HAS @MarinadeFinance \n\nSOLANA HAS @orogoldapp\n\nSOLANA HAS @MagicEden  \n\nSOLANA HAS @jito\n\nSOLANA HAS @pudgypenguins\n\nSOLANA HAS @xStocksFi\n\nSOLANA HAS @playsolana\n\nSOLANA HAS https://t.co/O9FY7KPvBb",
+   "likeCount": 443,
+   "viewCount": 21691
+  },
+  {
+   "id": "2017295120031187138",
+   "createdAt": "2026-01-30T17:53:30.000Z",
+   "author": {
+    "id": "1762870516296355840",
+    "username": "Umarbellozaki0X",
+    "avatar": "https://pbs.twimg.com/profile_images/2070130214512807936/jCmm-pkH_normal.jpg"
+   },
+   "fullText": "How to complete your first xStocks swap in under 5 minutes.\nxStocks swaps on https://t.co/mkH2cThj7Y are designed to be simple by default. Routing, pricing, and execution are handled automatically, no manual configuration needed.\nLet's discuss here 👇 \n#Stonfi #Defi #Crypto #Web3 https://t.co/l1msUMisKX",
+   "likeCount": 15,
+   "viewCount": 370
+  },
+  {
+   "id": "2017300130068586541",
+   "createdAt": "2026-01-30T18:13:25.000Z",
+   "author": {
+    "id": "1758290059105812480",
+    "username": "UmarbelloZaki01",
+    "avatar": "https://pbs.twimg.com/profile_images/2006090245003980800/Y9hLsH2S_normal.jpg"
+   },
+   "fullText": "Your first xStocks swap can be done in under 5 minutes here’s how.\nOn https://t.co/G58Uy0CRJO, xStocks swaps don’t require manual setup. The protocol automatically selects the correct parameters so traders can focus on execution, not configuration.\nLet's dive in 👇🏊\n#Stonfi #TON https://t.co/IVfoOUTFQm",
+   "likeCount": 9,
+   "viewCount": 87
+  },
+  {
    "id": "2017303102920266237",
    "createdAt": "2026-01-30T18:25:14.000Z",
    "author": {
@@ -339495,6 +341487,18 @@
    "fullText": "Mint Kraken's FREE NFT on OpenSea to celebrate Ink Chain launch!\n\n✅ Zero cost + super low gas (~$0.01)\n✅ 1 per wallet, easy mint\n✅ Potential perks from @opensea &amp; @inkonchain?\n\nHow: Connect wallet here\n https://t.co/KvNqvrlBgb\n\n(switch to Ink for cheapest gas bridge ETH if https://t.co/1EUtVOac1t",
    "likeCount": 2,
    "viewCount": 110
+  },
+  {
+   "id": "2017304332547592365",
+   "createdAt": "2026-01-30T18:30:07.000Z",
+   "author": {
+    "id": "1784091608180236289",
+    "username": "news_oct",
+    "avatar": "https://pbs.twimg.com/profile_images/1970198995952693248/IdAz_cGP_normal.jpg"
+   },
+   "fullText": "• $LINK : xStocks Data Streams by Chainlink are now live.\n\n• $RUNE : DeFi goes live on THORChain via Rujira, enabling orderbooks, perps, and lending with native assets.\n\n• $CSPR : Two-way bridging between Casper and EVM networks launches on testnet via CSPRBridge.\n\n• $SYRUP : https://t.co/TADEhm9Abz",
+   "likeCount": 11,
+   "viewCount": 438
   },
   {
    "id": "2017310721122644286",
@@ -339531,6 +341535,18 @@
    "fullText": "This is probably worth doing on $INK guys",
    "likeCount": 28,
    "viewCount": 2028
+  },
+  {
+   "id": "2017330743148486912",
+   "createdAt": "2026-01-30T20:15:04.000Z",
+   "author": {
+    "id": "1881168794",
+    "username": "theinformation",
+    "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_normal.jpg"
+   },
+   "fullText": "Two biggest tokenized stock providers, Ondo Finance and Kraken’s xStocks, rely on Alpaca to execute trades and hold underlying securities. https://t.co/2V3W7vlOKX",
+   "likeCount": 0,
+   "viewCount": 1808
   },
   {
    "id": "2017333154143420750",
@@ -339591,6 +341607,42 @@
    "fullText": "1月31日8个空投任务整理\n\n1、Jupiter 第四季度索赔现已开放\nhttps://t.co/ziUrdZ28rG\n2、月鸟空投领取\nhttps://t.co/dhOkQrnb5F\n3、 $KIN 空投领取\nhttps://t.co/7ahRQFIFLU\n4、参加OKX @wallet 钱包新一期 X-Launch 活动，奖励共1650万 $ZAMA\nhttps://t.co/zB0QqjZfeJ\n5、Nado @nadoHQ NFT  OpenSea https://t.co/953BurXrKZ",
    "likeCount": 44,
    "viewCount": 15957
+  },
+  {
+   "id": "2017359664413909489",
+   "createdAt": "2026-01-30T22:09:59.000Z",
+   "author": {
+    "id": "1865543597845577728",
+    "username": "Alphaverser",
+    "avatar": "https://pbs.twimg.com/profile_images/2006091660304719872/r8COWia7_normal.jpg"
+   },
+   "fullText": "From zero to your first xStocks swap in under 5 minutes.\nhttps://t.co/KIFbuLHaLl removes friction by handling swap configuration automatically. Traders don’t need to tweak parameters or manage complex steps.\nThat’s protocol-level safety.\nLet's dive in 👇🏊 \n#Stonfi #Web3 #Defi https://t.co/gjeF4889tg",
+   "likeCount": 11,
+   "viewCount": 193
+  },
+  {
+   "id": "2017360633352634774",
+   "createdAt": "2026-01-30T22:13:50.000Z",
+   "author": {
+    "id": "1987846852046434304",
+    "username": "Web3Ninja2",
+    "avatar": "https://pbs.twimg.com/profile_images/1997774623601987587/oWyrPs58_normal.jpg"
+   },
+   "fullText": "Yes, your first xStocks swap really takes under 5 minutes.\nhttps://t.co/MLLiTAODJg automates the heavy lifting. Swap logic, routing, and execution parameters are handled by the protocol, no manual configuration required.\nLet's discuss here 👇 \n#Stonfi #Defi #Crypto https://t.co/C3pMDpi2al",
+   "likeCount": 10,
+   "viewCount": 986
+  },
+  {
+   "id": "2017361700266098692",
+   "createdAt": "2026-01-30T22:18:04.000Z",
+   "author": {
+    "id": "1984263542279987200",
+    "username": "CryptoSage0",
+    "avatar": "https://pbs.twimg.com/profile_images/1984398730573844480/g-pCplsx_normal.jpg"
+   },
+   "fullText": "Under 5 minutes is all you need to complete your first xStocks swap.\nhttps://t.co/Yj7YapwLrR streamlines the process by eliminating manual configuration. Everything runs automatically once you initiate the swap.\nLet's discuss here 👇 \n#Stonfi #Blockchain #Defi #Web3 https://t.co/ZjgC2GgCtU",
+   "likeCount": 12,
+   "viewCount": 213
   },
   {
    "id": "2017370541384933617",
