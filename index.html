@@ -188,7 +188,7 @@ ranked.forEach(a=>a.score=inkScore(a,overall?Object.keys(a.topics).length:1))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 return ranked
 }
-const hiddenFromAll=new Set('solflare solana kamino bybit_official iopaywallet ethereum blumcrypto alchemypay bnbchain raydium capitalmarkets wublockchain coinmarketcap onchain_wallet xtexchange vooi_io houdiniswap deksxyz phantom bubblemaps gate theblockco trondao kucoincom jupiterexchange mantle_official coindesk trustwallet coingecko pancakefi particlentwrk ston_fi'.split(' '))
+const hiddenFromAll=new Set('solflare solana kamino bybit_official iopaywallet ethereum blumcrypto alchemypay bnbchain raydium capitalmarkets wublockchain coinmarketcap onchain_wallet xtexchange vooi_io houdiniswap deksxyz phantom bubblemaps gate theblockco trondao kucoincom jupiterexchange mantle_official coindesk trustwallet coingecko pancakefi particlentwrk ston_fi cfbenchmarks bitsoarg xstocksfi_zh sentorahq invitelhq apyx_fi wublockchain12 byreal_io'.split(' '))
 const visibleOverall=p=>!hiddenFromAll.has(p.name.toLowerCase())
 let globalRanks=new Map()
 function render(){
