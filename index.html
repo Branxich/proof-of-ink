@@ -188,7 +188,12 @@ ranked.forEach(a=>a.score=inkScore(a,overall?Object.keys(a.topics).length:1))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 return ranked
 }
-const hiddenFromAll=new Set('solflare solana kamino bybit_official iopaywallet ethereum blumcrypto alchemypay bnbchain raydium capitalmarkets wublockchain coinmarketcap onchain_wallet xtexchange vooi_io houdiniswap deksxyz phantom bubblemaps gate theblockco trondao kucoincom jupiterexchange mantle_official coindesk trustwallet coingecko pancakefi particlentwrk ston_fi xstocksfi_zh sentorahq invitelhq apyx_fi wublockchain12 byreal_io'.split(' '))
+const xStocksOnly=new Set('massdotmoney okxwallet_cn wallet degeneratenews binancewallet bscnews cryptominers_co secretodefi bitgetwallet crypto_dep mexc pendle_fi tpsquad_th sweep_haus'.split(' '))
+function creatorTopics(name,text,date){
+ const topics=tags(text,date)
+ return xStocksOnly.has(name.toLowerCase())?topics.filter(t=>t==='xStocks'):topics
+}
+const hiddenFromAll=new Set([...xStocksOnly,...'solflare solana kamino bybit_official iopaywallet ethereum blumcrypto alchemypay bnbchain raydium capitalmarkets wublockchain coinmarketcap onchain_wallet xtexchange vooi_io houdiniswap deksxyz phantom bubblemaps gate theblockco trondao kucoincom jupiterexchange mantle_official coindesk trustwallet coingecko pancakefi particlentwrk ston_fi xstocksfi_zh sentorahq invitelhq apyx_fi wublockchain12 byreal_io'.split(' ')])
 const visibleOverall=p=>!hiddenFromAll.has(p.name.toLowerCase())
 let globalRanks=new Map()
 function render(){
@@ -298,7 +303,7 @@ function normalize(pages){
  const id=p.id,name=p.author?.username,text=p.fullText||p.text,date=Date.parse(p.createdAt)
  if(typeof id!=='string'||!/^\d+$/.test(id)||typeof name!=='string'||!/^\w{1,15}$/.test(name)||typeof text!=='string'||!Number.isFinite(date))continue
  if(excludedCreator(name,p.author?.id))continue
- const topics=tags(text,date)
+ const topics=creatorTopics(name,text,date)
  if(!topics.length)continue
  const count=n=>Number.isSafeInteger(+n)&&+n>=0?+n:0
  map.set(id,{id,name,text,topics,date,avatar:typeof p.author.avatar==='string'?p.author.avatar:'',views:count(p.viewCount),likes:count(p.likeCount)})
@@ -337,7 +342,7 @@ let columns=lines.shift()?.join(),withAvatar=columns==='id,handle,text,date,impr
 for(let [i,line] of lines.entries()){
 let [id,h,t,d,v,l,...extra]=line,name=h?.replace(/^@/,''),date=Date.parse(d)
 if(extra.length>Number(withAvatar)||!id||!name||!/^\w{1,15}$/.test(name)||!/^\d{4}-\d\d-\d\d$/.test(d)||!Number.isFinite(date)||new Date(date).toISOString().slice(0,10)!=d||date>Date.now()||![l,v].every(n=>/^\d{1,12}$/.test(n)))return $('err').textContent='Invalid row '+(i+2)+'. Check handle, date and counts.'
-let topics=tags(t,date);if(!excludedCreator(name)&&!seen.has(id)&&topics.length)out.push({id,text:t,avatar:extra[0],name,topics,date,likes:+l,views:+v});seen.add(id)}
+let topics=creatorTopics(name,t,date);if(!excludedCreator(name)&&!seen.has(id)&&topics.length)out.push({id,text:t,avatar:extra[0],name,topics,date,likes:+l,views:+v});seen.add(id)}
 if(!out.length)return $('err').textContent='No matching posts found.'
 appendPosts(out)}
 </script><script>const dateLabel=d=>new Date(d).toLocaleDateString(zh?'zh-CN':'en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
