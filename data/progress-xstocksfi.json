@@ -1,8 +1,6 @@
 {
-  "nextDay": "2025-08-10",
-  "pending": {
-    "2025-08-10": "DAADDAABCgABGyAdVpCbQLUKAAIbH36tF5pgywAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdpKmmt0AnEAoABh2kqaa3P9jwCwAHAAAAnEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBd2JIK1kvUjlkUlJoc2Z1emUvMWpBQ0d4OStyUmVhWU1zYklCMVdrSnRBdFJzZjRKeWhsMUZFR3gvRmkyVmFVRzhiSCthSjVGWndBaHNmOHBqd2x5R2RHeUFGdFBqYmdCWWJJQUx4YnhjUm9Sc2YwYlNmMW9DVkd4K3lGc1RiQWI0PQAA"
-  },
+  "nextDay": "2025-08-25",
+  "pending": {},
   "terms": "(@xStocksFi OR \"xstocks\") -filter:replies",
   "emptyPages": {}
 }
