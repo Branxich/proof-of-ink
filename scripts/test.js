@@ -10,6 +10,8 @@ async function test(){
  delete process.env.FETCH_DATE;process.env.PAGE_LIMIT='1'
  const a={id:'1',author:{username:'tester'},fullText:'@NadoHQ $INK',createdAt:'2025-11-18T06:00:00Z',viewCount:123,likeCount:4}
  for(const fullText of ['Nado','@NadoHQ2','@nadohq_bot','abc@nadohq','@inkonchain $INK'])assert.equal(clean({...a,fullText}),undefined)
+ for(const username of ['CFBenchmarks','BitsoArg'])assert.equal(clean({...a,author:{username}}),undefined)
+ for(const id of ['1062380472108568578','1483892062571302914'])assert.equal(clean({...a,author:{username:'renamed',id}}),undefined)
  assert.ok(clean({...a,fullText:'Hi @NADOHQ!'}))
  await main(async(q)=>{assert.equal(q,'@nadohq -filter:replies since_time:'+Date.parse('2025-11-18')/1000+' until_time:'+Date.parse('2025-11-19')/1000);return ({data:[a,a,{...a,id:'2',isReply:true}],pagination:{nextCursor:'abc'}})})
  assert.equal(read().length,1)
