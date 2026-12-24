@@ -188,7 +188,7 @@ ranked.forEach(a=>a.score=inkScore(a,overall?Object.keys(a.topics).length:1))
 ranked.sort((a,b)=>b.score-a.score||b.count-a.count||a.name.localeCompare(b.name)).forEach((a,i)=>a.rank=i+1)
 return ranked
 }
-const xStocksOnly=new Set('massdotmoney okxwallet_cn wallet degeneratenews binancewallet bscnews cryptominers_co secretodefi bitgetwallet crypto_dep mexc pendle_fi tpsquad_th sweep_haus'.split(' '))
+const xStocksOnly=new Set('massdotmoney okxwallet_cn wallet degeneratenews binancewallet bscnews cryptominers_co secretodefi bitgetwallet crypto_dep mexc pendle_fi tpsquad_th sweep_haus rain rwafoundation_ binancezh diadata_org solanafloor ccipmetrics enter_elysium monad bitgetwalletcn veda_labs tokens boi_market xlayerofficial'.split(' '))
 function creatorTopics(name,text,date){
  const topics=tags(text,date)
  return xStocksOnly.has(name.toLowerCase())?topics.filter(t=>t==='xStocks'):topics
