@@ -1,0 +1,25 @@
+name: Ink Radar preview
+on:
+  push:
+    branches: [ink-radar-preview]
+    paths: ['.github/workflows/ink-radar-preview.yml', 'radar/collect.py']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read Ink collections
+        env:
+          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
+        run: python3 radar/collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ink-radar-preview
+          path: radar-output/
+          retention-days: 3
+          if-no-files-found: error
