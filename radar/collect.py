@@ -12,12 +12,36 @@ def get(path):
         body=e.read(4096).decode(errors="ignore").lower()
         print("RADAR",path,e.code,e.headers.get_content_type(),[s for s in ("cloudflare","invalid api key","api key is invalid","not authorized","unauthorized","forbidden","invalid chain","expired","missing","permission","blocked","access denied","rate limit","upgrade","inactive","disabled","invalid","api key","api_key","subscription","not supported") if s in body])
         return {}
-data=get("collections?chain=ink&limit=10")
-if "collections" not in data:
-    time.sleep(2)
-    control=get("collections?chain=ethereum&limit=1")
-    print("RADAR control", "collections" in control)
-    raise SystemExit("Ink collection list unavailable")
-items=data["collections"]
-print("Ink collections:",len(items))
-(out/"collections.json").write_text(json.dumps([{"slug":i.get("collection"),"name":i.get("name")} for i in items]))
+import datetime, urllib.parse
+def call(path):
+    time.sleep(1.25)
+    return get(path)
+def clean(d,fields):
+    return {k:d.get(k) for k in fields.split()}
+result={"at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"items":[]}
+for order in ["seven_day_volume","total_volume","created_date"]:
+    d=call("collections?chain=ink&limit=12&order_by="+order)
+    if d.get("collections"):break
+result["order"]=order
+for c in d.get("collections",[])[:10]:
+    slug=c.get("collection")
+    if not slug or not all(ch.isalnum() or ch in "-_." for ch in slug):continue
+    if not any(x.get('chain')=='ink' for x in c.get('contracts',[])):continue
+    item=clean(c,"collection name image_url contracts created_date")
+    stat=call("collections/"+slug+"/stats")
+    item["total"]=stat.get("total",{})
+    item["intervals"]=stat.get("intervals",[])
+    if len(result["items"])<5:
+        floor=call("collections/"+slug+"/floor_prices?interval=thirty_days&limit=30")
+        item["floor"]=floor
+        sales=call("events/collection/"+slug+"?event_type=sale&limit=50")
+        item["sales"]=[]
+        for e in sales.get("asset_events",[]):
+            nft=e.get("nft") or e.get("asset") or {}
+            if nft.get("chain","ink")!="ink":continue
+            item["sales"].append({**clean(e,"event_timestamp transaction buyer seller payment quantity"),"token":nft.get("identifier")})
+        item["more"]=bool(sales.get("next"))
+    result["items"].append(item)
+print("RADAR",order,len(result["items"]))
+if not result["items"]:raise SystemExit("No confirmed Ink collections")
+(out/"ink.json").write_text(json.dumps(result))
