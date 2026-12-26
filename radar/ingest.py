@@ -1,3 +1,4 @@
+import threading,concurrent.futures as futures
 import os,time,json,pathlib,urllib.request as http,urllib.error as err,urllib.parse as url,datetime as dt,hashlib,re
 root=pathlib.Path('snapshot/data/nft')
 def read(name,default):
@@ -20,13 +21,20 @@ client=http.build_opener(NoRedirect())
 last=0
 limits={}
 calls=0
+lock=threading.Lock()
+stop=threading.Event()
+started=time.monotonic()
+def budget():
+    return not stop.is_set() and calls<500 and time.monotonic()-started<515
 def sea(path,**params):
     global last,calls
     req=http.Request('https://api.opensea.io/api/v2/'+path+'?'+url.urlencode(params),headers={'X-API-KEY':key,'Accept':'application/json','User-Agent':'ProofOfInk/1.0 (+https://proofofink.fun/)'})
     for attempt in range(3):
-        time.sleep(max(0,1.35+last-time.monotonic()))
-        last=time.monotonic()
-        calls+=1
+        with lock:
+            if not budget():return None
+            time.sleep(max(0,.68+last-time.monotonic()))
+            last=time.monotonic()
+            calls+=1
         try:
             with client.open(req,timeout=16) as res:
                 for k,v in res.headers.items():
@@ -35,7 +43,9 @@ def sea(path,**params):
                 return json.load(res)
         except err.HTTPError as ex:
             print('RADAR OpenSea HTTP',ex.code)
-            if ex.code in (401,402,403,429):raise SystemExit('OpenSea access or quota issue')
+            if ex.code in (401,402,403,429):
+                stop.set()
+                return None
             if ex.code<500:return None
         except (err.URLError,TimeoutError,ValueError):pass
         if attempt<2:time.sleep(3*2**attempt)
@@ -61,30 +71,47 @@ def chain():
         except Exception:continue
     print('::warning::Ink RPC unavailable')
 catalog=read('collections.json',{})
-def discover(pages):
-    if p.get('catalogCompleteAt',0)>now-86400:return
-    for _ in range(pages):
-        q=dict(chain='ink',limit=100,order_by='created_date')
-        if p.get('next'):q['next']=p['next']
-        r=sea('collections',**q)
-        if not r or not isinstance(r.get('collections'),list):break
-        for c in r['collections']:
-            addresses=[z['address'].lower() for z in c.get('contracts',[]) if z.get('chain')=='ink' and re.fullmatch('0x[a-fA-F0-9]{40}',z.get('address',''))]
-            slug=c.get('collection','')
-            if not addresses or not re.fullmatch('[a-zA-Z0-9_.-]+',slug):continue
-            catalog[slug]=dict(name=c.get('name'),image=c.get('image_url'),contracts=addresses,firstSeen=catalog.get(slug,{}).get('firstSeen',stamp))
-        if r.get('next') and p.get('next')==r['next']:raise SystemExit('Repeated catalog cursor')
-        p['next']=r.get('next')
-        if not p['next']:p['catalogCompleteAt']=now
-        p['collections']=len(catalog)
-        save('collections.json',catalog)
-        save('progress.json',p)
-        if not p['next']:break
-    print('RADAR collections',len(catalog),'more',bool(p.get('next')))
-seed={'quotrons404': ['0x69b56842c64bbeaa58a7b7659761059e34147be1'], 'wiredonink': ['0x7c701c0148e0e965065aa05e008ac9341e6efc6c'], 'templars-of-the-storm': ['0x46625e7de9894d83fca49e79cb53b5c25550ce99'], 'thinkerclub': ['0xf0eb4d1ee2278b0874fb68af83e6443c04af7300'], 'prtscn-ink': ['0x3ea71c6abde8a1b3cf6e5683761a7378b4e9e448'], 'primordiaink': ['0xcf485f69af7c7e797335279727263d1caade2134'], 'inkcelss': ['0xdb9d1c78b452232f474dcb02dcb1874f00d92d16'], 'octocore-ink': ['0x2bfd28383996a0717f50819d1a51bd2cea6f929d'], 'fuwa-angels': ['0x29177a91b8e2faff6e1a54bfcc8e82271d7faedb'], 'inkscore-zenith': ['0xd0282f4cb5c6fe4e3f2fecacfcb9477f42ce8c78']}
-started=time.monotonic()
-def budget():
-    return time.monotonic()-started<435 and calls<85
+def collect_page(order,cursor=None):
+    args=dict(chain='ink',limit=100,order_by=order)
+    if cursor:args['next']=cursor
+    res=sea('collections',**args)
+    if not res or not isinstance(res.get('collections'),list):return None,[]
+    names=[]
+    for c in res['collections']:
+        addresses=[z['address'].lower() for z in c.get('contracts',[]) if z.get('chain')=='ink' and re.fullmatch('0x[a-fA-F0-9]{40}',z.get('address',''))]
+        slug=c.get('collection','')
+        if not addresses or not re.fullmatch('[a-zA-Z0-9_.-]+',slug) or slug in ('.','..'):continue
+        catalog[slug]=dict(name=c.get('name'),image=c.get('image_url'),contracts=addresses,firstSeen=catalog.get(slug,{}).get('firstSeen',stamp))
+        names.append(slug)
+    return res,names
+
+def discover():
+    old=set(catalog)
+    front,new=collect_page('created_date')
+    if p.get('catalogCompleteAt',0)<=now-86400:
+        for _ in range(10):
+            cursor=p.get('next')
+            res=collect_page('created_date',cursor)[0] if cursor else front
+            if not res:break
+            if cursor and res.get('next')==cursor:break
+            p['next']=res.get('next')
+            if not p['next']:
+                p['catalogCompleteAt']=now
+                break
+    first,ranking=collect_page('seven_day_volume')
+    if first and first.get('next'):
+        second,more=collect_page('seven_day_volume',first['next'])
+        ranking.extend(more)
+    if ranking:
+        p['ranking']=list(dict.fromkeys(ranking+p.get('ranking',[])))[:200]
+    hot,daily=collect_page('one_day_volume')
+    if hot:p['daily']=daily
+    p['collections']=len(catalog)
+    save('collections.json',catalog)
+    save('progress.json',p)
+    print('RADAR catalog',len(catalog),'ranked',len(ranking),'daily',len(daily),'new page',len(new),flush=True)
+    return [k for k in new if k not in old]
+
 def digest(x):
     return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(',',':')).encode()).hexdigest()[:32]
 def pathid(slug):
@@ -99,7 +126,8 @@ def merge(name,changes):
 def transfers(host):
     if not host:return
     tip=p['finalized']
-    addresses=sorted(set(a for group in seed.values() for a in group))
+    addresses=sorted({a for group in p.get('tracked',{}).values() for a in group})
+    if not addresses:return
     start=p.get('nextBlock',tip-1999)
     for _ in range(8):
         if start>tip or not budget():break
@@ -107,9 +135,14 @@ def transfers(host):
         valid=False
         for node in dict.fromkeys([host]+hosts):
             try:
+                if time.monotonic()-started>565:return
                 if node!=host and int(rpc(node,'eth_chainId',[]),16)!=57073:continue
-                logs=rpc(node,'eth_getLogs',[dict(fromBlock=hex(start),toBlock=hex(stop),address=addresses,topics=[topic])])
-                if not isinstance(logs,list) or len(logs)>=10000:continue
+                logs=[]
+                for pos in range(0,len(addresses),70):
+                    if time.monotonic()-started>565:return
+                    chunk=rpc(node,'eth_getLogs',[dict(fromBlock=hex(start),toBlock=hex(stop),address=addresses[pos:pos+70],topics=[topic])])
+                    if not isinstance(chunk,list) or len(chunk)>=10000:raise ValueError()
+                    logs.extend(chunk)
                 rows={}
                 for log in logs:
                     topics=log['topics']
@@ -159,13 +192,15 @@ def events(slug,kind,history=False):
         token=e.get('nft') or e.get('asset') or {}
         if token.get('chain','ink')!='ink' or e.get('chain','ink')!='ink':continue
         contract=token.get('contract')
-        if contract and isinstance(contract,str) and contract.lower() not in (seed.get(slug) or catalog[slug]['contracts']):continue
-        row={k:e.get(k) for k in ('event_timestamp','transaction','order_hash','buyer','seller','maker','quantity','expiration_date','payment') if e.get(k)!=None}
+        if contract and isinstance(contract,str) and contract.lower() not in (catalog.get(slug,{}).get('contracts') or p['tracked'][slug]):continue
+        row={k:e.get(k) for k in ('event_timestamp','transaction','from_address','to_address','order_hash','buyer','seller','maker','quantity','expiration_date','payment') if e.get(k)!=None}
         row.update(token=token.get('identifier'),contract=contract,slug=slug)
-        if not row['token'] or not row.get('event_timestamp'):continue
+        if row['token'] is None or not row.get('event_timestamp'):
+            print('::warning::Unexpected event schema; keeping cursor',slug,kind)
+            return None
         ident=digest([slug,kind,row.get('transaction'),row.get('order_hash'),row['token'],contract,row['event_timestamp'],row.get('buyer'),row.get('seller'),row.get('maker'),row.get('quantity')])
         pages.setdefault(day(row['event_timestamp']),{})[ident]=row
-    for d,items in pages.items():merge(kind+'s/'+d+'/'+code+'.json',items)
+    for d,items in pages.items():merge(('ownership-events' if kind=='transfer' else kind+'s')+'/'+d+'/'+code+'.json',items)
     cursor=res.get('next')
     if cursor and cursor==w.get('cursor'):raise SystemExit('Repeated event cursor')
     w.update(until=before,since=after,cursor=cursor,updatedAt=stamp)
@@ -182,40 +217,118 @@ def events(slug,kind,history=False):
 def stats(slug,overview):
     code=pathid(slug)
     path='collections/'+url.quote(slug,safe='')
-    fresh=not (root/('history/'+code+'.json')).exists()
+    fresh=slug not in overview
     res=sea(path+'/stats',**({'volume_timeframe':'one_year'} if fresh or now//86400!=overview.get(slug,{}).get('time',0)//86400 else {}))
     if not res or not res.get('total'):return
     if res.get('volume_history'):merge('history/'+code+'.json',{str(x['time']):x for x in res['volume_history']})
     t=res['total']
     item=dict(slug=slug,time=now,total=t,intervals=res.get('intervals',[]))
     overview[slug]=item
-    merge('floors/'+day(now)+'.json',{str(now)+':'+code:[slug,t.get('floor_price'),t.get('floor_price_symbol'),t.get('num_owners'),t.get('num_listings')]})
+    if t.get('sales') or t.get('floor_price') is not None:
+        with lock:
+            points[str(now)+':'+code]=[slug,t.get('floor_price'),t.get('floor_price_symbol'),t.get('num_owners'),t.get('num_listings')]
+    return item
+def floor_history(slug):
+    code=pathid(slug)
+    path='collections/'+url.quote(slug,safe='')
     fn='floor-history/'+code+'.json'
-    if slug in seed and not (root/fn).exists() and budget():
+    if not (root/fn).exists() and budget():
         f=sea(path+'/floor_prices',timeframe='one_year',resolution=365)
         if f and f.get('floor_prices'):save(fn,dict(slug=slug,prices=f['floor_prices']))
+points={}
+def count(item,window):
+    return next((x.get('sales',0) or 0 for x in item.get('intervals',[]) if x.get('interval')==window),0)
+def active(item):
+    return bool(count(item,'thirty_day') or count(item,'seven_day') or count(item,'one_day'))
+def cadence(item,rank,hot):
+    if not active(item):return 86400
+    if rank<=50 or hot:return 900
+    if rank<=200:return 3600
+    return 21600
+def jobplan(overview,status,new):
+    ranks={s:i+1 for i,s in enumerate(p.get('ranking',[]))}
+    daily=set(p.get('daily',[]))
+    queue=[[],[],[],[],[]]
+    for s in set(catalog)|set(p.get('tracked',{})):
+        item=overview.get(s,{})
+        r=ranks.get(s,10**9)
+        state=status.get(s,{})
+        promoted=s in daily and (not item or not active(item) or r>200 and count(item,'one_day')>0)
+        seconds=cadence(item,r,promoted)
+        last=state.get('last',item.get('time',0))
+        if s in daily and not state.get('inDaily') and not active(item):last=0
+        due=last+seconds
+        if s in daily and not state.get('inDaily') and not active(item):due=0
+        if state.get('pending'):due=0
+        if due>now and not (s in ranks and not state and active(item)):continue
+        tier=0 if r<=50 or promoted else 1 if r<=200 else 2 if active(item) else 3 if s in new else 4
+        if item and not active(item) and s not in daily:tier=4
+        queue[tier].append((last,r,s))
+    for q in queue:q.sort(reverse=True)
+    result=[]
+    # Reserve turns even for cold discovery when hot queues are long.
+    while any(queue):
+        for i,n in [(0,14),(1,7),(2,3),(3,2),(4,5)]:
+            for _ in range(min(n,len(queue[i]))):result.append(queue[i].pop()[2])
+    return result
+
 def main():
     host=chain()
+    overview=read('market.json',{})
+    status=read('schedule.json',{})
+    changed=set()
+    def update(s):
+        item=stats(s,overview)
+        if not item:
+            if budget():status.setdefault(s,{})['last']=now
+            return
+        changed.add(s)
+        st=status.setdefault(s,{})
+        st.update(last=now,active=active(item),inDaily=s in p.get('daily',[]))
+        if not active(item) and not st.get('pending'):return
+        st['pending']=True
+        for kind in ['sale','listing']:
+            if not budget() or events(s,kind) is None:return
+        detail=read('state/'+pathid(s)+'.json',{})
+        st.update(detailAt=now,pending=any(detail[k].get('cursor') for k in ['sale','listing']))
+    def backfill(s):
+        st=status[s]
+        floor_history(s)
+        state=read('state/'+pathid(s)+'.json',{})
+        if now-st.get('transferAt',0)>=3600 or state.get('transfer',{}).get('cursor'):
+            if budget() and events(s,'transfer') is not None:st['transferAt']=now
+        for kind in ('sale','listing','transfer'):
+            if budget():events(s,kind,True)
+        if budget():st['historyAt']=now
+    def run(pool,func,names,cap):
+        for n in range(0,len(names),5):
+            if not budget() or calls>=cap:return
+            list(pool.map(func,names[n:n+5]))
     try:
-        transfers(host)
-        discover(10)
-        overview=read('market.json',{})
-        # Prioritize the preview cohort while discovery runs in parallel.
-        for slug in seed:
-            if not budget():break
-            stats(slug,overview)
-            save('market.json',overview)
-            for kind in ['sale','listing']:
-                if budget():events(slug,kind)
-        for slug in seed:
-            if budget():events(slug,'sale',True)
-        extra=sorted(set(catalog)-set(seed),key=lambda s:(overview.get(s,{}).get('time',0),s))
-        for slug in extra[:10]:
-            if not budget():break
-            stats(slug,overview)
-            save('market.json',overview)
-        print('RADAR market',len(overview),'OpenSea requests',calls)
+        new=discover()
+        for s,st in status.items():
+            if s not in p.get('daily',[]):st['inDaily']=False
+        jobs=jobplan(overview,status,set(new))
+        print('RADAR queued',len(jobs),flush=True)
+        initial=not status
+        with futures.ThreadPoolExecutor(max_workers=5) as pool:
+            run(pool,update,jobs,135 if initial else 310)
+            eligible=sorted([s for s,st in status.items() if st.get('detailAt') and st.get('active')],key=lambda s:(status[s].get('historyAt',0),s))
+            run(pool,backfill,eligible,185 if initial else 421)
+            remaining=[s for s in jobs if s not in changed and status.get(s,{}).get('last')!=now]
+            run(pool,update,remaining,190 if initial else 475)
+        tracked=p.setdefault('tracked',{})
+        for s,st in status.items():
+            if st.get('detailAt') and s in catalog:tracked[s]=catalog[s]['contracts']
+        if host and not stop.is_set():transfers(host)
     finally:
-        p.update(updatedAt=stamp,rateHeaders=limits,requests=calls,tracked=seed)
+        save('market.json',overview)
+        save('schedule.json',status)
+        merge('floors/'+day(now)+'.json',points)
+        p.update(updatedAt=stamp,rateHeaders=limits,requests=calls,summary=dict(stats=len(overview),updated=len(changed),
+            detailed=sum('detailAt' in x for x in status.values()),pending=sum(bool(x.get('pending')) for x in status.values()),
+            histories=sum('historyAt' in x for x in status.values()),active=sum(active(x) for x in overview.values())))
         save('progress.json',p)
+        print('RADAR summary',p['summary'],'requests',calls)
+    if stop.is_set():raise SystemExit('OpenSea access or quota issue; saved finished pages')
 if __name__=='__main__':main()
