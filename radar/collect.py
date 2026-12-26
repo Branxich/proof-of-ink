@@ -12,6 +12,9 @@ def get(path):
         body=e.read(4096).decode(errors="ignore").lower()
         print("RADAR",path,e.code,e.headers.get_content_type(),[s for s in ("cloudflare","invalid api key","api key is invalid","not authorized","unauthorized","forbidden","invalid chain","expired","missing","permission","blocked","access denied","rate limit","upgrade","inactive","disabled","invalid","api key","api_key","subscription","not supported") if s in body])
         return {}
+    except (TimeoutError,urllib.error.URLError):
+        print("RADAR request timeout")
+        return {}
 import datetime, urllib.parse
 def call(path):
     time.sleep(1.25)
@@ -28,13 +31,14 @@ for c in d.get("collections",[])[:10]:
     if not slug or not all(ch.isalnum() or ch in "-_." for ch in slug):continue
     if not any(x.get('chain')=='ink' for x in c.get('contracts',[])):continue
     item=clean(c,"collection name image_url contracts created_date")
-    stat=call("collections/"+slug+"/stats")
+    stat=call("collections/"+slug+"/stats?volume_timeframe=one_year")
     item["total"]=stat.get("total",{})
     item["intervals"]=stat.get("intervals",[])
-    if len(result["items"])<5:
-        floor=call("collections/"+slug+"/floor_prices?interval=thirty_days&limit=30")
+    item["history"]={k:v for k,v in stat.items() if k not in ("total","intervals")}
+    if len(result["items"])<10:
+        floor=call("collections/"+slug+"/floor_prices?timeframe=thirty_days&resolution=90")
         item["floor"]=floor
-        sales=call("events/collection/"+slug+"?event_type=sale&limit=50")
+        sales=call("events/collection/"+slug+"?event_type=sale&limit=200")
         item["sales"]=[]
         for e in sales.get("asset_events",[]):
             nft=e.get("nft") or e.get("asset") or {}
