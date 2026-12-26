@@ -1,0 +1,44 @@
+name: Ink Radar data
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ink-radar.yml', 'radar/ingest.py']
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: ink-radar-data
+  cancel-in-progress: false
+jobs:
+  ingest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ink-radar-data
+          path: snapshot
+          sparse-checkout: |
+            data/nft
+          sparse-checkout-cone-mode: false
+      - name: Collect public Ink data
+        env:
+          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
+          INK_RPC_URL: ${{ secrets.INK_RPC_URL }}
+        run: python3 radar/ingest.py
+      - name: Save completed checkpoints
+        if: always() && hashFiles('snapshot/data/nft/progress.json') != ''
+        working-directory: snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/nft
+          git diff --cached --quiet && exit 0
+          git commit -m "Save Ink NFT snapshot and collection cursors"
+          git push origin HEAD:ink-radar-data
