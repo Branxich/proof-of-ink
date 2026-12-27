@@ -47,5 +47,61 @@
     "text": "Which @inkonchain runner hits $100m first?",
     "url": "https://x.com/i/status/2137158465613394177",
     "via": "direct"
+  },
+  "2137168101363876147": {
+    "author": "cruelhandeth",
+    "collections": [
+      "inkonchain-172477686",
+      "inkonchain-420091889",
+      "inkonchain-676395149"
+    ],
+    "createdAt": "2026-12-27T12:45:56.000Z",
+    "id": "2137168101363876147",
+    "parentId": "",
+    "reply": false,
+    "text": "404's on @inkonchain https://t.co/llGiyVhYj6",
+    "url": "https://x.com/i/status/2137168101363876147",
+    "via": "direct"
+  },
+  "2137168103964332101": {
+    "author": "cruelhandeth",
+    "collections": [
+      "inkonchain-172477686",
+      "inkonchain-420091889",
+      "inkonchain-676395149",
+      "minds-747694282",
+      "nature-320469423",
+      "nature-47015478",
+      "nature-742146596",
+      "nature-925224737",
+      "quotrons-213743262",
+      "quotrons-658686937",
+      "quotrons404",
+      "quotrons404-624764823",
+      "wiredonink"
+    ],
+    "createdAt": "2026-12-27T12:45:57.000Z",
+    "id": "2137168103964332101",
+    "parentId": "2137168101363876147",
+    "reply": true,
+    "text": "builders on @inkonchain are iterating on the classic dual nature 404 token + nft combo pioneered by @0xSearn and the @Pandora_ERC404 team back in 2024\n\nprojects like @Quotrons404 and @WiredonInk helped set the stage for creative minds like @0x_snatch (@BLOOPhq), @smolemaru",
+    "url": "https://x.com/i/status/2137168103964332101",
+    "via": "direct"
+  },
+  "2137169400830849244": {
+    "author": "OttoSuwen",
+    "collections": [
+      "quotrons-213743262",
+      "quotrons-658686937",
+      "quotrons404",
+      "wiredonink"
+    ],
+    "createdAt": "2026-12-27T12:51:06.000Z",
+    "id": "2137169400830849244",
+    "parentId": "",
+    "reply": false,
+    "text": "Hello $QUOTRON, $WIRED, $THINK and, $SIPHON",
+    "url": "https://x.com/i/status/2137169400830849244",
+    "via": "direct"
   }
 }
