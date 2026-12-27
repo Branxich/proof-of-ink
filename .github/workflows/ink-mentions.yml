@@ -34,6 +34,9 @@ jobs:
           root.mkdir(exist_ok=True)
           cp=root/'checkpoint.json'
           now=int(time.time())
+          if cp.exists() and now-json.loads(cp.read_text())['until']<1785:
+              print('Mentions checkpoint still current')
+              raise SystemExit(0)
           start=json.loads(cp.read_text())['until']-600 if cp.exists() else now-3600
           cat=json.loads(Path('data/nft/collections.json').read_text())
           def api(path,**params):
