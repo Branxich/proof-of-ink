@@ -299,7 +299,12 @@ def launches(host):
     tip=p['finalized']
     def call(method,args):
         if time.monotonic()-started>485:raise TimeoutError()
-        return rpc(host,method,args)
+        for node in dict.fromkeys([host]+hosts):
+            try:
+                if node!=host and int(rpc(node,'eth_chainId',[]),16)!=57073:continue
+                return rpc(node,method,args)
+            except Exception as exc:last_error=exc
+        raise last_error
     def timestamp(n):return int(call('eth_getBlockByNumber',[hex(n),False])['timestamp'],16)
     try:
         cutoff=now-72*3600
@@ -322,43 +327,54 @@ def launches(host):
                     return
             return s,dict(contracts=addrs,next=lo+1,minted=0)
         candidates=list(dict.fromkeys(p.get('newest',[])+[s for s,v in db.items() if not v.get('old') and s in catalog]))
-        group={}
-        def safe(s):
-            try:return check(s)
-            except Exception:return None
+        def scan(s):
+            try:
+                result=check(s)
+                if not result:return
+                _,v=result
+                db[s]=v
+                if v['next']>tip:return
+                if not v.get('first') and not v.get('located'):
+                    def exists(n):
+                        for a in v['contracts']:
+                            code=call('eth_getCode',[a,hex(n)])
+                            if not re.fullmatch(r'0x[0-9a-fA-F]*',code):raise ValueError()
+                            if code!='0x':return True
+                        return False
+                    left,right=v['next']-1,tip
+                    if not exists(right):return
+                    while right-left>800:
+                        mid=(right+left)//2
+                        if exists(mid):right=mid
+                        else:left=mid
+                    v.update(next=left+1,located=True)
+                for _ in range(160):
+                    start=v['next']
+                    if start>tip:break
+                    end=min(start+999,tip)
+                    address=v['contracts'][0] if len(v['contracts'])==1 else v['contracts']
+                    logs=call('eth_getLogs',[dict(fromBlock=hex(start),toBlock=hex(end),address=address)])
+                    if not isinstance(logs,list) or len(logs)>=10000:raise ValueError()
+                    work=v.copy()
+                    for log in sorted(logs,key=lambda x:int(x['blockNumber'],16)):
+                        n=mint_quantity(log)
+                        if not n or log.get('removed'):continue
+                        height=int(log['blockNumber'],16)
+                        if not start<=height<=end or log['address'].lower() not in v['contracts']:raise ValueError()
+                        if not work.get('first'):
+                            work.update(first=timestamp(height),block=height,tx=log['transactionHash'])
+                        work['minted']+=n
+                    work['next']=end+1
+                    db[s]=v=work
+                    if not v.get('first') and _>=2:break
+                    if _>=5:break
+                if v['next']>tip:v['caughtUp']=True
+            except Exception as exc:
+                if not isinstance(exc,TimeoutError):print('Mint scan retry',type(exc).__name__,getattr(exc,'code',''))
         with futures.ThreadPoolExecutor(max_workers=4) as pool:
-            for result in pool.map(safe,candidates):
-                if result:
-                    s,v=result
-                    db[s]=group[s]=v
-        print('RADAR mint candidates',len(group),'checked',len(db),flush=True)
-        while group:
-            start=min(v['next'] for v in group.values())
-            if start>tip:break
-            end=min(start+1999,tip)
-            addresses={}
-            for s,v in group.items():
-                if v['next']<=end:
-                    for a in v['contracts']:addresses.setdefault(a,[]).append(s)
-            logs=[]
-            for k in range(0,len(addresses),50):
-                page=call('eth_getLogs',[dict(fromBlock=hex(start),toBlock=hex(end),address=list(addresses)[k:k+50],topics=[[topic,single,batch]])])
-                if not isinstance(page,list) or len(page)>=10000:raise ValueError()
-                logs.extend(page)
-            work={s:v.copy() for s,v in group.items()}
-            for log in sorted(logs,key=lambda x:int(x['blockNumber'],16)):
-                n=mint_quantity(log)
-                if not n or log.get('removed'):continue
-                height=int(log['blockNumber'],16)
-                for s in addresses[log['address'].lower()]:
-                    v=work[s]
-                    if height<v['next']:continue
-                    if not v.get('first'):
-                        v.update(first=timestamp(height),block=height,tx=log['transactionHash'])
-                    v['minted']+=n
-            for v in work.values():v['next']=max(v['next'],end+1)
-            group=work
-            db.update(work)
+            for k in range(0,len(candidates),12):
+                list(pool.map(scan,candidates[k:k+12]))
+                save('launches.json',db)
         print('RADAR verified launches',sum(bool(x.get('first')) for x in db.values()))
     except Exception as e:print('::warning::Mint scan paused',type(e).__name__)
     finally:save('launches.json',db)
@@ -419,6 +435,9 @@ def main():
                 run(pool,history14,todo,383)
             eligible=sorted([s for s,st in status.items() if st.get('detailAt') and st.get('active')],key=lambda s:(status[s].get('historyAt',0),s))
             run(pool,backfill,eligible,185 if initial else 421)
+            for slug,v in sorted(read('launches.json',{}).items(),key=lambda x:-x[1].get('first',0)):
+                if v.get('first',0)>=now-259200 and budget() and calls<455 and slug not in changed:
+                    if stats(slug,overview):changed.add(slug)
             remaining=[s for s in jobs if s not in changed and status.get(s,{}).get('last')!=now]
             run(pool,update,remaining,190 if initial else 475)
         task.result()
