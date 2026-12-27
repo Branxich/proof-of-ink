@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:53:47.395Z",
+ "updatedAt": "2026-12-27T02:54:07.423Z",
  "partial": [
   "2026-12-26"
  ],
@@ -805601,6 +805601,18 @@
    "viewCount": 17
   },
   {
+   "id": "2136621619011522846",
+   "createdAt": "2026-12-26T00:34:25.000Z",
+   "author": {
+    "id": "1388519461678841862",
+    "username": "thanhdevnguyen",
+    "avatar": "https://pbs.twimg.com/profile_images/2120435132565954562/8QE_hlDc_normal.jpg"
+   },
+   "fullText": "🚀 Ngày thứ 128 trên Inkonchain – Sau điều chỉnh methodology DefiLlama, DeFi TVL ổn định quanh ~$165M (+9% 24h), stablecoin vẫn dày ~$743M (USDe ~75.7%), Tydro active loans giữ ~$527M, perp 24h ~$222M.\nSnapshot mới trên DefiLlama (số có thể lệch phiên): • TVL DeFi:",
+   "likeCount": 4,
+   "viewCount": 157
+  },
+  {
    "id": "2136623015404163566",
    "createdAt": "2026-12-26T00:39:58.000Z",
    "author": {
@@ -805647,6 +805659,18 @@
    "fullText": "| $SOL | Leveraged Short | 8X |\n\nI have been playing around with margin trading on @krakenpro.\n\nLooks like my call was spot on👇\n\nCan't wait for $36-$42 SOL. https://t.co/h4r4CGf0RZ",
    "likeCount": 9,
    "viewCount": 451
+  },
+  {
+   "id": "2136680831645294925",
+   "createdAt": "2026-12-26T04:29:42.000Z",
+   "author": {
+    "id": "391550035",
+    "username": "Riley_DeFi",
+    "avatar": "https://pbs.twimg.com/profile_images/2118905456483872768/QJI_1lR9_normal.jpg"
+   },
+   "fullText": "Tydro's active loans just hit a $527.1M ATH, up +755% since November 1.\n\nWhat's driving the surge on @inkonchain:\n\n• Active loans climbed from $61.7M (Nov 1) to $363.5M (Dec 1) to $527.1M today, making @tydrohq the #8 lending protocol in DeFi by borrowed volume (DefiLlama)\n• https://t.co/onAhKYTwrN",
+   "likeCount": 32,
+   "viewCount": 448
   },
   {
    "id": "2136684207510577352",
@@ -805781,6 +805805,18 @@
    "viewCount": 28
   },
   {
+   "id": "2136733239964237961",
+   "createdAt": "2026-12-26T07:57:57.000Z",
+   "author": {
+    "id": "1692897008334393344",
+    "username": "alphabyauyo",
+    "avatar": "https://pbs.twimg.com/profile_images/2011167539422748672/3SRD4NsS_normal.jpg"
+   },
+   "fullText": "Starting my morning with a quick look at where capital actually sits on @inkonchain right now.\n\nDefiLlama has the chain around $165M DeFi TVL after they adjusted how they count the big USDe loops. \n\n@tydrohq is still the main lending market (Aave-powered) and holds the majority https://t.co/f0Ys9cbd7x",
+   "likeCount": 4,
+   "viewCount": 53
+  },
+  {
    "id": "2136735950541557828",
    "createdAt": "2026-12-26T08:08:43.000Z",
    "author": {
@@ -805865,6 +805901,18 @@
    "viewCount": 1388
   },
   {
+   "id": "2136790647537598958",
+   "createdAt": "2026-12-26T11:46:04.000Z",
+   "author": {
+    "id": "2106449572180426752",
+    "username": "xiaoluoweb3",
+    "avatar": "https://pbs.twimg.com/profile_images/2112795335332630528/81gdnIgX_normal.jpg"
+   },
+   "fullText": "Ink 上的币股 meme 有一张罗宾汉链那一轮没有的底牌：代币化美股在这条链上是写进了 $INK 官方分配名单的一项，生态那一半的名单里，xStocks 就在 Tydro、Nado 旁边。\n\n所以我这几天把 Ink 上跟美股沾边的币重新捋了一遍，发现它们用股票的方式各不一样。最常见的是拿股票当底池， $INKAT https://t.co/4L4LMvBKYM",
+   "likeCount": 17,
+   "viewCount": 939
+  },
+  {
    "id": "2136793920948335015",
    "createdAt": "2026-12-26T11:59:05.000Z",
    "author": {
@@ -805889,6 +805937,18 @@
    "viewCount": 169
   },
   {
+   "id": "2136799685067030892",
+   "createdAt": "2026-12-26T12:21:59.000Z",
+   "author": {
+    "id": "1692897008334393344",
+    "username": "alphabyauyo",
+    "avatar": "https://pbs.twimg.com/profile_images/2011167539422748672/3SRD4NsS_normal.jpg"
+   },
+   "fullText": "Guys you are not bullish enough on INK.\n\nMost people are still treating it like every other L2. Meanwhile the setup is pretty specific: Kraken is the on-ramp, Tydro and Nado are already live with real volume and TVL, and the 50% ecosystem allocation is explicitly pointed at those",
+   "likeCount": 1,
+   "viewCount": 29
+  },
+  {
    "id": "2136800192032862431",
    "createdAt": "2026-12-26T12:24:00.000Z",
    "author": {
@@ -805911,6 +805971,18 @@
    "fullText": "One NVDA, 13 funding rates.\n\nOver the past week the same stock perp paid +10.9% APR on one exchange and -0.7% on another. Funding Farm shorts where funding pays most and longs where it costs least.\n\n@bulktrade @QFEX @tradexyz @entropyIO @TxFlow_L1 @nadoHQ https://t.co/5F3wVNzrCs",
    "likeCount": 1,
    "viewCount": 42
+  },
+  {
+   "id": "2136808691680542885",
+   "createdAt": "2026-12-26T12:57:46.000Z",
+   "author": {
+    "id": "1351550498218848256",
+    "username": "LSAHBNB",
+    "avatar": "https://pbs.twimg.com/profile_images/2117331255821832192/9KT_khbW_normal.jpg"
+   },
+   "fullText": "Ink 这条链真正的底子从来不是 meme，是 Nado 和 Tydro；\n\n@inkonchain 23 号自己发过一段话，意思是很多链失败，是因为光有一条链远远不够，所以 Ink 是和 Nado、Tydro 这些生态应用绑在一起做的； $INK 的生态名单里，这两家也都被点了名；\n\nNado 圣诞节还在搞一个用模拟资金玩的交易小游戏；\n\n但 https://t.co/BuvNulB0d0",
+   "likeCount": 16,
+   "viewCount": 1226
   },
   {
    "id": "2136810942092468536",
@@ -805983,6 +806055,18 @@
    "fullText": "Betting a bit heavy here on @nadoHQ and their Templars of the Storm NFTs. \n\nThe perp dex of @inkonchain — these were initially issued to top users — kinds like Hypurrs back on HYPE\n\nExcept — Hypurrs were post-TGE. \n\nTemplars are pre-TGE and “Wind-force” in their traits has to",
    "likeCount": 19,
    "viewCount": 609
+  },
+  {
+   "id": "2136870100879696006",
+   "createdAt": "2026-12-26T17:01:47.000Z",
+   "author": {
+    "id": "1762570817429479424",
+    "username": "GiarcXBT",
+    "avatar": "https://pbs.twimg.com/profile_images/2120986589656739840/-o7JWZrP_normal.jpg"
+   },
+   "fullText": "Ink is an entirely blue sky.\n\nEverything currently is largely a copy pasta of other infra. I think thats a mistake - Ink team spent two years building up their foundation-backed infra from Tydro and Nado.\n\n@BlotWTF is building infra that taps into that. \n\n$BLOT szn loading.",
+   "likeCount": 13,
+   "viewCount": 425
   },
   {
    "id": "2136876179634241790",
