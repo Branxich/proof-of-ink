@@ -259,7 +259,7 @@ dialog{background:#0d0b14;border:1px solid var(--edge);border-radius:22px;box-sh
 <dialog id=modal><button class=close aria-label="Close" onclick="modal.close()">×</button><div id=detail></div></dialog>
 <script>
 const snapshot=__SNAP__;
-const $=id=>document.getElementById(id),periods=['1H','24H','7D','30D','All'],sections=['Collections','☆ Watchlist','Smart Money','Diamond Hands','Top Flips','Signals','↗ Rising','✦ New listings'],names=snapshot.items.map(b=>b.name)
+const $=id=>document.getElementById(id),periods=['1H','24H','7D','30D','All'],sections=['Collections','☆ Watchlist',null,null,'Top Flips','Signals','↗ Rising','✦ New listings'],names=snapshot.items.map(b=>b.name)
 let per=1,tab=0,organic=false,sort='v',desc=true,query='',metric=0,mode=0,stars=new Set(),selected=0
 try{stars=new Set(JSON.parse(localStorage.inkRealStars||'[]'))}catch{}
 let usd=true,RATE=__RATE__;try{usd=localStorage.inkRadarCur!=='ETH'}catch{}
@@ -371,9 +371,9 @@ function measure(i){metric=i;refresh()}
 
 function openBox(html){$('detail').innerHTML=html;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0}
 
-function view(i,jump=false){const board=$('board');board.style.minHeight=jump?'':Math.min(innerHeight,Math.max(0,innerHeight-board.getBoundingClientRect().top))+'px';tab=i;query='';sort='v';desc=true;const left=$('nav').scrollLeft;render();$('nav').scrollLeft=left;if(jump)$('board').scrollIntoView({block:'start'})}
+function view(i,jump=false){if(!sections[i])return;const board=$('board');board.style.minHeight=jump?'':Math.min(innerHeight,Math.max(0,innerHeight-board.getBoundingClientRect().top))+'px';tab=i;query='';sort='v';desc=true;const left=$('nav').scrollLeft;render();$('nav').scrollLeft=left;if(jump)$('board').scrollIntoView({block:'start'})}
 function star(i){stars.has(base[i].collection)?stars.delete(base[i].collection):stars.add(base[i].collection);try{localStorage.inkRealStars=JSON.stringify([...stars])}catch{}results();if($('modal').open)collection(i,mode)}
-function render(){$('nav').innerHTML=group(sections,tab,'view');$('tools').innerHTML='<input type=search id=search placeholder="Search collections" aria-label="Search collections"><small class="push muted">'+(tab===1?stars.size+' saved':tab===5?'Wallet signals · up to 24h':tab>=2?'Matched sales sample':(usd?'USD':'ETH')+' · '+periods[per]+' · Buyers sampled')+'</small>';$('search').value=query;$('search').oninput=e=>{query=e.target.value;results()};results()}
+function render(){$('nav').innerHTML=sections.map((name,i)=>name?'<button data-tab="'+i+'" class="'+(tab===i?'on':'')+'" onclick="view('+i+')">'+name+'</button>':'').join('');$('tools').innerHTML='<input type=search id=search placeholder="Search collections" aria-label="Search collections"><small class="push muted">'+(tab===1?stars.size+' saved':tab===5?'Wallet signals · up to 24h':tab>=2?'Matched sales sample':(usd?'USD':'ETH')+' · '+periods[per]+' · Buyers sampled')+'</small>';$('search').value=query;$('search').oninput=e=>{query=e.target.value;results()};results()}
 function order(k){desc=k===sort?!desc:true;sort=k;results()}
 function table(t,arr){return arr.length?'<div class=scroll><table><thead><tr>'+t.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+arr.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<div class=empty>No matching results</div>'}
 function spark(b){let a=b.floors;if(a.length<2)return '—';let lo=Math.min(...a),h=Math.max(...a)-lo||1;return '<svg class=spark viewBox="0 0 106 34"><polyline stroke="'+(a.at(-1)>a[0]?'#61dfbd':'#ff849d')+'" stroke-width="1.8" fill="none" points="'+a.map((v,k)=>k*105/(a.length-1)+','+(31-(v-lo)*28/h)).join(' ')+'"/></svg>'}
@@ -562,7 +562,7 @@ function show(btn,i){
 function later(){if(!pinned)timer=setTimeout(hide,180)}
 function decorate(){
  hide()
- Array.from(nav.children).forEach((b,i)=>{
+ Array.from(nav.children).forEach(b=>{const i=Number(b.dataset.tab);
  const wrap=document.createElement('div'),q=document.createElement('button')
  wrap.className='category';wrap.style.order=[0,1,4,5,6,7,2,3,1][i]
  b.replaceWith(wrap);wrap.append(b,q)
