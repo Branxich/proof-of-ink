@@ -27,13 +27,39 @@ launches=read('launches')
 import time
 verified=read('opensea-pages')
 final=read('progress').get('finalized',0)
+from collections import Counter
+samples=read('launch-trades')
+def activity(sample,first):
+ at=sample.get('at',0)
+ if at<now-3600:return
+ deals={};pairs=set()
+ for ts,contract,token,buyer,seller,tx,value in sample.get('rows',[]):
+  if not ts or not max(first,at-86400)<=ts<=at or not wallet(buyer) or not wallet(seller) or not value or value<=0:continue
+  buyer,seller=buyer.lower(),seller.lower()
+  if buyer==seller or '0x'+'0'*40 in (buyer,seller) or not isinstance(tx,str) or not re.fullmatch('0x[a-fA-F0-9]{64}',tx):continue
+  key=(contract,token,buyer,seller)
+  pairs.add(key)
+  deals[tx.lower(),key]=value
+ counts=Counter();amount=Counter();seen=set()
+ for (tx,(addr,token,buyer,seller)),v in deals.items():
+  if (addr,token,seller,buyer) in pairs:continue
+  amount[buyer]+=v
+  if (tx,buyer) not in seen:
+   seen.add((tx,buyer))
+   counts[buyer]+=1
+ if len(counts)<3 or len({tx for tx,b in seen})<3:return
+ if max(counts.values())*2>sum(counts.values()) or max(amount.values())*2>sum(amount.values()):return
+ return dict(buyers=len(counts),sales=len(seen),volume=sum(amount.values())/1e18)
 fresh=[]
 for slug,x in launches.items():
  if verified.get(slug,0)<time.time()-86400:continue
  if not now-259200<=x.get('first',0)<=now or slug not in catalog or not re.fullmatch('[a-zA-Z0-9_.-]+',slug):continue
  c=catalog[slug]
  t=market.get(slug,{}).get('total',{})
- fresh.append(dict(slug=slug,name=re.sub(r"""[<>&"']""",'',c.get('name') or slug)[:65],minted=x['minted'],partial=x.get('next',0)<=final,first=x['first'],holders=t.get('num_owners'),sales=t.get('sales'),volume=t.get('volume') if t.get('volume_symbol') in ('ETH','WETH') else None,floor=t.get('floor_price') if t.get('floor_price_symbol') in ('ETH','WETH') else None))
+ if not t.get('sales') or not (t.get('floor_price') or 0)>0 or t.get('floor_price_symbol') not in ('ETH','WETH'):continue
+ pulse=activity(samples.get(slug,{}),x['first'])
+ if not pulse:continue
+ fresh.append(dict(**pulse,slug=slug,name=re.sub(r"""[<>&"']""",'',c.get('name') or slug)[:65],minted=x['minted'],partial=x.get('next',0)<=final,first=x['first'],holders=t.get('num_owners'),floor=t.get('floor_price') if t.get('floor_price_symbol') in ('ETH','WETH') else None))
 fresh.sort(key=lambda f:-f['first'])
 def compare(code):
  state=read('state/'+code)
