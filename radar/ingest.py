@@ -379,6 +379,28 @@ def launches(host):
     except Exception as e:print('::warning::Mint scan paused',type(e).__name__)
     finally:save('launches.json',db)
 
+def verify_pages():
+    verified=read('opensea-pages.json',{})
+    recent=[s for s,v in read('launches.json',{}).items() if now-259200<=v.get('first',0)<=now and re.fullmatch('[a-zA-Z0-9_.-]+',s) and s not in ('.','..')]
+    def check_page(slug):
+        if verified.get(slug,0)>now-21600 or time.monotonic()-started>560:return
+        link='https://opensea.io/collection/'+slug
+        try:
+            req=http.Request(link,headers={'Accept':'text/html','User-Agent':'ProofOfInk/1.0 (+https://proofofink.fun/)'})
+            with client.open(req,timeout=9) as res:
+                if res.status!=200:return
+                html=res.read(512000).decode('utf8','ignore')
+            if ('<link rel="canonical" href="'+link+'"') in html and 'Collection | OpenSea' in html:
+                verified[slug]=now
+            elif '<link rel="canonical"' in html or 'Page not found' in html:
+                verified.pop(slug,None)
+        except err.HTTPError as e:
+            if e.code in (404,410):verified.pop(slug,None)
+        except Exception:pass
+    with futures.ThreadPoolExecutor(max_workers=3) as pool:
+        list(pool.map(check_page,recent))
+    save('opensea-pages.json',{s:t for s,t in verified.items() if t>now-86400})
+    print('RADAR verified OpenSea pages',sum(verified.get(s,0)>now-86400 for s in recent))
 def main():
     host=chain()
     overview=read('market.json',{})
@@ -442,6 +464,7 @@ def main():
             run(pool,update,remaining,190 if initial else 475)
         task.result()
         scan.shutdown()
+        verify_pages()
         for s,v in read('launches.json',{}).items():
             if v.get('first',0)>=now-259200 and budget() and s not in changed:stats(s,overview)
         tracked=p.setdefault('tracked',{})
