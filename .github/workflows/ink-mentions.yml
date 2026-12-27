@@ -41,12 +41,12 @@ jobs:
               return json.load(urllib.request.urlopen(urllib.request.Request(url,headers={'X-API-Key':os.environ['KEY']}),timeout=45))
           def match(x):
               raw=x.get('fullText') or x.get('text') or ''
-              t=raw[(x.get('displayTextRange') or [0])[0]:].lower()
+              t=raw[(x.get('displayTextRange') or [0])[0]:].lower() if x.get('isReply') else raw.lower()
               t+=' '+' '.join(z.get('expandedUrl','') for z in (x.get('entities') or {}).get('urls',[]) if isinstance(z,dict)).lower()
               hits=[]
               for slug,c in cat.items():
                   name=(c.get('name') or '').strip().lower()
-                  alias={'wired':'@wiredonink|[$]wired|wired nfts?','quotrons':'@quotrons404|quotron ink|[$]quotron','octocore':'@octocore_ink','thinkers_':'@thinkersclub_'}.get(name)
+                  alias={'wired':'@wiredonink|[$]wired|wired nfts?','quotrons':'@quotrons404|quotron ink|[$]quotron|quotron nfts?','octocore':'@octocore_ink','thinkers_':'@thinkersclub_'}.get(name)
                   if (alias and re.search(r'(?<!\w)('+alias+r')(?!\w)',t)) or any(addr.lower() in t for addr in c.get('contracts',[])) or re.search(r'opensea\.io/collection/'+re.escape(slug.lower())+r'(?![\w-])',t) or (len(name)>=4 and re.search(r'(?<!\w)'+re.escape(name)+r'(?!\w)',t) and (name in ('quotrons','octocore','inkcelss','prtscn') or re.search(r'\bnfts?\b|opensea|minted|floor price|#\d+|@inkonchain',t))):
                       hits.append(slug)
               return hits
