@@ -24,9 +24,12 @@ def recent(kind,code):
  return sorted(a,key=lambda e:e['event_timestamp'],reverse=True)[:200]
 def wallet(w):return isinstance(w,str) and re.fullmatch('0x[a-fA-F0-9]{40}',w)
 launches=read('launches')
+import time
+verified=read('opensea-pages')
 final=read('progress').get('finalized',0)
 fresh=[]
 for slug,x in launches.items():
+ if verified.get(slug,0)<time.time()-86400:continue
  if not now-259200<=x.get('first',0)<=now or slug not in catalog or not re.fullmatch('[a-zA-Z0-9_.-]+',slug):continue
  c=catalog[slug]
  t=market.get(slug,{}).get('total',{})
