@@ -23,6 +23,51 @@ def recent(kind,code):
   if len(a)>=200:break
  return sorted(a,key=lambda e:e['event_timestamp'],reverse=True)[:200]
 def wallet(w):return isinstance(w,str) and re.fullmatch('0x[a-fA-F0-9]{40}',w)
+launches=read('launches')
+fresh=[]
+for slug,x in launches.items():
+ if not now-259200<=x.get('first',0)<=now or slug not in catalog or not re.fullmatch('[a-zA-Z0-9_.-]+',slug):continue
+ c=catalog[slug]
+ t=market.get(slug,{}).get('total',{})
+ fresh.append(dict(slug=slug,name=re.sub(r"""[<>&"']""",'',c.get('name') or slug)[:65],minted=x['minted'],first=x['first'],holders=t.get('num_owners'),sales=t.get('sales'),volume=t.get('volume') if t.get('volume_symbol') in ('ETH','WETH') else None,floor=t.get('floor_price') if t.get('floor_price_symbol') in ('ETH','WETH') else None))
+fresh.sort(key=lambda f:-f['first'])
+def compare(code):
+ state=read('state/'+code)
+ sale=state.get('sale',{})
+ hist=state.get('sale_history',{})
+ end=sale.get('through',0)
+ if now-end>86400:return None
+ start=end-14*86400
+ rows=[]
+ for day in days[:17]:
+  for e in read('sales/'+day+'/'+code).values():
+   if start-86400<e['event_timestamp']<=end:rows.append(e)
+ rows.sort(key=lambda e:e['event_timestamp'])
+ oldest=min(sale.get('first',end),hist.get('oldest',end))
+ if hist.get('complete'):oldest=0
+ elif hist.get('cursor') and rows:oldest=min(oldest,rows[0]['event_timestamp'])
+ if oldest>end-6*86400:return None
+ last={}
+ for e in rows:
+  token=(str(e.get('contract')),e['token'])
+  prev=last.get(token)
+  if e.get('buyer')==e.get('seller'):e['flag']=True
+  if prev and prev.get('buyer')==e.get('seller') and prev.get('seller')==e.get('buyer') and 0<e['event_timestamp']-prev['event_timestamp']<=86400 and prev.get('quantity')==e.get('quantity')==1:
+   prev['flag']=e['flag']=True
+  last[token]=e
+ def calc(organic):
+  counts=[0 if start+k*86400>=oldest else None for k in range(14)]
+  buyers=set();volume=0
+  for e in rows:
+   if e['event_timestamp']<=start or (organic and e.get('flag')):continue
+   k=13-(end-e['event_timestamp'])//86400
+   if counts[k]!=None:counts[k]+=1
+   if k>=11:
+    if e.get('buyer'):buyers.add(e['buyer'])
+    pay=e.get('payment') or {}
+    if pay.get('symbol') in ('ETH','WETH'):volume+=float(pay['quantity'])/10**int(pay['decimals'])
+  return dict(daily=counts,buy=len(buyers),v3=volume)
+ return [calc(False),calc(True)]
 for slug,m in market.items():
  st=schedule.get(slug,{})
  if not st.get('detailAt') or not st.get('active') or slug not in catalog:continue
@@ -52,7 +97,7 @@ for slug,m in market.items():
  intervals={v['interval']:v for v in m['intervals']}
  sale=read('state/'+code).get('sale',{})
  incomplete=st.get('pending') or sale.get('first',now)>now-6*86400 or (len(data)==200 and data[-1]['event_timestamp']>now-6*86400)
- items.append(dict(name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete)))
+ items.append(dict(name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete),trend=compare(code),asof=sale.get("through")))
 items.sort(key=lambda b:b['intervals'][1]['volume'] or 0,reverse=True)
 assert items and rates
 rate=round(statistics.median([r for _,r in sorted(rates,reverse=True)[:5]]),2)
@@ -69,7 +114,7 @@ for e in posts.values():
  e['ids']=[index[s] for s in e.pop('collections') if s in index]
  if e['ids']:events.append(e)
 events.sort(key=lambda e:e['date'],reverse=True)
-values=dict(SNAP=js(dict(at=date(now).isoformat(),items=items)),EVENTS=js(events),LIST=js(listings),DATE=label(now),XDATE=label(read('mentions/checkpoint')['until']),COUNT=len(items),RATE=rate)
+values=dict(SNAP=js(dict(at=date(now).isoformat(),fresh=fresh,items=items)),EVENTS=js(events),LIST=js(listings),DATE=label(now),XDATE=label(read('mentions/checkpoint')['until']),COUNT=len(items),RATE=rate)
 page=re.sub(r'__(SNAP|EVENTS|LIST|DATE|XDATE|COUNT|RATE)__',lambda m:str(values[m[1]]),Path('radar/page.html').read_text())
 out=Path('_site/radar');out.mkdir(exist_ok=True,parents=True)
 (out/'index.html').write_text(page)
