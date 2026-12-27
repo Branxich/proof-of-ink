@@ -24,12 +24,13 @@ def recent(kind,code):
  return sorted(a,key=lambda e:e['event_timestamp'],reverse=True)[:200]
 def wallet(w):return isinstance(w,str) and re.fullmatch('0x[a-fA-F0-9]{40}',w)
 launches=read('launches')
+final=read('progress').get('finalized',0)
 fresh=[]
 for slug,x in launches.items():
  if not now-259200<=x.get('first',0)<=now or slug not in catalog or not re.fullmatch('[a-zA-Z0-9_.-]+',slug):continue
  c=catalog[slug]
  t=market.get(slug,{}).get('total',{})
- fresh.append(dict(slug=slug,name=re.sub(r"""[<>&"']""",'',c.get('name') or slug)[:65],minted=x['minted'],first=x['first'],holders=t.get('num_owners'),sales=t.get('sales'),volume=t.get('volume') if t.get('volume_symbol') in ('ETH','WETH') else None,floor=t.get('floor_price') if t.get('floor_price_symbol') in ('ETH','WETH') else None))
+ fresh.append(dict(slug=slug,name=re.sub(r"""[<>&"']""",'',c.get('name') or slug)[:65],minted=x['minted'],partial=x.get('next',0)<=final,first=x['first'],holders=t.get('num_owners'),sales=t.get('sales'),volume=t.get('volume') if t.get('volume_symbol') in ('ETH','WETH') else None,floor=t.get('floor_price') if t.get('floor_price_symbol') in ('ETH','WETH') else None))
 fresh.sort(key=lambda f:-f['first'])
 def compare(code):
  state=read('state/'+code)
