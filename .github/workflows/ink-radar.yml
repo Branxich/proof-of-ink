@@ -5,7 +5,7 @@ on:
     paths: ['.github/workflows/ink-radar.yml', 'radar/ingest.py']
   workflow_dispatch:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '7-59/15 * * * *'
 permissions:
   contents: write
 concurrency:
