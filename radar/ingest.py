@@ -467,7 +467,28 @@ def main():
                 samples[s]=dict(at=now,rows=rows)
             run(pool,pulse,eligible,130)
             save('launch-trades.json',{s:samples[s] for s in eligible if s in samples})
-            run(pool,update,jobs,135 if initial else 280)
+            holders=read('top-holders.json',{})
+            first_pass=not holders
+            run(pool,update,jobs,135 if initial else (190 if first_pass else 270))
+            def holder(slug):
+                result=sea('collections/'+url.quote(slug,safe='')+'/holders',limit=20,sort_direction='desc')
+                if not result or not isinstance(result.get('holders'),list):return
+                candidates=[]
+                for row in result['holders']:
+                    w=str(row.get('address','')).lower()
+                    if not re.fullmatch('0x[a-f0-9]{40}',w) or int(w,16) in (0,57005):continue
+                    n=row.get('quantity')
+                    if str(n).isdigit() and int(n)>0:candidates.append((int(n),w))
+                if candidates:
+                    quantity,address=max(candidates)
+                    holders[slug]=dict(address=address,quantity=quantity,at=int(time.time()))
+                else:holders.pop(slug,None)
+            ranked=[s for s,v in status.items() if v.get('active') and v.get('detailAt')]
+            ranks={s:k for k,s in enumerate(p.get('ranking',[]))}
+            ranked.sort(key=lambda s:(holders.get(s,{}).get('at',0),ranks.get(s,9999)))
+            run(pool,holder,ranked,465 if first_pass else min(345,calls+70))
+            save('top-holders.json',holders)
+            print('RADAR holder coverage',sum(s in holders for s in ranked),len(ranked))
             def history14(s):
                 if budget():events(s,'sale',True)
             def needed(s):
