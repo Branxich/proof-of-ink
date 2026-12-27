@@ -443,7 +443,31 @@ def main():
         print('RADAR queued',len(jobs),flush=True)
         initial=not status
         with futures.ThreadPoolExecutor(max_workers=5) as pool:
-            run(pool,update,jobs,135 if initial else 220)
+            # Fetch an independent, recent sample even while historic cursors are pending.
+            samples=read('launch-trades.json',{})
+            eligible=[s for s,v in read('launches.json',{}).items() if s in catalog and now-259200<=v.get('first',0)<=now]
+            eligible.sort(key=lambda s:samples.get(s,{}).get('at',0))
+            def pulse(s):
+                item=stats(s,overview)
+                if not item:return
+                total=item['total']
+                if not total.get('sales') or not total.get('floor_price'):
+                    samples[s]=dict(at=now,rows=[])
+                    return
+                result=sea('events/collection/'+url.quote(s,safe=''),event_type='sale',after=now-86401,before=now,limit=200)
+                if not result or not isinstance(result.get('asset_events'),list):return
+                rows=[]
+                for e in result['asset_events']:
+                    nft=e.get('nft') or e.get('asset') or {}
+                    contract=str(nft.get('contract') or '').lower()
+                    if contract not in catalog[s]['contracts'] or nft.get('identifier') is None:continue
+                    pay=e.get('payment') or {}
+                    if pay.get('symbol') not in ('ETH','WETH') or not str(pay.get('quantity','')).isdigit() or not pay.get('quantity'):continue
+                    rows.append([e.get('event_timestamp'),contract,str(nft['identifier']),e.get('buyer'),e.get('seller'),e.get('transaction'),int(pay['quantity'])])
+                samples[s]=dict(at=now,rows=rows)
+            run(pool,pulse,eligible,130)
+            save('launch-trades.json',{s:samples[s] for s in eligible if s in samples})
+            run(pool,update,jobs,135 if initial else 280)
             def history14(s):
                 if budget():events(s,'sale',True)
             def needed(s):
