@@ -89,3 +89,4 @@ jobs:
             git pull --rebase origin ink-radar-data
           done
           exit 1
+
