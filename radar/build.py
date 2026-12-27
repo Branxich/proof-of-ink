@@ -13,7 +13,7 @@ schedule=read('schedule')
 now=max(x['time'] for x in market.values())
 days=[date(now-86400*i).date().isoformat() for i in range(91)]
 items=[];listings={};rates=[];points={}
-for day in days[:31]:
+for day in days[:34]:
  for key,row in read('floors/'+day).items():
   if row[1] and row[2]=='ETH':points.setdefault(row[0],[]).append(dict(time=int(key.split(':')[0]),token_unit=row[1]))
 def recent(kind,code):
@@ -113,7 +113,7 @@ for slug,m in market.items():
  for f in read('floor-history/'+code).get('prices',[]):
   if not f.get('token_unit'):continue
   if f.get('usd_price') and float(f['token_unit'])>=0.01:rates.append((f['time'],float(f['usd_price'])/float(f['token_unit'])))
-  if f['time']>=now-30*86400:prices.append(dict(time=f['time'],token_unit=float(f['token_unit'])))
+  if f['time']<=m['time']:prices.append(dict(time=f['time'],token_unit=float(f['token_unit'])))
  prices=sorted(prices+points.get(slug,[]),key=lambda v:v['time'])
  data=[]
  for e in recent('sales',code):
@@ -127,7 +127,14 @@ for slug,m in market.items():
  intervals={v['interval']:v for v in m['intervals']}
  sale=read('state/'+code).get('sale',{})
  incomplete=st.get('pending') or sale.get('first',now)>now-6*86400 or (len(data)==200 and data[-1]['event_timestamp']>now-6*86400)
- items.append(dict(name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete),trend=compare(code),asof=sale.get("through")))
+ ref=[]
+ for hours in (1,24,168,720):
+  cutoff=m['time']-hours*3600
+  pt=next((x for x in reversed(prices) if x['time']<=cutoff),None)
+  ref.append(pt['token_unit'] if pt and cutoff-pt['time']<=min(hours*3600,86400) else None)
+ ref.append(prices[0]['token_unit'] if prices and prices[0]['time']<m['time'] else None)
+ prices=[x for x in prices if x['time']>=m['time']-30*86400]
+ items.append(dict(floorRefs=ref,name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete),trend=compare(code),asof=sale.get("through")))
 items.sort(key=lambda b:b['intervals'][1]['volume'] or 0,reverse=True)
 assert items and rates
 rate=round(statistics.median([r for _,r in sorted(rates,reverse=True)[:5]]),2)
