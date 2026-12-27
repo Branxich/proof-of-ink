@@ -453,10 +453,10 @@ $('modal').onclick=e=>{if(e.target===$('modal'))$('modal').close()};refresh()
  const ago=d=>!d?'—':end-d<3600?Math.floor((end-d)/60)+'m ago':Math.floor((end-d)/3600)+'h ago'
  const qty=v=>v==null?'—':num(v),cash=v=>v==null?'—':money(v)
  const url=f=>'https://opensea.io/collection/'+encodeURIComponent(f.slug)
- const empty='No verified first mints in the last 72 hours yet.'
+ const empty='No new collections with a verified OpenSea page in the last 72 hours.'
  const bars=d=>{const m=Math.max(...d);return '<svg class=spark viewBox="0 0 106 34">'+d.map((v,k)=>'<rect x="'+(k*7.6).toFixed(1)+'" y="'+(33-v/m*30).toFixed(1)+'" width="5.4" height="'+(v/m*30).toFixed(1)+'" rx="1.5" fill="'+(k>=11?'#57e3ba':'#ffffff2e')+'"/>').join('')+'</svg>'}
  function justListed(){
- $('justlisted').innerHTML='<div class=row><i class=newdot></i><h2>Just listed</h2><small class=muted>First mint on Ink · last 72 hours</small><button class="push accent small" onclick="view(7)">All new listings →</button></div><div class=jl>'+
+ $('justlisted').innerHTML='<div class=row><i class=newdot></i><h2>Just listed</h2><small class=muted>OpenSea collections · first mint in 72h</small><button class="push accent small" onclick="view(7)">All new listings →</button></div><div class=jl>'+
  (fresh.slice(0,12).map(f=>'<a class=jcard target=_blank rel=noopener href="'+url(f)+'"><div class=jtop><span><b>'+f.name+' ↗</b><small>'+ago(f.first)+' · '+(qty(f.minted)+(f.partial?'+':''))+' minted</small></span></div><div class=jstats>'+[['Holders',qty(f.holders)],['Sales',qty(f.sales)],['Floor',price(f.floor)]].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div><div class=jmint>Volume <b>'+cash(f.volume)+'</b></div></a>').join('')||'<p class=rule style="grid-column:1/-1">'+empty+'</p>')+'</div>'
  }
  function risingList(q=''){
@@ -478,7 +478,7 @@ $('modal').onclick=e=>{if(e.target===$('modal'))$('modal').close()};refresh()
     table(['Collection','Sales · 3D','Change · 3D','Through UTC','Buyers · 3D','Volume · 3D','Floor','Sales · 14D'],list.map(x=>['<div class=coin>'+watch(x.i)+coin(x.i)+(isNew(x.i)?'<span class=tag>New</span>':'')+(!x.fresh3&&x.growth>=100?'<span class="tag fast">Fast</span>':'')+'</div>','<b>'+num(x.s3)+'</b>',x.fresh3?'<span class="tag hot">Just launched</span>':delta(x.growth),new Date(base[x.i].asof*1000).toISOString().slice(5,16).replace('T',' '),num(x.buy),money(x.v3),price(x.f),bars(x.daily)]))
   }else if(tab===7){
    const list=fresh.map((f,k)=>[f,k]).filter(([f])=>f.name.toLowerCase().includes(q))
-   $('results').innerHTML=('<p class=rule>First mint in the last 72 hours · + indicates a partial count · — means data is pending</p>')+table(['Collection','First mint','Minted','Holders','Floor','Sales','Volume'],list.map(([f])=>['<a class=coin target=_blank rel=noopener href="'+url(f)+'">'+f.name+' ↗</a>',ago(f.first),(qty(f.minted)+(f.partial?'+':'')),qty(f.holders),price(f.floor),qty(f.sales),cash(f.volume)]))
+   $('results').innerHTML=('<p class=rule>Verified OpenSea pages · first mint in the last 72 hours · + indicates a partial count · — means data is pending</p>')+table(['Collection','First mint','Minted','Holders','Floor','Sales','Volume'],list.map(([f])=>['<a class=coin target=_blank rel=noopener href="'+url(f)+'">'+f.name+' ↗</a>',ago(f.first),(qty(f.minted)+(f.partial?'+':'')),qty(f.holders),price(f.floor),qty(f.sales),cash(f.volume)]))
   }else before()
   if(tab===7&&!fresh.length)$('results').querySelector('.empty').textContent=empty;
  }
@@ -551,7 +551,7 @@ const tips=[
 'Individual NFT resales above the purchase price, ranked by gross profit. Both trades must appear in the sample and the purchase price must be positive.',
 'Activity alerts include 3+ net NFT purchases, 5+ net sales, 3+ near-floor buys in five minutes, 3+ listings in ten minutes or a daily volume increase of at least 50%. Open a signal for its exact rule.',
 'Collections with at least 20% more sales in the latest three days than in the previous three. Both periods need full coverage and the earlier one needs at least one sale.',
-'First mint in the last 72 hours on new Ink contracts, verified from finalized transfer logs. Sales are optional. Mint counts include tokens later burned. A plus sign means the scan is still catching up. A dash means unavailable.',
+'Only collections with a confirmed OpenSea page. First mint in the last 72 hours on new Ink contracts, verified from finalized transfer logs. Sales are optional. Mint counts include tokens later burned. A plus sign means the scan is still catching up. A dash means unavailable.',
 'Sampled posts and replies by @cruelhandeth and @OttoSuwen. A collection can be named directly or identified from the original post they replied to.']
 const nav=$('nav'),box=$('catHelp')
 let active,pinned,timer
