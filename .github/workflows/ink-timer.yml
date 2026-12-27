@@ -1,0 +1,62 @@
+name: Ink Radar timer
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '4 * * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ink-timer.yml']
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: ink-radar-timer
+  cancel-in-progress: false
+jobs:
+  monitor:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Check due collectors and request missing runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -u - <<'PY'
+          import datetime as dt, json, time, os, urllib.request as req, urllib.error as err
+          root='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']
+          def api(path,body=None):
+              request=req.Request(root+path,data=json.dumps(body).encode() if body else None,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github.raw+json' if path.startswith('/contents/') else 'application/vnd.github+json','Content-Type':'application/json'})
+              with req.urlopen(request,timeout=15) as r:
+                  data=r.read()
+                  return json.loads(data) if data else None
+          def check(name,file,period):
+              obj=api('/contents/data/nft/'+file+'?ref=ink-radar-data')
+              last=int(dt.datetime.fromisoformat(obj['updatedAt']).timestamp()) if name=='radar' else int(obj['until'])
+              due=last+period
+              now=int(time.time())
+              if now<due:return due
+              path='/actions/workflows/ink-'+name+'.yml'
+              runs=api(path+'/runs?branch=main&per_page=10')['workflow_runs']
+              if not runs or any(r['status']!='completed' for r in runs):return now+60
+              if runs[0]['conclusion']=='failure':
+                  print('::warning::Check failed collector',name,runs[0]['id'])
+                  return now+600
+              if now-dt.datetime.fromisoformat(runs[0]['created_at']).timestamp()<90:return now+60
+              api(path+'/dispatches',{'ref':'main'})
+              print('Requested',name,'age seconds',now-last)
+              return now+180
+          stop=time.monotonic()+64*60
+          tasks=[('radar','progress.json',900),('mentions','mentions/checkpoint.json',1800)]
+          wake={name:0 for name,_,_ in tasks}
+          while time.monotonic()<stop:
+              for name,file,period in tasks:
+                  if wake[name]>time.time():continue
+                  try:wake[name]=check(name,file,period)
+                  except (OSError,ValueError,KeyError) as exc:
+                      print('::warning::Check failed',name,type(exc).__name__,getattr(exc,'code',''))
+                      if getattr(exc,'code',0) in (401,403,404,422):raise SystemExit(1)
+                      wake[name]=time.time()+90
+                  print(name,'next check UTC',dt.datetime.fromtimestamp(wake[name],dt.timezone.utc))
+              time.sleep(max(1,min(stop-time.monotonic(),min(wake.values())-time.time())))
+          PY
