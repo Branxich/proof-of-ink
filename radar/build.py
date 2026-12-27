@@ -144,8 +144,9 @@ for e in posts.values():
  e['ids']=[index[s] for s in e.pop('collections') if s in index]
  if e['ids']:events.append(e)
 events.sort(key=lambda e:e['date'],reverse=True)
-values=dict(SNAP=js(dict(at=date(now).isoformat(),fresh=fresh,items=items)),EVENTS=js(events),LIST=js(listings),DATE=label(now),XDATE=label(read('mentions/checkpoint')['until']),COUNT=len(items),RATE=rate)
+values=dict(SNAP=js(dict(at=date(now).isoformat(),fresh=fresh,items=items,mentions=read('mentions/checkpoint')['until'])),EVENTS=js(events),LIST=js(listings),DATE=label(now),XDATE=label(read('mentions/checkpoint')['until']),COUNT=len(items),RATE=rate)
 page=re.sub(r'__(SNAP|EVENTS|LIST|DATE|XDATE|COUNT|RATE)__',lambda m:str(values[m[1]]),Path('radar/page.html').read_text())
 out=Path('_site/radar');out.mkdir(exist_ok=True,parents=True)
 (out/'index.html').write_text(page)
+(out/'version.json').write_text(js(dict(market=now,mentions=read('mentions/checkpoint')['until'])))
 print('Radar',label(now),len(items),'collections',len(events),'mentions',rate,'USD per ETH')
