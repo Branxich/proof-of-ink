@@ -99,6 +99,7 @@ def discover():
                 p['catalogCompleteAt']=now
                 break
     first,ranking=collect_page('seven_day_volume')
+    if front:p["newest"]=new
     if first and first.get('next'):
         second,more=collect_page('seven_day_volume',first['next'])
         ranking.extend(more)
@@ -203,6 +204,8 @@ def events(slug,kind,history=False):
     for d,items in pages.items():merge(('ownership-events' if kind=='transfer' else kind+'s')+'/'+d+'/'+code+'.json',items)
     cursor=res.get('next')
     if cursor and cursor==w.get('cursor'):raise SystemExit('Repeated event cursor')
+    if history and pages:
+        w['oldest']=min(w.get('oldest',now),min(e['event_timestamp'] for group in pages.values() for e in group.values()))
     w.update(until=before,since=after,cursor=cursor,updatedAt=stamp)
     if not history:w.setdefault('first',after)
     if not cursor:
@@ -272,6 +275,94 @@ def jobplan(overview,status,new):
             for _ in range(min(n,len(queue[i]))):result.append(queue[i].pop()[2])
     return result
 
+def mint_quantity(log):
+    ts=log['topics']
+    zero='0x'+'0'*64
+    if len(ts)!=4:return 0
+    if ts[0]==topic:return int(ts[1]==zero and ts[2]!=zero)
+    if ts[2]!=zero or ts[3]==zero:return 0
+    data=bytes.fromhex(log['data'][2:])
+    def word(i):
+        if i+32>len(data):raise ValueError()
+        return int.from_bytes(data[i:i+32],'big')
+    if ts[0]==single:return word(32)
+    if ts[0]!=batch:return 0
+    offset=word(32)
+    n=word(offset)
+    if n>len(data)//32:raise ValueError()
+    return sum(word(offset+32*(k+1)) for k in range(n))
+single='0xc3d58168c5ae7397731d063d5bbf3d657854427343f4c083240f7aacaa2d0f62'
+batch='0x4a39dc06d4c0dbc64b70af90fd698a233a518aa5d07e595d983b8c0526c8f7fb'
+def launches(host):
+    if not host:return
+    db=read('launches.json',{})
+    tip=p['finalized']
+    def call(method,args):
+        if time.monotonic()-started>485:raise TimeoutError()
+        return rpc(host,method,args)
+    def timestamp(n):return int(call('eth_getBlockByNumber',[hex(n),False])['timestamp'],16)
+    try:
+        cutoff=now-72*3600
+        lo,hi=0,tip
+        while lo+1<hi:
+            mid=(lo+hi)//2
+            if timestamp(mid)<cutoff:lo=mid
+            else:hi=mid
+        def check(s):
+            addrs=catalog[s]['contracts']
+            old=db.get(s,{})
+            if old.get('contracts')==addrs and old.get('old'):return
+            if old.get('contracts')==addrs and old.get('next',0)>lo:
+                return s,old
+            for a in addrs:
+                code=call('eth_getCode',[a,hex(lo)])
+                if not isinstance(code,str) or not code.startswith('0x'):raise ValueError()
+                if code!='0x':
+                    db[s]=dict(old=True,contracts=addrs)
+                    return
+            return s,dict(contracts=addrs,next=lo+1,minted=0)
+        candidates=list(dict.fromkeys(p.get('newest',[])+[s for s,v in db.items() if not v.get('old') and s in catalog]))
+        group={}
+        def safe(s):
+            try:return check(s)
+            except Exception:return None
+        with futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for result in pool.map(safe,candidates):
+                if result:
+                    s,v=result
+                    db[s]=group[s]=v
+        print('RADAR mint candidates',len(group),'checked',len(db),flush=True)
+        while group:
+            start=min(v['next'] for v in group.values())
+            if start>tip:break
+            end=min(start+1999,tip)
+            addresses={}
+            for s,v in group.items():
+                if v['next']<=end:
+                    for a in v['contracts']:addresses.setdefault(a,[]).append(s)
+            logs=[]
+            for k in range(0,len(addresses),50):
+                page=call('eth_getLogs',[dict(fromBlock=hex(start),toBlock=hex(end),address=list(addresses)[k:k+50],topics=[[topic,single,batch]])])
+                if not isinstance(page,list) or len(page)>=10000:raise ValueError()
+                logs.extend(page)
+            work={s:v.copy() for s,v in group.items()}
+            for log in sorted(logs,key=lambda x:int(x['blockNumber'],16)):
+                n=mint_quantity(log)
+                if not n or log.get('removed'):continue
+                height=int(log['blockNumber'],16)
+                for s in addresses[log['address'].lower()]:
+                    v=work[s]
+                    if height<v['next']:continue
+                    if not v.get('first'):
+                        v.update(first=timestamp(height),block=height,tx=log['transactionHash'])
+                    v['minted']+=n
+            for v in work.values():v['next']=max(v['next'],end+1)
+            group=work
+            db.update(work)
+        print('RADAR verified launches',sum(bool(x.get('first')) for x in db.values()))
+    except Exception as e:print('::warning::Mint scan paused',type(e).__name__)
+    finally:save('launches.json',db)
+
 def main():
     host=chain()
     overview=read('market.json',{})
@@ -308,15 +399,32 @@ def main():
         new=discover()
         for s,st in status.items():
             if s not in p.get('daily',[]):st['inDaily']=False
+        scan=futures.ThreadPoolExecutor(max_workers=1)
+        task=scan.submit(launches,host)
         jobs=jobplan(overview,status,set(new))
         print('RADAR queued',len(jobs),flush=True)
         initial=not status
         with futures.ThreadPoolExecutor(max_workers=5) as pool:
-            run(pool,update,jobs,135 if initial else 310)
+            run(pool,update,jobs,135 if initial else 220)
+            def history14(s):
+                if budget():events(s,'sale',True)
+            def needed(s):
+                st=read('state/'+pathid(s)+'.json',{})
+                h=st.get('sale_history',{})
+                return 'first' in st.get('sale',{}) and not h.get('complete') and h.get('oldest',now)>now-14*86400
+            active_slugs=[s for s in status if status[s].get('active')]
+            for _ in range(3):
+                todo=sorted(filter(needed,active_slugs),key=lambda s:read('state/'+pathid(s)+'.json',{}).get('sale_history',{}).get('updatedAt',''))
+                if not todo or calls>=383:break
+                run(pool,history14,todo,383)
             eligible=sorted([s for s,st in status.items() if st.get('detailAt') and st.get('active')],key=lambda s:(status[s].get('historyAt',0),s))
             run(pool,backfill,eligible,185 if initial else 421)
             remaining=[s for s in jobs if s not in changed and status.get(s,{}).get('last')!=now]
             run(pool,update,remaining,190 if initial else 475)
+        task.result()
+        scan.shutdown()
+        for s,v in read('launches.json',{}).items():
+            if v.get('first',0)>=now-259200 and budget() and s not in changed:stats(s,overview)
         tracked=p.setdefault('tracked',{})
         for s,st in status.items():
             if st.get('detailAt') and s in catalog:tracked[s]=catalog[s]['contracts']
