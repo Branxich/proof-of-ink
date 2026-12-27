@@ -9,6 +9,7 @@ def label(t):return date(t).strftime('%d %b %Y %H:%M UTC')
 def js(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<',r'\u003c')
 catalog=read('collections')
 market=read('market')
+holder_data=read('top-holders')
 schedule=read('schedule')
 now=max(x['time'] for x in market.values())
 days=[date(now-86400*i).date().isoformat() for i in range(91)]
@@ -134,7 +135,9 @@ for slug,m in market.items():
   ref.append(pt['token_unit'] if pt and cutoff-pt['time']<=min(hours*3600,86400) else None)
  ref.append(prices[0]['token_unit'] if prices and prices[0]['time']<m['time'] else None)
  prices=[x for x in prices if x['time']>=m['time']-30*86400]
- items.append(dict(floorRefs=ref,name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete),trend=compare(code),asof=sale.get("through")))
+ leader=holder_data.get(slug)
+ if leader and (not wallet(leader.get('address')) or not isinstance(leader.get('quantity'),int) or leader['quantity']<=0 or leader.get('at',0)<now-10800):leader=None
+ items.append(dict(holder=leader,floorRefs=ref,name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete),trend=compare(code),asof=sale.get("through")))
 items.sort(key=lambda b:b['intervals'][1]['volume'] or 0,reverse=True)
 assert items and rates
 rate=round(statistics.median([r for _,r in sorted(rates,reverse=True)[:5]]),2)
