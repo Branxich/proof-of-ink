@@ -41,4 +41,8 @@ jobs:
           git add -- data/nft
           git diff --cached --quiet && exit 0
           git commit -m "Save Ink NFT snapshot and collection cursors"
-          git push origin HEAD:ink-radar-data
+          for i in 1 2 3; do
+            git push origin HEAD:ink-radar-data && exit 0
+            git pull --rebase origin ink-radar-data
+          done
+          exit 1
