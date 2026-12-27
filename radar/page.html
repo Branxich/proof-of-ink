@@ -614,4 +614,20 @@ const original=render;render=function(){original();decorate()};decorate()
  }
  document.addEventListener('visibilitychange',check);setInterval(check,120000);check()
 })()
-</script><style>@media(max-width:660px){.coll th:nth-child(4),.coll td:nth-child(4){display:table-cell}.coll th,.coll td{font-size:12px;padding-inline:5px}.coll th button,.coll td:nth-child(2) b{font-size:12px}.coll .tag{display:none!important}.coll td:first-child{padding-left:6px}.coll td:nth-child(3){padding-right:4px}.coll td button.coin{max-width:28vw;white-space:normal;overflow-wrap:anywhere}.coll .avatar{width:22px;height:22px}.coll .coin{gap:3px}.coll .xflag{font-size:10px}}</style></html>
+</script><style>@media(max-width:660px){.coll th:nth-child(4),.coll td:nth-child(4){display:table-cell}.coll th,.coll td{font-size:12px;padding-inline:5px}.coll th button,.coll td:nth-child(2) b{font-size:12px}.coll .tag{display:none!important}.coll td:first-child{padding-left:6px}.coll td:nth-child(3){padding-right:4px}.coll td button.coin{max-width:28vw;white-space:normal;overflow-wrap:anywhere}.coll .avatar{width:22px;height:22px}.coll .coin{gap:3px}.coll .xflag{font-size:10px}}</style><style>
+@media(max-width:660px){
+#results table.coll{width:100%;min-width:0;table-layout:fixed}
+#results .coll :is(th,td){padding:10px 2px;font-size:clamp(10px,2.85vw,12px);white-space:normal;overflow-wrap:anywhere}
+#results .coll th button,#results .coll td b{font-size:inherit;white-space:normal;padding:0;letter-spacing:-.03em}
+#results .coll :is(th,td):first-child{width:36%;padding-left:5px}
+#results .coll :is(th,td):nth-child(2){width:23%}
+#results .coll :is(th,td):nth-child(3){width:20%}
+#results .coll :is(th,td):nth-child(4){width:21%;padding-right:4px}
+#results .coll :is(th,td):nth-child(n+5){display:none}
+#results .coll .coin{min-width:0;max-width:100%;flex-wrap:wrap;white-space:normal;overflow-wrap:anywhere;gap:3px;font-size:inherit}
+#results .coll button.coin{display:block;text-align:left}
+#results .coll .avatar{width:17px;height:17px;vertical-align:middle;margin-right:3px}
+#results .coll .xflag{font-size:10px;margin:2px 0;padding:2px 3px}
+#results .coll .star{font-size:15px;padding:1px}
+}
+</style></html>
