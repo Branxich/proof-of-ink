@@ -447,70 +447,43 @@ $('modal').onclick=e=>{if(e.target===$('modal'))$('modal').close()};refresh()
  window.setCur=function(i){usd=i===0;try{localStorage.inkRadarCur=usd?'USD':'ETH'}catch{}refresh()}
 
  /* ---------- Rising: new + fast-growing by sales ---------- */
- const launched=base.map(()=>null)
-
- const isNew=i=>false
+ const fresh=snapshot.fresh||[]
+ const launched=base.map(b=>fresh.find(f=>f.slug===b.collection)?.first)
+ const isNew=i=>!!launched[i]
+ const ago=d=>!d?'—':end-d<3600?Math.floor((end-d)/60)+'m ago':Math.floor((end-d)/3600)+'h ago'
+ const qty=v=>v==null?'—':num(v),cash=v=>v==null?'—':money(v)
+ const url=f=>'https://opensea.io/collection/'+encodeURIComponent(f.slug)
+ const empty='No verified first mints in the last 72 hours yet.'
  const bars=d=>{const m=Math.max(...d);return '<svg class=spark viewBox="0 0 106 34">'+d.map((v,k)=>'<rect x="'+(k*7.6).toFixed(1)+'" y="'+(33-v/m*30).toFixed(1)+'" width="5.4" height="'+(v/m*30).toFixed(1)+'" rx="1.5" fill="'+(k>=11?'#57e3ba':'#ffffff2e')+'"/>').join('')+'</svg>'}
- const ago=d=>'—'
-
- /* ---------- Just listed: new collections (demo) ---------- */
- const fresh=[]
-
-
-
-
-
-
-
-
-
-
  function justListed(){
-  $('justlisted').innerHTML='<div class=row><i class=newdot></i><h2>Just listed</h2><small class=muted>New collections on Ink · last 72 hours</small><button class="push accent small" onclick="view(7)">All new listings →</button></div><div class=jl>'+
-
-
-  '<p class=rule style="grid-column:1/-1">Collection launch dates are unavailable in this snapshot.</p></div>'
+ $('justlisted').innerHTML='<div class=row><i class=newdot></i><h2>Just listed</h2><small class=muted>First mint on Ink · last 72 hours</small><button class="push accent small" onclick="view(7)">All new listings →</button></div><div class=jl>'+
+ (fresh.slice(0,12).map(f=>'<a class=jcard target=_blank rel=noopener href="'+url(f)+'"><div class=jtop><span><b>'+f.name+' ↗</b><small>'+ago(f.first)+' · '+qty(f.minted)+' minted</small></span></div><div class=jstats>'+[['Holders',qty(f.holders)],['Sales',qty(f.sales)],['Floor',price(f.floor)]].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div><div class=jmint>Volume <b>'+cash(f.volume)+'</b></div></a>').join('')||'<p class=rule style="grid-column:1/-1">'+empty+'</p>')+'</div>'
  }
-
-
-
-
-
-
  function risingList(q=''){
  return base.flatMap((b,i)=>{
- if(b.more)return []
- let a=b.sales.filter(e=>e.event_timestamp>end-3*D&&(!organic||!e.flag)),p=b.sales.filter(e=>e.event_timestamp<=end-3*D&&e.event_timestamp>end-6*D&&(!organic||!e.flag)),growth=p.length?(a.length/p.length-1)*100:null
- if(growth==null||growth<20||!names[i].toLowerCase().includes(q))return []
- let daily=Array.from({length:14},(_,k)=>b.sales.filter(e=>e.event_timestamp>end-(14-k)*D&&e.event_timestamp<=end-(13-k)*D&&(!organic||!e.flag)).length)
- return [{i,name:names[i],f:data[i].f,daily,s3:a.length,fresh3:false,growth,buy:unique(a,'buyer'),v3:vol(a)}]
+ let t=b.trend?.[organic?1:0]
+ if(!t||!names[i].toLowerCase().includes(q))return []
+ let sum=a=>a.reduce((x,y)=>x+y,0),a=sum(t.daily.slice(-3)),p=sum(t.daily.slice(-6,-3))
+ if(!p||a*5<p*6)return []
+ return [{...t,i,name:names[i],f:data[i].f,s3:a,fresh3:false,growth:(a/p-1)*100}]
  }).sort((a,b)=>b.growth-a.growth)
  }
-
-
-
-
-
-
-
-
-
  /* ---------- tabs 6 (Rising) and 7 (New listings) ---------- */
  const before=results
  results=function(){
   const q=query.trim().toLowerCase()
   if(tab===6){
    const list=risingList(q)
-   $('results').innerHTML='<p class=rule>Sales up 20%+ over the last 3 days vs the 3 days before · Only comparable samples qualify</p>'+
-    table(['Collection','Sales · 3D','Change · 3D','Launched','Buyers · 3D','Volume · 3D','Floor','Sample sales · 14D'],list.map(x=>['<div class=coin>'+watch(x.i)+coin(x.i)+(isNew(x.i)?'<span class=tag>New</span>':'')+(!x.fresh3&&x.growth>=100?'<span class="tag fast">Fast</span>':'')+'</div>','<b>'+num(x.s3)+'</b>',x.fresh3?'<span class="tag hot">Just launched</span>':delta(x.growth),ago(launched[x.i]),num(x.buy),money(x.v3),price(x.f),bars(x.daily)]))
+   $('results').innerHTML='<p class=rule>Sales up 20%+ over the last 3 days vs the 3 days before · Compared through the latest complete scan per collection · Gaps in 14D charts may reflect pending history</p>'+
+    table(['Collection','Sales · 3D','Change · 3D','Through UTC','Buyers · 3D','Volume · 3D','Floor','Sales · 14D'],list.map(x=>['<div class=coin>'+watch(x.i)+coin(x.i)+(isNew(x.i)?'<span class=tag>New</span>':'')+(!x.fresh3&&x.growth>=100?'<span class="tag fast">Fast</span>':'')+'</div>','<b>'+num(x.s3)+'</b>',x.fresh3?'<span class="tag hot">Just launched</span>':delta(x.growth),new Date(base[x.i].asof*1000).toISOString().slice(5,16).replace('T',' '),num(x.buy),money(x.v3),price(x.f),bars(x.daily)]))
   }else if(tab===7){
    const list=fresh.map((f,k)=>[f,k]).filter(([f])=>f.name.toLowerCase().includes(q))
-   $('results').innerHTML=table(['Collection','Listed','Floor','vs mint','Minted','Sales','Holders'],list.map(([f,k])=>['<button class=coin onclick="freshInfo('+k+')">'+fav(k)+f.name+'</button>','<b>'+hrs(f.h)+'</b>',price(f.floor),vsMint(f),f.minted===100?'Minted out':f.minted+'%',num(f.sales),num(f.holders)]))
+   $('results').innerHTML=table(['Collection','First mint','Minted','Holders','Floor','Sales','Volume'],list.map(([f])=>['<a class=coin target=_blank rel=noopener href="'+url(f)+'">'+f.name+' ↗</a>',ago(f.first),qty(f.minted),qty(f.holders),price(f.floor),qty(f.sales),cash(f.volume)]))
   }else before()
-  if(tab===7&&!fresh.length)$('results').querySelector('.empty').textContent='Collection launch dates are unavailable in this snapshot.';if(tab>=6){const t=document.querySelector('#results table');if(t)t.classList.add('coll')}
+  if(tab===7&&!fresh.length)$('results').querySelector('.empty').textContent=empty;
  }
  const baseRender=render
- render=function(){baseRender();const s=document.querySelector('#tools small.push');if(s&&tab===6)s.textContent='Last 3 days vs previous 3';if(s&&tab===7)s.textContent='Last 72 hours · Not indexed'}
+ render=function(){baseRender();const s=document.querySelector('#tools small.push');if(s&&tab===6)s.textContent='Last 3 days vs previous 3';if(s&&tab===7)s.textContent='First mints · 72h'}
 
  /* ---------- hook into refresh ---------- */
  const baseRefresh=refresh
@@ -578,7 +551,7 @@ const tips=[
 'Individual NFT resales above the purchase price, ranked by gross profit. Both trades must appear in the sample and the purchase price must be positive.',
 'Activity alerts include 3+ net NFT purchases, 5+ net sales, 3+ near-floor buys in five minutes, 3+ listings in ten minutes or a daily volume increase of at least 50%. Open a signal for its exact rule.',
 'Collections with at least 20% more sales in the latest three days than in the previous three. Both periods need full coverage and the earlier one needs at least one sale.',
-'Collections launched in the last 72 hours. A verified launch date is required. This snapshot has no launch dates.',
+'First mint in the last 72 hours on new Ink contracts, verified from finalized transfer logs. Sales are optional. Mint counts include tokens later burned. A dash means unavailable.',
 'Sampled posts and replies by @cruelhandeth and @OttoSuwen. A collection can be named directly or identified from the original post they replied to.']
 const nav=$('nav'),box=$('catHelp')
 let active,pinned,timer
