@@ -1,0 +1,76 @@
+from pathlib import Path
+import datetime as dt, json,hashlib,re,statistics
+root=Path('snapshot/data/nft')
+def read(k):
+ p=root/(k+'.json')
+ return json.loads(p.read_text()) if p.exists() else {}
+def date(t):return dt.datetime.fromtimestamp(t,dt.timezone.utc)
+def label(t):return date(t).strftime('%d %b %Y %H:%M UTC')
+def js(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<',r'\u003c')
+catalog=read('collections')
+market=read('market')
+schedule=read('schedule')
+now=max(x['time'] for x in market.values())
+days=[date(now-86400*i).date().isoformat() for i in range(91)]
+items=[];listings={};rates=[];points={}
+for day in days[:31]:
+ for key,row in read('floors/'+day).items():
+  if row[1] and row[2]=='ETH':points.setdefault(row[0],[]).append(dict(time=int(key.split(':')[0]),token_unit=row[1]))
+def recent(kind,code):
+ a=[]
+ for day in days[:2 if kind=='listings' else 91]:
+  a.extend(read(f'{kind}/{day}/{code}').values())
+  if len(a)>=200:break
+ return sorted(a,key=lambda e:e['event_timestamp'],reverse=True)[:200]
+def wallet(w):return isinstance(w,str) and re.fullmatch('0x[a-fA-F0-9]{40}',w)
+for slug,m in market.items():
+ st=schedule.get(slug,{})
+ if not st.get('detailAt') or not st.get('active') or slug not in catalog:continue
+ t=m['total']
+ if t.get('volume_symbol') not in ('ETH','WETH'):continue
+ c=catalog[slug];code=hashlib.sha256(json.dumps(slug).encode()).hexdigest()[:16]
+ hist=[]
+ for v in read('history/'+code).values():
+  native=v.get('native') or {}
+  if native.get('symbol') in ('ETH','WETH') and native.get('unit') is not None:
+   hist.append(dict(time=v['time'],native=dict(unit=float(native['unit']))))
+ prices=[]
+ for f in read('floor-history/'+code).get('prices',[]):
+  if not f.get('token_unit'):continue
+  if f.get('usd_price') and float(f['token_unit'])>=0.01:rates.append((f['time'],float(f['usd_price'])/float(f['token_unit'])))
+  if f['time']>=now-30*86400:prices.append(dict(time=f['time'],token_unit=float(f['token_unit'])))
+ prices=sorted(prices+points.get(slug,[]),key=lambda v:v['time'])
+ data=[]
+ for e in recent('sales',code):
+  p=e.get('payment') or {}
+  if wallet(e.get('buyer')) and wallet(e.get('seller')) and p.get('symbol') in ('ETH','WETH') and p.get('quantity') and p.get('decimals')!=None:
+   data.append(dict(event_timestamp=e['event_timestamp'],token=str(e['token']),quantity=e.get('quantity',1),buyer=e['buyer'],seller=e['seller'],payment=dict(quantity=p['quantity'],decimals=p['decimals'])))
+ listings[slug]=[[e['event_timestamp'],e['maker'],str(e['token'])] for e in recent('listings',code) if wallet(e.get('maker'))]
+ name=re.sub(r"""[<>&"'\x00-\x1f]""",'',c.get('name') or slug)[:80]
+ pic=c.get('image') or ''
+ if not re.fullmatch(r'https://[a-zA-Z0-9.-]+\.seadn\.io/[a-zA-Z0-9./_?=%&+-]+',pic):pic='https://proofofink.fun/favicon.ico'
+ intervals={v['interval']:v for v in m['intervals']}
+ sale=read('state/'+code).get('sale',{})
+ incomplete=st.get('pending') or sale.get('first',now)>now-6*86400 or (len(data)==200 and data[-1]['event_timestamp']>now-6*86400)
+ items.append(dict(name=name,pic=pic,collection=slug,total=t,updated=label(m['time']),intervals=[intervals[w] for w in ('one_day','seven_day','thirty_day')],floor=dict(floor_prices=prices),history=dict(volume_history=hist),sales=data,more=bool(incomplete)))
+items.sort(key=lambda b:b['intervals'][1]['volume'] or 0,reverse=True)
+assert items and rates
+rate=round(statistics.median([r for _,r in sorted(rates,reverse=True)[:5]]),2)
+index={x['collection']:i for i,x in enumerate(items)}
+posts={x['id']:x for x in json.loads(Path('radar/archive.json').read_text())}
+for file in sorted((root/'mentions').glob('????-??-??.json')):
+ for k,x in json.loads(file.read_text()).items():
+  if not k.isdigit() or x['author'].lower() not in ('cruelhandeth','ottosuwen'):continue
+  e=dict(u='OttoSuwen' if x['author'].lower()=='ottosuwen' else 'cruelhandeth',date=x['createdAt'],id=k,msg=x['text'],type='Reply' if x['reply'] else 'Post',collections=x['collections'])
+  if x['via']=='parent' and x['parentId'].isdigit():e.update(parent=x['parentId'],source='View original post')
+  posts[k]=e
+events=[]
+for e in posts.values():
+ e['ids']=[index[s] for s in e.pop('collections') if s in index]
+ if e['ids']:events.append(e)
+events.sort(key=lambda e:e['date'],reverse=True)
+values=dict(SNAP=js(dict(at=date(now).isoformat(),items=items)),EVENTS=js(events),LIST=js(listings),DATE=label(now),XDATE=label(read('mentions/checkpoint')['until']),COUNT=len(items),RATE=rate)
+page=re.sub(r'__(SNAP|EVENTS|LIST|DATE|XDATE|COUNT|RATE)__',lambda m:str(values[m[1]]),Path('radar/page.html').read_text())
+out=Path('_site/radar');out.mkdir(exist_ok=True,parents=True)
+(out/'index.html').write_text(page)
+print('Radar',label(now),len(items),'collections',len(events),'mentions',rate,'USD per ETH')
