@@ -93,4 +93,14 @@ jobs:
             git pull --rebase origin ink-radar-data
           done
           exit 1
-
+  refresh-pages:
+    needs: mentions
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Publish the saved snapshot without collecting posts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run fetch.yml --repo "$GITHUB_REPOSITORY" --ref main -f publish_only=true
