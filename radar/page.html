@@ -371,7 +371,7 @@ function measure(i){metric=i;refresh()}
 
 function openBox(html){$('detail').innerHTML=html;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0}
 
-function view(i,jump=false){tab=i;query='';sort='v';desc=true;const left=$('nav').scrollLeft;render();$('nav').scrollLeft=left;if(jump)$('board').scrollIntoView({block:'start'})}
+function view(i,jump=false){const board=$('board');board.style.minHeight=jump?'':Math.min(innerHeight,Math.max(0,innerHeight-board.getBoundingClientRect().top))+'px';tab=i;query='';sort='v';desc=true;const left=$('nav').scrollLeft;render();$('nav').scrollLeft=left;if(jump)$('board').scrollIntoView({block:'start'})}
 function star(i){stars.has(base[i].collection)?stars.delete(base[i].collection):stars.add(base[i].collection);try{localStorage.inkRealStars=JSON.stringify([...stars])}catch{}results();if($('modal').open)collection(i,mode)}
 function render(){$('nav').innerHTML=group(sections,tab,'view');$('tools').innerHTML='<input type=search id=search placeholder="Search collections" aria-label="Search collections"><small class="push muted">'+(tab===1?stars.size+' saved':tab===5?'Wallet signals · up to 24h':tab>=2?'Matched sales sample':(usd?'USD':'ETH')+' · '+periods[per]+' · Buyers sampled')+'</small>';$('search').value=query;$('search').oninput=e=>{query=e.target.value;results()};results()}
 function order(k){desc=k===sort?!desc:true;sort=k;results()}
