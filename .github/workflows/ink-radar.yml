@@ -31,7 +31,13 @@ jobs:
         env:
           OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
           INK_RPC_URL: ${{ secrets.INK_RPC_URL }}
-        run: python3 radar/ingest.py
+        run: |
+          last=$(date -u -d "$(jq -r .updatedAt snapshot/data/nft/progress.json)" +%s)
+          if (( $(date +%s) - last < 885 )); then
+            echo 'Market snapshot still current'
+            exit 0
+          fi
+          python3 radar/ingest.py
       - name: Save completed checkpoints
         if: always() && hashFiles('snapshot/data/nft/progress.json') != ''
         working-directory: snapshot
