@@ -252,5 +252,21 @@
     "text": "Daily $QUOTRON and $WIRED bullpost",
     "url": "https://x.com/i/status/2137558929714638982",
     "via": "direct"
+  },
+  "2137567768107209080": {
+    "author": "OttoSuwen",
+    "collections": [
+      "inkonchain-172477686",
+      "inkonchain-308167968",
+      "inkonchain-420091889",
+      "inkonchain-676395149"
+    ],
+    "createdAt": "2026-12-28T15:14:04.000Z",
+    "id": "2137567768107209080",
+    "parentId": "",
+    "reply": false,
+    "text": "Reading all the @inkonchain articles on X to see if I have missed anything thus far",
+    "url": "https://x.com/i/status/2137567768107209080",
+    "via": "direct"
   }
 }
