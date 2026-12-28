@@ -60,4 +60,3 @@ jobs:
                   print(name,'next check UTC',dt.datetime.fromtimestamp(wake[name],dt.timezone.utc))
               time.sleep(max(1,min(stop-time.monotonic(),min(wake.values())-time.time())))
           PY
-
