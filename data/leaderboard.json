@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:44:59.562Z",
+ "updatedAt": "2026-12-28T01:45:19.011Z",
  "partial": [
   "2026-12-27"
  ],
@@ -813281,6 +813281,30 @@
    "viewCount": 870
   },
   {
+   "id": "2137035420995326145",
+   "createdAt": "2026-12-27T03:58:43.000Z",
+   "author": {
+    "id": "1371413485150556169",
+    "username": "Theodrooz",
+    "avatar": "https://pbs.twimg.com/profile_images/2035589514677383168/aRMeBj8z_normal.jpg"
+   },
+   "fullText": "Everyone’s bullish on $INK like it’s the greatest airdrop ever.\n\nMeanwhile the “50% ecosystem” is getting split between Kraken, Tydro, Nado, xStocks, Tether and 17 other partners before the actual users who’ve been on the chain for 2 years even get a look.\n\nEnjoy your crumbs.",
+   "likeCount": 42,
+   "viewCount": 4995
+  },
+  {
+   "id": "2137040294797627889",
+   "createdAt": "2026-12-27T04:18:05.000Z",
+   "author": {
+    "id": "1392336001310330887",
+    "username": "ninja_dev3",
+    "avatar": "https://pbs.twimg.com/profile_images/1990432314808303616/1BXYTYn1_normal.jpg"
+   },
+   "fullText": "Great take on what people are missing about the $INK airdrop @inkonchain.\n\nSome of us have been building on Ink since mainnet launched in Dec 2024. A massive wave of users only showed up recently right as a \"50% ecosystem\" bucket has to stretch across Kraken, Tydro, Nado,",
+   "likeCount": 11,
+   "viewCount": 1102
+  },
+  {
    "id": "2137055281284804733",
    "createdAt": "2026-12-27T05:17:38.000Z",
    "author": {
@@ -813363,6 +813387,18 @@
    "fullText": "[ 2026년 멍청한 짓 ]\nwired 한개 팔아서 3.3ETH\n안팔았으면 2배... 🥲\n\n현재 가지고 있는 것들\n@WiredonInk 1개 보유\n@nadoHQ 티어 2, 1개 보유\n@octocore_ink 15개 보유\n@otomate_trade 3개 보유\n@inkthehornet 4개 보유\n@Inkscore 4개 보유\n@Inkwell_trade  100불어치\n\n다음은 @ScrapCage 라고 본다 https://t.co/KwWGxSPrD4",
    "likeCount": 7,
    "viewCount": 332
+  },
+  {
+   "id": "2137075817847120271",
+   "createdAt": "2026-12-27T06:39:14.000Z",
+   "author": {
+    "id": "1748961698156056576",
+    "username": "ExpertCrypto98",
+    "avatar": "https://pbs.twimg.com/profile_images/2097372415345221632/ip9nLEIy_normal.jpg"
+   },
+   "fullText": "$INK is quietly building something BIG. 👀🔥\n\nJust look at what's happening across the Ink ecosystem!\n\n-Killer Apps\n-Trending Tokens\n-NFT Marketplace @opensea \n\nFrom Nado, Tydro, xStocks, Aero and Kraken to a growing list of apps, tokens and NFT projects — the ecosystem is https://t.co/TvfD0fvm1T",
+   "likeCount": 19,
+   "viewCount": 642
   },
   {
    "id": "2137079951316943035",
@@ -813665,6 +813701,18 @@
    "viewCount": 5940
   },
   {
+   "id": "2137204229982851481",
+   "createdAt": "2026-12-27T15:09:30.000Z",
+   "author": {
+    "id": "2135825055414206464",
+    "username": "Inkcome_ink",
+    "avatar": "https://pbs.twimg.com/profile_images/2135836340541333504/Y_i1jycI_normal.jpg"
+   },
+   "fullText": "What you can do from one Telegram chat with INKCOME:\n\n- farm the Ink airdrop\n- earn yield on ETH\n- supply to Tydro\n- schedule swaps\n- get your rewards claimed\n\nThat used to be 5 tabs.\n\nhttps://t.co/IjCNbxZJOB https://t.co/0vMQlTmS9Y",
+   "likeCount": 4,
+   "viewCount": 71
+  },
+  {
    "id": "2137204355027849569",
    "createdAt": "2026-12-27T15:10:00.000Z",
    "author": {
@@ -813684,9 +813732,21 @@
     "username": "0xxghostt",
     "avatar": "https://pbs.twimg.com/profile_images/1941842920299978752/jRpxMT7U_normal.jpg"
    },
-   "fullText": "Been digging into $BLOT and i think people are sleeping on it\n\nMost of ink right now is copy paste infra from other chains. @BlotWTF is actually building on top of what @inkonchain  already has: @nadoHQ  for perps, with @tydrohq  lending planned next\n\n@GiarcXBT and the @KittyPunchXYZ team have been working on this for ~1 year. they're an official nado builder code recipient and the nado account follows them. Nado only follows like 40 accounts\n\nhow it works:\n\n> trade nado perps through blot, earn BLP\n> BLP is a share of a USDT0 pool, and blot's fees mint more of it\n> stake BLOT and the same trades earn up to 2.5x the BLP\n> the boost is curve style, so you compete with other stakers to keep it\n\nthe plan is for that pool to feed everything else: blotswap liquidity, leverage products, lending on tydro\n\nand there's only 5,402 BLOT. no more can be minted\n\nperps terminal, blotswap v2/v3 and the launchpad are already live. LP incentives are supposed to drop in the next day or so\n\nmore volume > more fees > more BLP > more people fighting over 5,402 tokens\n\nsitting at $325k mcap \n\nbut if ink runs, i want to be holding the thing built on top of it\n\nwhen ink runs, it can $BLOT\n\nCA (ink): 0x05cF7fD68D07bFE5157b19d899e2efdF3ab11C63\nhttps://t.co/pTct0jkUNc",
+   "fullText": "Been digging into $BLOT and i think people are sleeping on it\n\nMost of ink right now is copy paste infra from other chains. @BlotWTF is actually building on top of what @inkonchain  already has: @nadoHQ  for perps, with @tydrohq  lending planned next\n\n@GiarcXBT and the https://t.co/8ALkkwEpuQ",
    "likeCount": 25,
-   "viewCount": 1985
+   "viewCount": 1987
+  },
+  {
+   "id": "2137208557476954199",
+   "createdAt": "2026-12-27T15:26:42.000Z",
+   "author": {
+    "id": "2011918171603943424",
+    "username": "BlotWTF",
+    "avatar": "https://pbs.twimg.com/profile_images/2012241440618041344/F2s05mJf_normal.jpg"
+   },
+   "fullText": "Well said, @0xxghostt.\n\nWe believe the native DEX and liquidity layer of Ink is still up for grabs. \n\nBlotSwap is uniquely positioned to slot in as the premier native DEX, powered by BLP economics and novel derivative products + tie ins with Nado + Tydro.",
+   "likeCount": 19,
+   "viewCount": 1030
   },
   {
    "id": "2137208644857217153",
@@ -813783,6 +813843,18 @@
    "fullText": "I've been collecting @inkonchain points on @krakenpro daily. So far I'm at 600 points. Could be something! https://t.co/yLte27xEwP",
    "likeCount": 3,
    "viewCount": 83
+  },
+  {
+   "id": "2137254184265126190",
+   "createdAt": "2026-12-27T18:28:00.000Z",
+   "author": {
+    "id": "2135825055414206464",
+    "username": "Inkcome_ink",
+    "avatar": "https://pbs.twimg.com/profile_images/2135836340541333504/Y_i1jycI_normal.jpg"
+   },
+   "fullText": "The one-tap strategies are there if you want something quick.\n\nIf you'd rather decide yourself, you can set how much goes to Tydro, how many swaps per week and how big they are.\n\nhttps://t.co/IjCNbxZJOB https://t.co/FQldhGO8h9",
+   "likeCount": 3,
+   "viewCount": 47
   },
   {
    "id": "2137258737169772938",
@@ -813912,9 +813984,9 @@
     "username": "Inkintosh",
     "avatar": "https://pbs.twimg.com/profile_images/2100305834848739328/0csv_5FQ_normal.jpg"
    },
-   "fullText": "Missed the @nadoHQ points and not a fan of perps?\n\nMissed the @tydrohq points?\n\nDon't sleep on @otomate_trade 👀\n\nTheir points program, in collaboration with @inkonchain, has JUST gone live! 🔥\n\nNo need to be a whale to get involved.\n\nExplore $IKT while we're still early, forge Companions and earn points through your activity.\n\nCould this be the next big opportunity on $INK ?\n\nJoin here 👇\nhttps://t.co/tsWG7fKfw3\n\nThe machine keeps working. 🖥️⚙️💜",
+   "fullText": "Missed the @nadoHQ points and not a fan of perps?\n\nMissed the @tydrohq points?\n\nDon't sleep on @otomate_trade 👀\n\nTheir points program, in collaboration with @inkonchain, has JUST gone live! 🔥\n\nNo need to be a whale to get involved.\n\nExplore $IKT while we're still early, forge https://t.co/KxWVWo0RyW",
    "likeCount": 8,
-   "viewCount": 498
+   "viewCount": 501
   },
   {
    "id": "2137323833925210218",
