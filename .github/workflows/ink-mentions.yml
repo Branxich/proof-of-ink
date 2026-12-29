@@ -1,106 +1,14 @@
 name: Ink Radar mentions
 on:
-  schedule:
-    - cron: '13-59/30 * * * *'
-  workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/workflows/ink-mentions.yml']
-permissions:
-  contents: write
+permissions: {}
 concurrency:
   group: ink-mentions
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  mentions:
+  paused:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ink-radar-data
-          sparse-checkout: |
-            data/nft/collections.json
-            data/nft/mentions
-          sparse-checkout-cone-mode: false
-      - name: Collect X mentions
-        env:
-          KEY: ${{ secrets.TWEETAPI_API_KEY }}
-        run: |
-          python3 - <<'PY'
-          import os,json,time,re,datetime,urllib.request,urllib.parse
-          from pathlib import Path
-          root=Path('data/nft/mentions')
-          root.mkdir(exist_ok=True)
-          cp=root/'checkpoint.json'
-          now=int(time.time())
-          if cp.exists() and now-json.loads(cp.read_text())['until']<1785:
-              print('Mentions checkpoint still current')
-              raise SystemExit(0)
-          start=json.loads(cp.read_text())['until']-600 if cp.exists() else now-3600
-          cat=json.loads(Path('data/nft/collections.json').read_text())
-          def api(path,**params):
-              url='https://api.tweetapi.com/tw-v2/'+path+'?'+urllib.parse.urlencode(params)
-              return json.load(urllib.request.urlopen(urllib.request.Request(url,headers={'X-API-Key':os.environ['KEY']}),timeout=45))
-          def match(x):
-              raw=x.get('fullText') or x.get('text') or ''
-              t=raw[(x.get('displayTextRange') or [0])[0]:].lower() if x.get('isReply') else raw.lower()
-              t+=' '+' '.join(z.get('expandedUrl','') for z in (x.get('entities') or {}).get('urls',[]) if isinstance(z,dict)).lower()
-              hits=[]
-              for slug,c in cat.items():
-                  name=(c.get('name') or '').strip().lower()
-                  alias={'wired':'@wiredonink|[$]wired|wired nfts?','quotrons':'@quotrons404|quotron ink|[$]quotron|quotron nfts?','octocore':'@octocore_ink','thinkers_':'@thinkersclub_'}.get(name)
-                  if (alias and re.search(r'(?<!\w)('+alias+r')(?!\w)',t)) or any(addr.lower() in t for addr in c.get('contracts',[])) or re.search(r'opensea\.io/collection/'+re.escape(slug.lower())+r'(?![\w-])',t) or (len(name)>=4 and re.search(r'(?<!\w)'+re.escape(name)+r'(?!\w)',t) and (name in ('quotrons','octocore','inkcelss','prtscn') or re.search(r'\bnfts?\b|opensea|minted|floor price|#\d+|@inkonchain',t))):
-                      hits.append(slug)
-              return hits
-          posts={}
-          cursor=''
-          for _ in range(25):
-              r=api('search',query=f'(from:cruelhandeth OR from:ottosuwen) -filter:retweets since_time:{start} until_time:{now}',type='Latest',**({'cursor':cursor} if cursor else {}))
-              if not isinstance(r['data'],list): raise ValueError('search data')
-              for x in r['data']:
-                  if x['author']['username'].lower() in ('cruelhandeth','ottosuwen') and not x.get('isRetweet'): posts[str(x['id'])]=x
-              nxt=r['pagination']['nextCursor']
-              if not nxt: break
-              if nxt==cursor: raise ValueError('repeated cursor')
-              cursor=nxt
-          else: raise ValueError('search limit')
-          direct={k:match(x) for k,x in posts.items()}
-          ids=list({str(x['replyTo']['tweetId']) for k,x in posts.items() if x.get('isReply') and not direct[k] and (x.get('replyTo') or {}).get('tweetId')})
-          parents={}
-          for i in range(0,len(ids),100):
-              for p in api('tweet/details-by-ids',ids=','.join(ids[i:i+100]))['data']['tweets']: parents[str(p['id'])]=p
-          days={}
-          for k,x in posts.items():
-              pid=str((x.get('replyTo') or {}).get('tweetId') or '')
-              hits=direct[k] or match(parents.get(pid,{}))
-              if not hits or (not direct[k] and len(hits)!=1):continue
-              date=datetime.datetime.fromisoformat(x['createdAt'].replace('Z','+00:00')).astimezone(datetime.timezone.utc)
-              f=root/(date.date().isoformat()+'.json')
-              if f not in days:days[f]=json.loads(f.read_text()) if f.exists() else {}
-              days[f][k]=dict(id=k,author=x['author']['username'],createdAt=x['createdAt'],text=x.get('fullText') or x.get('text'),collections=hits,reply=x.get('isReply',False),parentId=pid,via='direct' if direct[k] else 'parent',url='https://x.com/i/status/'+k)
-          for f,d in days.items():f.write_text(json.dumps(d,ensure_ascii=False,sort_keys=True,indent=2))
-          cp.write_text(json.dumps(dict(until=now,checked=len(posts),unavailableParents=len(set(ids)-parents.keys()),catalog=len(cat))))
-          print(cp.read_text())
-          PY
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/nft/mentions
-          git diff --cached --quiet && exit 0
-          git commit -m 'Update Ink Radar X mentions'
-          for i in 1 2 3; do
-            git push origin HEAD:ink-radar-data && exit 0
-            git pull --rebase origin ink-radar-data
-          done
-          exit 1
-  refresh-pages:
-    needs: mentions
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      actions: write
-    steps:
-      - name: Publish the saved snapshot without collecting posts
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run fetch.yml --repo "$GITHUB_REPOSITORY" --ref main -f publish_only=true
+      - run: echo "Ink Radar is paused"

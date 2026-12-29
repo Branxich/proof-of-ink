@@ -2,11 +2,7 @@ name: Proof of Ink
 on:
   push:
     branches: [main]
-    paths: ['data/leaderboard.json', 'index.html', 'data/source.json', 'scripts/test.js', 'radar/page.html', 'radar/build.py', 'radar/archive.json']
-  workflow_run:
-    workflows: ['Ink Radar data', 'Ink Radar mentions']
-    branches: [main]
-    types: [completed]
+    paths: ['data/leaderboard.json', 'index.html', 'data/source.json', 'scripts/test.js']
   schedule:
     - cron: '13,43 * * * *'
   workflow_dispatch:
@@ -28,7 +24,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 80
     outputs:
@@ -45,7 +40,7 @@ jobs:
           node-version: '22'
       - run: node scripts/test.js
       - name: Collect posts
-        if: ${{ github.event_name != 'workflow_run' && !inputs.publish_only && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, '[pages-only]')) }}
+        if: ${{ !inputs.publish_only && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, '[pages-only]')) }}
         env:
           TWEETAPI_API_KEY: ${{ secrets.TWEETAPI_API_KEY }}
           FETCH_DATE: ${{ inputs.day }}
@@ -72,18 +67,6 @@ jobs:
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
       - run: mkdir -p _site/data && cp index.html _site/ && cp data/leaderboard.json _site/data/
-      - uses: actions/checkout@v4
-        if: steps.history.outputs.deploy == 'true'
-        with:
-          ref: ink-radar-data
-          path: snapshot
-          persist-credentials: false
-          sparse-checkout: |
-            data/nft
-          sparse-checkout-cone-mode: false
-      - name: Render Ink Radar
-        if: steps.history.outputs.deploy == 'true'
-        run: python3 radar/build.py
       - uses: actions/upload-pages-artifact@v3
         if: steps.history.outputs.deploy == 'true'
         with:

@@ -2,64 +2,13 @@ name: Ink Radar data
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/ink-radar.yml', 'radar/ingest.py']
-  workflow_dispatch:
-  schedule:
-    - cron: '7-59/15 * * * *'
-permissions:
-  contents: write
+    paths: ['.github/workflows/ink-radar.yml']
+permissions: {}
 concurrency:
   group: ink-radar-data
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  ingest:
-    if: github.ref == 'refs/heads/main'
+  paused:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          ref: ink-radar-data
-          path: snapshot
-          sparse-checkout: |
-            data/nft
-          sparse-checkout-cone-mode: false
-      - name: Collect public Ink data
-        env:
-          OPENSEA_API_KEY: ${{ secrets.OPENSEA_API_KEY }}
-          INK_RPC_URL: ${{ secrets.INK_RPC_URL }}
-        run: |
-          last=$(date -u -d "$(jq -r .updatedAt snapshot/data/nft/progress.json)" +%s)
-          if (( $(date +%s) - last < 885 )); then
-            echo 'Market snapshot still current'
-            exit 0
-          fi
-          python3 radar/ingest.py
-      - name: Save completed checkpoints
-        if: always() && hashFiles('snapshot/data/nft/progress.json') != ''
-        working-directory: snapshot
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/nft
-          git diff --cached --quiet && exit 0
-          git commit -m "Save Ink NFT snapshot and collection cursors"
-          for i in 1 2 3; do
-            git push origin HEAD:ink-radar-data && exit 0
-            git pull --rebase origin ink-radar-data
-          done
-          exit 1
-  refresh-pages:
-    needs: ingest
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      actions: write
-    steps:
-      - name: Publish the saved snapshot without collecting posts
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run fetch.yml --repo "$GITHUB_REPOSITORY" --ref main -f publish_only=true
+      - run: echo "Ink Radar is paused"
