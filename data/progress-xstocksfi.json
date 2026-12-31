@@ -1,5 +1,5 @@
 {
-  "nextDay": "2026-12-30",
+  "nextDay": "2026-12-31",
   "pending": {},
   "terms": "(@xStocksFi OR \"xstocks\") -filter:replies",
   "emptyPages": {}
