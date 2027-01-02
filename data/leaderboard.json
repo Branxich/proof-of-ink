@@ -1,8 +1,6 @@
 {
- "updatedAt": "2027-01-02T02:07:52.812Z",
- "partial": [
-  "2027-01-01"
- ],
+ "updatedAt": "2027-01-02T02:08:35.881Z",
+ "partial": [],
  "data": [
   {
    "id": "1849309407651278891",
@@ -889181,6 +889179,18 @@
    "viewCount": 379
   },
   {
+   "id": "2138788195303108715",
+   "createdAt": "2027-01-01T00:03:37.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "HOW LARGE xSTOCKS TRADES WORK ON JTX\n\nSwapping through a liquidity pool isn't the only way to trade tokenized stocks.\n\nOn November 16, @xStocksFi announced it's live on @JTX_trade, bringing 1,000+ tokenized stocks and ETFs to @solana traders.\n\nThe integration uses xStocks RFQ. RFQ stands for request for quote: the trader requests a price for a specific trade, rather than relying only on the current price in a pool. Here, that means direct issuer quotes, with support for individual orders up to $1M.\n\n@xStocksFi summed up the launch as: \"Direct issuer quotes, live prices, options flow and real size.\"\n\nThe $1M figure is the maximum size of an individual order they announced, not a typical trade.\n\nWorth knowing: xStocks provide tokenized economic exposure rather than direct shareholder ownership, and they aren't available in the US or to US persons.\n\nIMPORTANT: Join the xPoints reward program to farm points when you hold, lend, and provide liquidity on your xStocks for a possible future airdrop like $INK in Q1 2027 and an xStocks token.\n\nSIGNUP:\nhttps://t.co/YwbHdrumdx",
+   "likeCount": 3,
+   "viewCount": 98
+  },
+  {
    "id": "2138788245370753437",
    "createdAt": "2027-01-01T00:03:49.000Z",
    "author": {
@@ -889227,6 +889237,18 @@
    "fullText": "sent a request, got accepted. 🤭\n\nnow we wait for the mint.\n\n999 free mints on @inkonchain, powered by @Kelvinoyibo.\n\ni love to see ittttt. 🙂‍↔️",
    "likeCount": 16,
    "viewCount": 373
+  },
+  {
+   "id": "2138789626064031896",
+   "createdAt": "2027-01-01T00:09:18.000Z",
+   "author": {
+    "id": "1079924800934592515",
+    "username": "ccipdev",
+    "avatar": "https://pbs.twimg.com/profile_images/2108202367497732096/nJbBB7lb_normal.jpg"
+   },
+   "fullText": "#CCIP · Thu, Dec 31\n1,492 messages · $21.6M moved\n$1.0K in fees · 0% paid in $LINK\nTop token: $syrupUSDC Maple Finance · $4.5M (21%)\nTop sender: xStocks · 236 messages (16%)\nBusiest lane: Ethereum → Monad · $4.9M\nCRE workflows: 27 messages (1.8%) · top: 0xee63…066d\n#Chainlink https://t.co/Ztq8XXmOYX",
+   "likeCount": 2,
+   "viewCount": 136
   },
   {
    "id": "2138789811322556496",
@@ -889311,6 +889333,18 @@
    "fullText": "My Ink Credit Score is 9 🐙\n\nI'm applying for the Crack Card free mint by @socialsrising on $INK\n\nApply before Tuesday 9 AM PST below ⏱️\nhttps://t.co/fEy9umZGQP",
    "likeCount": 0,
    "viewCount": 38
+  },
+  {
+   "id": "2138790868177801284",
+   "createdAt": "2027-01-01T00:14:14.000Z",
+   "author": {
+    "id": "2137367296846774272",
+    "username": "HookitEcosystem",
+    "avatar": "https://pbs.twimg.com/profile_images/2137573297940258816/SgnZwKIk_normal.jpg"
+   },
+   "fullText": "Introducing Low Tide.\n\nA new launchpad built on top of hookit v3 open rail, where communities launch coins together paired with @xStocksFi. \n\nThe first creature to reach 151 SIPHON goes live on hookit, for everyone at the same time.",
+   "likeCount": 49,
+   "viewCount": 2428
   },
   {
    "id": "2138791468164648971",
@@ -889668,9 +889702,21 @@
     "username": "shaeonxyz",
     "avatar": "https://pbs.twimg.com/profile_images/2130533906718060544/QvtQPlFO_normal.jpg"
    },
-   "fullText": "$INK tokenomics are looking interesting 👀\n\n@inkonchain has a fixed supply of 1B $INK.\n\nHere's the tokenomics:\n→ 50% - Ecosystem\n→ 37% - Network\n→ 10% - Team\n→ 3% - Public Sale\n\nThe biggest share goes to the ecosystem, including the community, Kraken Pro, Tydro, Nado and https://t.co/k6MN3pyUiC",
+   "fullText": "$INK tokenomics are looking interesting 👀\n\n@inkonchain has a fixed supply of 1B $INK.\n\nHere's the tokenomics:\n→ 50% - Ecosystem\n→ 37% - Network\n→ 10% - Team\n→ 3% - Public Sale\n\nThe biggest share goes to the ecosystem, including the community, Kraken Pro, Tydro, Nado and xStocks.\n\nTGE is targeted for Q1 2027.\n\nKeep farming. Keep claiming those daily points.\n\nLet's see how much the community gets.",
    "likeCount": 0,
    "viewCount": 89
+  },
+  {
+   "id": "2138800298328043865",
+   "createdAt": "2027-01-01T00:51:42.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "TOKENIZED STOCK VS. STOCK PERP: NOT THE SAME TRADE\n\nBoth let you trade exposure to Tesla or Nvidia onchain, but what you're holding is different.\n\nWith @xStocksFi, each token is backed 1:1 by the underlying stock or ETF, held in custody by a regulated institution. You can keep the token in your own wallet, send it onchain, or use it in DeFi. Dividends are automatically reinvested.\n\nA perpetual future, or perp, is a derivative contract that tracks a price. You don't hold a token backed by shares. Perp traders pay or receive funding payments, and leveraged positions can be liquidated.\n\nSimply holding an xStock in your wallet doesn't involve funding payments or liquidation. That changes if you add leverage or use it as collateral, and the token can still fall in value when the underlying stock does.\n\nBefore you trade, check which product you're actually opening.\n\nWorth knowing: xStocks provide tokenized economic exposure rather than direct shareholder ownership, and they aren't available in the US or to US persons.\n\nIMPORTANT: Join the xPoints reward program to farm points when you hold, lend, and provide liquidity on your xStocks for a possible future airdrop like $INK in Q1 2027 and an xStocks token.\n\nSIGNUP:\nhttps://t.co/YwbHdrumdx",
+   "likeCount": 0,
+   "viewCount": 36
   },
   {
    "id": "2138801532477030457",
@@ -889781,6 +889827,18 @@
    "viewCount": 27
   },
   {
+   "id": "2138805655041663006",
+   "createdAt": "2027-01-01T01:12:59.000Z",
+   "author": {
+    "id": "367599960",
+    "username": "IronMaidenJ",
+    "avatar": "https://pbs.twimg.com/profile_images/1743248738922176512/qP6I0eD9_normal.jpg"
+   },
+   "fullText": "I've won a 330% bonus and 1261.76 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 5
+  },
+  {
    "id": "2138806065907274031",
    "createdAt": "2027-01-01T01:14:37.000Z",
    "author": {
@@ -889815,6 +889873,42 @@
    "fullText": "2027 looks good on ink chain $ink",
    "likeCount": 0,
    "viewCount": 24
+  },
+  {
+   "id": "2138806686802403567",
+   "createdAt": "2027-01-01T01:17:05.000Z",
+   "author": {
+    "id": "1771417678651023360",
+    "username": "CCIPMetrics",
+    "avatar": "https://pbs.twimg.com/profile_images/1771418295612092416/Uepg7QpU_normal.jpg"
+   },
+   "fullText": "#CCIP today\nValue transferred: $22,172,760.5\nTop sent token: USDC: $7,092,257.7 (32.0%)\nTransactions: 1,452\nFees: $991.5\nTop sender: @xStocksFi: Tx: 225 (15.5%), Fees: $23.6 (2.4%)\n\nPools open. Stake your LINK today at https://t.co/2PucP3Emnu",
+   "likeCount": 38,
+   "viewCount": 844
+  },
+  {
+   "id": "2138807825975361699",
+   "createdAt": "2027-01-01T01:21:37.000Z",
+   "author": {
+    "id": "1939902458979131392",
+    "username": "StocksOnSolana",
+    "avatar": "https://pbs.twimg.com/profile_images/2113652104434987009/DQkMb3Ot_normal.jpg"
+   },
+   "fullText": "Tokenized stocks on Solana, last 24h:\n\n📈 $59.4M volume (-12.5%)\n💰 $3.8B market cap\n💧 $38.7M liquidity\n🧾 2,157 equities\n\nSunrise led volume: $29.6M vs xStocks $28.0M\n\nTop: $SPCX $11.3M · $ANT $10.1M · $TSLA $6.5M\n\nhttps://t.co/K4OQKs0BDT",
+   "likeCount": 0,
+   "viewCount": 23
+  },
+  {
+   "id": "2138808648340262964",
+   "createdAt": "2027-01-01T01:24:53.000Z",
+   "author": {
+    "id": "1456911831562219521",
+    "username": "metabloxx",
+    "avatar": "https://pbs.twimg.com/profile_images/2108701094415351808/2zc243t__normal.jpg"
+   },
+   "fullText": "The big difference here is PvE vs  PvP \n\nCoins dont get stuck pre graduation \n\nIf it doesnt launch you get your tokens back \n\nPair it with an @xStocksFi with the new Low Tide launchpad from $SIPHON https://t.co/Ny7mj9b1pW",
+   "likeCount": 10,
+   "viewCount": 494
   },
   {
    "id": "2138809318896202171",
@@ -889875,6 +889969,18 @@
    "fullText": "Minted mine first NFT of this year and it is Ink Cuz.\n\nSupply is only 999 and it is on Ink chain.\n\nThanks brother @Kelvinoyibo for the opportunity. https://t.co/pcVBY2XgQW",
    "likeCount": 61,
    "viewCount": 3453
+  },
+  {
+   "id": "2138813007794786605",
+   "createdAt": "2027-01-01T01:42:12.000Z",
+   "author": {
+    "id": "2109553424224403456",
+    "username": "SoFinancelab",
+    "avatar": "https://pbs.twimg.com/profile_images/2121589327205679104/QZ8P3zjN_normal.jpg"
+   },
+   "fullText": "$SPCXx +0.84%, $TSLAx +0.68%, $NVDAx -1.34% in 24h (1 Jan, 01:40 UTC).\n\nWall Street is closed today. These stock tokens still trade 24/7 on Solana.\n\nBuy with USDC, or pair the same stock to collect trading fees. Fees not guaranteed.\n\nWhich one starts your 2027?\n@xStocksFi @Backpack",
+   "likeCount": 2,
+   "viewCount": 22
   },
   {
    "id": "2138813430027145349",
@@ -889983,6 +890089,18 @@
    "fullText": "Happy new year @Kelvinoyibo\n\nWould mean a lot if you let me in, please. Give me that new head start. I want to be among those who minted the first NFT this year. 🙏🙏 Pretty please.\n\nFYI:\nHis launching a 999 collection on Ink chain using Opensea. Check page for more details.",
    "likeCount": 2,
    "viewCount": 333
+  },
+  {
+   "id": "2138817611483808250",
+   "createdAt": "2027-01-01T02:00:30.000Z",
+   "author": {
+    "id": "397868422",
+    "username": "megaserieupload",
+    "avatar": "https://pbs.twimg.com/profile_images/1983350478/Avatar_Logo_Final_normal.jpg"
+   },
+   "fullText": "I've won a 240% bonus and 148.77 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 3
   },
   {
    "id": "2138819687492297085",
@@ -890103,6 +890221,18 @@
    "fullText": "Not eligible for Ink Cuz\n\nNo Wired or BLOOP,&amp; request didn't get accepted even wallet for CS useless. So I'm watching from the sidelines while the minters cook and Santa cooks \n\n999 free on @inkonchain from @Kelvinoyibo.If any left, I'll be there for the public phase wen it comes",
    "likeCount": 2,
    "viewCount": 18
+  },
+  {
+   "id": "2138822789758914927",
+   "createdAt": "2027-01-01T02:21:05.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "HOW TO GROW YOUR YT-STRCx POSITION WITHOUT ADDING NEW MONEY: CLAIM YOUR DIVIDENDS AND BUY MORE YT 🧵\n\nMost @xStocksFi farmers buy YT-STRCx once, then let the dividends pile up in their wallet until expiry.\n\nThere's a better move. Claim your dividends during the season, use them to buy more YT, and let the bigger position farm more xPoints.\n\nHere's how it works on @pendle_fi and @ExponentFinance, with $100, $500 and $1,000 examples.\n\nWHY IT WORKS\n\nYT-STRCx pays you the dividends of a full STRCx, about 12.5% to 12.9% a year on a $99 asset. That's roughly $0.035 per YT per day.\n\nYT also gets cheaper every day as expiry gets closer:\n\n🔸 Pendle YT is about $2.74 today, about $1.99 by Jan 15 and about $1.19 by Jan 31.\n\n🔸 Exponent YT is about $3.31 today, about $2.42 by Jan 15 and about $1.48 by Jan 31.\n\nSo each dividend dollar you put back in buys more YT than your first dollar did. Every extra YT starts earning xPoints, dividends and spin bonuses right away.\n\nTo be clear, the cheaper YT also has fewer days left. The real win is that your dividends go back to work farming points instead of sitting idle.\n\nTHE PLAN\n1️⃣ Buy YT-STRCx now.\n\n2️⃣ Around Jan 15, claim your dividends and use them to buy more YT.\n\n3️⃣ Around Jan 31, claim again and buy more YT.\n\n4️⃣ After that, just hold and collect your remaining dividends until expiry.\n\nPENDLE (expires Feb 25, 2027)\n\n$100 buys 36.5 YT.\n• Jan 15: claim about $19 and buy 9.7 YT at $1.99, for 46.2 YT.\n\n• Jan 31: claim about $26 and buy 21.7 YT at $1.19, for 67.9 YT.\n\n• xPoints: about 1.2M instead of 830K, +45%.\n\n• Dividends still left after Jan 31: about $57.\n\n$500 buys 183 YT.\n• Jan 15: claim about $96 and buy 48 YT, for 231 YT.\n\n• Jan 31: claim about $130 and buy 109 YT, for 339 YT.\n\n• xPoints: about 6M instead of 4.1M.\n\n• Dividends left after Jan 31: about $286.\n\n$1,000 buys 365 YT.\n• Jan 15: claim about $192 and buy 97 YT, for 462 YT.\n\n• Jan 31: claim about $259 and buy 217 YT, for 679 YT.\n\n• xPoints: about 12M instead of 8.3M.\n\n• Dividends left after Jan 31: about $571.\n\nEXPONENT (expires Feb 26)\n\n$100 buys 30.2 YT.\n\n• Jan 15: claim about $15 and buy 6.4 YT at $2.42, for 36.6 YT.\n\n• Jan 31: claim about $20 and buy 13.5 YT at $1.48, for 50 YT.\n\n• xPoints: about 940K instead of 700K, +35%.\n\n• Dividends left after Jan 31: about $43.\n\n$500 buys 151 YT.\n• Jan 15: claim about $77 and buy 32 YT, for 183 YT.\n\n• Jan 31: claim about $100 and buy 67 YT, for 250 YT.\n\n• xPoints: about 4.7M instead of 3.5M.\n\n• Dividends left after Jan 31: about $213.\n\n$1,000 buys 302 YT.\n• Jan 15: claim about $154 and buy 64 YT, for 366 YT.\n\n• Jan 31: claim about $199 and buy 135 YT, for 500 YT.\n\n• xPoints: about 9.4M instead of 7M.\n\n• Dividends left after Jan 31: about $425.\n\nADD THE DAILY SPIN\n\nAll of those are base xPoints. The daily spin boosts yesterday's points by 0% to 1,000%, and a bigger YT position means every spin lands on a bigger base.\n\nWith a 2x average spin, compounding gets you:\n• Pendle: about 2.4M with $100, 12M with $500 and 24M with $1,000\n• Exponent: about 1.9M with $100, 9.4M with $500 and 18.9M with $1,000\n\nThat's enough to put a $500 Pendle farmer into the xMD tier (10M+).\n\nPENDLE vs EXPONENT\n\nPendle gets the bigger boost from compounding (+45% vs +35%) because its YT is cheaper. Exponent runs on Solana, where claiming and buying cost cents. On Ethereum, gas can eat a big share of a $20 claim, so smaller Pendle positions may be better off reinvesting only once, around Jan 31.\n\nTIPS:\n✅Claim and reinvest from the same wallet you registered for xPoints. \n\n✅Don't reinvest after mid-February. With only a few days left, new YT has little time to earn.\n\n✅Check the implied APY before you buy. If it rises, YT costs more. If it drops, your dividends buy even more.\n\n⚠️RISKS⚠️\n• YT is worth zero at expiry, so reinvesting means more money is exposed to that decay.\n• The STRC dividend is variable. If it drops, your claims and your reinvestments shrink.\n\n🧵👇👇👇",
+   "likeCount": 0,
+   "viewCount": 48
   },
   {
    "id": "2138822892876185974",
@@ -890321,6 +890451,18 @@
    "viewCount": 33
   },
   {
+   "id": "2138833402673414455",
+   "createdAt": "2027-01-01T03:03:15.000Z",
+   "author": {
+    "id": "1610971917929910272",
+    "username": "VAgulov",
+    "avatar": "https://pbs.twimg.com/profile_images/2012771133850820608/aIrFFfCn_normal.jpg"
+   },
+   "fullText": "I've won a 240% bonus and 33.92 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 5
+  },
+  {
    "id": "2138833952198516998",
    "createdAt": "2027-01-01T03:05:26.000Z",
    "author": {
@@ -890331,6 +890473,18 @@
    "fullText": "Not eligible for Ink Cuz 😔\n\nNo Wired or BLOOP in the bag, and my group chat request didn't get accepted. So I'm watching from the sidelines while the minters cook.\n\n999 free on @inkonchain from @Kelvinoyibo. If any are left, I'll be right there for the public phase. https://t.co/ufZTTGs3KW",
    "likeCount": 2,
    "viewCount": 22
+  },
+  {
+   "id": "2138835040524247231",
+   "createdAt": "2027-01-01T03:09:45.000Z",
+   "author": {
+    "id": "1578414649741017088",
+    "username": "Igor60031584",
+    "avatar": "https://pbs.twimg.com/profile_images/2103058775074836480/-NmYf4AI_normal.jpg"
+   },
+   "fullText": "I've won a 360% bonus and 56000.14 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 2,
+   "viewCount": 51
   },
   {
    "id": "2138835082052067345",
@@ -890585,6 +890739,18 @@
    "viewCount": 221
   },
   {
+   "id": "2138845607556948387",
+   "createdAt": "2027-01-01T03:51:45.000Z",
+   "author": {
+    "id": "1885092477763289088",
+    "username": "RobyNouchka",
+    "avatar": "https://pbs.twimg.com/profile_images/2082478291294773248/sl-t1heP_normal.jpg"
+   },
+   "fullText": "I've won a 340% bonus and 4002.02 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 5
+  },
+  {
    "id": "2138845673877577829",
    "createdAt": "2027-01-01T03:52:01.000Z",
    "author": {
@@ -890678,7 +890844,7 @@
    },
    "fullText": "kraken's $INK is coming in Q1 2027, and the ecosystem is already getting interesting.\n\nbut where should you actually farm? let's take a closer look at the ink ecosystem and the projects worth farming:\n\n✓ Airdrop and point Farming \n\n1. xStocks (@xStocksFi)\n\n- Backed by: Kraken / https://t.co/I35oWepfSM",
    "likeCount": 41,
-   "viewCount": 2489
+   "viewCount": 2491
   },
   {
    "id": "2138852847743574108",
@@ -890715,6 +890881,18 @@
    "fullText": "$MNTA reconvery is happening fast \n\nAfter lots of Fud, tge @MANTA__exchange dev kept going and the community supporting \n\nFrom $45k FDV to $131k FDV \n\nThere are rumours that the @inkonchain team is supporting manta. If that’s true, $MNTA could soon hit $1m FDV \n\nThe community is https://t.co/M0pJE0ESpa",
    "likeCount": 27,
    "viewCount": 1360
+  },
+  {
+   "id": "2138856080583413941",
+   "createdAt": "2027-01-01T04:33:22.000Z",
+   "author": {
+    "id": "2124121393025650688",
+    "username": "YourCharizard",
+    "avatar": "https://pbs.twimg.com/profile_images/2124121981671051264/Y42REXj8_normal.jpg"
+   },
+   "fullText": "Building for the @xStocksFi community - Day 30. 🛠️\n\n​30 consecutive days of tracking tokenized equities. And today, I’m digging into why yield-chasers frequently overlook the single biggest cost factor: bid-ask spread. 🐉\n\n​High headline APYs are alluring, but entry friction can https://t.co/8AMs5oKK1y",
+   "likeCount": 1,
+   "viewCount": 9
   },
   {
    "id": "2138856101852459121",
@@ -890799,6 +890977,18 @@
    "fullText": "🤝 Collabs secured for my community!\n\n🐱 🔗 @wirelingsonink  on Ink\n\nA collection of 999 unique baby cat NFTs on Ink Chain.\n\n⛓️ Chain: Ink\n🎨 Supply: 999\n💰 Mint: Free\n📅 Mint Date: TBA\n\nGiveaway live soon in DC👇\n\nhttps://t.co/UW6PmCOVLa https://t.co/r46Up912v7",
    "likeCount": 4,
    "viewCount": 97
+  },
+  {
+   "id": "2138863665352769571",
+   "createdAt": "2027-01-01T05:03:30.000Z",
+   "author": {
+    "id": "1575136604833796097",
+    "username": "moya88883382",
+    "avatar": "https://pbs.twimg.com/profile_images/2002002255235739648/OCWKkuej_normal.jpg"
+   },
+   "fullText": "오늘 Points에서 360% 보너스와 156867.6포인트를 받았어요. @xStocksFi에 같이 가입해요",
+   "likeCount": 0,
+   "viewCount": 2
   },
   {
    "id": "2138863905539568018",
@@ -890919,6 +891109,18 @@
    "fullText": "So $MANTA is moving back from the bottom of 50k FDV.\n\n@MANTA__exchange just announced something really huge.\n\nA new tech which nobody have seen ERC-410 and this is going to be in @inkonchain \n\nWe are so back with the new year. https://t.co/yj2fyXQ3jI",
    "likeCount": 92,
    "viewCount": 4453
+  },
+  {
+   "id": "2138872982206566824",
+   "createdAt": "2027-01-01T05:40:31.000Z",
+   "author": {
+    "id": "1613506719006466049",
+    "username": "PereSerraE",
+    "avatar": "https://pbs.twimg.com/profile_images/1857881480992575488/D9-AILA4_normal.jpg"
+   },
+   "fullText": "I've won a 240% bonus and 24.48 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 11
   },
   {
    "id": "2138873052574412984",
@@ -891159,6 +891361,18 @@
    "fullText": "My @inkonchain blocks are on their way to becoming something. Kept safe by @BlockBondETH\n\nhttps://t.co/ipmkl123TH\n\nVerify code VATUA9UT\n\nFree whitelist mint.",
    "likeCount": 0,
    "viewCount": 12
+  },
+  {
+   "id": "2138883562309063064",
+   "createdAt": "2027-01-01T06:22:34.000Z",
+   "author": {
+    "id": "1768137079454920704",
+    "username": "Earningidea7",
+    "avatar": "https://pbs.twimg.com/profile_images/1981961474999300096/WB2Wfibj_normal.jpg"
+   },
+   "fullText": "I've won a 110% bonus and 3483.75 points today on xPoints. Join me @xStocksFi https://t.co/VYB1kHS2hw",
+   "likeCount": 0,
+   "viewCount": 11
   },
   {
    "id": "2138884285683945912",
@@ -891569,6 +891783,18 @@
    "viewCount": 538
   },
   {
+   "id": "2138896265480216980",
+   "createdAt": "2027-01-01T07:13:03.000Z",
+   "author": {
+    "id": "908764668046577664",
+    "username": "twitta_x",
+    "avatar": "https://pbs.twimg.com/profile_images/1978564288303284224/0lZf8nLd_normal.jpg"
+   },
+   "fullText": "What a year @xStocksFi had.\n\n-A massive 14x growth on holders is no simple feat. \n\nHappy new year xStocks family. 🎉 https://t.co/qRBjYaVQwT",
+   "likeCount": 18,
+   "viewCount": 451
+  },
+  {
    "id": "2138896297302385049",
    "createdAt": "2027-01-01T07:13:10.000Z",
    "author": {
@@ -891905,6 +892131,18 @@
    "viewCount": 56
   },
   {
+   "id": "2138905463534006323",
+   "createdAt": "2027-01-01T07:49:36.000Z",
+   "author": {
+    "id": "1524703702581395456",
+    "username": "AlChernega",
+    "avatar": "https://pbs.twimg.com/profile_images/1939749922770751488/YafUwHtO_normal.jpg"
+   },
+   "fullText": "gm @xStocksFi  🫡\n\ngm stocks onchain\ngm 24/7 markets\ngm tokenized equities\ngm ETFs\ngm RWA\ngm tokenization\ngm real-world assets\ngm global investing",
+   "likeCount": 22,
+   "viewCount": 237
+  },
+  {
    "id": "2138905567909540194",
    "createdAt": "2027-01-01T07:50:00.000Z",
    "author": {
@@ -892097,6 +892335,18 @@
    "viewCount": 182
   },
   {
+   "id": "2138911343780720766",
+   "createdAt": "2027-01-01T08:12:58.000Z",
+   "author": {
+    "id": "1957104790519070720",
+    "username": "v_crypto_s",
+    "avatar": "https://pbs.twimg.com/profile_images/1958165082866634752/RKLtWjbR_normal.jpg"
+   },
+   "fullText": "I've won a 390% bonus and 3429.18 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 1,
+   "viewCount": 63
+  },
+  {
    "id": "2138911785956888747",
    "createdAt": "2027-01-01T08:14:43.000Z",
    "author": {
@@ -892133,6 +892383,18 @@
    "viewCount": 36
   },
   {
+   "id": "2138912366360441210",
+   "createdAt": "2027-01-01T08:17:01.000Z",
+   "author": {
+    "id": "1736145669260525568",
+    "username": "KriptoWeb3id",
+    "avatar": "https://pbs.twimg.com/profile_images/2016141951608012800/6PTF90ol_normal.jpg"
+   },
+   "fullText": "got a good feeling about xstocks on ink in 2027",
+   "likeCount": 1,
+   "viewCount": 16
+  },
+  {
    "id": "2138912925574131858",
    "createdAt": "2027-01-01T08:19:15.000Z",
    "author": {
@@ -892167,6 +892429,18 @@
    "fullText": "My @inkonchain blocks are on their way to becoming something. Kept safe by @BlockBondETH\n\nhttps://t.co/4AwWw6aNc5\n\nVerify code BCZQ8Q3N\n\nFree whitelist mint. https://t.co/Bp4PrJVgCl",
    "likeCount": 2,
    "viewCount": 44
+  },
+  {
+   "id": "2138913357189009662",
+   "createdAt": "2027-01-01T08:20:58.000Z",
+   "author": {
+    "id": "1485356073699749899",
+    "username": "mckellen_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2058146549364867072/Wi0S9Wj__normal.jpg"
+   },
+   "fullText": "happy new year fam 🎉\n\nfirst @xStocksFi spin of 2027: 330%, +743k points\n\nyesterday i said my luck was dumping. 380 → 310 → 250 → 190 → 330. bottom is in lol\n\nsame ~225k base as always, i just clicked. and thats 3.3 days of farming in one tap\n\nu never know which day is the https://t.co/8XJ9NZD85J",
+   "likeCount": 9,
+   "viewCount": 185
   },
   {
    "id": "2138913995570716709",
@@ -892323,6 +892597,18 @@
    "fullText": "My Ink Credit Score is 18 🐙  I'm applying for the Crack Card free mint by @socialsrising on $INK  Apply before Tuesday 9 AM PST below ⏱️ https://t.co/GRGg1G1i5k",
    "likeCount": 0,
    "viewCount": 21
+  },
+  {
+   "id": "2138917286048321780",
+   "createdAt": "2027-01-01T08:36:34.000Z",
+   "author": {
+    "id": "1476396509524418560",
+    "username": "0xnoveleader",
+    "avatar": "https://pbs.twimg.com/profile_images/2133120938019610624/ps0ohGTX_normal.jpg"
+   },
+   "fullText": "Cool projects to keep an eye on this year: \n- @metricxyz \n- @dreaming \n- @iris_credit \n- @Rates_Exchange_ \n- @TenorFinance \n- @pear_protocol \n- @variational_io \n- @xStocksFi \n- @VeniceAI \n- @prlnet https://t.co/dQTAlO10Rv",
+   "likeCount": 16,
+   "viewCount": 489
   },
   {
    "id": "2138917499265577088",
@@ -892685,6 +892971,18 @@
    "viewCount": 155
   },
   {
+   "id": "2138926420969902194",
+   "createdAt": "2027-01-01T09:12:52.000Z",
+   "author": {
+    "id": "1054983235",
+    "username": "rusik555r",
+    "avatar": "https://pbs.twimg.com/profile_images/3054692207/f268c89274262d9e8d0a2b345ed710df_normal.jpeg"
+   },
+   "fullText": "I've won a 360% bonus and 17417.51 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 3
+  },
+  {
    "id": "2138927637737214329",
    "createdAt": "2027-01-01T09:17:42.000Z",
    "author": {
@@ -892695,6 +892993,18 @@
    "fullText": "Who needs a spot for @wirelingsonink minting on @inkonchain \n\n999 cats on @inkonchain. \nFree airdrop for holders. https://t.co/1zNeLkI0vq",
    "likeCount": 18,
    "viewCount": 325
+  },
+  {
+   "id": "2138927870378692816",
+   "createdAt": "2027-01-01T09:18:38.000Z",
+   "author": {
+    "id": "984066165210099712",
+    "username": "IGUSTINgurahmu2",
+    "avatar": "https://pbs.twimg.com/profile_images/1086635502302720000/kEmAu-qx_normal.jpg"
+   },
+   "fullText": "I've won a 300% bonus and 0.18 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 2
   },
   {
    "id": "2138928633817530833",
@@ -892839,6 +893149,18 @@
    "fullText": "My Ink Credit Score is 39 🐙\n\nI'm applying for the Crack Card free mint by @socialsrising on $INK\n\nApply before Tuesday 9 AM PST below ⏱️\nhttps://t.co/FV49qbnbPj",
    "likeCount": 0,
    "viewCount": 24
+  },
+  {
+   "id": "2138931356755529829",
+   "createdAt": "2027-01-01T09:32:29.000Z",
+   "author": {
+    "id": "1563924727089221632",
+    "username": "ah4alt",
+    "avatar": "https://pbs.twimg.com/profile_images/2092081528281219072/7dUjWvxm_normal.jpg"
+   },
+   "fullText": "Kicking off 2027 with another @xStocksFi points boost.\n\nConnect your wallet, spin the wheel, and claim a bonus on the points you earned yesterday.\n\nLet’s see what we land this time.\n\nMore points, more progress. The year is just getting started. https://t.co/31hVTCoCtR",
+   "likeCount": 9,
+   "viewCount": 301
   },
   {
    "id": "2138931789036986768",
@@ -893076,7 +893398,7 @@
     "username": "chengzi909",
     "avatar": "https://pbs.twimg.com/profile_images/2125217625794039808/Ntraxsuk_normal.jpg"
    },
-   "fullText": "Ink预测，2027年代币化股票交易还会继续增加。它刚发的图显示，12月确实创了新高，但按每天平均算，只比11月多了不到10%。\n\n@inkonchain 在北京时间12月31日晚发了一张图，图里有 Ink 和 @xStocksFi 两个标志。xStocks是把股票和ETF做成链上代币的产品，Ink官网写明，这些代币背后有对应资产按1:1支持。图上列出了四个月的交易笔数：9月8.3万笔，10月19.2万笔，11月30.6万笔，12月34.7万笔。\n\n光看增长率，11月好像就已经开始减速了：10月涨了约131%，11月涨了约59%，12月只涨了约13%。但11月的增长率下降，主要是因为基数变大了。实际多出来的笔数，10月是10.9万笔，11月还有11.4万笔，到了12月才降到4.1万笔。\n\n每个月的天数也不一样。11月30天，12月31天。我按图上的数字摊到每天：\n9月约2,767笔\n10月约6,194笔\n11月约10,200笔\n12月约11,194笔\n12月的日均交易只比11月高约9.7%，比按月算的13%还低。\n\n12月有圣诞节和元旦前的假期，美股也会休市，这可能让交易少了一些，但官方这张图没有拆到每天，看不出减速是集中在假期，还是整个月都这样。所以现在还不能断定Ink上的代币化股票已经到顶。\n\n另外，图上统计的是交易笔数，不是成交金额，也不是用户人数。一个人来回买卖十次，就会记十笔，所以还看不出新增的交易是来自新用户，还是老用户交易得更勤了。\n\nInk是Kraken团队做的以太坊二层网络。母公司Kraken在2025年11月18日宣布融资8亿美元，投资方包括Jane Street、DRW Venture Capital、HSG和Citadel Securities。想看看这些代币化股票，可以从Ink官网进入xStocks。\n\nhttps://t.co/AW5odV6xre\n\n我觉得1月的日均数据比月度总额更有参考价值。1月也是31天，如果能超过12月的34.7万笔，说明交易笔数还在继续增加；如果能重新接近10月、11月每月增加10万笔以上的节奏，才算恢复了之前的增长速度。",
+   "fullText": "Ink预测，2027年代币化股票交易还会继续增加。它刚发的图显示，12月确实创了新高，但按每天平均算，只比11月多了不到10%。\n\n@inkonchain 在北京时间12月31日晚发了一张图，图里有 Ink 和 @xStocksFi https://t.co/nP4v3AtgKi",
    "likeCount": 0,
    "viewCount": 17
   },
@@ -893163,6 +893485,18 @@
    "fullText": "24 hours left.\n\nhttps://t.co/VcJuvtmcFK\n\nThe Blocky whitelist closes January 2 at 10:00 UTC. The last @inkonchain block of that moment is the last one we use.\n\nFree. First come, first served. https://t.co/2PUqFbpYWg",
    "likeCount": 72,
    "viewCount": 3929
+  },
+  {
+   "id": "2138939848702447840",
+   "createdAt": "2027-01-01T10:06:14.000Z",
+   "author": {
+    "id": "705265718267400192",
+    "username": "imshelest",
+    "avatar": "https://pbs.twimg.com/profile_images/2123123694457208832/hD--KCGm_normal.jpg"
+   },
+   "fullText": "\"Both public and private\" is the part that matters in this @xStocksFi post\n\nWhat 2026 already looked like:\n→ holders went from 50K to 700K, 14x\n→ AUM from $275M to ~$1.27B\n→ 1,500+ assets, $45B+ volume, 110+ countries\n→ IPOs like SpaceX and Bending Spoons tradable onchain on",
+   "likeCount": 9,
+   "viewCount": 214
   },
   {
    "id": "2138939909369151903",
@@ -894065,6 +894399,18 @@
    "viewCount": 624
   },
   {
+   "id": "2138964686750027866",
+   "createdAt": "2027-01-01T11:44:56.000Z",
+   "author": {
+    "id": "2137423426126065664",
+    "username": "leanrwa",
+    "avatar": "https://pbs.twimg.com/profile_images/2137424165330153472/eVIBD6dp_normal.png"
+   },
+   "fullText": "51,581 more $LRWA burned in just over 10 hours. 🔥\n\n~145K burned in total (14.51% of max supply)\n~$2.36K in TVL across 8 @xStocksFi farms\nAPRs are variable. provable farms are inevitable. 🌾\n\nhttps://t.co/xttRC4DMgt https://t.co/nO1t3NMTTS",
+   "likeCount": 22,
+   "viewCount": 836
+  },
+  {
    "id": "2138965869241999803",
    "createdAt": "2027-01-01T11:49:37.000Z",
    "author": {
@@ -894113,6 +894459,18 @@
    "viewCount": 172
   },
   {
+   "id": "2138967426435846330",
+   "createdAt": "2027-01-01T11:55:49.000Z",
+   "author": {
+    "id": "908764668046577664",
+    "username": "twitta_x",
+    "avatar": "https://pbs.twimg.com/profile_images/1978564288303284224/0lZf8nLd_normal.jpg"
+   },
+   "fullText": "A lot really did happen in a year.\n\nMassive growth across board for @xStocksFi https://t.co/CNPLrMKK29",
+   "likeCount": 17,
+   "viewCount": 397
+  },
+  {
    "id": "2138967545831133623",
    "createdAt": "2027-01-01T11:56:17.000Z",
    "author": {
@@ -894149,6 +894507,18 @@
    "viewCount": 14
   },
   {
+   "id": "2138968655027220754",
+   "createdAt": "2027-01-01T12:00:42.000Z",
+   "author": {
+    "id": "788010087642173440",
+    "username": "PavelCiaian",
+    "avatar": "https://pbs.twimg.com/profile_images/1595865592199798785/B053SOV9_normal.jpg"
+   },
+   "fullText": "I've won a 430% bonus and 223.75 points today on xPoints. Join me @xStocksFi \n\nhttps://t.co/pXbWdK9cxy",
+   "likeCount": 0,
+   "viewCount": 4
+  },
+  {
    "id": "2138968820979245339",
    "createdAt": "2027-01-01T12:01:21.000Z",
    "author": {
@@ -894159,6 +894529,30 @@
    "fullText": "BLOOP BLOOP.\n(that's gm on @inkonchain)\n\nnew year, new me.\nok, same me. 🐙\n\nhappy new year. https://t.co/3SDktFm9iT",
    "likeCount": 23,
    "viewCount": 378
+  },
+  {
+   "id": "2138968891816620325",
+   "createdAt": "2027-01-01T12:01:38.000Z",
+   "author": {
+    "id": "788010087642173440",
+    "username": "PavelCiaian",
+    "avatar": "https://pbs.twimg.com/profile_images/1595865592199798785/B053SOV9_normal.jpg"
+   },
+   "fullText": "I've won a 190% bonus and 1.35 points today on xPoints. Join me @xStocksFi \n\nhttps://t.co/gZXTvd9UgR",
+   "likeCount": 0,
+   "viewCount": 1
+  },
+  {
+   "id": "2138969570430066882",
+   "createdAt": "2027-01-01T12:04:20.000Z",
+   "author": {
+    "id": "2109553424224403456",
+    "username": "SoFinancelab",
+    "avatar": "https://pbs.twimg.com/profile_images/2121589327205679104/QZ8P3zjN_normal.jpg"
+   },
+   "fullText": "1 Jan 08:19 UTC, 24h volume ÷ TVL on same-stock pools:\n\n$ANT 4.0x\n$MSTR 2.3x\n$TSLA 1.7x\n$SPCX 0.4x\n\nThe biggest pool ($SPCX, $331K) wasn't the busiest. The smallest traded its liquidity 4x over.\n\n@xStocksFi @Backpack\n\nBiggest pool or busiest pool: which would you LP? https://t.co/j87oDA7cRt",
+   "likeCount": 1,
+   "viewCount": 47
   },
   {
    "id": "2138969819294896504",
@@ -894353,6 +894747,18 @@
    "viewCount": 219
   },
   {
+   "id": "2138976370130837666",
+   "createdAt": "2027-01-01T12:31:21.000Z",
+   "author": {
+    "id": "1547508378586398726",
+    "username": "tTrn50976567",
+    "avatar": "https://pbs.twimg.com/profile_images/2094063928733216768/FGFlsPGX_normal.jpg"
+   },
+   "fullText": "2011 : a retro computer and a @krakenfx  logo.\n\nnow: \"we fix the world.\"\n\nthat escalated fast lol\n\nbut looking at that final collage, Kraken, @NinjaTrader  , @xStocksFi , Payward AI all in one stack, it doesn't feel like just a slogan anymore.\n\n$508M revenue in Q2 and they're",
+   "likeCount": 9,
+   "viewCount": 666
+  },
+  {
    "id": "2138976481066004740",
    "createdAt": "2027-01-01T12:31:48.000Z",
    "author": {
@@ -894545,6 +894951,18 @@
    "viewCount": 315
   },
   {
+   "id": "2138979299260534972",
+   "createdAt": "2027-01-01T12:42:59.000Z",
+   "author": {
+    "id": "1655218727388954624",
+    "username": "thiago137241184",
+    "avatar": "https://pbs.twimg.com/profile_images/1785335683848032256/2yOJzUu4_normal.jpg"
+   },
+   "fullText": "I've won a 70% bonus and 29671.4 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 2
+  },
+  {
    "id": "2138979615016144900",
    "createdAt": "2027-01-01T12:44:15.000Z",
    "author": {
@@ -894615,6 +895033,18 @@
    "fullText": "我在 @trasiaxyz 領 XP，衝 $2,354 的梵谷皮卡丘卡！⚡️\n\n聯手 @renaissxyz 新年奪寶，$3,000 獎池，2027.1.4 - 2027.1.11 連抽8天\n\n2026 用過也能領👇\n@hyperliquidx @Lighter_xyz @risextrade @arcus_xyz @nadoHQ @GTE_XYZ @TxFlow_L1 @42space @predictdotfun @perpltrade https://t.co/UOfJPJWmZU",
    "likeCount": 0,
    "viewCount": 15
+  },
+  {
+   "id": "2138981151058411803",
+   "createdAt": "2027-01-01T12:50:21.000Z",
+   "author": {
+    "id": "1611994241617518593",
+    "username": "shabashtuclub",
+    "avatar": "https://pbs.twimg.com/profile_images/2136151839179427840/IWMXWW5U_normal.jpg"
+   },
+   "fullText": "happy new year \nwishing you all a really good 2027. \n\nless stress, more wins\n\n@xStocksFi @xStocksFi_zh @ArashSelective https://t.co/cmSNuX6hZW",
+   "likeCount": 11,
+   "viewCount": 132
   },
   {
    "id": "2138981463127433631",
@@ -894713,6 +895143,18 @@
    "viewCount": 12
   },
   {
+   "id": "2138983528247534007",
+   "createdAt": "2027-01-01T12:59:48.000Z",
+   "author": {
+    "id": "1894745559812165632",
+    "username": "ccpkei1",
+    "avatar": "https://pbs.twimg.com/profile_images/2011061763022962688/Ink-jDzk_normal.jpg"
+   },
+   "fullText": "I've won a 260% bonus and 273.8 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 1,
+   "viewCount": 23
+  },
+  {
    "id": "2138983636779094062",
    "createdAt": "2027-01-01T13:00:14.000Z",
    "author": {
@@ -894735,6 +895177,18 @@
    "fullText": "🪂 40 Points Claimed Today\n\nNever fading daily check-in on @krakenpro \n\nHappy farming... https://t.co/J3gkGO6eyQ",
    "likeCount": 5,
    "viewCount": 161
+  },
+  {
+   "id": "2138984334707323208",
+   "createdAt": "2027-01-01T13:03:00.000Z",
+   "author": {
+    "id": "1485356073699749899",
+    "username": "mckellen_eth",
+    "avatar": "https://pbs.twimg.com/profile_images/2058146549364867072/Wi0S9Wj__normal.jpg"
+   },
+   "fullText": "strcx yt ran from 18.5% to 22% in 2 days. whale wall died and everyone got fomo\n\nfunny part: it took only ~$18k of buys. no wall = thin book. on solana (exponent) yt is already ~30%\n\nbut that whale still has ~$19m of @xStocksFi strcx in his wallet. and every time he buys pt at https://t.co/27aups7hhD",
+   "likeCount": 5,
+   "viewCount": 147
   },
   {
    "id": "2138984801822777605",
@@ -895239,6 +895693,18 @@
    "fullText": "GM @inkonchain enjoyooors . $ink 🦑",
    "likeCount": 8,
    "viewCount": 76
+  },
+  {
+   "id": "2138996970664460584",
+   "createdAt": "2027-01-01T13:53:13.000Z",
+   "author": {
+    "id": "705265718267400192",
+    "username": "imshelest",
+    "avatar": "https://pbs.twimg.com/profile_images/2123123694457208832/hD--KCGm_normal.jpg"
+   },
+   "fullText": "Jan 1: NYSE closed, Nasdaq closed, @xStocksFi open\n\nWall Street takes the holiday off. Onchain stocks don't. Day 1/365 and already 24 hours ahead",
+   "likeCount": 5,
+   "viewCount": 123
   },
   {
    "id": "2138997505060913646",
@@ -895805,6 +896271,18 @@
    "viewCount": 93
   },
   {
+   "id": "2139008957570314717",
+   "createdAt": "2027-01-01T14:40:51.000Z",
+   "author": {
+    "id": "2060271579674599432",
+    "username": "cometexchange",
+    "avatar": "https://pbs.twimg.com/profile_images/2125846929556840448/2tMhyTum_normal.jpg"
+   },
+   "fullText": "2027 is here.\n\nCrypto, xStocks, and memes—unified split routing across Solana venues, a Pro terminal, 1-Click execution, and 0% platform fees.\n\nWe’re just getting started. Happy New Year. https://t.co/jCiOcTEFwI",
+   "likeCount": 4,
+   "viewCount": 64
+  },
+  {
    "id": "2139009330196472319",
    "createdAt": "2027-01-01T14:42:19.000Z",
    "author": {
@@ -895863,6 +896341,18 @@
    "fullText": "Some of the top airdrops expected in 2027:\n\n- $VAR\n- $POLY\n- $BASE\n- $MASK\n- $SEA\n- $INK\n- $RELAY\n- $LIFI\n\nYou could make anywhere from $0 to $100K from these.",
    "likeCount": 28,
    "viewCount": 844
+  },
+  {
+   "id": "2139010166372905358",
+   "createdAt": "2027-01-01T14:45:39.000Z",
+   "author": {
+    "id": "2060271579674599432",
+    "username": "cometexchange",
+    "avatar": "https://pbs.twimg.com/profile_images/2125846929556840448/2tMhyTum_normal.jpg"
+   },
+   "fullText": "Old finance closes. Comet stays open.\n\nTrade crypto, xStocks, and memes 24/7 on Solana with unified routing and 0% platform fees. https://t.co/MPPrwptcyq",
+   "likeCount": 2,
+   "viewCount": 26
   },
   {
    "id": "2139010243249987816",
@@ -896115,6 +896605,18 @@
    "fullText": "For many, the $INK airdrop will be life-changing. Everyone who is patient will see a profit.",
    "likeCount": 25,
    "viewCount": 350
+  },
+  {
+   "id": "2139015706280599736",
+   "createdAt": "2027-01-01T15:07:40.000Z",
+   "author": {
+    "id": "1897779361178148864",
+    "username": "CourierSymphony",
+    "avatar": "https://pbs.twimg.com/profile_images/1920025665899835392/hwdfcNQW_normal.jpg"
+   },
+   "fullText": "Du bist für Aktien und xStocks freigeschaltet\nDu kannst jetzt Aktien und xStocks in der\nEU traden. @krakenfx https://t.co/yERjWONOQR",
+   "likeCount": 35,
+   "viewCount": 60632
   },
   {
    "id": "2139016124151087493",
@@ -896465,6 +896967,18 @@
    "viewCount": 5
   },
   {
+   "id": "2139026105310777509",
+   "createdAt": "2027-01-01T15:48:59.000Z",
+   "author": {
+    "id": "1848380922065821696",
+    "username": "AboutRWAs",
+    "avatar": "https://pbs.twimg.com/profile_images/2028097295007248384/0fCxnn6V_normal.jpg"
+   },
+   "fullText": "Payward launches xPO, a tokenization framework letting private firms raise capital via blockchain-based tokens tied to their shares. Virgo &amp; Abra to debut in Jan 2027, aiming to raise $1B+. Tokens may convert to xStocks after public events. #RealWorldAssets #Tokenization",
+   "likeCount": 0,
+   "viewCount": 31
+  },
+  {
    "id": "2139026846872473974",
    "createdAt": "2027-01-01T15:51:56.000Z",
    "author": {
@@ -896561,6 +897075,18 @@
    "viewCount": 46
   },
   {
+   "id": "2139028891184615936",
+   "createdAt": "2027-01-01T16:00:03.000Z",
+   "author": {
+    "id": "2732477743",
+    "username": "Tuuxxdotsol",
+    "avatar": "https://pbs.twimg.com/profile_images/1989362294686707712/sHvGLAnF_normal.jpg"
+   },
+   "fullText": "My 2027 @Solana DeFi wishlist\n\n1. Borrow against my @MeteoraAG LPs on Kamino\n2. Earn xPoints for LPing @xStocksFi on Meteora\n3. Get my @Kamino yield monthly in USDC\n4. Top up my @MoonPay card with LP fees\n5. Let DLMM Pro reopen my LP on breakouts\n\nWhich one first, @met_lparmy? 👀 https://t.co/KCpUq1rQPH",
+   "likeCount": 11,
+   "viewCount": 834
+  },
+  {
    "id": "2139029219573129678",
    "createdAt": "2027-01-01T16:01:21.000Z",
    "author": {
@@ -896582,7 +897108,7 @@
    },
    "fullText": "+36K xStocks Points today through Spin\n\n$INK Airdrop will feed us 4 to 5 figs https://t.co/cB2UklF5lg",
    "likeCount": 35,
-   "viewCount": 659
+   "viewCount": 662
   },
   {
    "id": "2139029637565153736",
@@ -896825,6 +897351,18 @@
    "viewCount": 35
   },
   {
+   "id": "2139038161653072029",
+   "createdAt": "2027-01-01T16:36:53.000Z",
+   "author": {
+    "id": "1978741680707629056",
+    "username": "akira_noma",
+    "avatar": "https://pbs.twimg.com/profile_images/2137493713987186688/YdPGCxti_normal.jpg"
+   },
+   "fullText": "Cool projects to keep an eye on this year: \n- @metricxyz \n- @dreaming \n- @iris_credit \n- @Rates_Exchange_ \n- @TenorFinance \n- @pear_protocol 🍐\n- @variational_io \n- @xStocksFi \n- @VeniceAI \n- @prlnet",
+   "likeCount": 1,
+   "viewCount": 97
+  },
+  {
    "id": "2139038272953409838",
    "createdAt": "2027-01-01T16:37:20.000Z",
    "author": {
@@ -896991,6 +897529,18 @@
    "fullText": "Somewhere in @inkonchain there is a character with my blocks in it. Thank you @BlockBondETH\n\nhttps://t.co/Jki1vG3FeA\n\nVerify code C6CN5UBY\n\nFree mint January 2, 14:00 UTC\nhttps://t.co/WsgAhEPTLQ https://t.co/9zKe1FIFRF",
    "likeCount": 1,
    "viewCount": 29
+  },
+  {
+   "id": "2139044515063140654",
+   "createdAt": "2027-01-01T17:02:08.000Z",
+   "author": {
+    "id": "2108140155911442432",
+    "username": "xSportsHQ",
+    "avatar": "https://pbs.twimg.com/profile_images/2127091325212266496/06sUjMKR_normal.jpg"
+   },
+   "fullText": "New year plans from @xStocksFi (31 Dec): \"We're bringing more companies onchain in 2027, both public and private.\"\n\nPrivate company shares on chain would open up a very different market\n\nWhich private company would you most want to see tokenised?",
+   "likeCount": 0,
+   "viewCount": 2
   },
   {
    "id": "2139044544712683939",
@@ -897341,6 +897891,18 @@
    "viewCount": 62
   },
   {
+   "id": "2139052919731183908",
+   "createdAt": "2027-01-01T17:35:32.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "XSTOCKS REACHES 700,000 UNIQUE HOLDERS 👀\n\nMore investors are getting exposure to stocks and ETFs onchain.\n\nToday, @xStocksFi announced 700,000 unique xStocks holders, up from 50,000 in January. That's 14x growth this year.\n\nHere's how they described what's next: \"We're opening https://t.co/SkiIdxMcMP",
+   "likeCount": 0,
+   "viewCount": 18
+  },
+  {
    "id": "2139053529624977850",
    "createdAt": "2027-01-01T17:37:57.000Z",
    "author": {
@@ -897545,6 +898107,18 @@
    "viewCount": 133
   },
   {
+   "id": "2139058755392168136",
+   "createdAt": "2027-01-01T17:58:43.000Z",
+   "author": {
+    "id": "1494097573006692356",
+    "username": "Dymox121",
+    "avatar": "https://pbs.twimg.com/profile_images/1981093005000863744/gd87Fzoj_normal.jpg"
+   },
+   "fullText": "How Is the Collateral backing Behind xStocks Held?\n\nEvery @xStocksFi is fully backed by its corresponding underlying asset. This means each token has a matching asset supporting it.\n\nTo help protect this backing, the assets are held with regulated custodians and brokers. Each https://t.co/xUdMUZMII5",
+   "likeCount": 1,
+   "viewCount": 22
+  },
+  {
    "id": "2139059714130608218",
    "createdAt": "2027-01-01T18:02:32.000Z",
    "author": {
@@ -897639,6 +898213,18 @@
    "fullText": "My @inkonchain blocks are on their way to becoming something. Kept safe by @BlockBondETH\n\nhttps://t.co/Ic0EG75kux\n\nVerify code AX42EMEN\n\nFree mint January 2, 14:00 UTC\nhttps://t.co/f0aK3ViiWZ https://t.co/JIDTm7asUL",
    "likeCount": 0,
    "viewCount": 9
+  },
+  {
+   "id": "2139061881289527441",
+   "createdAt": "2027-01-01T18:11:09.000Z",
+   "author": {
+    "id": "2134630896410263552",
+    "username": "stonkpadink",
+    "avatar": "https://pbs.twimg.com/profile_images/2134743678895742976/GceZiDoA_normal.png"
+   },
+   "fullText": "day 1/365 of launching on them\n\n16 xStocks live as launch pairs on Ink https://t.co/MdvnCHjaij",
+   "likeCount": 5,
+   "viewCount": 203
   },
   {
    "id": "2139061968216432738",
@@ -897857,6 +898443,18 @@
    "viewCount": 526
   },
   {
+   "id": "2139069294331978030",
+   "createdAt": "2027-01-01T18:40:36.000Z",
+   "author": {
+    "id": "1612531223389429761",
+    "username": "itshimzi",
+    "avatar": "https://pbs.twimg.com/profile_images/1938485540682403845/B_9yHD75_normal.jpg"
+   },
+   "fullText": "Started 2027 with a -$30 loss! 😂\n\nOn the last day of 2026, I sold my @xStocksFi YT-STRCx position on @pendle_fi, securing 10M points from the new pool and banking $55 in trading profit.\n\nThen I decided to move some funds into futures trading, something I rarely do. Took a short https://t.co/Iuf2lQ3Vky",
+   "likeCount": 0,
+   "viewCount": 24
+  },
+  {
    "id": "2139069924937277897",
    "createdAt": "2027-01-01T18:43:06.000Z",
    "author": {
@@ -897891,6 +898489,18 @@
    "fullText": "Sometimes you can't call the market. You just think Bitcoin beats gold\n\nNow you can trade that on Whorl. Pick a side. Versus buys it and shorts the other on @nadoHQ\n\nIf yours does better you win, even if both fall. If not, you lose\n\nhttps://t.co/bw3Dtlbhkg https://t.co/bVa0dDXxss",
    "likeCount": 9,
    "viewCount": 217
+  },
+  {
+   "id": "2139070606058328134",
+   "createdAt": "2027-01-01T18:45:49.000Z",
+   "author": {
+    "id": "1878557591543992320",
+    "username": "LLeo1201",
+    "avatar": "https://pbs.twimg.com/profile_images/1878558448876445698/qV0EIQQ4_normal.jpg"
+   },
+   "fullText": "I've won a 310% bonus and 23139.89 points today on xPoints. Join me @xStocksFi",
+   "likeCount": 0,
+   "viewCount": 1
   },
   {
    "id": "2139070850955608238",
@@ -898229,6 +898839,18 @@
    "viewCount": 29
   },
   {
+   "id": "2139079381788344479",
+   "createdAt": "2027-01-01T19:20:41.000Z",
+   "author": {
+    "id": "1003698431599239168",
+    "username": "AdEleMhi",
+    "avatar": "https://pbs.twimg.com/profile_images/1599291906344763392/5pejL-2o_normal.jpg"
+   },
+   "fullText": "Access US and global tokenized equities via @xStocksFi ,here is my link:\n\nhttps://t.co/6xUmeunkAK",
+   "likeCount": 0,
+   "viewCount": 5
+  },
+  {
    "id": "2139080462178152821",
    "createdAt": "2027-01-01T19:24:59.000Z",
    "author": {
@@ -898457,6 +899079,18 @@
    "viewCount": 33
   },
   {
+   "id": "2139087765287637423",
+   "createdAt": "2027-01-01T19:54:00.000Z",
+   "author": {
+    "id": "1011453692657033216",
+    "username": "SnyzcLim",
+    "avatar": "https://pbs.twimg.com/profile_images/1881023629028409344/-hJsjRzT_normal.jpg"
+   },
+   "fullText": "Two tokens can track the same company on Solana and give you very different rights.\n\nxStocks and Ondo Global Markets issue tokens that track stocks and ETFs. You're getting exposure to the price, without the voting rights of a shareholder.\n\nBackpack Securities takes a different",
+   "likeCount": 0,
+   "viewCount": 15
+  },
+  {
    "id": "2139087785042542723",
    "createdAt": "2027-01-01T19:54:04.000Z",
    "author": {
@@ -898635,6 +899269,18 @@
    "fullText": "The $INK ecosystem is entering 2027 with some interesting milestones.\n\nInk's official 2027 preview now highlights Payward as its initial anchor partner.\n\nThe ecosystem numbers are worth watching:\n\nNado: $118B+ cumulative perp volume and 130K+ users.\n\nTydro: $1.1B+ total supplied. https://t.co/RrGA8ZyLz9",
    "likeCount": 3,
    "viewCount": 59
+  },
+  {
+   "id": "2139091501317558577",
+   "createdAt": "2027-01-01T20:08:50.000Z",
+   "author": {
+    "id": "1848380922065821696",
+    "username": "AboutRWAs",
+    "avatar": "https://pbs.twimg.com/profile_images/2028097295007248384/0fCxnn6V_normal.jpg"
+   },
+   "fullText": "Teradyne shares are now available as TERx, a blockchain-based tokenized stock from xStocks. TERx tracks Teradyne, Inc. stock and offers on-chain equity exposure across multiple blockchain networks. #RealWorldAssets #Tokenization #Blockchain #Crypto\nhttps://t.co/BIrqdin66q",
+   "likeCount": 0,
+   "viewCount": 33
   },
   {
    "id": "2139091528924459161",
@@ -899741,6 +900387,18 @@
    "viewCount": 81
   },
   {
+   "id": "2139118611058856406",
+   "createdAt": "2027-01-01T21:56:34.000Z",
+   "author": {
+    "id": "2890417837",
+    "username": "flipdazed",
+    "avatar": "https://pbs.twimg.com/profile_images/1999103170039959553/T5o8GJl3_normal.jpg"
+   },
+   "fullText": "it turns out that you don't even need zkTLS in many case because the actual pricing sources sign their transactions.\n\nThis is the case for @RealityFi_xyz and @xStocksFi RFQs and also the case for most RFQ engines via PropAMMs",
+   "likeCount": 0,
+   "viewCount": 143
+  },
+  {
    "id": "2139119364737806732",
    "createdAt": "2027-01-01T21:59:34.000Z",
    "author": {
@@ -899945,6 +900603,18 @@
    "viewCount": 7
   },
   {
+   "id": "2139123869952995702",
+   "createdAt": "2027-01-01T22:17:28.000Z",
+   "author": {
+    "id": "1867217793541689344",
+    "username": "Wisemenmentors",
+    "avatar": "https://pbs.twimg.com/profile_images/1888974988922753024/4slpHoRY_normal.jpg"
+   },
+   "fullText": "Whatever Stan Druckenmiller does, we do.\n\nWe hold the actual assets, and we built a portfolio on chain to match his holdings.\n\n@SpaceX, @HyperliquidX, @unity, GLDX from @xStocksFi and @Bitcoin are all in it.\n\n@standuquesne  Portfolio. On Chain 👁️\n\n-The Wisemen https://t.co/1imK9aBEtM",
+   "likeCount": 28,
+   "viewCount": 1962
+  },
+  {
    "id": "2139123896016122327",
    "createdAt": "2027-01-01T22:17:34.000Z",
    "author": {
@@ -899967,6 +900637,18 @@
    "fullText": "Is your whole wall #WIZART too?? 😍\n\nSo much hype, it's beautiful!\n\n@Wizart_INK built the product first. Now free NFTs for the WL.\n\nThat's how it should be! Build, earn trust, grow a community. Then you have value 🧙‍♂️\n\n@inkonchain I have a stake in it, so I'm not neutral. NFA 💜 https://t.co/G030xYlfGi",
    "likeCount": 1,
    "viewCount": 54
+  },
+  {
+   "id": "2139124579175924191",
+   "createdAt": "2027-01-01T22:20:17.000Z",
+   "author": {
+    "id": "1796847450738585600",
+    "username": "emmybackenddev",
+    "avatar": "https://pbs.twimg.com/profile_images/2126700584422010880/JSahx0tz_normal.jpg"
+   },
+   "fullText": "People are trading a lot more stock-like tokens on Solana, and the pace accelerated significantly toward the end of 2026.\n\nTokenized stock trading volume on Solana reached $12.94B in Q4 2026, up 72% from the previous quarter.\n\nAccording to Blockworks data, xStocks and Backpack",
+   "likeCount": 0,
+   "viewCount": 8
   },
   {
    "id": "2139125607627641036",
@@ -900173,6 +900855,18 @@
    "viewCount": 36
   },
   {
+   "id": "2139135513223168281",
+   "createdAt": "2027-01-01T23:03:44.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "WHAT HAPPENS WHEN YOU MOVE xSTOCKS TO ANOTHER CHAIN?\n\nYour tokenized stock doesn't have to stay on the blockchain where you bought it.\n\n@xStocksFi has a cross-chain bridge that connects 10 networks: Ethereum, Solana, Arbitrum, Optimism, BNB Chain, Mantle, Ink, HyperEVM, Monad, https://t.co/xfna8ViYXt",
+   "likeCount": 2,
+   "viewCount": 76
+  },
+  {
    "id": "2139136045761614274",
    "createdAt": "2027-01-01T23:05:51.000Z",
    "author": {
@@ -900219,6 +900913,18 @@
    "fullText": "700 animated Wizarts are about to wake up on @inkonchain, and @Wizart_INK is not starting from zero: its no-code launchpad is already live for creators. A working product plus a fun collection is a strong combo 🧙‍♂️✨ @ankou_art",
    "likeCount": 0,
    "viewCount": 3
+  },
+  {
+   "id": "2139137287757742497",
+   "createdAt": "2027-01-01T23:10:47.000Z",
+   "author": {
+    "id": "2109062903055945729",
+    "username": "Gen_Akakin",
+    "avatar": "https://pbs.twimg.com/profile_images/2109066286244474880/wgtzJ94K_normal.jpg"
+   },
+   "fullText": "BackPack &amp; Securitize Top Posts (Jan 01, 2027 23:09 UTC)\n\n🎒 BackPack\n▸ @RWAFoundation_ reported that tokenized stocks issued by @Backpack accounted for $11.3B of trading on @solana in 2026, second to @xStocksFi at $11.9B. The post put total tokenized stock trading on Solana at https://t.co/CoomYZQTpP",
+   "likeCount": 0,
+   "viewCount": 50
   },
   {
    "id": "2139138446228885604",
@@ -900375,6 +901081,18 @@
    "fullText": "the book is watching on @inkonchain\n\n@Wizart_INK gave 203 wl spots, about 250 left\n700 wizards, free mint, less than a day to enter\n\ni want my name in the book",
    "likeCount": 0,
    "viewCount": 57
+  },
+  {
+   "id": "2139147359758291125",
+   "createdAt": "2027-01-01T23:50:48.000Z",
+   "author": {
+    "id": "434923077",
+    "username": "Davidile",
+    "avatar": "https://pbs.twimg.com/profile_images/1996624870512160768/_KeoYw46_normal.jpg"
+   },
+   "fullText": "62% OF xSTOCKS TRADING HAPPENED AFTER HOURS\n\nAccording to @transparentspc, 62% of @xStocksFi trading over the two weeks to December 29 took place while the US stock market was closed.\n\nThat's $462M traded while the market was closed, compared with $282M while it was open. Even on https://t.co/tVQcq1guCr",
+   "likeCount": 0,
+   "viewCount": 15
   },
   {
    "id": "2139148128964022564",
