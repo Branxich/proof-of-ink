@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:59:29.188Z",
+ "updatedAt": "2027-01-02T01:59:49.693Z",
  "partial": [
   "2027-01-01"
  ],
@@ -889382,7 +889382,7 @@
    },
    "fullText": "A normal day onchain:\n\nTab 1: the bridge\nTab 2: the perps\nTab 3: the lending market\nTab 4: the swap\nTab 5: the spreadsheet to remember where everything is\n\nA normal day on Whorl:\n\nTab 1: Whorl\n\nPerps on @nadoHQ, lending on @tydroHQ, USDC in from 12 chains. All on @inkonchain",
    "likeCount": 18,
-   "viewCount": 360
+   "viewCount": 361
   },
   {
    "id": "2138942655421960559",
@@ -889395,6 +889395,18 @@
    "fullText": "@inkonchain 2027 plan is out: 1 billion tokens fixed supply, ERC-20 on Ink, TGE planned for Q1 2027.\n\nThe interesting part is that the apps under it are already doing real numbers. @nadoHQ has pushed past $118B in perpetual volume with 130K+ users and @tydrohq is holding $1.1B+ https://t.co/H6kiVbNRRH",
    "likeCount": 22,
    "viewCount": 265
+  },
+  {
+   "id": "2138957160155419079",
+   "createdAt": "2027-01-01T11:15:01.000Z",
+   "author": {
+    "id": "1206194739038564352",
+    "username": "Cryptopleb4",
+    "avatar": "https://pbs.twimg.com/profile_images/1765692720209702912/zSQ8y1Wr_normal.png"
+   },
+   "fullText": "with Payward acquiring Backed, the company behind xStocks,  most of these (new) xStocks might move to inkchain\n\nwith Kraken (onboarding/distribution), inkchain (infrastructure), xStocks (issuance), Nado (trading) and Tydro (lending) Payward/Kraken owns the whole stack and, if",
+   "likeCount": 5,
+   "viewCount": 521
   },
   {
    "id": "2138978139783000540",
@@ -889445,6 +889457,18 @@
    "viewCount": 161
   },
   {
+   "id": "2138986807157006760",
+   "createdAt": "2027-01-01T13:12:49.000Z",
+   "author": {
+    "id": "1321867300266541056",
+    "username": "enriquecripto",
+    "avatar": "https://pbs.twimg.com/profile_images/2105372985141960705/KUyrb4Z0_normal.jpg"
+   },
+   "fullText": "Merkl abrió hoy 6 campañas de USDe, del 1 al 8 de enero.\n\nEl APR es solo de incentivos y es variable: 4.7% a 5.6% al 1 ene (Aave en Avalanche, 5.6%; Morpho en Robinhood Chain y Tydro en Ink, 4.75%).\n\nMecánica: depositas USDe. En Aave Ethereum y Plasma además hay que pedir",
+   "likeCount": 0,
+   "viewCount": 30
+  },
+  {
    "id": "2138990047240003731",
    "createdAt": "2027-01-01T13:25:42.000Z",
    "author": {
@@ -889479,6 +889503,18 @@
    "fullText": "Perp DEX Volume (December 2026, UTC), change vs November\n\nTokenless perp DEXs:\n1. @variational_io: $67.43B (+11.5%)\n2. @popdex_: $11.60B (+27.2%)\n3. @QFEX: $9.79B (-26.7%)\n4. @nadoHQ: $9.53B (-14.1%)\n5. @pacifica_fi: $7.02B (-28.1%)\n\nPerp DEXs with a live token:\n1. @HyperliquidX: https://t.co/xZTUEWBiW0",
    "likeCount": 14,
    "viewCount": 81
+  },
+  {
+   "id": "2139002673240134103",
+   "createdAt": "2027-01-01T14:15:52.000Z",
+   "author": {
+    "id": "1582683363730751488",
+    "username": "MMifella",
+    "avatar": "https://pbs.twimg.com/profile_images/2129839759220494336/02xn-5dD_normal.jpg"
+   },
+   "fullText": "Best I can do for LP is @metricxyz ETH / USDG and @tydrohq kBTC/USDC looped aggressively for points for Kraken's $INK. neither are $JTO i know that. idk",
+   "likeCount": 1,
+   "viewCount": 260
   },
   {
    "id": "2139008598470504892",
@@ -889553,6 +889589,18 @@
    "viewCount": 662
   },
   {
+   "id": "2139046944760807537",
+   "createdAt": "2027-01-01T17:11:47.000Z",
+   "author": {
+    "id": "2138690518662201344",
+    "username": "MathiAlpha",
+    "avatar": "https://pbs.twimg.com/profile_images/2138872352024969218/NBTFCfHP_normal.jpg"
+   },
+   "fullText": "&gt; be ink\n&gt; l2 incubated by kraken\n&gt; run 12 months of farming campaigns\n&gt; across nado, tydro, kraken pro, xstocks, and 69 guild roles\n&gt; over a million wallets grinding daily swaps\n&gt; dec 16: drop the ink token preview\n&gt; 1b fixed supply, q1 2027 tge\n&gt; ct sees \"50% ecosystem\"\n&gt; get https://t.co/mWNfcH97Qe",
+   "likeCount": 54,
+   "viewCount": 3161
+  },
+  {
    "id": "2139049631820472437",
    "createdAt": "2027-01-01T17:22:28.000Z",
    "author": {
@@ -889613,6 +889661,42 @@
    "viewCount": 67
   },
   {
+   "id": "2139091322526974114",
+   "createdAt": "2027-01-01T20:08:08.000Z",
+   "author": {
+    "id": "1403955605572919300",
+    "username": "Ramin137097",
+    "avatar": "https://pbs.twimg.com/profile_images/2116402474273685504/iFLiZ_Ew_normal.jpg"
+   },
+   "fullText": "The $INK ecosystem is entering 2027 with some interesting milestones.\n\nInk's official 2027 preview now highlights Payward as its initial anchor partner.\n\nThe ecosystem numbers are worth watching:\n\nNado: $118B+ cumulative perp volume and 130K+ users.\n\nTydro: $1.1B+ total supplied. https://t.co/RrGA8ZyLz9",
+   "likeCount": 3,
+   "viewCount": 59
+  },
+  {
+   "id": "2139097004886446136",
+   "createdAt": "2027-01-01T20:30:43.000Z",
+   "author": {
+    "id": "10944272",
+    "username": "BitcoinStrat",
+    "avatar": "https://pbs.twimg.com/profile_images/2050899463556993024/IUyLxN3B_normal.jpg"
+   },
+   "fullText": "🔁 Ethena Lends Dollars Against Its Own USDe\n\nOn January 1, 2027, about 545 of the 550 million dollars in one lending pool on Tydro came from Ethena, and the security in that app is mostly Ethena's own token…\n\n$ENA #ethena #defi\n\nTry Premium for 7 days:\nhttps://t.co/VOdE0HqAJe https://t.co/VwH4O4vvvi",
+   "likeCount": 3,
+   "viewCount": 833
+  },
+  {
+   "id": "2139117377929326747",
+   "createdAt": "2027-01-01T21:51:40.000Z",
+   "author": {
+    "id": "1223363119826833409",
+    "username": "CryptoLorento",
+    "avatar": "https://pbs.twimg.com/profile_images/1908556836778721280/PW3EzNND_normal.jpg"
+   },
+   "fullText": "My estimate regarding the $INK airdrop amount is as follows\n\n1-Tydro is at 5%—they announced this themselves (earning points is extremely difficult; I hope they turn out to be valuable).\n2-my guess Nado %7  per nado point 2 INK\n3-Kraken point %10 according to me\n4-Nft ecosystem",
+   "likeCount": 9,
+   "viewCount": 1109
+  },
+  {
    "id": "2139145749199806839",
    "createdAt": "2027-01-01T23:44:24.000Z",
    "author": {
@@ -889623,6 +889707,18 @@
    "fullText": "🧠♦️ BEHOLD: PRISM CORTEX.\n\nWe're engineering the Dead Mint Dollz in C#/@dotnet, with Claude Code from @AnthropicAI and market data from @krakenpro.\n\nNine functional networks. Parallel recognition. Evolution through paper trading.\n\n#AIAgents #AlgoTrading\n\n🎪 #DeadMintCarnival https://t.co/X8WXlDFB7q",
    "likeCount": 0,
    "viewCount": 55
+  },
+  {
+   "id": "2139149596546798038",
+   "createdAt": "2027-01-01T23:59:41.000Z",
+   "author": {
+    "id": "177374727",
+    "username": "danigorlo",
+    "avatar": "https://pbs.twimg.com/profile_images/2056772126468644864/_Md_2Vey_normal.jpg"
+   },
+   "fullText": "Ink is the right place for this.\n\nKraken-incubated OP Stack L2 built as the house of DeFi for the Superchain. 1s blocks, ETH gas, low fees, and real alignment with the apps on it (Tydro, Nado, xStocks, etc.). It’s not another generic L2 — it’s designed so capital can actually",
+   "likeCount": 1,
+   "viewCount": 47
   }
  ]
 }
